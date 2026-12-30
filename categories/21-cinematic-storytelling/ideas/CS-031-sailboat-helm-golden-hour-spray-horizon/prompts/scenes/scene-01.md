@@ -1,0 +1,27 @@
+# Scene 1 Universal Production Prompt (`0–7s`) — CS-031: Open Ocean Wooden Sailboat Helm Golden Spray
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. Sailor adjusts varnished teak wheel calmly as sailboat heels gracefully through sunlit swell.
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (A sun-tanned 35-year-old sailor in weathered linen shirt gripping a varnished teak wheel calmly.) — Preserve exact likeness, wardrobe, hands, and natural motion throughout.
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Classic varnished mahogany sailboat helm and brass binnacle compass.) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Open sunlit turquoise-indigo ocean swells with billowing white canvas mainsail.) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Open sunlit turquoise-indigo ocean swells with billowing white canvas mainsail.. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: Smooth 35mm gimbal arc behind the sailor's shoulder looking forward past billowing white sail.. Lighting: Rich low golden-hour sun backlighting translucent sea spray and white canvas..
+
+ACTION TIMING & SHOT LIST:
+0–7s — Sailor adjusts varnished teak wheel calmly as sailboat heels gracefully through sunlit swell.
+END STATE: Clean, stable frame at 7s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Crisp canvas sail snap in wind, rushing hull bow wave, joyful ocean breeze. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+sinking crooked horizon, warped rigging ropes, extra fingers, watermark

@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **2002** | 5,000 |
-| **Prompts Completed** | **2002** | 5,000 |
-| **Prompts Reviewed** | **2002** | 5,000 |
+| **Ideas Completed** | **2201** | 5,000 |
+| **Prompts Completed** | **2201** | 5,000 |
+| **Prompts Reviewed** | **2201** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -79,8 +79,8 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 17 | `EC` | [E-commerce Product Videos](categories/17-ecommerce-product-videos/README.md) | 100 / 100 | 0 |
 | 18 | `CB` | [Corporate and Business Promotions](categories/18-corporate-business/README.md) | 100 / 100 | 0 |
 | 19 | `SS` | [Startup and SaaS Commercials](categories/19-startup-saas/README.md) | 100 / 100 | 0 |
-| 20 | `EP` | [Educational Promotional Videos](categories/20-educational-promotional/README.md) | 0 / 100 | 0 |
-| 21 | `CS` | [Cinematic Storytelling](categories/21-cinematic-storytelling/README.md) | 1 / 100 | 0 |
+| 20 | `EP` | [Educational Promotional Videos](categories/20-educational-promotional/README.md) | 100 / 100 | 0 |
+| 21 | `CS` | [Cinematic Storytelling](categories/21-cinematic-storytelling/README.md) | 100 / 100 | 0 |
 | 22 | `EH` | [Emotional and Heart-Touching Stories](categories/22-emotional-heart-touching/README.md) | 0 / 100 | 0 |
 | 23 | `CE` | [Comedy and Entertainment](categories/23-comedy-entertainment/README.md) | 0 / 100 | 0 |
 | 24 | `AA` | [Action and Adventure](categories/24-action-adventure/README.md) | 0 / 100 | 0 |
