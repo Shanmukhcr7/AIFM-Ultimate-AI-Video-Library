@@ -1,0 +1,27 @@
+# Scene 1 Universal Production Prompt (`0–5s`) — RS-086: Carnival Cotton Candy Share Dusk
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. Fluffy pink cotton candy spins into frame glowing warmly against blurred midway lights.
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (Smiling couple in casual jackets (@PERSON_REFERENCE) pulling wispy pink bites off one paper cone.) — Preserve exact likeness, wardrobe, hands, and natural motion throughout.
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Fluffy cloud-like pink cotton candy glowing subtly in carnival neon.) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Bustling dusk fairground midway glowing with blurred warm carousel lights.) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Bustling dusk fairground midway glowing with blurred warm carousel lights.. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: 50mm tight two-shot keeping spinning warm carousel lights blurred softly behind.. Lighting: Warm pastel pink and amber carousel neon glowing across cheerful faces..
+
+ACTION TIMING & SHOT LIST:
+0–5s — Fluffy pink cotton candy spins into frame glowing warmly against blurred midway lights.
+END STATE: Clean, stable frame at 5s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Distant joyful carousel organ melody, fairground crowd chatter, light laugh. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+plastic solid pink rock candy, deformed extra teeth, muddy dark faces, watermark

@@ -1,0 +1,27 @@
+# Scene 1 Universal Production Prompt (`0–7s`) — RS-039: Art Studio Paint Smudge Cheek
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. She steps back studying a large warm abstract canvas while holding a paint-loaded brush.
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (Painter in paint-splattered overalls (@PERSON_REFERENCE) holding wooden palette; partner leaning in playfully.) — Preserve exact likeness, wardrobe, hands, and natural motion throughout.
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Wooden palette with cobalt blue and cadmium yellow oil paints and large canvas.) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Bright loft artist studio with tall north-facing industrial windows.) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Bright loft artist studio with tall north-facing industrial windows.. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: 50mm medium two-shot beside wooden easel shifting slightly closer on reaction.. Lighting: Soft even north-facing loft window daylight illuminating canvas texture and faces..
+
+ACTION TIMING & SHOT LIST:
+0–7s — She steps back studying a large warm abstract canvas while holding a paint-loaded brush.
+END STATE: Clean, stable frame at 7s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Soft wooden easel creak, cheerful surprised laugh, gentle bristle tap. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+paint melting across whole face, extra paintbrushes growing from fingers, warped easel, watermark
