@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 804,
-  "prompts_completed": 614,
+  "ideas_completed": 904,
+  "prompts_completed": 714,
   "prompts_tested": 0,
   "categories": [
     {
@@ -47,7 +47,7 @@
       "slug": "05-luxury-brands",
       "name": "Luxury Brand Commercials",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
