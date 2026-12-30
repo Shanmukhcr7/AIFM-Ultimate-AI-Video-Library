@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **1303** | 5,000 |
-| **Prompts Completed** | **1303** | 5,000 |
-| **Prompts Reviewed** | **1303** | 5,000 |
+| **Ideas Completed** | **1402** | 5,000 |
+| **Prompts Completed** | **1402** | 5,000 |
+| **Prompts Reviewed** | **1402** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -69,7 +69,7 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 07 | `FB` | [Food and Beverage Commercials](categories/07-food-beverage/README.md) | 100 / 100 | 0 |
 | 08 | `RH` | [Restaurant and Hotel Promotions](categories/08-restaurant-hotel/README.md) | 100 / 100 | 0 |
 | 09 | `RE` | [Real Estate and Architecture Videos](categories/09-real-estate-architecture/README.md) | 100 / 100 | 0 |
-| 10 | `TT` | [Travel and Tourism Cinematics](categories/10-travel-tourism/README.md) | 1 / 100 | 0 |
+| 10 | `TT` | [Travel and Tourism Cinematics](categories/10-travel-tourism/README.md) | 100 / 100 | 0 |
 | 11 | `PB` | [Personal Branding Videos](categories/11-personal-branding/README.md) | 100 / 100 | 0 |
 | 12 | `AI` | [AI Influencer Content](categories/12-ai-influencer-content/README.md) | 100 / 100 | 0 |
 | 13 | `UG` | [AI UGC Advertisements](categories/13-ai-ugc-advertisements/README.md) | 100 / 100 | 0 |
