@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 1203,
-  "prompts_completed": 1013,
+  "ideas_completed": 1303,
+  "prompts_completed": 1113,
   "prompts_tested": 0,
   "categories": [
     {
@@ -83,7 +83,7 @@
       "slug": "09-real-estate-architecture",
       "name": "Real Estate and Architecture Videos",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
