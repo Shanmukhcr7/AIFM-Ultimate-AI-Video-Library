@@ -1,0 +1,9 @@
+# Location Sheet Prompt — ML-071: Indigo Dye Vat to Woven Scarf Boutique
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 4 plates (stone-and-timber indigo dye courtyard, breezy textile drying line yard, warm wooden handloom studio, sunlit minimalist boutique display table).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Stone courtyard dye studio; covered indigo vats blurred 2m behind.
+- **Scene 2:** Sunlit outdoor drying yard; long hanging deep-indigo linen cloths swaying gently 2m behind.
+- **Scene 3:** Warm wooden handloom workshop; timber loom frame blurred 1.5m behind; `@PRODUCT_REFERENCE` folded indigo scarf held cleanly at chest-right.
+- **Scene 4:** Minimalist sunlit boutique; warm oak display table lower-right holding `@PRODUCT_REFERENCE` neatly stacked. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scenes 1–2:** Warm morning courtyard sunlight (`4600K`) glowing through hanging indigo linen.
+- **Scenes 3–4:** Soft north-facing studio/boutique daylight (`5000K`) revealing rich woven slub texture. **LOOK & GRADE:** Photorealistic slow-fashion editorial, deep botanical indigo blues against warm stone, raw oak, and off-white cotton. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

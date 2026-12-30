@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-072: Cold Ice-Bath Tub to Warm Cedar Sauna
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (cool misty outdoor cedar cold-plunge deck at dawn, warm amber-lit Finnish cedar wood sauna interior).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Outdoor Nordic recovery deck at dawn; cedar cold-plunge tub edge with subtle cool water mist 1.5m behind.
+- **Scene 2:** Warm Finnish cedar-slat sauna room; glowing amber bench lighting and soft light steam 1.5m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Cool blue dawn skylight (`6200K`) with crisp morning rim on charcoal waffle robe.
+- **Scene 2:** Warm golden cedar sauna under-bench glow (`2800K`) wrapping face softly. **LOOK & GRADE:** Photorealistic wellness cinema, crisp icy blue dawn tones shifting instantaneously to rich golden cedar amber. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

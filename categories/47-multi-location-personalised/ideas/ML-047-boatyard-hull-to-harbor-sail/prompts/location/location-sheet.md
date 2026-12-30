@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-047: Wooden Boatyard Hull to Open Harbor Sail
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (sunlit wooden boatyard shed with hull curve, open-water sailboat deck with blue harbor horizon).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Traditional wooden boatyard shed; curved mahogany hull 1.5m behind; thick cream braided marine line in hands.
+- **Scene 2:** Teak sailboat cockpit/deck; white rigging lines and sparkling blue harbor water 15m behind; crisp afternoon sky. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Soft overhead skylight diffusion (`5000K`) with warm mahogany bounce fill.
+- **Scene 2:** Crisp coastal afternoon sun (`5200K`) with shimmering water bounce on navy shell collar. **LOOK & GRADE:** Photorealistic maritime commercial, warm varnished timber tones shifting to crisp salt-air blues and sunlit white sails. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

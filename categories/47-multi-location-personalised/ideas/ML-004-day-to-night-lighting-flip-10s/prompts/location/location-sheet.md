@@ -1,0 +1,6 @@
+# Location Sheet Prompt — ML-004: 10-Second Day-to-Night Lighting & Location Flip
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Morning Desk + Evening Rooftop Terrace.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** `@PERSON_REFERENCE` centered at identical 75mm chest-up height in both shots.
+- **Prop Continuity:** Exact same navy crewneck sweater across both shots. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Shot 1: Cool-neutral `5600K` morning window key. Shot 2: Warm `2800K` rooftop string-light rim + soft frontal fill. **LOOK & GRADE:** Photorealistic creator cinema, ARRI Alexa 35 aesthetic, sharp color temperature contrast (`5600K` morning crispness -> `2800K` warm evening bokeh). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

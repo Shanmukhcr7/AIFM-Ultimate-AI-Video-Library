@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-057: Law Library Stacks to Glass Courthouse Steps
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (warm wood-panelled law library stacks, sunlit classical limestone courthouse steps).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Classic wood-panelled law library; rows of bound volumes 1.5m behind; solid navy hardcover book in hands.
+- **Scene 2:** Wide sunlit limestone courthouse plaza steps; classical stone columns and city trees blurred 10m behind; same navy hardcover tucked under left arm. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Warm tungsten library desk lamps (`3000K`) with soft neutral key fill (`4500K`).
+- **Scene 2:** Crisp late-morning city sunlight (`5000K`) rimming charcoal blazer shoulders. **LOOK & GRADE:** Photorealistic editorial drama, warm mahogany-and-amber library depth shifting to crisp sunlit limestone clarity. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

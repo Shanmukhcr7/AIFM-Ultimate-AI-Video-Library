@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-067: Home Desk Coffee Mug to Tokyo Neon Crosswalk
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (quiet sunlit home study desk, vibrant rainy/evening Tokyo-style neon crosswalk).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Quiet home study corner; notebook edge below frame; warm morning curtains 1.5m behind; ceramic mug lowered cleanly by `1.5s`.
+- **Scene 2:** Vibrant evening city crosswalk; glowing vertical neon signage and blurred pedestrians 3m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Soft morning bedroom window light (`5000K`).
+- **Scene 2:** Clean soft storefront bounce (`4800K`) on face with colorful cyan/amber neon rim light from behind. **LOOK & GRADE:** Photorealistic urban cinema, soft morning bedroom pastels shifting instantaneously to rich electric neon bokeh. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

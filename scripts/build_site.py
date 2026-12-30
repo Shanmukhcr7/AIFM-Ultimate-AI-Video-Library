@@ -342,11 +342,17 @@ def render_concept_page(
     cat_map: dict[str, dict],
 ) -> str:
     md_path = ROOT / concept["path"]
+    idea_dir = md_path.parent
     raw = md_path.read_text(encoding="utf-8")
     meta, sections = split_sections(raw)
 
     cat_slug = concept["category_slug"]
     cat_name = cat_map.get(cat_slug, {}).get("name", concept.get("category_name", cat_slug))
+
+    # Load split prompt files from prompts/character-sheets, prompts/location, prompts/scenes
+    char_files = sorted((idea_dir / "prompts" / "character-sheets").glob("*.md"))
+    loc_files = sorted((idea_dir / "prompts" / "location").glob("*.md"))
+    scene_files = sorted((idea_dir / "prompts" / "scenes").glob("*.md"))
 
     # Separate model tabs from regular sections
     model_tabs: dict[str, str] = {}
@@ -356,31 +362,26 @@ def render_concept_page(
         if heading in ("Main Production Prompt", "Happy Wan Prompt", "Seedance Prompt", "Kling Prompt"):
             model_tabs[heading] = content
             continue
+        if heading == "Prompt Files Directory":
+            continue
 
-        if heading in ("Character Sheet Prompt", "Location Sheet Prompt"):
-            body_blocks.append(
-                f'<section class="section-block"><h2>{html.escape(heading)}</h2>'
-                + copy_box(heading, content, md_to_html(content))
-                + "</section>"
-            )
-        elif heading == "Scene-by-Scene Production Prompts":
-            scene_parts = re.split(r"(?m)^### (Scene \d+ Prompt[^\n]*)$", content)
-            cards_html = []
-            for i in range(1, len(scene_parts), 2):
-                s_head = scene_parts[i].strip()
-                s_body = scene_parts[i + 1].strip()
-                cards_html.append(copy_box(s_head, s_body, md_to_html(s_body)))
-            body_blocks.append(
-                '<section class="section-block"><h2>Scene-by-Scene Production Prompts</h2>'
-                + ("".join(cards_html) if cards_html else md_to_html(content))
-                + "</section>"
-            )
-        else:
-            body_blocks.append(
-                f'<section class="section-block"><h2>{html.escape(heading)}</h2>'
-                + md_to_html(content)
-                + "</section>"
-            )
+        body_blocks.append(
+            f'<section class="section-block"><h2>{html.escape(heading)}</h2>'
+            + md_to_html(content)
+            + "</section>"
+        )
+
+        if heading == "Production Assets Summary":
+            if char_files:
+                cards = [copy_box(f.stem.replace("-", " ").title(), f.read_text(encoding="utf-8"), md_to_html(f.read_text(encoding="utf-8"))) for f in char_files]
+                body_blocks.append(f'<section class="section-block"><h2>Character Sheet Prompt</h2>{"".join(cards)}</section>')
+            if loc_files:
+                cards = [copy_box(f.stem.replace("-", " ").title(), f.read_text(encoding="utf-8"), md_to_html(f.read_text(encoding="utf-8"))) for f in loc_files]
+                body_blocks.append(f'<section class="section-block"><h2>Location Sheet Prompt</h2>{"".join(cards)}</section>')
+
+        if heading == "Scene Breakdown" and scene_files:
+            cards = [copy_box(f.stem.replace("-", " ").title(), f.read_text(encoding="utf-8"), md_to_html(f.read_text(encoding="utf-8"))) for f in scene_files]
+            body_blocks.append(f'<section class="section-block"><h2>Scene-by-Scene Production Prompts</h2>{"".join(cards)}</section>')
 
     if model_tabs:
         tab_btns = []

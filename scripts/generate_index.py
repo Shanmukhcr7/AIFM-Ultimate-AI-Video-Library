@@ -27,7 +27,7 @@ def build_index() -> tuple[dict, dict]:
         ideas_dir = ROOT / "categories" / cat["slug"] / "ideas"
         cat_completed = 0
         cat_tested = 0
-        for md in sorted(ideas_dir.glob("*.md")):
+        for md in sorted(ideas_dir.glob("*/README.md")):
             text = md.read_text(encoding="utf-8")
             first_line = text.splitlines()[0].strip() if text.splitlines() else ""
             m = re.match(r"^#\s+([A-Z]{2}-\d{3}):\s+(.+)$", first_line)

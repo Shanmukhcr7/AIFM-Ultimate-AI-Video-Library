@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-077: Coffee Shop Laptop Desk to Desert Canyon Overlook
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (cozy bustling neighborhood coffee shop interior, sweeping red-rock desert canyon overlook at golden hour).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Cozy urban coffee shop; blurred café patrons and warm pendant lights 2.5m behind.
+- **Scene 2:** Vast red-rock desert canyon rim at golden hour; layered terracotta cliffs and deep valley shadow 50m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Soft overcast cafe window daylight (`5200K`) with warm interior pendant fill (`3000K`).
+- **Scene 2:** Rich golden-hour sunset rim (`3200K`) on shoulders and hair, soft open-sky fill (`4800K`) on face. **LOOK & GRADE:** Photorealistic travel-lifestyle commercial, cool cafe window contrast shifting instantaneously to warm golden-hour red-rock canyon glow. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

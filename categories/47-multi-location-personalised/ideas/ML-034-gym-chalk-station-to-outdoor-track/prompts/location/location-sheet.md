@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-034: Gym Chalk Station to Outdoor Track
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (moody indoor strength gym with squat racks, bright outdoor red 400m athletics track at sunrise).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Moody strength facility; squat rack and calibrated plates 2.5m behind; white magnesium chalk bowl beside hip.
+- **Scene 2:** Outdoor Olympic red tartan running track; white lane lines receding 40m behind; low morning sun over stadium trees. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Dramatic overhead gym spotlight (`4500K`) cutting through chalk dust, deep background falloff.
+- **Scene 2:** Crisp golden sunrise backlight (`3800K`) rimming shoulders, clean morning sky fill (`5500K`). **LOOK & GRADE:** Photorealistic high-contrast sports commercial, moody gym chiaroscuro shifting to crisp golden sunrise clarity. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

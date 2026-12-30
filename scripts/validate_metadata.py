@@ -23,7 +23,7 @@ def main() -> int:
     valid_statuses = set(compat["status_labels"])
     categories = {c["code"]: c for c in json.loads((ROOT / "data" / "categories.json").read_text(encoding="utf-8"))["categories"]}
 
-    concept_files = sorted((ROOT / "categories").glob("*/ideas/*.md"))
+    concept_files = sorted((ROOT / "categories").glob("*/ideas/*/README.md"))
     for md in concept_files:
         text = md.read_text(encoding="utf-8")
         rel = md.relative_to(ROOT)

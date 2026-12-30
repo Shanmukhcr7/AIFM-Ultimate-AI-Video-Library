@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-087: Snowy Cabin Porch to Tropical Reef Pier
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (snow-dusted timber cabin porch with frosted pines behind, sunlit wooden tropical overwater pier with crystal turquoise reef water).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Frosty timber cabin porch; snow-covered pine trees blurred 3m behind.
+- **Scene 2:** Sunlit wooden tropical overwater pier; crystal-clear turquoise reef water and distant palms 15m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Cool overcast winter snow reflection (`6500K`).
+- **Scene 2:** Bright warm tropical morning sun (`4800K`) with turquoise water bounce fill. **LOOK & GRADE:** Photorealistic travel commercial, crisp icy winter blues shifting instantaneously to vibrant turquoise lagoon sunlight. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

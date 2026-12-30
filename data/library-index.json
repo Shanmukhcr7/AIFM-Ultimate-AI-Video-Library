@@ -13,7 +13,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-001-obsidian-serum-miniature-monolith.md"
+      "path": "categories/01-product-commercials/ideas/PC-001-obsidian-serum-miniature-monolith/README.md"
     },
     {
       "id": "PC-002",
@@ -26,7 +26,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-002-matte-ceramic-mug-stain-wipe.md"
+      "path": "categories/01-product-commercials/ideas/PC-002-matte-ceramic-mug-stain-wipe/README.md"
     },
     {
       "id": "PC-003",
@@ -39,7 +39,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-003-anc-headphones-subway-silence.md"
+      "path": "categories/01-product-commercials/ideas/PC-003-anc-headphones-subway-silence/README.md"
     },
     {
       "id": "PC-004",
@@ -52,7 +52,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-004-mechanical-watch-water-bead-orbit.md"
+      "path": "categories/01-product-commercials/ideas/PC-004-mechanical-watch-water-bead-orbit/README.md"
     },
     {
       "id": "PC-005",
@@ -65,7 +65,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-005-weatherproof-backpack-rainstorm-reveal.md"
+      "path": "categories/01-product-commercials/ideas/PC-005-weatherproof-backpack-rainstorm-reveal/README.md"
     },
     {
       "id": "PC-006",
@@ -78,7 +78,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-006-cold-pressed-olive-oil-sunlit-pour.md"
+      "path": "categories/01-product-commercials/ideas/PC-006-cold-pressed-olive-oil-sunlit-pour/README.md"
     },
     {
       "id": "PC-007",
@@ -91,7 +91,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-007-aquatic-fragrance-caustic-ripple.md"
+      "path": "categories/01-product-commercials/ideas/PC-007-aquatic-fragrance-caustic-ripple/README.md"
     },
     {
       "id": "PC-008",
@@ -104,7 +104,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-008-trail-sneaker-basalt-compression.md"
+      "path": "categories/01-product-commercials/ideas/PC-008-trail-sneaker-basalt-compression/README.md"
     },
     {
       "id": "PC-009",
@@ -117,7 +117,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-009-espresso-machine-tiger-stripe-extraction.md"
+      "path": "categories/01-product-commercials/ideas/PC-009-espresso-machine-tiger-stripe-extraction/README.md"
     },
     {
       "id": "PC-010",
@@ -130,7 +130,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-010-titanium-smart-ring-light-sweep.md"
+      "path": "categories/01-product-commercials/ideas/PC-010-titanium-smart-ring-light-sweep/README.md"
     },
     {
       "id": "PC-011",
@@ -143,7 +143,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-011-dark-chocolate-tempered-snap.md"
+      "path": "categories/01-product-commercials/ideas/PC-011-dark-chocolate-tempered-snap/README.md"
     },
     {
       "id": "PC-012",
@@ -156,7 +156,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-012-cast-iron-skillet-herb-butter.md"
+      "path": "categories/01-product-commercials/ideas/PC-012-cast-iron-skillet-herb-butter/README.md"
     },
     {
       "id": "PC-013",
@@ -169,7 +169,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-013-mechanical-keyboard-tactile-thock.md"
+      "path": "categories/01-product-commercials/ideas/PC-013-mechanical-keyboard-tactile-thock/README.md"
     },
     {
       "id": "PC-014",
@@ -182,7 +182,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-014-polarized-aviator-glare-reveal.md"
+      "path": "categories/01-product-commercials/ideas/PC-014-polarized-aviator-glare-reveal/README.md"
     },
     {
       "id": "PC-015",
@@ -195,7 +195,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-015-sonic-toothbrush-ultrasonic-mist.md"
+      "path": "categories/01-product-commercials/ideas/PC-015-sonic-toothbrush-ultrasonic-mist/README.md"
     },
     {
       "id": "PC-016",
@@ -208,7 +208,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-016-brass-table-lamp-dusk-glow.md"
+      "path": "categories/01-product-commercials/ideas/PC-016-brass-table-lamp-dusk-glow/README.md"
     },
     {
       "id": "PC-017",
@@ -221,7 +221,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-017-bluetooth-speaker-cymatics.md"
+      "path": "categories/01-product-commercials/ideas/PC-017-bluetooth-speaker-cymatics/README.md"
     },
     {
       "id": "PC-018",
@@ -234,7 +234,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-018-laser-projector-volumetric-beam.md"
+      "path": "categories/01-product-commercials/ideas/PC-018-laser-projector-volumetric-beam/README.md"
     },
     {
       "id": "PC-019",
@@ -247,7 +247,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-019-ionic-hair-dryer-silk-airflow.md"
+      "path": "categories/01-product-commercials/ideas/PC-019-ionic-hair-dryer-silk-airflow/README.md"
     },
     {
       "id": "PC-020",
@@ -260,7 +260,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-020-damascus-knife-tomato-slice.md"
+      "path": "categories/01-product-commercials/ideas/PC-020-damascus-knife-tomato-slice/README.md"
     },
     {
       "id": "PC-021",
@@ -273,7 +273,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-021-amber-candle-match-bloom.md"
+      "path": "categories/01-product-commercials/ideas/PC-021-amber-candle-match-bloom/README.md"
     },
     {
       "id": "PC-022",
@@ -286,7 +286,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-022-ceremonial-matcha-microfoam.md"
+      "path": "categories/01-product-commercials/ideas/PC-022-ceremonial-matcha-microfoam/README.md"
     },
     {
       "id": "PC-023",
@@ -299,7 +299,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-023-polycarbonate-carry-on-cobblestone.md"
+      "path": "categories/01-product-commercials/ideas/PC-023-polycarbonate-carry-on-cobblestone/README.md"
     },
     {
       "id": "PC-024",
@@ -312,7 +312,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-024-brass-fountain-pen-ink-flow.md"
+      "path": "categories/01-product-commercials/ideas/PC-024-brass-fountain-pen-ink-flow/README.md"
     },
     {
       "id": "PC-025",
@@ -325,7 +325,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-025-leather-wallet-saddle-stitch.md"
+      "path": "categories/01-product-commercials/ideas/PC-025-leather-wallet-saddle-stitch/README.md"
     },
     {
       "id": "PC-026",
@@ -338,7 +338,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-026-cycling-helmet-wind-tunnel.md"
+      "path": "categories/01-product-commercials/ideas/PC-026-cycling-helmet-wind-tunnel/README.md"
     },
     {
       "id": "PC-027",
@@ -351,7 +351,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-027-titanium-flask-frost-contrast.md"
+      "path": "categories/01-product-commercials/ideas/PC-027-titanium-flask-frost-contrast/README.md"
     },
     {
       "id": "PC-028",
@@ -364,7 +364,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-028-stoneware-pourover-bloom.md"
+      "path": "categories/01-product-commercials/ideas/PC-028-stoneware-pourover-bloom/README.md"
     },
     {
       "id": "PC-029",
@@ -377,7 +377,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-029-folding-drone-palm-launch.md"
+      "path": "categories/01-product-commercials/ideas/PC-029-folding-drone-palm-launch/README.md"
     },
     {
       "id": "PC-030",
@@ -390,7 +390,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-030-eink-tablet-sunlight-sketch.md"
+      "path": "categories/01-product-commercials/ideas/PC-030-eink-tablet-sunlight-sketch/README.md"
     },
     {
       "id": "PC-031",
@@ -403,7 +403,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-031-copper-mug-ginger-fizz.md"
+      "path": "categories/01-product-commercials/ideas/PC-031-copper-mug-ginger-fizz/README.md"
     },
     {
       "id": "PC-032",
@@ -416,7 +416,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-032-titanium-smartwatch-rain-wake.md"
+      "path": "categories/01-product-commercials/ideas/PC-032-titanium-smartwatch-rain-wake/README.md"
     },
     {
       "id": "PC-033",
@@ -429,7 +429,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-033-sourdough-crust-steam-release.md"
+      "path": "categories/01-product-commercials/ideas/PC-033-sourdough-crust-steam-release/README.md"
     },
     {
       "id": "PC-034",
@@ -442,7 +442,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-034-matte-coffee-press-plunge.md"
+      "path": "categories/01-product-commercials/ideas/PC-034-matte-coffee-press-plunge/README.md"
     },
     {
       "id": "PC-035",
@@ -455,7 +455,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-035-aluminum-magnetic-desk-stand.md"
+      "path": "categories/01-product-commercials/ideas/PC-035-aluminum-magnetic-desk-stand/README.md"
     },
     {
       "id": "PC-036",
@@ -468,7 +468,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-036-botanical-linen-mist-halo.md"
+      "path": "categories/01-product-commercials/ideas/PC-036-botanical-linen-mist-halo/README.md"
     },
     {
       "id": "PC-037",
@@ -481,7 +481,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-037-gooseneck-kettle-laminar-pour.md"
+      "path": "categories/01-product-commercials/ideas/PC-037-gooseneck-kettle-laminar-pour/README.md"
     },
     {
       "id": "PC-038",
@@ -494,7 +494,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-038-carbon-tripod-leg-drop.md"
+      "path": "categories/01-product-commercials/ideas/PC-038-carbon-tripod-leg-drop/README.md"
     },
     {
       "id": "PC-039",
@@ -507,7 +507,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-039-botanical-clay-mask-swirl.md"
+      "path": "categories/01-product-commercials/ideas/PC-039-botanical-clay-mask-swirl/README.md"
     },
     {
       "id": "PC-040",
@@ -520,7 +520,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-040-studio-iem-translucent-macro.md"
+      "path": "categories/01-product-commercials/ideas/PC-040-studio-iem-translucent-macro/README.md"
     },
     {
       "id": "PC-041",
@@ -533,7 +533,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-041-merino-hoodie-water-rolloff.md"
+      "path": "categories/01-product-commercials/ideas/PC-041-merino-hoodie-water-rolloff/README.md"
     },
     {
       "id": "PC-042",
@@ -546,7 +546,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-042-calibrated-espresso-tamper.md"
+      "path": "categories/01-product-commercials/ideas/PC-042-calibrated-espresso-tamper/README.md"
     },
     {
       "id": "PC-043",
@@ -559,7 +559,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-043-concrete-planter-morning-dew.md"
+      "path": "categories/01-product-commercials/ideas/PC-043-concrete-planter-morning-dew/README.md"
     },
     {
       "id": "PC-044",
@@ -572,7 +572,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-044-magnetic-action-cam-surf-snap.md"
+      "path": "categories/01-product-commercials/ideas/PC-044-magnetic-action-cam-surf-snap/README.md"
     },
     {
       "id": "PC-045",
@@ -585,7 +585,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-045-crystal-decanter-burgundy-swirl.md"
+      "path": "categories/01-product-commercials/ideas/PC-045-crystal-decanter-burgundy-swirl/README.md"
     },
     {
       "id": "PC-046",
@@ -598,7 +598,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-046-titanium-edc-knife-flipper.md"
+      "path": "categories/01-product-commercials/ideas/PC-046-titanium-edc-knife-flipper/README.md"
     },
     {
       "id": "PC-047",
@@ -611,7 +611,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-047-smart-herb-garden-unfurl.md"
+      "path": "categories/01-product-commercials/ideas/PC-047-smart-herb-garden-unfurl/README.md"
     },
     {
       "id": "PC-048",
@@ -624,7 +624,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-048-stainless-bento-latch-snap.md"
+      "path": "categories/01-product-commercials/ideas/PC-048-stainless-bento-latch-snap/README.md"
     },
     {
       "id": "PC-049",
@@ -637,7 +637,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-049-studio-condenser-mic-capsule.md"
+      "path": "categories/01-product-commercials/ideas/PC-049-studio-condenser-mic-capsule/README.md"
     },
     {
       "id": "PC-050",
@@ -650,7 +650,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-050-beeswax-leather-balm-revival.md"
+      "path": "categories/01-product-commercials/ideas/PC-050-beeswax-leather-balm-revival/README.md"
     },
     {
       "id": "PC-051",
@@ -663,7 +663,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-051-ultralight-hammock-canopy.md"
+      "path": "categories/01-product-commercials/ideas/PC-051-ultralight-hammock-canopy/README.md"
     },
     {
       "id": "PC-052",
@@ -676,7 +676,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-052-stainless-shaker-hawthorne-strain.md"
+      "path": "categories/01-product-commercials/ideas/PC-052-stainless-shaker-hawthorne-strain/README.md"
     },
     {
       "id": "PC-053",
@@ -689,7 +689,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-053-quartz-wall-clock-silent-sweep.md"
+      "path": "categories/01-product-commercials/ideas/PC-053-quartz-wall-clock-silent-sweep/README.md"
     },
     {
       "id": "PC-054",
@@ -702,7 +702,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-054-pebble-hand-warmer-frost.md"
+      "path": "categories/01-product-commercials/ideas/PC-054-pebble-hand-warmer-frost/README.md"
     },
     {
       "id": "PC-055",
@@ -715,7 +715,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-055-brass-incense-smoke-ribbon.md"
+      "path": "categories/01-product-commercials/ideas/PC-055-brass-incense-smoke-ribbon/README.md"
     },
     {
       "id": "PC-056",
@@ -728,7 +728,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-056-magsafe-leather-sleeve-snap.md"
+      "path": "categories/01-product-commercials/ideas/PC-056-magsafe-leather-sleeve-snap/README.md"
     },
     {
       "id": "PC-057",
@@ -741,7 +741,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-057-ceramic-vase-stem-drop.md"
+      "path": "categories/01-product-commercials/ideas/PC-057-ceramic-vase-stem-drop/README.md"
     },
     {
       "id": "PC-058",
@@ -754,7 +754,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-058-anodized-ssd-magsafe-pulse.md"
+      "path": "categories/01-product-commercials/ideas/PC-058-anodized-ssd-magsafe-pulse/README.md"
     },
     {
       "id": "PC-059",
@@ -767,7 +767,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-059-cold-brew-tower-amber-drop.md"
+      "path": "categories/01-product-commercials/ideas/PC-059-cold-brew-tower-amber-drop/README.md"
     },
     {
       "id": "PC-060",
@@ -780,7 +780,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-060-belgian-linen-breeze-billow.md"
+      "path": "categories/01-product-commercials/ideas/PC-060-belgian-linen-breeze-billow/README.md"
     },
     {
       "id": "PC-061",
@@ -793,7 +793,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-061-brass-compass-north-settle.md"
+      "path": "categories/01-product-commercials/ideas/PC-061-brass-compass-north-settle/README.md"
     },
     {
       "id": "PC-062",
@@ -806,7 +806,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-062-electric-wine-opener-cork.md"
+      "path": "categories/01-product-commercials/ideas/PC-062-electric-wine-opener-cork/README.md"
     },
     {
       "id": "PC-063",
@@ -819,7 +819,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-063-recycled-daypack-buckle-snap.md"
+      "path": "categories/01-product-commercials/ideas/PC-063-recycled-daypack-buckle-snap/README.md"
     },
     {
       "id": "PC-064",
@@ -832,7 +832,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-064-bamboo-bath-caddy-steam.md"
+      "path": "categories/01-product-commercials/ideas/PC-064-bamboo-bath-caddy-steam/README.md"
     },
     {
       "id": "PC-065",
@@ -845,7 +845,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-065-steel-mortar-peppercorn-crush.md"
+      "path": "categories/01-product-commercials/ideas/PC-065-steel-mortar-peppercorn-crush/README.md"
     },
     {
       "id": "PC-066",
@@ -858,7 +858,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-066-leather-watch-roll-reveal.md"
+      "path": "categories/01-product-commercials/ideas/PC-066-leather-watch-roll-reveal/README.md"
     },
     {
       "id": "PC-067",
@@ -871,7 +871,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-067-titanium-camp-stove-flame.md"
+      "path": "categories/01-product-commercials/ideas/PC-067-titanium-camp-stove-flame/README.md"
     },
     {
       "id": "PC-068",
@@ -884,7 +884,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-068-smoked-glass-carafe-pour.md"
+      "path": "categories/01-product-commercials/ideas/PC-068-smoked-glass-carafe-pour/README.md"
     },
     {
       "id": "PC-069",
@@ -897,7 +897,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-069-merino-felt-desk-mat-glide.md"
+      "path": "categories/01-product-commercials/ideas/PC-069-merino-felt-desk-mat-glide/README.md"
     },
     {
       "id": "PC-070",
@@ -910,7 +910,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-070-artisan-honey-wooden-dipper.md"
+      "path": "categories/01-product-commercials/ideas/PC-070-artisan-honey-wooden-dipper/README.md"
     },
     {
       "id": "PC-071",
@@ -923,7 +923,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-071-ceramic-diffuser-mist-plume.md"
+      "path": "categories/01-product-commercials/ideas/PC-071-ceramic-diffuser-mist-plume/README.md"
     },
     {
       "id": "PC-072",
@@ -936,7 +936,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-072-carbon-key-organizer-fan.md"
+      "path": "categories/01-product-commercials/ideas/PC-072-carbon-key-organizer-fan/README.md"
     },
     {
       "id": "PC-073",
@@ -949,7 +949,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-073-cork-yoga-mat-unroll.md"
+      "path": "categories/01-product-commercials/ideas/PC-073-cork-yoga-mat-unroll/README.md"
     },
     {
       "id": "PC-074",
@@ -962,7 +962,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-074-copper-watering-can-mist.md"
+      "path": "categories/01-product-commercials/ideas/PC-074-copper-watering-can-mist/README.md"
     },
     {
       "id": "PC-075",
@@ -975,7 +975,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-075-travertine-arch-bookends.md"
+      "path": "categories/01-product-commercials/ideas/PC-075-travertine-arch-bookends/README.md"
     },
     {
       "id": "PC-076",
@@ -988,7 +988,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-076-aluminum-record-stabilizer.md"
+      "path": "categories/01-product-commercials/ideas/PC-076-aluminum-record-stabilizer/README.md"
     },
     {
       "id": "PC-077",
@@ -1001,7 +1001,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-077-borosilicate-tea-bloom.md"
+      "path": "categories/01-product-commercials/ideas/PC-077-borosilicate-tea-bloom/README.md"
     },
     {
       "id": "PC-078",
@@ -1014,7 +1014,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-078-brass-desk-pen-air-drop.md"
+      "path": "categories/01-product-commercials/ideas/PC-078-brass-desk-pen-air-drop/README.md"
     },
     {
       "id": "PC-079",
@@ -1027,7 +1027,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-079-magnetic-chess-knight-snap.md"
+      "path": "categories/01-product-commercials/ideas/PC-079-magnetic-chess-knight-snap/README.md"
     },
     {
       "id": "PC-080",
@@ -1040,7 +1040,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-080-ceramic-whisk-holder-rest.md"
+      "path": "categories/01-product-commercials/ideas/PC-080-ceramic-whisk-holder-rest/README.md"
     },
     {
       "id": "PC-081",
@@ -1053,7 +1053,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-081-titanium-carabiner-snap.md"
+      "path": "categories/01-product-commercials/ideas/PC-081-titanium-carabiner-snap/README.md"
     },
     {
       "id": "PC-082",
@@ -1066,7 +1066,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-082-brass-wax-warmer-melt.md"
+      "path": "categories/01-product-commercials/ideas/PC-082-brass-wax-warmer-melt/README.md"
     },
     {
       "id": "PC-083",
@@ -1079,7 +1079,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-083-steel-paperweight-chamfer.md"
+      "path": "categories/01-product-commercials/ideas/PC-083-steel-paperweight-chamfer/README.md"
     },
     {
       "id": "PC-084",
@@ -1092,7 +1092,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-084-merino-throw-fireside-glow.md"
+      "path": "categories/01-product-commercials/ideas/PC-084-merino-throw-fireside-glow/README.md"
     },
     {
       "id": "PC-085",
@@ -1105,7 +1105,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-085-uvc-water-bottle-pulse.md"
+      "path": "categories/01-product-commercials/ideas/PC-085-uvc-water-bottle-pulse/README.md"
     },
     {
       "id": "PC-086",
@@ -1118,7 +1118,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-086-walnut-valet-tray-drop.md"
+      "path": "categories/01-product-commercials/ideas/PC-086-walnut-valet-tray-drop/README.md"
     },
     {
       "id": "PC-087",
@@ -1131,7 +1131,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-087-ceramic-butter-bell-lift.md"
+      "path": "categories/01-product-commercials/ideas/PC-087-ceramic-butter-bell-lift/README.md"
     },
     {
       "id": "PC-088",
@@ -1144,7 +1144,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-088-digital-coffee-scale-pour.md"
+      "path": "categories/01-product-commercials/ideas/PC-088-digital-coffee-scale-pour/README.md"
     },
     {
       "id": "PC-089",
@@ -1157,7 +1157,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-089-hammered-brass-spoon-drizzle.md"
+      "path": "categories/01-product-commercials/ideas/PC-089-hammered-brass-spoon-drizzle/README.md"
     },
     {
       "id": "PC-090",
@@ -1170,7 +1170,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-090-folding-laptop-stand-hinge.md"
+      "path": "categories/01-product-commercials/ideas/PC-090-folding-laptop-stand-hinge/README.md"
     },
     {
       "id": "PC-091",
@@ -1183,7 +1183,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-091-amber-soap-foaming-pump.md"
+      "path": "categories/01-product-commercials/ideas/PC-091-amber-soap-foaming-pump/README.md"
     },
     {
       "id": "PC-092",
@@ -1196,7 +1196,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-092-carbon-trekking-pole-lock.md"
+      "path": "categories/01-product-commercials/ideas/PC-092-carbon-trekking-pole-lock/README.md"
     },
     {
       "id": "PC-093",
@@ -1209,7 +1209,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-093-sea-salt-grinder-crackle.md"
+      "path": "categories/01-product-commercials/ideas/PC-093-sea-salt-grinder-crackle/README.md"
     },
     {
       "id": "PC-094",
@@ -1222,7 +1222,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-094-leather-passport-cover-tuck.md"
+      "path": "categories/01-product-commercials/ideas/PC-094-leather-passport-cover-tuck/README.md"
     },
     {
       "id": "PC-095",
@@ -1235,7 +1235,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-095-bicycle-tail-light-pulse.md"
+      "path": "categories/01-product-commercials/ideas/PC-095-bicycle-tail-light-pulse/README.md"
     },
     {
       "id": "PC-096",
@@ -1248,7 +1248,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-096-stoneware-ramen-broth-pour.md"
+      "path": "categories/01-product-commercials/ideas/PC-096-stoneware-ramen-broth-pour/README.md"
     },
     {
       "id": "PC-097",
@@ -1261,7 +1261,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-097-steel-garlic-press-crush.md"
+      "path": "categories/01-product-commercials/ideas/PC-097-steel-garlic-press-crush/README.md"
     },
     {
       "id": "PC-098",
@@ -1274,7 +1274,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-098-velvet-jewelry-case-unzip.md"
+      "path": "categories/01-product-commercials/ideas/PC-098-velvet-jewelry-case-unzip/README.md"
     },
     {
       "id": "PC-099",
@@ -1287,7 +1287,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-099-concrete-coaster-setdown.md"
+      "path": "categories/01-product-commercials/ideas/PC-099-concrete-coaster-setdown/README.md"
     },
     {
       "id": "PC-100",
@@ -1300,7 +1300,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/01-product-commercials/ideas/PC-100-ceramic-espresso-cup-steam.md"
+      "path": "categories/01-product-commercials/ideas/PC-100-ceramic-espresso-cup-steam/README.md"
     },
     {
       "id": "FB-001",
@@ -1313,7 +1313,7 @@
       "format": "Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/07-food-beverage/ideas/FB-001-filter-coffee-brass-dabara-slow-pour.md"
+      "path": "categories/07-food-beverage/ideas/FB-001-filter-coffee-brass-dabara-slow-pour/README.md"
     },
     {
       "id": "TT-001",
@@ -1326,7 +1326,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/10-travel-tourism/ideas/TT-001-jaipur-to-kyoto-match-cut-archway.md"
+      "path": "categories/10-travel-tourism/ideas/TT-001-jaipur-to-kyoto-match-cut-archway/README.md"
     },
     {
       "id": "PB-001",
@@ -1339,7 +1339,7 @@
       "format": "Reference-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-001-founder-desk-contrarian-hook-10s.md"
+      "path": "categories/11-personal-branding/ideas/PB-001-founder-desk-contrarian-hook-10s/README.md"
     },
     {
       "id": "PB-002",
@@ -1352,7 +1352,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-002-walk-and-talk-morning-clarity-20s.md"
+      "path": "categories/11-personal-branding/ideas/PB-002-walk-and-talk-morning-clarity-20s/README.md"
     },
     {
       "id": "PB-003",
@@ -1365,7 +1365,7 @@
       "format": "Reference-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-003-studio-whiteboard-3-box-hook-10s.md"
+      "path": "categories/11-personal-branding/ideas/PB-003-studio-whiteboard-3-box-hook-10s/README.md"
     },
     {
       "id": "PB-004",
@@ -1378,7 +1378,7 @@
       "format": "Reference-to-Video + Single-Location Talking Head (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-004-library-book-pull-contrarian-truth.md"
+      "path": "categories/11-personal-branding/ideas/PB-004-library-book-pull-contrarian-truth/README.md"
     },
     {
       "id": "PB-005",
@@ -1391,7 +1391,7 @@
       "format": "Reference-to-Video + Dual-Angle Studio Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-005-podcast-mic-mid-sentence-hook.md"
+      "path": "categories/11-personal-branding/ideas/PB-005-podcast-mic-mid-sentence-hook/README.md"
     },
     {
       "id": "PB-006",
@@ -1404,7 +1404,7 @@
       "format": "Reference-to-Video + Single-Location Slow Orbit/Arc (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-006-balcony-golden-hour-manifesto.md"
+      "path": "categories/11-personal-branding/ideas/PB-006-balcony-golden-hour-manifesto/README.md"
     },
     {
       "id": "PB-007",
@@ -1417,7 +1417,7 @@
       "format": "Reference-to-Video + Tactile Morning Ritual (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-007-pour-over-morning-routine-lesson.md"
+      "path": "categories/11-personal-branding/ideas/PB-007-pour-over-morning-routine-lesson/README.md"
     },
     {
       "id": "PB-008",
@@ -1430,7 +1430,7 @@
       "format": "Reference-to-Video + 3-Beat Studio Teaching (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-008-glass-board-framework-breakdown.md"
+      "path": "categories/11-personal-branding/ideas/PB-008-glass-board-framework-breakdown/README.md"
     },
     {
       "id": "PB-009",
@@ -1443,7 +1443,7 @@
       "format": "Reference-to-Video + Single-Location Parked Car Interior (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-009-driver-seat-candid-debrief.md"
+      "path": "categories/11-personal-branding/ideas/PB-009-driver-seat-candid-debrief/README.md"
     },
     {
       "id": "PB-010",
@@ -1456,7 +1456,7 @@
       "format": "Reference-to-Video + Editorial Interview Framing (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-010-two-chair-qa-objection-answer.md"
+      "path": "categories/11-personal-branding/ideas/PB-010-two-chair-qa-objection-answer/README.md"
     },
     {
       "id": "PB-011",
@@ -1469,7 +1469,7 @@
       "format": "Reference-to-Video + Moody Single-Lamp Desk Update (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-011-night-desk-builder-update.md"
+      "path": "categories/11-personal-branding/ideas/PB-011-night-desk-builder-update/README.md"
     },
     {
       "id": "PB-012",
@@ -1482,7 +1482,7 @@
       "format": "Reference-to-Video + Calm Outdoor Storytelling (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-012-park-bench-honest-failure-story.md"
+      "path": "categories/11-personal-branding/ideas/PB-012-park-bench-honest-failure-story/README.md"
     },
     {
       "id": "PB-013",
@@ -1495,7 +1495,7 @@
       "format": "Reference-to-Video + Pre-Pitch Pep Talk (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-013-editorial-mirror-pitch-prep.md"
+      "path": "categories/11-personal-branding/ideas/PB-013-editorial-mirror-pitch-prep/README.md"
     },
     {
       "id": "PB-014",
@@ -1508,7 +1508,7 @@
       "format": "Reference-to-Video + Crisp 3-Beat Direct Address (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-014-standing-desk-myth-buster.md"
+      "path": "categories/11-personal-branding/ideas/PB-014-standing-desk-myth-buster/README.md"
     },
     {
       "id": "PB-015",
@@ -1521,7 +1521,7 @@
       "format": "Reference-to-Video + Slow Gallery Walk-and-Talk (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-015-gallery-corridor-career-advice.md"
+      "path": "categories/11-personal-branding/ideas/PB-015-gallery-corridor-career-advice/README.md"
     },
     {
       "id": "PB-016",
@@ -1534,7 +1534,7 @@
       "format": "Reference-to-Video + Blue-Hour Fireside Chat (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-016-rooftop-fireside-weekly-wrapup.md"
+      "path": "categories/11-personal-branding/ideas/PB-016-rooftop-fireside-weekly-wrapup/README.md"
     },
     {
       "id": "PB-017",
@@ -1547,7 +1547,7 @@
       "format": "Reference-to-Video + Everyday Metaphor Hook (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-017-kitchen-island-productivity-analogy.md"
+      "path": "categories/11-personal-branding/ideas/PB-017-kitchen-island-productivity-analogy/README.md"
     },
     {
       "id": "PB-018",
@@ -1560,7 +1560,7 @@
       "format": "Reference-to-Video + Post-Workout Candor (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-018-gym-cooldown-discipline-note.md"
+      "path": "categories/11-personal-branding/ideas/PB-018-gym-cooldown-discipline-note/README.md"
     },
     {
       "id": "PB-019",
@@ -1573,7 +1573,7 @@
       "format": "Reference-to-Video + Intimate Armchair Teaching (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-019-living-room-three-minute-rule.md"
+      "path": "categories/11-personal-branding/ideas/PB-019-living-room-three-minute-rule/README.md"
     },
     {
       "id": "PB-020",
@@ -1586,7 +1586,7 @@
       "format": "Reference-to-Video + Tactile Maker Opinion (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-020-workshop-apron-unpopular-opinion.md"
+      "path": "categories/11-personal-branding/ideas/PB-020-workshop-apron-unpopular-opinion/README.md"
     },
     {
       "id": "PB-021",
@@ -1599,7 +1599,7 @@
       "format": "Reference-to-Video + Kinetic Glass-Elevator Rise (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-021-glass-elevator-pitch-hook.md"
+      "path": "categories/11-personal-branding/ideas/PB-021-glass-elevator-pitch-hook/README.md"
     },
     {
       "id": "PB-022",
@@ -1612,7 +1612,7 @@
       "format": "Reference-to-Video + Atmospheric Rainy Window Reflection (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-022-rainy-cafe-quiet-reflection.md"
+      "path": "categories/11-personal-branding/ideas/PB-022-rainy-cafe-quiet-reflection/README.md"
     },
     {
       "id": "PB-023",
@@ -1625,7 +1625,7 @@
       "format": "Reference-to-Video + Brutalist Architectural Walk (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-023-concrete-stairwell-bold-prediction.md"
+      "path": "categories/11-personal-branding/ideas/PB-023-concrete-stairwell-bold-prediction/README.md"
     },
     {
       "id": "PB-024",
@@ -1638,7 +1638,7 @@
       "format": "Reference-to-Video + Warm Rooftop-Garden Bio (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-024-rooftop-garden-bio-intro.md"
+      "path": "categories/11-personal-branding/ideas/PB-024-rooftop-garden-bio-intro/README.md"
     },
     {
       "id": "PB-025",
@@ -1651,7 +1651,7 @@
       "format": "Reference-to-Video + Curated Prop Recommendation (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-025-studio-desk-book-recommendation.md"
+      "path": "categories/11-personal-branding/ideas/PB-025-studio-desk-book-recommendation/README.md"
     },
     {
       "id": "PB-026",
@@ -1664,7 +1664,7 @@
       "format": "Reference-to-Video + Serene Conservatory Walk (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-026-botanical-conservatory-mindset-shift.md"
+      "path": "categories/11-personal-branding/ideas/PB-026-botanical-conservatory-mindset-shift/README.md"
     },
     {
       "id": "PB-027",
@@ -1677,7 +1677,7 @@
       "format": "Reference-to-Video + High-Contrast Minimalist Studio (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-027-white-wall-direct-camera-truth.md"
+      "path": "categories/11-personal-branding/ideas/PB-027-white-wall-direct-camera-truth/README.md"
     },
     {
       "id": "PB-028",
@@ -1690,7 +1690,7 @@
       "format": "Reference-to-Video + Dusk Overlook Gratitude (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-028-evening-overlook-gratitude-note.md"
+      "path": "categories/11-personal-branding/ideas/PB-028-evening-overlook-gratitude-note/README.md"
     },
     {
       "id": "PB-029",
@@ -1703,7 +1703,7 @@
       "format": "Reference-to-Video + Pre-Event Lobby Update (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-029-hotel-lobby-conference-briefing.md"
+      "path": "categories/11-personal-branding/ideas/PB-029-hotel-lobby-conference-briefing/README.md"
     },
     {
       "id": "PB-030",
@@ -1716,7 +1716,7 @@
       "format": "Reference-to-Video + Direct Recruiting Pitch (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-030-courtyard-hiring-callout.md"
+      "path": "categories/11-personal-branding/ideas/PB-030-courtyard-hiring-callout/README.md"
     },
     {
       "id": "PB-031",
@@ -1729,7 +1729,7 @@
       "format": "Reference-to-Video + Warm Studio Taste Statement (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-031-vinyl-shelf-creative-philosophy.md"
+      "path": "categories/11-personal-branding/ideas/PB-031-vinyl-shelf-creative-philosophy/README.md"
     },
     {
       "id": "PB-032",
@@ -1742,7 +1742,7 @@
       "format": "Reference-to-Video + Casual Handheld-Style Walk (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-032-morning-sidewalk-walk-thought.md"
+      "path": "categories/11-personal-branding/ideas/PB-032-morning-sidewalk-walk-thought/README.md"
     },
     {
       "id": "PB-033",
@@ -1755,7 +1755,7 @@
       "format": "Reference-to-Video + Executive Case-Study Breakdown (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-033-boardroom-window-win-breakdown.md"
+      "path": "categories/11-personal-branding/ideas/PB-033-boardroom-window-win-breakdown/README.md"
     },
     {
       "id": "PB-034",
@@ -1768,7 +1768,7 @@
       "format": "Reference-to-Video + Casual Lounge Direct Address (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-034-coworking-lounge-pricing-truth.md"
+      "path": "categories/11-personal-branding/ideas/PB-034-coworking-lounge-pricing-truth/README.md"
     },
     {
       "id": "PB-035",
@@ -1781,7 +1781,7 @@
       "format": "Reference-to-Video + Morning Balcony Check-In (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-035-balcony-sunday-reset-prompt.md"
+      "path": "categories/11-personal-branding/ideas/PB-035-balcony-sunday-reset-prompt/README.md"
     },
     {
       "id": "PB-036",
@@ -1794,7 +1794,7 @@
       "format": "Reference-to-Video + Studio Broadcast Teaser (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-036-studio-headphones-audio-hook.md"
+      "path": "categories/11-personal-branding/ideas/PB-036-studio-headphones-audio-hook/README.md"
     },
     {
       "id": "PB-037",
@@ -1807,7 +1807,7 @@
       "format": "Reference-to-Video + Bookstore Walk-and-Talk (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-037-bookstore-aisle-career-advice.md"
+      "path": "categories/11-personal-branding/ideas/PB-037-bookstore-aisle-career-advice/README.md"
     },
     {
       "id": "PB-038",
@@ -1820,7 +1820,7 @@
       "format": "Reference-to-Video + Blue-Hour Loft Portrait (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-038-twilight-loft-storytelling-arc.md"
+      "path": "categories/11-personal-branding/ideas/PB-038-twilight-loft-storytelling-arc/README.md"
     },
     {
       "id": "PB-039",
@@ -1833,7 +1833,7 @@
       "format": "Reference-to-Video + Sunlit Bistro Direct Tip (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-039-cafe-patio-one-minute-rule.md"
+      "path": "categories/11-personal-branding/ideas/PB-039-cafe-patio-one-minute-rule/README.md"
     },
     {
       "id": "PB-040",
@@ -1846,7 +1846,7 @@
       "format": "Reference-to-Video + Tactile Studio Analogy (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-040-color-swatch-decision-lesson.md"
+      "path": "categories/11-personal-branding/ideas/PB-040-color-swatch-decision-lesson/README.md"
     },
     {
       "id": "PB-041",
@@ -1859,7 +1859,7 @@
       "format": "Reference-to-Video + Casual Outdoor AMA (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-041-rooftop-steps-ama-answer.md"
+      "path": "categories/11-personal-branding/ideas/PB-041-rooftop-steps-ama-answer/README.md"
     },
     {
       "id": "PB-042",
@@ -1872,7 +1872,7 @@
       "format": "Reference-to-Video + Calm Studio Metaphor (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-042-home-office-patience-analogy.md"
+      "path": "categories/11-personal-branding/ideas/PB-042-home-office-patience-analogy/README.md"
     },
     {
       "id": "PB-043",
@@ -1885,7 +1885,7 @@
       "format": "Reference-to-Video + Calm Year-End Reflection (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-043-studio-desk-year-end-audit.md"
+      "path": "categories/11-personal-branding/ideas/PB-043-studio-desk-year-end-audit/README.md"
     },
     {
       "id": "PB-044",
@@ -1898,7 +1898,7 @@
       "format": "Reference-to-Video + Parked Night Car Interior (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-044-rainy-car-late-night-advice.md"
+      "path": "categories/11-personal-branding/ideas/PB-044-rainy-car-late-night-advice/README.md"
     },
     {
       "id": "PB-045",
@@ -1911,7 +1911,7 @@
       "format": "Reference-to-Video + Architectural Stair Landing (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-045-timber-staircase-values-rule.md"
+      "path": "categories/11-personal-branding/ideas/PB-045-timber-staircase-values-rule/README.md"
     },
     {
       "id": "PB-046",
@@ -1924,7 +1924,7 @@
       "format": "Reference-to-Video + Serene Gallery Bench (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-046-art-gallery-creative-reset.md"
+      "path": "categories/11-personal-branding/ideas/PB-046-art-gallery-creative-reset/README.md"
     },
     {
       "id": "PB-047",
@@ -1937,7 +1937,7 @@
       "format": "Reference-to-Video + 7 AM Kitchen Habit Tip (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-047-morning-water-glass-habit.md"
+      "path": "categories/11-personal-branding/ideas/PB-047-morning-water-glass-habit/README.md"
     },
     {
       "id": "PB-048",
@@ -1950,7 +1950,7 @@
       "format": "Reference-to-Video + Warm Evening Mentor Push (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-048-rooftop-pergola-mentor-challenge.md"
+      "path": "categories/11-personal-branding/ideas/PB-048-rooftop-pergola-mentor-challenge/README.md"
     },
     {
       "id": "PB-049",
@@ -1963,7 +1963,7 @@
       "format": "Reference-to-Video + Warm Reading-Lamp Portrait (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-049-home-library-quote-hook.md"
+      "path": "categories/11-personal-branding/ideas/PB-049-home-library-quote-hook/README.md"
     },
     {
       "id": "PB-050",
@@ -1976,7 +1976,7 @@
       "format": "Reference-to-Video + Candid Studio Check-In (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-050-studio-tripod-bts-transparency.md"
+      "path": "categories/11-personal-branding/ideas/PB-050-studio-tripod-bts-transparency/README.md"
     },
     {
       "id": "PB-051",
@@ -1989,7 +1989,7 @@
       "format": "Reference-to-Video + Coastal Pier Walk-and-Talk (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-051-sunlit-pier-clarity-walk.md"
+      "path": "categories/11-personal-branding/ideas/PB-051-sunlit-pier-clarity-walk/README.md"
     },
     {
       "id": "PB-052",
@@ -2002,7 +2002,7 @@
       "format": "Reference-to-Video + Casual Kitchen Direct Address (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-052-kitchen-counter-consistency-lesson.md"
+      "path": "categories/11-personal-branding/ideas/PB-052-kitchen-counter-consistency-lesson/README.md"
     },
     {
       "id": "PB-053",
@@ -2015,7 +2015,7 @@
       "format": "Reference-to-Video + Post-Session Debrief (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-053-conference-breakout-post-talk-debrief.md"
+      "path": "categories/11-personal-branding/ideas/PB-053-conference-breakout-post-talk-debrief/README.md"
     },
     {
       "id": "PB-054",
@@ -2028,7 +2028,7 @@
       "format": "Reference-to-Video + Crisp Urban Bridge Walk (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-054-urban-bridge-momentum-walk.md"
+      "path": "categories/11-personal-branding/ideas/PB-054-urban-bridge-momentum-walk/README.md"
     },
     {
       "id": "PB-055",
@@ -2041,7 +2041,7 @@
       "format": "Reference-to-Video + Candid Caf\u00e9 Booth Advice (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-055-cafe-booth-red-flag-warning.md"
+      "path": "categories/11-personal-branding/ideas/PB-055-cafe-booth-red-flag-warning/README.md"
     },
     {
       "id": "PB-056",
@@ -2054,7 +2054,7 @@
       "format": "Reference-to-Video + Unpolished Room Portrait (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-056-eye-level-creator-confession.md"
+      "path": "categories/11-personal-branding/ideas/PB-056-eye-level-creator-confession/README.md"
     },
     {
       "id": "PB-057",
@@ -2067,7 +2067,7 @@
       "format": "Reference-to-Video + Warm Evening Desk Preview (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-057-evening-desk-newsletter-preview.md"
+      "path": "categories/11-personal-branding/ideas/PB-057-evening-desk-newsletter-preview/README.md"
     },
     {
       "id": "PB-058",
@@ -2080,7 +2080,7 @@
       "format": "Reference-to-Video + Clean Studio Strategy Reset (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-058-whiteboard-eraser-strategy-reset.md"
+      "path": "categories/11-personal-branding/ideas/PB-058-whiteboard-eraser-strategy-reset/README.md"
     },
     {
       "id": "PB-059",
@@ -2093,7 +2093,7 @@
       "format": "Reference-to-Video + Sunlit Stone Courtyard (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-059-museum-courtyard-lunch-insight.md"
+      "path": "categories/11-personal-branding/ideas/PB-059-museum-courtyard-lunch-insight/README.md"
     },
     {
       "id": "PB-060",
@@ -2106,7 +2106,7 @@
       "format": "Reference-to-Video + Clean Studio Positioning Statement (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-060-acoustic-desk-specialist-pitch.md"
+      "path": "categories/11-personal-branding/ideas/PB-060-acoustic-desk-specialist-pitch/README.md"
     },
     {
       "id": "PB-061",
@@ -2119,7 +2119,7 @@
       "format": "Reference-to-Video + Golden-Hour Park Walk (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-061-park-path-vanity-metrics-truth.md"
+      "path": "categories/11-personal-branding/ideas/PB-061-park-path-vanity-metrics-truth/README.md"
     },
     {
       "id": "PB-062",
@@ -2132,7 +2132,7 @@
       "format": "Reference-to-Video + Warm Home Invitation (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-062-home-corner-book-club-invite.md"
+      "path": "categories/11-personal-branding/ideas/PB-062-home-corner-book-club-invite/README.md"
     },
     {
       "id": "PB-063",
@@ -2145,7 +2145,7 @@
       "format": "Reference-to-Video + 7:30 AM Empty Office (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-063-glass-office-early-arrival.md"
+      "path": "categories/11-personal-branding/ideas/PB-063-glass-office-early-arrival/README.md"
     },
     {
       "id": "PB-064",
@@ -2158,7 +2158,7 @@
       "format": "Reference-to-Video + Misty Glasshouse Walk (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-064-greenhouse-creative-clarity.md"
+      "path": "categories/11-personal-branding/ideas/PB-064-greenhouse-creative-clarity/README.md"
     },
     {
       "id": "PB-065",
@@ -2171,7 +2171,7 @@
       "format": "Reference-to-Video + High-Rise Window Calm (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-065-hotel-suite-pre-keynote-calm.md"
+      "path": "categories/11-personal-branding/ideas/PB-065-hotel-suite-pre-keynote-calm/README.md"
     },
     {
       "id": "PB-066",
@@ -2184,7 +2184,7 @@
       "format": "Reference-to-Video + 30-Day Challenge Log (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-066-loft-brick-thirty-day-experiment.md"
+      "path": "categories/11-personal-branding/ideas/PB-066-loft-brick-thirty-day-experiment/README.md"
     },
     {
       "id": "PB-067",
@@ -2197,7 +2197,7 @@
       "format": "Reference-to-Video + Dusk Harbor Walk (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-067-harbor-boardwalk-evening-reflection.md"
+      "path": "categories/11-personal-branding/ideas/PB-067-harbor-boardwalk-evening-reflection/README.md"
     },
     {
       "id": "PB-068",
@@ -2210,7 +2210,7 @@
       "format": "Reference-to-Video + Clean Desk Authority (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-068-studio-desk-tool-minimalism.md"
+      "path": "categories/11-personal-branding/ideas/PB-068-studio-desk-tool-minimalism/README.md"
     },
     {
       "id": "PB-069",
@@ -2223,7 +2223,7 @@
       "format": "Reference-to-Video + Energetic Courtyard Invite (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-069-courtyard-seven-day-challenge.md"
+      "path": "categories/11-personal-branding/ideas/PB-069-courtyard-seven-day-challenge/README.md"
     },
     {
       "id": "PB-070",
@@ -2236,7 +2236,7 @@
       "format": "Reference-to-Video + Candid Storyteller Arc (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-070-loft-espresso-rejection-lesson.md"
+      "path": "categories/11-personal-branding/ideas/PB-070-loft-espresso-rejection-lesson/README.md"
     },
     {
       "id": "PB-071",
@@ -2249,7 +2249,7 @@
       "format": "Reference-to-Video + Crisp Rule-of-Thirds Contrast (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-071-studio-chalkboard-amateur-vs-pro.md"
+      "path": "categories/11-personal-branding/ideas/PB-071-studio-chalkboard-amateur-vs-pro/README.md"
     },
     {
       "id": "PB-072",
@@ -2262,7 +2262,7 @@
       "format": "Reference-to-Video + Dusk Balcony Check-In (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-072-evening-balcony-micro-milestone.md"
+      "path": "categories/11-personal-branding/ideas/PB-072-evening-balcony-micro-milestone/README.md"
     },
     {
       "id": "PB-073",
@@ -2275,7 +2275,7 @@
       "format": "Reference-to-Video + Acoustic Booth Focus Hook (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-073-phone-booth-calendar-boundaries.md"
+      "path": "categories/11-personal-branding/ideas/PB-073-phone-booth-calendar-boundaries/README.md"
     },
     {
       "id": "PB-074",
@@ -2288,7 +2288,7 @@
       "format": "Reference-to-Video + Warm Loft Story (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-074-sunlit-loft-career-pivot.md"
+      "path": "categories/11-personal-branding/ideas/PB-074-sunlit-loft-career-pivot/README.md"
     },
     {
       "id": "PB-075",
@@ -2301,7 +2301,7 @@
       "format": "Reference-to-Video + Morning Caf\u00e9 Highlight (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-075-cafe-window-reading-notes.md"
+      "path": "categories/11-personal-branding/ideas/PB-075-cafe-window-reading-notes/README.md"
     },
     {
       "id": "PB-076",
@@ -2314,7 +2314,7 @@
       "format": "Reference-to-Video + Morning Track Walk (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-076-track-morning-recovery-note.md"
+      "path": "categories/11-personal-branding/ideas/PB-076-track-morning-recovery-note/README.md"
     },
     {
       "id": "PB-077",
@@ -2327,7 +2327,7 @@
       "format": "Reference-to-Video + Analytical Studio Teaching (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-077-library-desk-first-principles.md"
+      "path": "categories/11-personal-branding/ideas/PB-077-library-desk-first-principles/README.md"
     },
     {
       "id": "PB-078",
@@ -2340,7 +2340,7 @@
       "format": "Reference-to-Video + Warm Celebration Note (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-078-apartment-studio-client-win.md"
+      "path": "categories/11-personal-branding/ideas/PB-078-apartment-studio-client-win/README.md"
     },
     {
       "id": "PB-079",
@@ -2353,7 +2353,7 @@
       "format": "Reference-to-Video + Minimalist Gallery Statement (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-079-architectural-gallery-one-word-rule.md"
+      "path": "categories/11-personal-branding/ideas/PB-079-architectural-gallery-one-word-rule/README.md"
     },
     {
       "id": "PB-080",
@@ -2366,7 +2366,7 @@
       "format": "Reference-to-Video + Dusk Skyline Pep Talk (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-080-rooftop-skyline-pep-talk.md"
+      "path": "categories/11-personal-branding/ideas/PB-080-rooftop-skyline-pep-talk/README.md"
     },
     {
       "id": "PB-081",
@@ -2379,7 +2379,7 @@
       "format": "Reference-to-Video + Tactile Woodshop Wisdom (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-081-woodshop-craft-over-speed.md"
+      "path": "categories/11-personal-branding/ideas/PB-081-woodshop-craft-over-speed/README.md"
     },
     {
       "id": "PB-082",
@@ -2392,7 +2392,7 @@
       "format": "Reference-to-Video + Approachable Lobby Tip (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-082-glass-lobby-networking-tip.md"
+      "path": "categories/11-personal-branding/ideas/PB-082-glass-lobby-networking-tip/README.md"
     },
     {
       "id": "PB-083",
@@ -2405,7 +2405,7 @@
       "format": "Reference-to-Video + Classic Editorial Studio Portrait (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-083-studio-chair-founder-manifesto.md"
+      "path": "categories/11-personal-branding/ideas/PB-083-studio-chair-founder-manifesto/README.md"
     },
     {
       "id": "PB-084",
@@ -2418,7 +2418,7 @@
       "format": "Reference-to-Video + Crisp 3-Beat Checklist (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-084-rooftop-steps-three-point-checklist.md"
+      "path": "categories/11-personal-branding/ideas/PB-084-rooftop-steps-three-point-checklist/README.md"
     },
     {
       "id": "PB-085",
@@ -2431,7 +2431,7 @@
       "format": "Reference-to-Video + Quiet Midnight Study (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-085-home-study-night-shift-reflection.md"
+      "path": "categories/11-personal-branding/ideas/PB-085-home-study-night-shift-reflection/README.md"
     },
     {
       "id": "PB-086",
@@ -2444,7 +2444,7 @@
       "format": "Reference-to-Video + Office Glass Corridor Walk (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-086-glass-corridor-team-culture-note.md"
+      "path": "categories/11-personal-branding/ideas/PB-086-glass-corridor-team-culture-note/README.md"
     },
     {
       "id": "PB-087",
@@ -2457,7 +2457,7 @@
       "format": "Reference-to-Video + Morning Park Portrait (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-087-park-bench-perspective-shift.md"
+      "path": "categories/11-personal-branding/ideas/PB-087-park-bench-perspective-shift/README.md"
     },
     {
       "id": "PB-088",
@@ -2470,7 +2470,7 @@
       "format": "Reference-to-Video + Founder Origin Story (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-088-loft-window-product-origin.md"
+      "path": "categories/11-personal-branding/ideas/PB-088-loft-window-product-origin/README.md"
     },
     {
       "id": "PB-089",
@@ -2483,7 +2483,7 @@
       "format": "Reference-to-Video + Architectural Atrium Statement (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-089-museum-atrium-hiring-rule.md"
+      "path": "categories/11-personal-branding/ideas/PB-089-museum-atrium-hiring-rule/README.md"
     },
     {
       "id": "PB-090",
@@ -2496,7 +2496,7 @@
       "format": "Reference-to-Video + Monday Morning Energy (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-090-rooftop-coffee-monday-checkin.md"
+      "path": "categories/11-personal-branding/ideas/PB-090-rooftop-coffee-monday-checkin/README.md"
     },
     {
       "id": "PB-091",
@@ -2509,7 +2509,7 @@
       "format": "Reference-to-Video + Crisp Studio Teaching (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-091-studio-desk-one-slide-rule.md"
+      "path": "categories/11-personal-branding/ideas/PB-091-studio-desk-one-slide-rule/README.md"
     },
     {
       "id": "PB-092",
@@ -2522,7 +2522,7 @@
       "format": "Reference-to-Video + Evening Street Walk (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-092-twilight-sidewalk-pricing-mistake.md"
+      "path": "categories/11-personal-branding/ideas/PB-092-twilight-sidewalk-pricing-mistake/README.md"
     },
     {
       "id": "PB-093",
@@ -2535,7 +2535,7 @@
       "format": "Reference-to-Video + Warm Conservatory Q&A (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-093-conservatory-bench-reader-qa.md"
+      "path": "categories/11-personal-branding/ideas/PB-093-conservatory-bench-reader-qa/README.md"
     },
     {
       "id": "PB-094",
@@ -2548,7 +2548,7 @@
       "format": "Reference-to-Video + Punch-In Hot Take (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-094-minimalist-studio-hot-take.md"
+      "path": "categories/11-personal-branding/ideas/PB-094-minimalist-studio-hot-take/README.md"
     },
     {
       "id": "PB-095",
@@ -2561,7 +2561,7 @@
       "format": "Reference-to-Video + Post-Run Steps Check-In (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-095-stone-steps-post-run-clarity.md"
+      "path": "categories/11-personal-branding/ideas/PB-095-stone-steps-post-run-clarity/README.md"
     },
     {
       "id": "PB-096",
@@ -2574,7 +2574,7 @@
       "format": "Reference-to-Video + Late-Afternoon Desk Ritual (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-096-home-desk-friday-review.md"
+      "path": "categories/11-personal-branding/ideas/PB-096-home-desk-friday-review/README.md"
     },
     {
       "id": "PB-097",
@@ -2587,7 +2587,7 @@
       "format": "Reference-to-Video + Gallery Walk-and-Talk (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-097-gallery-hallway-ship-v1.md"
+      "path": "categories/11-personal-branding/ideas/PB-097-gallery-hallway-ship-v1/README.md"
     },
     {
       "id": "PB-098",
@@ -2600,7 +2600,7 @@
       "format": "Reference-to-Video + Warm Caf\u00e9 Storytelling (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-098-cafe-corner-mentor-advice.md"
+      "path": "categories/11-personal-branding/ideas/PB-098-cafe-corner-mentor-advice/README.md"
     },
     {
       "id": "PB-099",
@@ -2613,7 +2613,7 @@
       "format": "Reference-to-Video + Dusk Vision Statement (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-099-loft-window-year-ahead-vision.md"
+      "path": "categories/11-personal-branding/ideas/PB-099-loft-window-year-ahead-vision/README.md"
     },
     {
       "id": "PB-100",
@@ -2626,7 +2626,7 @@
       "format": "Reference-to-Video + Golden-Hour Flagship Portrait (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/11-personal-branding/ideas/PB-100-architectural-terrace-signature-closer.md"
+      "path": "categories/11-personal-branding/ideas/PB-100-architectural-terrace-signature-closer/README.md"
     },
     {
       "id": "AI-001",
@@ -2639,7 +2639,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-001-virtual-fashion-rooftop-lookbook.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-001-virtual-fashion-rooftop-lookbook/README.md"
     },
     {
       "id": "AI-002",
@@ -2652,7 +2652,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-002-ai-tech-reviewer-desk-monologue.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-002-ai-tech-reviewer-desk-monologue/README.md"
     },
     {
       "id": "AI-003",
@@ -2665,7 +2665,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-003-digital-fitness-morning-hydration.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-003-digital-fitness-morning-hydration/README.md"
     },
     {
       "id": "AI-004",
@@ -2678,7 +2678,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-004-virtual-travel-cafe-city-guide.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-004-virtual-travel-cafe-city-guide/README.md"
     },
     {
       "id": "AI-005",
@@ -2691,7 +2691,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-005-ai-skincare-educator-morning-routine.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-005-ai-skincare-educator-morning-routine/README.md"
     },
     {
       "id": "AI-006",
@@ -2704,7 +2704,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-006-virtual-book-club-armchair-rec.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-006-virtual-book-club-armchair-rec/README.md"
     },
     {
       "id": "AI-007",
@@ -2717,7 +2717,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-007-ai-streetwear-subway-fit-check.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-007-ai-streetwear-subway-fit-check/README.md"
     },
     {
       "id": "AI-008",
@@ -2730,7 +2730,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-008-digital-productivity-pomodoro-reset.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-008-digital-productivity-pomodoro-reset/README.md"
     },
     {
       "id": "AI-009",
@@ -2743,7 +2743,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-009-virtual-culinary-market-tote.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-009-virtual-culinary-market-tote/README.md"
     },
     {
       "id": "AI-010",
@@ -2756,7 +2756,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-010-ai-gaming-studio-setup-tour.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-010-ai-gaming-studio-setup-tour/README.md"
     },
     {
       "id": "AI-011",
@@ -2769,7 +2769,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-011-virtual-sustainable-kitchen-tip.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-011-virtual-sustainable-kitchen-tip/README.md"
     },
     {
       "id": "AI-012",
@@ -2782,7 +2782,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-012-ai-finance-mentor-budget-rule.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-012-ai-finance-mentor-budget-rule/README.md"
     },
     {
       "id": "AI-013",
@@ -2795,7 +2795,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-013-virtual-interior-designer-swatch-tip.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-013-virtual-interior-designer-swatch-tip/README.md"
     },
     {
       "id": "AI-014",
@@ -2808,7 +2808,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-014-digital-music-producer-studio-tip.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-014-digital-music-producer-studio-tip/README.md"
     },
     {
       "id": "AI-015",
@@ -2821,7 +2821,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-015-ai-pet-trainer-park-bench-tip.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-015-ai-pet-trainer-park-bench-tip/README.md"
     },
     {
       "id": "AI-016",
@@ -2834,7 +2834,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-016-virtual-watch-collector-wrist-story.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-016-virtual-watch-collector-wrist-story/README.md"
     },
     {
       "id": "AI-017",
@@ -2847,7 +2847,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-017-ai-language-coach-bistro-hook.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-017-ai-language-coach-bistro-hook/README.md"
     },
     {
       "id": "AI-018",
@@ -2860,7 +2860,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-018-digital-car-host-coupe-critique.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-018-digital-car-host-coupe-critique/README.md"
     },
     {
       "id": "AI-019",
@@ -2873,7 +2873,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-019-virtual-plant-specialist-monstera-care.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-019-virtual-plant-specialist-monstera-care/README.md"
     },
     {
       "id": "AI-020",
@@ -2886,7 +2886,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-020-ai-career-coach-interview-secret.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-020-ai-career-coach-interview-secret/README.md"
     },
     {
       "id": "AI-021",
@@ -2899,7 +2899,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-021-digital-minimalist-capsule-wardrobe.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-021-digital-minimalist-capsule-wardrobe/README.md"
     },
     {
       "id": "AI-022",
@@ -2912,7 +2912,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-022-virtual-photo-mentor-vintage-camera.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-022-virtual-photo-mentor-vintage-camera/README.md"
     },
     {
       "id": "AI-023",
@@ -2925,7 +2925,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-023-ai-running-coach-trackside-pace.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-023-ai-running-coach-trackside-pace/README.md"
     },
     {
       "id": "AI-024",
@@ -2938,7 +2938,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-024-digital-art-director-gallery-wall.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-024-digital-art-director-gallery-wall/README.md"
     },
     {
       "id": "AI-025",
@@ -2951,7 +2951,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-025-virtual-coffee-roaster-origin-story.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-025-virtual-coffee-roaster-origin-story/README.md"
     },
     {
       "id": "AI-026",
@@ -2964,7 +2964,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-026-ai-montessori-host-toy-rotation.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-026-ai-montessori-host-toy-rotation/README.md"
     },
     {
       "id": "AI-027",
@@ -2977,7 +2977,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-027-digital-outdoor-host-trailhead-pack.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-027-digital-outdoor-host-trailhead-pack/README.md"
     },
     {
       "id": "AI-028",
@@ -2990,7 +2990,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-028-virtual-podcast-host-booth-take.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-028-virtual-podcast-host-booth-take/README.md"
     },
     {
       "id": "AI-029",
@@ -3003,7 +3003,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-029-ai-sneaker-historian-collector-story.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-029-ai-sneaker-historian-collector-story/README.md"
     },
     {
       "id": "AI-030",
@@ -3016,7 +3016,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-030-digital-astronomy-educator-balcony.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-030-digital-astronomy-educator-balcony/README.md"
     },
     {
       "id": "AI-031",
@@ -3029,7 +3029,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-031-virtual-tea-sommelier-afternoon-ritual.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-031-virtual-tea-sommelier-afternoon-ritual/README.md"
     },
     {
       "id": "AI-032",
@@ -3042,7 +3042,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-032-ai-real-estate-broker-loft-hook.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-032-ai-real-estate-broker-loft-hook/README.md"
     },
     {
       "id": "AI-033",
@@ -3055,7 +3055,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-033-virtual-cyclist-bike-fit-tip.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-033-virtual-cyclist-bike-fit-tip/README.md"
     },
     {
       "id": "AI-034",
@@ -3068,7 +3068,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-034-digital-chemist-label-myth.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-034-digital-chemist-label-myth/README.md"
     },
     {
       "id": "AI-035",
@@ -3081,7 +3081,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-035-ai-storyteller-brick-wall-set.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-035-ai-storyteller-brick-wall-set/README.md"
     },
     {
       "id": "AI-036",
@@ -3094,7 +3094,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-036-virtual-chef-knife-grip-lesson.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-036-virtual-chef-knife-grip-lesson/README.md"
     },
     {
       "id": "AI-037",
@@ -3107,7 +3107,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-037-ai-nomad-coworking-check-in.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-037-ai-nomad-coworking-check-in/README.md"
     },
     {
       "id": "AI-038",
@@ -3120,7 +3120,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-038-digital-fragrance-connoisseur-story.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-038-digital-fragrance-connoisseur-story/README.md"
     },
     {
       "id": "AI-039",
@@ -3133,7 +3133,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-039-virtual-sleep-coach-lamp-hook.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-039-virtual-sleep-coach-lamp-hook/README.md"
     },
     {
       "id": "AI-040",
@@ -3146,7 +3146,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-040-ai-woodworking-maker-bench-tip.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-040-ai-woodworking-maker-bench-tip/README.md"
     },
     {
       "id": "AI-041",
@@ -3159,7 +3159,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-041-digital-vinyl-collector-sleeve-story.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-041-digital-vinyl-collector-sleeve-story/README.md"
     },
     {
       "id": "AI-042",
@@ -3172,7 +3172,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-042-virtual-pilates-instructor-posture.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-042-virtual-pilates-instructor-posture/README.md"
     },
     {
       "id": "AI-043",
@@ -3185,7 +3185,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-043-ai-film-critic-cinema-verdict.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-043-ai-film-critic-cinema-verdict/README.md"
     },
     {
       "id": "AI-044",
@@ -3198,7 +3198,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-044-digital-stylist-color-season-drape.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-044-digital-stylist-color-season-drape/README.md"
     },
     {
       "id": "AI-045",
@@ -3211,7 +3211,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-045-virtual-garden-host-tomato-basket.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-045-virtual-garden-host-tomato-basket/README.md"
     },
     {
       "id": "AI-046",
@@ -3224,7 +3224,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-046-ai-startup-founder-pitch-fix.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-046-ai-startup-founder-pitch-fix/README.md"
     },
     {
       "id": "AI-047",
@@ -3237,7 +3237,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-047-digital-stationery-host-fountain-pen.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-047-digital-stationery-host-fountain-pen/README.md"
     },
     {
       "id": "AI-048",
@@ -3250,7 +3250,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-048-virtual-nutritionist-label-swap.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-048-virtual-nutritionist-label-swap/README.md"
     },
     {
       "id": "AI-049",
@@ -3263,7 +3263,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-049-ai-architectural-historian-facade.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-049-ai-architectural-historian-facade/README.md"
     },
     {
       "id": "AI-050",
@@ -3276,7 +3276,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-050-digital-chess-coach-board-opener.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-050-digital-chess-coach-board-opener/README.md"
     },
     {
       "id": "AI-051",
@@ -3289,7 +3289,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/12-ai-influencer-content/ideas/AI-051-virtual-journaling-host-morning-pages.md"
+      "path": "categories/12-ai-influencer-content/ideas/AI-051-virtual-journaling-host-morning-pages/README.md"
     },
     {
       "id": "UG-001",
@@ -3302,7 +3302,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-001-skincare-objection-buster-10s.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-001-skincare-objection-buster-10s/README.md"
     },
     {
       "id": "UG-002",
@@ -3315,7 +3315,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-002-ergonomic-desk-stand-pain-to-proof-20s.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-002-ergonomic-desk-stand-pain-to-proof-20s/README.md"
     },
     {
       "id": "UG-003",
@@ -3328,7 +3328,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-003-protein-shaker-pain-callout-10s.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-003-protein-shaker-pain-callout-10s/README.md"
     },
     {
       "id": "UG-004",
@@ -3341,7 +3341,7 @@
       "format": "Reference-to-Video + Authentic Car-Review UGC (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-004-car-seat-skincare-ugc-review.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-004-car-seat-skincare-ugc-review/README.md"
     },
     {
       "id": "UG-005",
@@ -3354,7 +3354,7 @@
       "format": "Reference-to-Video + 2-Beat Kitchen Morning Ad (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-005-kitchen-greens-supplement-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-005-kitchen-greens-supplement-ugc/README.md"
     },
     {
       "id": "UG-006",
@@ -3367,7 +3367,7 @@
       "format": "Reference-to-Video + Native Unboxing Reaction (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-006-living-room-tech-unboxing-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-006-living-room-tech-unboxing-ugc/README.md"
     },
     {
       "id": "UG-007",
@@ -3380,7 +3380,7 @@
       "format": "Reference-to-Video + Morning Vanity Routine (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-007-bathroom-pov-cleanser-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-007-bathroom-pov-cleanser-ugc/README.md"
     },
     {
       "id": "UG-008",
@@ -3393,7 +3393,7 @@
       "format": "Reference-to-Video + Problem-to-Fix WFH Ad (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-008-wfh-desk-upgrade-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-008-wfh-desk-upgrade-ugc/README.md"
     },
     {
       "id": "UG-009",
@@ -3406,7 +3406,7 @@
       "format": "Reference-to-Video + Pantry Swap Hook (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-009-pantry-clean-snack-swap-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-009-pantry-clean-snack-swap-ugc/README.md"
     },
     {
       "id": "UG-010",
@@ -3419,7 +3419,7 @@
       "format": "Reference-to-Video + Pet-Parent Kitchen Review (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-010-pet-treat-pouch-ugc-ad.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-010-pet-treat-pouch-ugc-ad/README.md"
     },
     {
       "id": "UG-011",
@@ -3432,7 +3432,7 @@
       "format": "Reference-to-Video + Post-Workout Car/Outdoor Hook (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-011-post-gym-electrolyte-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-011-post-gym-electrolyte-ugc/README.md"
     },
     {
       "id": "UG-012",
@@ -3445,7 +3445,7 @@
       "format": "Reference-to-Video + Cozy Bedtime UGC (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-012-nightstand-sleep-magnesium-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-012-nightstand-sleep-magnesium-ugc/README.md"
     },
     {
       "id": "UG-013",
@@ -3458,7 +3458,7 @@
       "format": "Reference-to-Video + Coffee-Shop-at-Home Hook (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-013-coffee-frother-morning-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-013-coffee-frother-morning-ugc/README.md"
     },
     {
       "id": "UG-014",
@@ -3471,7 +3471,7 @@
       "format": "Reference-to-Video + Native Wardrobe Try-On UGC (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-014-travel-shirt-wrinkle-free-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-014-travel-shirt-wrinkle-free-ugc/README.md"
     },
     {
       "id": "UG-015",
@@ -3484,7 +3484,7 @@
       "format": "Reference-to-Video + Anti-Plastic Swap UGC (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-015-glass-meal-prep-container-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-015-glass-meal-prep-container-ugc/README.md"
     },
     {
       "id": "UG-016",
@@ -3497,7 +3497,7 @@
       "format": "Reference-to-Video + Outdoor Travel Tech UGC (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-016-portable-power-bank-lifesaver-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-016-portable-power-bank-lifesaver-ugc/README.md"
     },
     {
       "id": "UG-017",
@@ -3510,7 +3510,7 @@
       "format": "Reference-to-Video + Morning Bedroom UGC (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-017-silk-pillowcase-beauty-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-017-silk-pillowcase-beauty-ugc/README.md"
     },
     {
       "id": "UG-018",
@@ -3523,7 +3523,7 @@
       "format": "Reference-to-Video + Clear-Lens Eyewear UGC (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-018-blue-light-glasses-relief-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-018-blue-light-glasses-relief-ugc/README.md"
     },
     {
       "id": "UG-019",
@@ -3536,7 +3536,7 @@
       "format": "Reference-to-Video + 5-Second Iced Coffee Hack (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-019-cold-brew-concentrate-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-019-cold-brew-concentrate-ugc/README.md"
     },
     {
       "id": "UG-020",
@@ -3549,7 +3549,7 @@
       "format": "Reference-to-Video + Honest Objection-Buster UGC (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-020-natural-deodorant-switch-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-020-natural-deodorant-switch-ugc/README.md"
     },
     {
       "id": "UG-021",
@@ -3562,7 +3562,7 @@
       "format": "Reference-to-Video + Outdoor Sun-Test UGC (3 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-021-mineral-spf-zero-cast-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-021-mineral-spf-zero-cast-ugc/README.md"
     },
     {
       "id": "UG-022",
@@ -3575,7 +3575,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-022-sensitive-gums-whitening-pen-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-022-sensitive-gums-whitening-pen-ugc/README.md"
     },
     {
       "id": "UG-023",
@@ -3588,7 +3588,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-023-dashboard-phone-mount-bump-test-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-023-dashboard-phone-mount-bump-test-ugc/README.md"
     },
     {
       "id": "UG-024",
@@ -3601,7 +3601,7 @@
       "format": "Image-to-Video / Reference-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-024-silk-hair-bonnet-bedhead-fix-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-024-silk-hair-bonnet-bedhead-fix-ugc/README.md"
     },
     {
       "id": "UG-025",
@@ -3614,7 +3614,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-025-countertop-water-filter-pitcher-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-025-countertop-water-filter-pitcher-ugc/README.md"
     },
     {
       "id": "UG-026",
@@ -3627,7 +3627,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-026-ergonomic-travel-neck-pillow-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-026-ergonomic-travel-neck-pillow-ugc/README.md"
     },
     {
       "id": "UG-027",
@@ -3640,7 +3640,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-027-matcha-collagen-stick-pack-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-027-matcha-collagen-stick-pack-ugc/README.md"
     },
     {
       "id": "UG-028",
@@ -3653,7 +3653,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-028-pocket-espresso-scale-barista-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-028-pocket-espresso-scale-barista-ugc/README.md"
     },
     {
       "id": "UG-029",
@@ -3666,7 +3666,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-029-merino-running-socks-blister-free-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-029-merino-running-socks-blister-free-ugc/README.md"
     },
     {
       "id": "UG-030",
@@ -3679,7 +3679,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-030-bamboo-cable-organizer-box-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-030-bamboo-cable-organizer-box-ugc/README.md"
     },
     {
       "id": "UG-031",
@@ -3692,7 +3692,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-031-essential-oil-linen-room-spray-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-031-essential-oil-linen-room-spray-ugc/README.md"
     },
     {
       "id": "UG-032",
@@ -3705,7 +3705,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-032-magnetic-pantry-motion-light-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-032-magnetic-pantry-motion-light-ugc/README.md"
     },
     {
       "id": "UG-033",
@@ -3718,7 +3718,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-033-silicone-food-storage-bag-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-033-silicone-food-storage-bag-ugc/README.md"
     },
     {
       "id": "UG-034",
@@ -3731,7 +3731,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-034-compact-garment-steamer-morning-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-034-compact-garment-steamer-morning-ugc/README.md"
     },
     {
       "id": "UG-035",
@@ -3744,7 +3744,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-035-ceramic-matcha-whisk-bowl-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-035-ceramic-matcha-whisk-bowl-ugc/README.md"
     },
     {
       "id": "UG-036",
@@ -3757,7 +3757,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-036-stainless-toddler-snack-cup-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-036-stainless-toddler-snack-cup-ugc/README.md"
     },
     {
       "id": "UG-037",
@@ -3770,7 +3770,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-037-ergonomic-laptop-stand-neck-relief-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-037-ergonomic-laptop-stand-neck-relief-ugc/README.md"
     },
     {
       "id": "UG-038",
@@ -3783,7 +3783,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-038-castor-oil-eyelash-serum-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-038-castor-oil-eyelash-serum-ugc/README.md"
     },
     {
       "id": "UG-039",
@@ -3796,7 +3796,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-039-car-interior-detailing-brush-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-039-car-interior-detailing-brush-ugc/README.md"
     },
     {
       "id": "UG-040",
@@ -3809,7 +3809,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-040-silicone-sleep-earplugs-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-040-silicone-sleep-earplugs-ugc/README.md"
     },
     {
       "id": "UG-041",
@@ -3822,7 +3822,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-041-collapsible-pour-over-dripper-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-041-collapsible-pour-over-dripper-ugc/README.md"
     },
     {
       "id": "UG-042",
@@ -3835,7 +3835,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-042-polarized-driving-sunglasses-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-042-polarized-driving-sunglasses-ugc/README.md"
     },
     {
       "id": "UG-043",
@@ -3848,7 +3848,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-043-stainless-garlic-rocker-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-043-stainless-garlic-rocker-ugc/README.md"
     },
     {
       "id": "UG-044",
@@ -3861,7 +3861,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-044-breathable-mesh-dog-harness-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-044-breathable-mesh-dog-harness-ugc/README.md"
     },
     {
       "id": "UG-045",
@@ -3874,7 +3874,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-045-ceramic-desk-mug-warmer-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-045-ceramic-desk-mug-warmer-ugc/README.md"
     },
     {
       "id": "UG-046",
@@ -3887,7 +3887,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-046-tsa-solid-cologne-tin-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-046-tsa-solid-cologne-tin-ugc/README.md"
     },
     {
       "id": "UG-047",
@@ -3900,7 +3900,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-047-compression-calf-sleeves-recovery-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-047-compression-calf-sleeves-recovery-ugc/README.md"
     },
     {
       "id": "UG-048",
@@ -3913,7 +3913,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-048-weighted-cooling-eye-mask-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-048-weighted-cooling-eye-mask-ugc/README.md"
     },
     {
       "id": "UG-049",
@@ -3926,7 +3926,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-049-refillable-glass-soap-dispenser-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-049-refillable-glass-soap-dispenser-ugc/README.md"
     },
     {
       "id": "UG-050",
@@ -3939,7 +3939,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-050-anti-slip-cork-yoga-mat-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-050-anti-slip-cork-yoga-mat-ugc/README.md"
     },
     {
       "id": "UG-051",
@@ -3952,7 +3952,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-051-silicone-body-scrubber-shower-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-051-silicone-body-scrubber-shower-ugc/README.md"
     },
     {
       "id": "UG-052",
@@ -3965,7 +3965,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-052-stainless-tongue-scraper-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-052-stainless-tongue-scraper-ugc/README.md"
     },
     {
       "id": "UG-053",
@@ -3978,7 +3978,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-053-compact-tyre-inflator-car-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-053-compact-tyre-inflator-car-ugc/README.md"
     },
     {
       "id": "UG-054",
@@ -3991,7 +3991,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-054-fitted-sheet-corner-straps-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-054-fitted-sheet-corner-straps-ugc/README.md"
     },
     {
       "id": "UG-055",
@@ -4004,7 +4004,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-055-insulated-wine-tumbler-patio-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-055-insulated-wine-tumbler-patio-ugc/README.md"
     },
     {
       "id": "UG-056",
@@ -4017,7 +4017,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-056-magnetic-fridge-meal-planner-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-056-magnetic-fridge-meal-planner-ugc/README.md"
     },
     {
       "id": "UG-057",
@@ -4030,7 +4030,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-057-satin-scrunchie-crease-free-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-057-satin-scrunchie-crease-free-ugc/README.md"
     },
     {
       "id": "UG-058",
@@ -4043,7 +4043,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-058-uv-toothbrush-travel-case-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-058-uv-toothbrush-travel-case-ugc/README.md"
     },
     {
       "id": "UG-059",
@@ -4056,7 +4056,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-059-anti-fatigue-standing-desk-mat-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-059-anti-fatigue-standing-desk-mat-ugc/README.md"
     },
     {
       "id": "UG-060",
@@ -4069,7 +4069,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-060-microfiber-hair-turban-towel-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-060-microfiber-hair-turban-towel-ugc/README.md"
     },
     {
       "id": "UG-061",
@@ -4082,7 +4082,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-061-beeswax-food-wraps-kitchen-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-061-beeswax-food-wraps-kitchen-ugc/README.md"
     },
     {
       "id": "UG-062",
@@ -4095,7 +4095,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-062-precision-dermaplaning-razor-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-062-precision-dermaplaning-razor-ugc/README.md"
     },
     {
       "id": "UG-063",
@@ -4108,7 +4108,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-063-electric-lint-shaver-sweater-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-063-electric-lint-shaver-sweater-ugc/README.md"
     },
     {
       "id": "UG-064",
@@ -4121,7 +4121,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-064-salad-dressing-shaker-bottle-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-064-salad-dressing-shaker-bottle-ugc/README.md"
     },
     {
       "id": "UG-065",
@@ -4134,7 +4134,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-065-ergonomic-gel-wrist-rest-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-065-ergonomic-gel-wrist-rest-ugc/README.md"
     },
     {
       "id": "UG-066",
@@ -4147,7 +4147,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-066-cedar-shoe-trees-wardrobe-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-066-cedar-shoe-trees-wardrobe-ugc/README.md"
     },
     {
       "id": "UG-067",
@@ -4160,7 +4160,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-067-foldable-car-trunk-organizer-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-067-foldable-car-trunk-organizer-ugc/README.md"
     },
     {
       "id": "UG-068",
@@ -4173,7 +4173,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-068-ceramic-diffuser-stone-desk-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-068-ceramic-diffuser-stone-desk-ugc/README.md"
     },
     {
       "id": "UG-069",
@@ -4186,7 +4186,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-069-clip-on-ring-light-video-call-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-069-clip-on-ring-light-video-call-ugc/README.md"
     },
     {
       "id": "UG-070",
@@ -4199,7 +4199,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-070-silicone-jar-opener-grip-pad-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-070-silicone-jar-opener-grip-pad-ugc/README.md"
     },
     {
       "id": "UG-071",
@@ -4212,7 +4212,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-071-compact-first-aid-pouch-car-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-071-compact-first-aid-pouch-car-ugc/README.md"
     },
     {
       "id": "UG-072",
@@ -4225,7 +4225,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-072-heated-eyelash-curler-lift-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-072-heated-eyelash-curler-lift-ugc/README.md"
     },
     {
       "id": "UG-073",
@@ -4238,7 +4238,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-073-magnetic-spice-jar-rack-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-073-magnetic-spice-jar-rack-ugc/README.md"
     },
     {
       "id": "UG-074",
@@ -4251,7 +4251,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-074-silicone-scalp-massager-brush-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-074-silicone-scalp-massager-brush-ugc/README.md"
     },
     {
       "id": "UG-075",
@@ -4264,7 +4264,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-075-slim-aluminum-card-wallet-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-075-slim-aluminum-card-wallet-ugc/README.md"
     },
     {
       "id": "UG-076",
@@ -4277,7 +4277,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-076-weighted-silicone-door-stopper-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-076-weighted-silicone-door-stopper-ugc/README.md"
     },
     {
       "id": "UG-077",
@@ -4290,7 +4290,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-077-travel-jewelry-organizer-case-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-077-travel-jewelry-organizer-case-ugc/README.md"
     },
     {
       "id": "UG-078",
@@ -4303,7 +4303,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-078-stainless-herb-stripper-tool-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-078-stainless-herb-stripper-tool-ugc/README.md"
     },
     {
       "id": "UG-079",
@@ -4316,7 +4316,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-079-velvet-coat-hangers-closet-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-079-velvet-coat-hangers-closet-ugc/README.md"
     },
     {
       "id": "UG-080",
@@ -4329,7 +4329,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-080-cooling-bamboo-pillow-protector-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-080-cooling-bamboo-pillow-protector-ugc/README.md"
     },
     {
       "id": "UG-081",
@@ -4342,7 +4342,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-081-pocket-folding-phone-tripod-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-081-pocket-folding-phone-tripod-ugc/README.md"
     },
     {
       "id": "UG-082",
@@ -4355,7 +4355,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-082-quiet-key-organizer-carabiner-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-082-quiet-key-organizer-carabiner-ugc/README.md"
     },
     {
       "id": "UG-083",
@@ -4368,7 +4368,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-083-silicone-air-fryer-liner-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-083-silicone-air-fryer-liner-ugc/README.md"
     },
     {
       "id": "UG-084",
@@ -4381,7 +4381,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-084-waterproof-dry-bag-sack-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-084-waterproof-dry-bag-sack-ugc/README.md"
     },
     {
       "id": "UG-085",
@@ -4394,7 +4394,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-085-ceramic-butter-crock-kitchen-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-085-ceramic-butter-crock-kitchen-ugc/README.md"
     },
     {
       "id": "UG-086",
@@ -4407,7 +4407,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-086-neoprene-wrist-wraps-gym-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-086-neoprene-wrist-wraps-gym-ugc/README.md"
     },
     {
       "id": "UG-087",
@@ -4420,7 +4420,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-087-ultrasonic-retainer-cleaner-pod-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-087-ultrasonic-retainer-cleaner-pod-ugc/README.md"
     },
     {
       "id": "UG-088",
@@ -4433,7 +4433,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-088-stainless-slow-feed-pet-bowl-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-088-stainless-slow-feed-pet-bowl-ugc/README.md"
     },
     {
       "id": "UG-089",
@@ -4446,7 +4446,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-089-volcanic-pumice-heel-stone-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-089-volcanic-pumice-heel-stone-ugc/README.md"
     },
     {
       "id": "UG-090",
@@ -4459,7 +4459,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-090-silicone-sink-splash-guard-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-090-silicone-sink-splash-guard-ugc/README.md"
     },
     {
       "id": "UG-091",
@@ -4472,7 +4472,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-091-insulated-lunch-bento-box-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-091-insulated-lunch-bento-box-ugc/README.md"
     },
     {
       "id": "UG-092",
@@ -4485,7 +4485,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-092-magnetic-cord-organizer-clips-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-092-magnetic-cord-organizer-clips-ugc/README.md"
     },
     {
       "id": "UG-093",
@@ -4498,7 +4498,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-093-insulated-protein-shaker-bottle-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-093-insulated-protein-shaker-bottle-ugc/README.md"
     },
     {
       "id": "UG-094",
@@ -4511,7 +4511,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-094-microfiber-makeup-remover-pads-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-094-microfiber-makeup-remover-pads-ugc/README.md"
     },
     {
       "id": "UG-095",
@@ -4524,7 +4524,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-095-foldable-mesh-laundry-hamper-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-095-foldable-mesh-laundry-hamper-ugc/README.md"
     },
     {
       "id": "UG-096",
@@ -4537,7 +4537,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-096-stainless-egg-slicer-breakfast-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-096-stainless-egg-slicer-breakfast-ugc/README.md"
     },
     {
       "id": "UG-097",
@@ -4550,7 +4550,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-097-aromatherapy-shower-steamer-tablets-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-097-aromatherapy-shower-steamer-tablets-ugc/README.md"
     },
     {
       "id": "UG-098",
@@ -4563,7 +4563,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-098-silicone-oven-mitts-baking-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-098-silicone-oven-mitts-baking-ugc/README.md"
     },
     {
       "id": "UG-099",
@@ -4576,7 +4576,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-099-digital-luggage-scale-travel-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-099-digital-luggage-scale-travel-ugc/README.md"
     },
     {
       "id": "UG-100",
@@ -4589,7 +4589,7 @@
       "format": "Reference-to-Video / Image-to-Video",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/13-ai-ugc-advertisements/ideas/UG-100-weighted-fleece-throw-blanket-ugc.md"
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-100-weighted-fleece-throw-blanket-ugc/README.md"
     },
     {
       "id": "CS-001",
@@ -4602,7 +4602,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/21-cinematic-storytelling/ideas/CS-001-monsoon-platform-last-train.md"
+      "path": "categories/21-cinematic-storytelling/ideas/CS-001-monsoon-platform-last-train/README.md"
     },
     {
       "id": "BA-001",
@@ -4615,7 +4615,7 @@
       "format": "First-Last-Frame",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/34-before-after-transformations/ideas/BA-001-terracotta-courtyard-studio-makeover.md"
+      "path": "categories/34-before-after-transformations/ideas/BA-001-terracotta-courtyard-studio-makeover/README.md"
     },
     {
       "id": "ML-001",
@@ -4628,7 +4628,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-001-four-location-brand-authority-20s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-001-four-location-brand-authority-20s/README.md"
     },
     {
       "id": "ML-002",
@@ -4641,7 +4641,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-002-three-location-product-promo-10s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-002-three-location-product-promo-10s/README.md"
     },
     {
       "id": "ML-003",
@@ -4654,7 +4654,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-003-indian-city-tour-cloned-host-20s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-003-indian-city-tour-cloned-host-20s/README.md"
     },
     {
       "id": "ML-004",
@@ -4667,7 +4667,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-004-day-to-night-lighting-flip-10s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-004-day-to-night-lighting-flip-10s/README.md"
     },
     {
       "id": "ML-005",
@@ -4680,7 +4680,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-005-luxury-property-host-walkthrough-20s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-005-luxury-property-host-walkthrough-20s/README.md"
     },
     {
       "id": "ML-006",
@@ -4693,7 +4693,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-006-fitness-coach-four-locations-20s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-006-fitness-coach-four-locations-20s/README.md"
     },
     {
       "id": "ML-007",
@@ -4706,7 +4706,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-007-cafe-to-mountain-cabin-10s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-007-cafe-to-mountain-cabin-10s/README.md"
     },
     {
       "id": "ML-008",
@@ -4719,7 +4719,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-008-fashion-founder-atelier-showroom-20s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-008-fashion-founder-atelier-showroom-20s/README.md"
     },
     {
       "id": "ML-009",
@@ -4732,7 +4732,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-009-morning-tech-routine-3-locations-10s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-009-morning-tech-routine-3-locations-10s/README.md"
     },
     {
       "id": "ML-010",
@@ -4745,7 +4745,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-010-luxury-penthouse-broker-tour-20s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-010-luxury-penthouse-broker-tour-20s/README.md"
     },
     {
       "id": "ML-011",
@@ -4758,7 +4758,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-011-language-confidence-two-locations-10s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-011-language-confidence-two-locations-10s/README.md"
     },
     {
       "id": "ML-012",
@@ -4771,7 +4771,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-012-startup-founder-garage-to-stage-20s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-012-startup-founder-garage-to-stage-20s/README.md"
     },
     {
       "id": "ML-013",
@@ -4784,7 +4784,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-013-travel-skincare-three-locations-10s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-013-travel-skincare-three-locations-10s/README.md"
     },
     {
       "id": "ML-014",
@@ -4797,7 +4797,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-014-culinary-chef-market-to-table-20s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-014-culinary-chef-market-to-table-20s/README.md"
     },
     {
       "id": "ML-015",
@@ -4810,7 +4810,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-015-book-author-library-to-park-10s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-015-book-author-library-to-park-10s/README.md"
     },
     {
       "id": "ML-016",
@@ -4823,7 +4823,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-016-architect-blueprint-to-living-room-20s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-016-architect-blueprint-to-living-room-20s/README.md"
     },
     {
       "id": "ML-017",
@@ -4836,7 +4836,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-017-audio-headphone-commute-escape-10s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-017-audio-headphone-commute-escape-10s/README.md"
     },
     {
       "id": "ML-018",
@@ -4849,7 +4849,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-018-financial-advisor-myth-buster-20s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-018-financial-advisor-myth-buster-20s/README.md"
     },
     {
       "id": "ML-019",
@@ -4862,7 +4862,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-019-weather-outfit-swap-10s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-019-weather-outfit-swap-10s/README.md"
     },
     {
       "id": "ML-020",
@@ -4875,7 +4875,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-020-ai-filmmaker-desk-to-worlds-20s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-020-ai-filmmaker-desk-to-worlds-20s/README.md"
     },
     {
       "id": "ML-021",
@@ -4888,7 +4888,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-021-hydration-bottle-three-stops-10s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-021-hydration-bottle-three-stops-10s/README.md"
     },
     {
       "id": "ML-022",
@@ -4901,7 +4901,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-022-photography-workshop-4-lights-20s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-022-photography-workshop-4-lights-20s/README.md"
     },
     {
       "id": "ML-023",
@@ -4914,7 +4914,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-023-business-growth-bedroom-to-boardroom-10s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-023-business-growth-bedroom-to-boardroom-10s/README.md"
     },
     {
       "id": "ML-024",
@@ -4927,7 +4927,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-024-eco-brand-forest-to-porch-20s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-024-eco-brand-forest-to-porch-20s/README.md"
     },
     {
       "id": "ML-025",
@@ -4940,7 +4940,7 @@
       "format": "Multi-Shot",
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-025-evening-wind-down-three-rooms-10s.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-025-evening-wind-down-three-rooms-10s/README.md"
     },
     {
       "id": "ML-026",
@@ -4953,7 +4953,7 @@
       "format": "Reference-to-Video + Multi-Location Match-Cut (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-026-coworking-loft-to-rooftop-mixer.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-026-coworking-loft-to-rooftop-mixer/README.md"
     },
     {
       "id": "ML-027",
@@ -4966,7 +4966,7 @@
       "format": "Reference-to-Video + 2-Location Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-027-design-studio-to-print-press-floor.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-027-design-studio-to-print-press-floor/README.md"
     },
     {
       "id": "ML-028",
@@ -4979,7 +4979,7 @@
       "format": "Reference-to-Video + 4-Location Botanical Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-028-greenhouse-to-apothecary-counter.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-028-greenhouse-to-apothecary-counter/README.md"
     },
     {
       "id": "ML-029",
@@ -4992,7 +4992,7 @@
       "format": "Reference-to-Video + 2-Location Portal Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-029-airport-lounge-to-hotel-balcony.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-029-airport-lounge-to-hotel-balcony/README.md"
     },
     {
       "id": "ML-030",
@@ -5005,7 +5005,7 @@
       "format": "Reference-to-Video + 4-Location Momentum Build (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-030-recording-booth-to-stage-wings.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-030-recording-booth-to-stage-wings/README.md"
     },
     {
       "id": "ML-031",
@@ -5018,7 +5018,7 @@
       "format": "Reference-to-Video + 4-Location Roast-to-Cup Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-031-roastery-hopper-to-espresso-bar.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-031-roastery-hopper-to-espresso-bar/README.md"
     },
     {
       "id": "ML-032",
@@ -5031,7 +5031,7 @@
       "format": "Reference-to-Video + 2-Location Blueprint-to-Reality Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-032-drafting-table-to-glass-atrium.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-032-drafting-table-to-glass-atrium/README.md"
     },
     {
       "id": "ML-033",
@@ -5044,7 +5044,7 @@
       "format": "Reference-to-Video + 4-Location Sartorial Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-033-tailor-table-to-city-sidewalk.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-033-tailor-table-to-city-sidewalk/README.md"
     },
     {
       "id": "ML-034",
@@ -5057,7 +5057,7 @@
       "format": "Reference-to-Video + 2-Location Kinetic Clap Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-034-gym-chalk-station-to-outdoor-track.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-034-gym-chalk-station-to-outdoor-track/README.md"
     },
     {
       "id": "ML-035",
@@ -5070,7 +5070,7 @@
       "format": "Reference-to-Video + 4-Location Literary Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-035-bookstore-shelf-to-reading-nook.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-035-bookstore-shelf-to-reading-nook/README.md"
     },
     {
       "id": "ML-036",
@@ -5083,7 +5083,7 @@
       "format": "Reference-to-Video + 4-Location Craft Progression (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-036-ceramic-wheel-to-gallery-pedestal.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-036-ceramic-wheel-to-gallery-pedestal/README.md"
     },
     {
       "id": "ML-037",
@@ -5096,7 +5096,7 @@
       "format": "Reference-to-Video + 2-Location Infrastructure-to-Strategy Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-037-server-rack-to-glass-boardroom.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-037-server-rack-to-glass-boardroom/README.md"
     },
     {
       "id": "ML-038",
@@ -5109,7 +5109,7 @@
       "format": "Reference-to-Video + 4-Location Harvest-to-Glass Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-038-vineyard-row-to-cellar-table.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-038-vineyard-row-to-cellar-table/README.md"
     },
     {
       "id": "ML-039",
@@ -5122,7 +5122,7 @@
       "format": "Reference-to-Video + 2-Location Sensory Contrast Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-039-subway-platform-to-canal-bridge.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-039-subway-platform-to-canal-bridge/README.md"
     },
     {
       "id": "ML-040",
@@ -5135,7 +5135,7 @@
       "format": "Reference-to-Video + 4-Location Precision Craft Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-040-watchmaker-bench-to-velvet-showcase.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-040-watchmaker-bench-to-velvet-showcase/README.md"
     },
     {
       "id": "ML-041",
@@ -5148,7 +5148,7 @@
       "format": "Reference-to-Video + 4-Location Dawn Bakehouse Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-041-bakery-bench-to-morning-counter.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-041-bakery-bench-to-morning-counter/README.md"
     },
     {
       "id": "ML-042",
@@ -5161,7 +5161,7 @@
       "format": "Reference-to-Video + 2-Location Wrench-to-Horizon Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-042-garage-workbench-to-mountain-pass.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-042-garage-workbench-to-mountain-pass/README.md"
     },
     {
       "id": "ML-043",
@@ -5174,7 +5174,7 @@
       "format": "Reference-to-Video + 4-Location Science-to-Routine Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-043-chemistry-lab-to-vanity-mirror.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-043-chemistry-lab-to-vanity-mirror/README.md"
     },
     {
       "id": "ML-044",
@@ -5187,7 +5187,7 @@
       "format": "Reference-to-Video + 2-Location Snap-Transform Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-044-empty-warehouse-to-popup-launch.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-044-empty-warehouse-to-popup-launch/README.md"
     },
     {
       "id": "ML-045",
@@ -5200,7 +5200,7 @@
       "format": "Reference-to-Video + 4-Location Sound-to-Living-Room Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-045-mixing-console-to-vinyl-lounge.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-045-mixing-console-to-vinyl-lounge/README.md"
     },
     {
       "id": "ML-046",
@@ -5213,7 +5213,7 @@
       "format": "Reference-to-Video + 4-Location Stem-to-Centerpiece Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-046-flower-market-to-floral-vase.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-046-flower-market-to-floral-vase/README.md"
     },
     {
       "id": "ML-047",
@@ -5226,7 +5226,7 @@
       "format": "Reference-to-Video + 2-Location Rope-Pull Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-047-boatyard-hull-to-harbor-sail.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-047-boatyard-hull-to-harbor-sail/README.md"
     },
     {
       "id": "ML-048",
@@ -5239,7 +5239,7 @@
       "format": "Reference-to-Video + 4-Location Atelier-to-Showroom Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-048-leather-stitch-bench-to-boutique.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-048-leather-stitch-bench-to-boutique/README.md"
     },
     {
       "id": "ML-049",
@@ -5252,7 +5252,7 @@
       "format": "Reference-to-Video + 2-Location Plate-Lift Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-049-kitchen-counter-to-rooftop-dinner.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-049-kitchen-counter-to-rooftop-dinner/README.md"
     },
     {
       "id": "ML-050",
@@ -5265,7 +5265,7 @@
       "format": "Reference-to-Video + 4-Location Theory-to-Build Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-050-lecture-hall-to-robotics-lab.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-050-lecture-hall-to-robotics-lab/README.md"
     },
     {
       "id": "ML-051",
@@ -5278,7 +5278,7 @@
       "format": "Reference-to-Video + 4-Location Fire-to-Crystal Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-051-glassblowing-studio-to-dining-table.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-051-glassblowing-studio-to-dining-table/README.md"
     },
     {
       "id": "ML-052",
@@ -5291,7 +5291,7 @@
       "format": "Reference-to-Video + 2-Location Curtain-Pull Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-052-night-train-to-alpine-station.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-052-night-train-to-alpine-station/README.md"
     },
     {
       "id": "ML-053",
@@ -5304,7 +5304,7 @@
       "format": "Reference-to-Video + 4-Location Sun-to-Home Power Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-053-solar-roof-to-home-battery-wall.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-053-solar-roof-to-home-battery-wall/README.md"
     },
     {
       "id": "ML-054",
@@ -5317,7 +5317,7 @@
       "format": "Reference-to-Video + 2-Location Door-Push Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-054-scrubs-locker-to-courtyard-bench.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-054-scrubs-locker-to-courtyard-bench/README.md"
     },
     {
       "id": "ML-055",
@@ -5330,7 +5330,7 @@
       "format": "Reference-to-Video + 4-Location Wood-to-Resonance Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-055-luthier-bench-to-listening-room.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-055-luthier-bench-to-listening-room/README.md"
     },
     {
       "id": "ML-056",
@@ -5343,7 +5343,7 @@
       "format": "Reference-to-Video + 4-Location Farm-to-Bowl Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-056-hydroponic-farm-to-salad-bowl.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-056-hydroponic-farm-to-salad-bowl/README.md"
     },
     {
       "id": "ML-057",
@@ -5356,7 +5356,7 @@
       "format": "Reference-to-Video + 2-Location Research-to-Action Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-057-law-library-to-courthouse-steps.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-057-law-library-to-courthouse-steps/README.md"
     },
     {
       "id": "ML-058",
@@ -5369,7 +5369,7 @@
       "format": "Reference-to-Video + 4-Location Prototype-to-Living-Space Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-058-3d-printer-bed-to-desk-lamp.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-058-3d-printer-bed-to-desk-lamp/README.md"
     },
     {
       "id": "ML-059",
@@ -5382,7 +5382,7 @@
       "format": "Reference-to-Video + 2-Location Headphone-Tap Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-059-rainy-bus-stop-to-library-hearth.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-059-rainy-bus-stop-to-library-hearth/README.md"
     },
     {
       "id": "ML-060",
@@ -5395,7 +5395,7 @@
       "format": "Reference-to-Video + 4-Location Grove-to-Table Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-060-olive-grove-to-kitchen-pour.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-060-olive-grove-to-kitchen-pour/README.md"
     },
     {
       "id": "ML-061",
@@ -5408,7 +5408,7 @@
       "format": "Reference-to-Video + 4-Location Fiber-to-Heirloom Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-061-paper-mill-to-wedding-suite.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-061-paper-mill-to-wedding-suite/README.md"
     },
     {
       "id": "ML-062",
@@ -5421,7 +5421,7 @@
       "format": "Reference-to-Video + 2-Location Chalk-Brush Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-062-climbing-wall-to-granite-summit.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-062-climbing-wall-to-granite-summit/README.md"
     },
     {
       "id": "ML-063",
@@ -5434,7 +5434,7 @@
       "format": "Reference-to-Video + 4-Location Scent-to-Skin Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-063-perfumer-organ-to-vanity-tray.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-063-perfumer-organ-to-vanity-tray/README.md"
     },
     {
       "id": "ML-064",
@@ -5447,7 +5447,7 @@
       "format": "Reference-to-Video + 2-Location Shoulder-Turn Portal Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-064-airport-hall-to-bamboo-path.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-064-airport-hall-to-bamboo-path/README.md"
     },
     {
       "id": "ML-065",
@@ -5460,7 +5460,7 @@
       "format": "Reference-to-Video + 4-Location Clinic-to-Meadow Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-065-vet-exam-to-dog-park-meadow.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-065-vet-exam-to-dog-park-meadow/README.md"
     },
     {
       "id": "ML-066",
@@ -5473,7 +5473,7 @@
       "format": "Reference-to-Video + 4-Location Darkroom-to-Gallery Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-066-darkroom-safelight-to-photo-exhibition.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-066-darkroom-safelight-to-photo-exhibition/README.md"
     },
     {
       "id": "ML-067",
@@ -5486,7 +5486,7 @@
       "format": "Reference-to-Video + 2-Location Sip-and-Turn Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-067-home-desk-mug-to-neon-crosswalk.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-067-home-desk-mug-to-neon-crosswalk/README.md"
     },
     {
       "id": "ML-068",
@@ -5499,7 +5499,7 @@
       "format": "Reference-to-Video + 4-Location Hive-to-Jar Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-068-apiary-meadow-to-honey-spoon.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-068-apiary-meadow-to-honey-spoon/README.md"
     },
     {
       "id": "ML-069",
@@ -5512,7 +5512,7 @@
       "format": "Reference-to-Video + 2-Location Remote-Click Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-069-home-sofa-to-cinema-screening.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-069-home-sofa-to-cinema-screening/README.md"
     },
     {
       "id": "ML-070",
@@ -5525,7 +5525,7 @@
       "format": "Reference-to-Video + 4-Location Timber-to-Heirloom Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-070-timber-mill-to-custom-dining-table.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-070-timber-mill-to-custom-dining-table/README.md"
     },
     {
       "id": "ML-071",
@@ -5538,7 +5538,7 @@
       "format": "Reference-to-Video + 4-Location Dye-to-Boutique Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-071-indigo-dye-vat-to-scarf-boutique.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-071-indigo-dye-vat-to-scarf-boutique/README.md"
     },
     {
       "id": "ML-072",
@@ -5551,7 +5551,7 @@
       "format": "Reference-to-Video + 2-Location Thermal Contrast Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-072-ice-bath-tub-to-cedar-sauna.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-072-ice-bath-tub-to-cedar-sauna/README.md"
     },
     {
       "id": "ML-073",
@@ -5564,7 +5564,7 @@
       "format": "Reference-to-Video + 4-Location Churn-to-Scoop Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-073-gelato-churn-to-piazza-window.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-073-gelato-churn-to-piazza-window/README.md"
     },
     {
       "id": "ML-074",
@@ -5577,7 +5577,7 @@
       "format": "Reference-to-Video + 2-Location Mic-Check Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-074-bedroom-guitar-to-club-stage.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-074-bedroom-guitar-to-club-stage/README.md"
     },
     {
       "id": "ML-075",
@@ -5590,7 +5590,7 @@
       "format": "Reference-to-Video + 4-Location Leaf-to-Cup Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-075-tea-garden-mist-to-teapot-pour.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-075-tea-garden-mist-to-teapot-pour/README.md"
     },
     {
       "id": "ML-076",
@@ -5603,7 +5603,7 @@
       "format": "Reference-to-Video + 4-Location Frame-to-Road Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-076-bike-weld-shop-to-coastal-road.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-076-bike-weld-shop-to-coastal-road/README.md"
     },
     {
       "id": "ML-077",
@@ -5616,7 +5616,7 @@
       "format": "Reference-to-Video + 2-Location Glasses-Off Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-077-cafe-laptop-to-desert-overlook.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-077-cafe-laptop-to-desert-overlook/README.md"
     },
     {
       "id": "ML-078",
@@ -5629,7 +5629,7 @@
       "format": "Reference-to-Video + 4-Location Cure-to-Ritual Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-078-soap-cure-rack-to-spa-basin.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-078-soap-cure-rack-to-spa-basin/README.md"
     },
     {
       "id": "ML-079",
@@ -5642,7 +5642,7 @@
       "format": "Reference-to-Video + 2-Location Stride-Bounce Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-079-treadmill-window-to-forest-trail.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-079-treadmill-window-to-forest-trail/README.md"
     },
     {
       "id": "ML-080",
@@ -5655,7 +5655,7 @@
       "format": "Reference-to-Video + 4-Location Cacao-to-Bar Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-080-cacao-roaster-to-tasting-box.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-080-cacao-roaster-to-tasting-box/README.md"
     },
     {
       "id": "ML-081",
@@ -5668,7 +5668,7 @@
       "format": "Reference-to-Video + 4-Location Frame-to-Street Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-081-eyewear-workshop-to-boulevard.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-081-eyewear-workshop-to-boulevard/README.md"
     },
     {
       "id": "ML-082",
@@ -5681,7 +5681,7 @@
       "format": "Reference-to-Video + 2-Location Collar-Smooth Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-082-laundry-room-to-resort-poolside.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-082-laundry-room-to-resort-poolside/README.md"
     },
     {
       "id": "ML-083",
@@ -5694,7 +5694,7 @@
       "format": "Reference-to-Video + 4-Location Bazaar-to-Kitchen Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-083-spice-market-to-kitchen-pantry.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-083-spice-market-to-kitchen-pantry/README.md"
     },
     {
       "id": "ML-084",
@@ -5707,7 +5707,7 @@
       "format": "Reference-to-Video + 2-Location Exhale-Turn Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-084-office-cubicle-to-surf-break.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-084-office-cubicle-to-surf-break/README.md"
     },
     {
       "id": "ML-085",
@@ -5720,7 +5720,7 @@
       "format": "Reference-to-Video + 4-Location Quarry-to-Architecture Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-085-stone-quarry-to-lobby-wall.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-085-stone-quarry-to-lobby-wall/README.md"
     },
     {
       "id": "ML-086",
@@ -5733,7 +5733,7 @@
       "format": "Reference-to-Video + 4-Location Manuscript-to-Keynote Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-086-bookstore-basement-to-keynote-stage.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-086-bookstore-basement-to-keynote-stage/README.md"
     },
     {
       "id": "ML-087",
@@ -5746,7 +5746,7 @@
       "format": "Reference-to-Video + 2-Location Snap-Step Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-087-snowy-cabin-to-tropical-pier.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-087-snowy-cabin-to-tropical-pier/README.md"
     },
     {
       "id": "ML-088",
@@ -5759,7 +5759,7 @@
       "format": "Reference-to-Video + 4-Location Shade-to-Whisk Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-088-matcha-stone-mill-to-cafe-bar.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-088-matcha-stone-mill-to-cafe-bar/README.md"
     },
     {
       "id": "ML-089",
@@ -5772,7 +5772,7 @@
       "format": "Reference-to-Video + 2-Location Exhale-Step Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-089-airport-security-to-villa-courtyard.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-089-airport-security-to-villa-courtyard/README.md"
     },
     {
       "id": "ML-090",
@@ -5785,7 +5785,7 @@
       "format": "Reference-to-Video + 4-Location Ocean-to-Bottle Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-090-kelp-farm-boat-to-serum-bottle.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-090-kelp-farm-boat-to-serum-bottle/README.md"
     },
     {
       "id": "ML-091",
@@ -5798,7 +5798,7 @@
       "format": "Reference-to-Video + 2-Location Handheld-Raise Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-091-neon-arcade-to-retro-living-room.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-091-neon-arcade-to-retro-living-room/README.md"
     },
     {
       "id": "ML-092",
@@ -5811,7 +5811,7 @@
       "format": "Reference-to-Video + 4-Location Orchard-to-Pastry Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-092-orchard-harvest-to-pastry-tart.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-092-orchard-harvest-to-pastry-tart/README.md"
     },
     {
       "id": "ML-093",
@@ -5824,7 +5824,7 @@
       "format": "Reference-to-Video + 2-Location Palm-Heart Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-093-yoga-shala-to-city-terrace.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-093-yoga-shala-to-city-terrace/README.md"
     },
     {
       "id": "ML-094",
@@ -5837,7 +5837,7 @@
       "format": "Reference-to-Video + 4-Location Restoration-to-Recital Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-094-piano-workshop-to-concert-wings.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-094-piano-workshop-to-concert-wings/README.md"
     },
     {
       "id": "ML-095",
@@ -5850,7 +5850,7 @@
       "format": "Reference-to-Video + 4-Location Soil-to-Closet Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-095-cotton-field-to-wardrobe-rack.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-095-cotton-field-to-wardrobe-rack/README.md"
     },
     {
       "id": "ML-096",
@@ -5863,7 +5863,7 @@
       "format": "Reference-to-Video + 4-Location Clay-to-Bronze Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-096-clay-studio-to-bronze-foundry.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-096-clay-studio-to-bronze-foundry/README.md"
     },
     {
       "id": "ML-097",
@@ -5876,7 +5876,7 @@
       "format": "Reference-to-Video + 2-Location Sketchbook-Close Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-097-study-desk-to-venice-pier.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-097-study-desk-to-venice-pier/README.md"
     },
     {
       "id": "ML-098",
@@ -5889,7 +5889,7 @@
       "format": "Reference-to-Video + 4-Location Home-to-Storefront Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-098-starter-jar-to-micro-bakery.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-098-starter-jar-to-micro-bakery/README.md"
     },
     {
       "id": "ML-099",
@@ -5902,7 +5902,7 @@
       "format": "Reference-to-Video + 2-Location Hood-Zip Match-Cut (2 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-099-rainy-driveway-to-lake-dock.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-099-rainy-driveway-to-lake-dock/README.md"
     },
     {
       "id": "ML-100",
@@ -5915,7 +5915,7 @@
       "format": "Reference-to-Video + 4-Continent Architectural Landmark Journey (4 x 5s)",
       "prompt_status": "Production-ready",
       "model_testing_status": "Optimised but untested",
-      "path": "categories/47-multi-location-personalised/ideas/ML-100-global-four-continent-greeting.md"
+      "path": "categories/47-multi-location-personalised/ideas/ML-100-global-four-continent-greeting/README.md"
     }
   ]
 }

@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-084: Late-Night Office Cubicle to Morning Surf Break
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (dim late-night grey office cubicle row, golden sunrise coastal bluff overlooking gentle rolling ocean surf).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Dim corporate office at night; grey fabric cubicle walls and dark monitors blurred 2m behind.
+- **Scene 2:** Coastal grassy bluff overlooking morning surf break; golden sunrise horizon and gentle whitewater waves 40m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Cool overhead office fluorescent tubes (`5800K`) with subtle monitor fill.
+- **Scene 2:** Warm golden sunrise key/rim (`3400K`) with soft ocean sky bounce (`5000K`). **LOOK & GRADE:** Photorealistic documentary commercial, sterile cool grey fluorescent office tones shifting instantaneously to warm golden sunrise coastal glow. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

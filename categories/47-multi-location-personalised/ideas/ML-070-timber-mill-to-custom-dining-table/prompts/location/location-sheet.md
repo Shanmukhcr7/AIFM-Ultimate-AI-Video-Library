@@ -1,0 +1,9 @@
+# Location Sheet Prompt — ML-070: Timber Mill Sawdust Floor to Custom Dining Table
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 4 plates (sunlit sawmill/woodshop slab bench, tall lumber storage aisle, clean hand-finishing joinery bay, warm architectural dining room with walnut table).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Sunlit woodshop; raw walnut slab edge below chest; woodworking chisels blurred 1.5m behind.
+- **Scene 2:** Tall timber storage aisle; stacked air-dried walnut and oak boards 1.5m behind.
+- **Scene 3:** Clean joinery finishing bay; smooth satin-oiled walnut tabletop edge below chest; soft linen finishing cloth.
+- **Scene 4:** Warm minimalist architectural dining room; finished walnut dining table surface lower-right; sculptural linen dining chairs and sunlit garden window 3m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scenes 1–2:** Warm golden woodshop window shafts (`4200K`) with soft ambient fill.
+- **Scenes 3–4:** Crisp natural daylight (`4800K`) highlighting satin hand-rubbed walnut grain. **LOOK & GRADE:** Photorealistic architectural craft cinema, rich chocolate walnut, warm amber sawdust shafts, transitioning to serene residential daylight. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

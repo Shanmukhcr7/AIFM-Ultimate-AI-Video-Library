@@ -15,7 +15,7 @@ def main() -> int:
     seen_ids: dict[str, pathlib.Path] = {}
     titles: list[tuple[str, pathlib.Path]] = []
 
-    concept_files = sorted((ROOT / "categories").glob("*/ideas/*.md"))
+    concept_files = sorted((ROOT / "categories").glob("*/ideas/*/README.md"))
     for md in concept_files:
         text = md.read_text(encoding="utf-8")
         rel = md.relative_to(ROOT)

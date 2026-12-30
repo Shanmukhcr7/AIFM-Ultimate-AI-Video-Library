@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-082: Home Laundry Room to Resort Poolside Lounger
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (bright mundane home laundry room, sunlit turquoise boutique resort pool with palm trees).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Clean modern home laundry room; front-load washer edge and folded towels blurred 2m behind.
+- **Scene 2:** Sunlit boutique resort pool terrace; shimmering turquoise pool water and palm fronds 8m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Cool neutral laundry-room ceiling LED (`5200K`).
+- **Scene 2:** Bright warm tropical afternoon sun (`4600K`) with shimmering turquoise water bounce from below. **LOOK & GRADE:** Photorealistic resort lifestyle commercial, cool neutral laundry-room tones shifting instantaneously to vibrant turquoise water and warm tropical sun. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

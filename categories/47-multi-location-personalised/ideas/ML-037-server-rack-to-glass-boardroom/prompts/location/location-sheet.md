@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-037: Server Rack Room to Glass Boardroom
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (clean modern data-center server corridor, sunlit high-rise glass boardroom).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Modern enterprise data center; matte black perforated server racks receding 8m behind; subtle steady blue/green status LEDs.
+- **Scene 2:** High-rise corner glass boardroom; frosted glass partition and brushed oak table edge below frame; soft city skyline 20m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Neutral `5000K` soft facial key from camera-left, cool `6500K` cyan server-aisle rim from behind.
+- **Scene 2:** Warm natural daylight (`4800K`) streaming through floor-to-ceiling boardroom glass. **LOOK & GRADE:** Photorealistic enterprise tech commercial, cool cyan data-center precision shifting to warm sunlit executive clarity. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

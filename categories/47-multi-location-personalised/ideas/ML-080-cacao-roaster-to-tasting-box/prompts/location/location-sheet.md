@@ -1,0 +1,9 @@
+# Location Sheet Prompt — ML-080: Chocolate Bean Roaster to Velvet Tasting Box
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 4 plates (warm cacao roasting room, stone-melanger chocolate workshop, bright packaging table, warm walnut luxury confectionery counter).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Warm cacao roastery; steel cooling tray of dark roasted cacao beans blurred below frame.
+- **Scene 2:** Artisan chocolate workshop; stainless stone melanger drums blurred 1.5m behind.
+- **Scene 3:** Bright minimalist studio table; `@PRODUCT_REFERENCE` craft chocolate bar box held cleanly at chest-right.
+- **Scene 4:** Warm walnut confectionery boutique counter; `@PRODUCT_REFERENCE` tasting box resting lower-right beside a small brass tray. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scenes 1–2:** Warm amber workshop pendants (`3200K`) balanced with soft daylight fill (`4800K`).
+- **Scenes 3–4:** Crisp warm boutique daylight (`4500K`) catching subtle gold-foil highlights on `@PRODUCT_REFERENCE`. **LOOK & GRADE:** Photorealistic gourmet luxury commercial, rich roasted cacao browns, warm brass, and creamy ivory highlights, soft filmic depth. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

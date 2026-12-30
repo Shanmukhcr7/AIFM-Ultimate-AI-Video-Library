@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-064: Airport Customs Hall to Kyoto Bamboo Path
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (cool fluorescent international airport arrivals hall, serene sun-dappled green bamboo forest path).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** International airport arrivals hall; blurred travelers and cool overhead terminal signs 4m behind.
+- **Scene 2:** Quiet stone-paved bamboo forest path; towering emerald bamboo stalks 2.5m behind with soft golden sunbeams filtering through leaves. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Cool terminal fluorescent daylight (`5800K`) with soft neutral facial fill.
+- **Scene 2:** Soft dappled green-and-gold forest sunlight (`4400K`) rimming sage-grey shoulders. **LOOK & GRADE:** Photorealistic travel cinema, cool sterile terminal fluorescents shifting immediately to lush emerald bamboo and golden dappled sunlight. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

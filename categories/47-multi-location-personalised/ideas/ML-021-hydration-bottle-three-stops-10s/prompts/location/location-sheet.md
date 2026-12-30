@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-021: 10-Second 3-Location Hydration Bottle Promo
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: - **Physical Geography:** `@PERSON_REFERENCE` centered in 50mm chest-up framing; `@PRODUCT_REFERENCE` held steadily in right hand.
+- **Prop Continuity:** Exact same matte-sage bottle and black tee across all 3 shots.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** `@PERSON_REFERENCE` centered in 50mm chest-up framing; `@PRODUCT_REFERENCE` held steadily in right hand.
+- **Prop Continuity:** Exact same matte-sage bottle and black tee across all 3 shots. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Bright gym daylight (`5000K`) -> car window light (`5400K`) -> sunlit office (`4800K`). **LOOK & GRADE:** Photorealistic organic creator reel, crisp natural daylight across all 3 stops. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-093: Quiet Yoga Shala Dawn to Bustling City Terrace
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (serene sunlit wooden yoga shala at dawn, bright urban rooftop terrace overlooking city skyline).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Quiet sunlit yoga shala; pale oak/bamboo walls and soft morning window curtains 2m behind.
+- **Scene 2:** High-rise sunlit city terrace; blurred urban skyscrapers and morning sky 30m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Soft golden dawn window light (`4200K`) with warm wood bounce.
+- **Scene 2:** Crisp morning city sunlight (`5000K`) rimming sage/oat shoulders. **LOOK & GRADE:** Photorealistic mindful-living commercial, soft dawn bamboo warmth shifting to crisp sunlit architectural city skyline. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

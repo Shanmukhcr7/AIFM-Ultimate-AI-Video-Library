@@ -1,0 +1,6 @@
+# Location Sheet Prompt — ML-011: 10-Second 2-Location Language & Speaking Confidence Reel
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Home Study Desk + London Brick Street.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** `@PERSON_REFERENCE` centered at identical 65mm chest-up height in both shots.
+- **Prop Continuity:** Exact same olive trench and black turtleneck across both locations. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Shot 1: Warm `3200K` study lamp key. Shot 2: Soft `5600K` overcast London daylight. **LOOK & GRADE:** Photorealistic modern education cinema, ARRI Alexa 35 aesthetic. Palette: warm study amber (`#C89248`), olive trench (`#4B533E`), and cool London brick/sky (`#5B646D`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-059: Rainy Street Bus Stop to Warm Library Hearth
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (rainy dusk city bus stop shelter with blurred traffic lights, warm wood-panelled library hearth with soft firelight).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Covered glass city bus shelter at rainy dusk; rain-beaded glass and blurred red/amber traffic bokeh 2m behind.
+- **Scene 2:** Cozy wood-panelled library lounge; soft glowing hearth fireplace and leather armchair blurred 2m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Cool rainy dusk ambient (`6000K`) with soft streetlamp rim on navy peacoat.
+- **Scene 2:** Warm golden hearth firelight (`2700K`) wrapping cheek and cream sweater. **LOOK & GRADE:** Photorealistic atmospheric commercial, cool blue rainy dusk neon shifting immediately to warm golden amber fireside coziness. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

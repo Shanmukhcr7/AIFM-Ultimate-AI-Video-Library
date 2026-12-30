@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-079: Treadmill Gym Window to Misty Forest Trail
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (indoor gym treadmill row by rainy/urban glass window, lush misty pine forest dirt trail in morning light).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Modern indoor fitness gym; row of treadmills and grey city window glass 2.5m behind.
+- **Scene 2:** Lush pine forest singletrack trail; tall dark-green pine trunks and soft golden morning mist 4m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Cool indoor gym overhead LEDs (`5400K`) with grey window fill.
+- **Scene 2:** Golden morning forest sunbeams (`4200K`) slicing diagonally through mist behind shoulders. **LOOK & GRADE:** Photorealistic athletic lifestyle commercial, cool fluorescent gym glass shifting to rich misty emerald pine forest sunbeams. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

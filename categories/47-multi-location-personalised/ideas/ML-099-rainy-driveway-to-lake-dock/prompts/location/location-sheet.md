@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-099: Rainy Suburban Driveway to Sunlit Mountain Lake Dock
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (overcast damp suburban driveway with wet asphalt blurred behind, sunlit wooden alpine lake dock with mirror-still mountain reflections).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Damp overcast suburban driveway; wet grey asphalt and blurred hedges 3m behind.
+- **Scene 2:** Sunlit wooden alpine lake dock; mirror-still turquoise/emerald lake and sunlit pine mountain peaks 50m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Cool flat overcast sky (`6200K`) making the ochre jacket pop cleanly.
+- **Scene 2:** Crisp golden morning mountain sun (`4400K`) rimming shoulders with soft water bounce. **LOOK & GRADE:** Photorealistic outdoor lifestyle commercial, cool damp grey overcast tones shifting instantaneously to warm golden alpine clarity. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

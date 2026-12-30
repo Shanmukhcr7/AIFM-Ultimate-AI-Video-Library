@@ -1,0 +1,7 @@
+# Location Sheet Prompt — ML-042: Home Garage Workbench to Open Mountain Pass
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (warm tool-lined home garage workbench, crisp sunlit alpine mountain pass overlook).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Home garage workshop; pegboard wrenches and motorcycle handlebar edge blurred 2m behind.
+- **Scene 2:** High-altitude asphalt mountain pass pull-off; sweeping pine valley and jagged peaks 50m behind; clear blue sky. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Warm tungsten garage shop light (`3200K`) from overhead left, deep workshop shadows.
+- **Scene 2:** Crisp high-altitude afternoon sun (`5200K`) from camera-right with clean sky bounce. **LOOK & GRADE:** Photorealistic adventure commercial, gritty warm tungsten garage contrast shifting to crisp high-altitude daylight. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.

@@ -15,10 +15,8 @@ REQUIRED_SECTIONS = [
     "## Required References",
     "## Expected Production Requirements",
     "## Production Assets Summary",
-    "## Character Sheet Prompt",
-    "## Location Sheet Prompt",
+    "## Prompt Files Directory",
     "## Scene Breakdown",
-    "## Scene-by-Scene Production Prompts",
     "## Main Production Prompt",
     "### A. Video Objective",
     "### B. Visual Style",
@@ -67,12 +65,22 @@ def main() -> int:
 
         ideas_dir = cat_dir / "ideas"
         if ideas_dir.is_dir():
-            for md in sorted(ideas_dir.glob("*.md")):
+            for idea_dir in sorted(p for p in ideas_dir.iterdir() if p.is_dir()):
                 concept_count += 1
+                md = idea_dir / "README.md"
+                if not md.exists():
+                    errors.append(f"{idea_dir.relative_to(ROOT)}: missing README.md")
+                    continue
                 text = md.read_text(encoding="utf-8")
                 for section in REQUIRED_SECTIONS:
                     if section not in text:
                         errors.append(f"{md.relative_to(ROOT)}: missing required section '{section}'")
+                if not list((idea_dir / "prompts" / "character-sheets").glob("*.md")):
+                    errors.append(f"{idea_dir.relative_to(ROOT)}: missing prompts/character-sheets/*.md")
+                if not list((idea_dir / "prompts" / "location").glob("*.md")):
+                    errors.append(f"{idea_dir.relative_to(ROOT)}: missing prompts/location/*.md")
+                if not list((idea_dir / "prompts" / "scenes").glob("*.md")):
+                    errors.append(f"{idea_dir.relative_to(ROOT)}: missing prompts/scenes/*.md")
 
     skills_dir = ROOT / "skills"
     if not skills_dir.is_dir() or not list(skills_dir.glob("*/SKILL.md")):

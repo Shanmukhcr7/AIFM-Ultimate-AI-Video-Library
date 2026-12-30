@@ -1,0 +1,9 @@
+# Location Sheet Prompt — ML-031: Coffee Roastery Hopper to Espresso Bar
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 4 plates (industrial coffee roastery drum floor, clean kraft packing table, sunlit tiled espresso bar, warm wooden cafe pass-through).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Artisan coffee roastery; cast-iron drum roaster 2.5m behind; brass bean trier in right hand.
+- **Scene 2:** Clean timber packing station; stacked burlap coffee sacks 2m behind; `@PRODUCT_REFERENCE` 250g bag in hands.
+- **Scene 3:** Sunlit cafe bar; brushed stainless espresso machine and ceramic cup stack 1m behind; subtle steam wisp rising camera-left.
+- **Scene 4:** Warm walnut cafe counter; ceramic espresso cup with rich hazelnut crema centered in lower foreground. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scenes 1–2:** Warm amber industrial pendants (`3200K`) balanced with soft warehouse skylight (`5000K`).
+- **Scenes 3–4:** Bright morning cafe window light (`4600K`) with warm tungsten interior fill (`3200K`). **LOOK & GRADE:** Photorealistic tactile commercial, rich warm espresso browns, copper/brass highlights, soft documentary depth. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
