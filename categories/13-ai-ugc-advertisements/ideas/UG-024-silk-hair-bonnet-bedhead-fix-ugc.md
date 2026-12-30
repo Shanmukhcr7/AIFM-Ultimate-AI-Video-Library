@@ -43,10 +43,107 @@ The creator lightly smooths the lustrous silk fabric of `@PRODUCT_REFERENCE` wit
 - Single 15s take or 2-clip chain via `@PREVIOUS_SCENE_LAST_FRAME`
 - Clear fabric sheen visibility on `@PRODUCT_REFERENCE`
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Warm portrait of the creator with well-defined natural curls or waves.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Minimalist sunlit bedroom with crisp white linen duvet, neutral headboard, and sheer curtains (no cluttered nightstand or dangling charger cords).)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Clean product photo of the champagne-gold silk hair bonnet with soft elastic band.); `@OUTFIT_REFERENCE` (Cream ribbed cotton loungewear set.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Warm portrait of the creator with well-defined natural curls or waves.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Warm portrait of the creator with well-defined natural curls or waves.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Cream ribbed cotton loungewear set.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Warm, inviting morning bedroom UGC, 9:16 vertical smartphone framing, photorealistic hair curl definition and natural silk specular highlights, soft cream and champagne palette.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Minimalist sunlit bedroom with crisp white linen duvet, neutral headboard, and sheer curtains (no cluttered nightstand or dangling charger cords).. **SPATIAL LAYOUT & SURFACES:** Airy minimalist bedroom (`@LOCATION_REFERENCE`). Neutral upholstered headboard centered behind the subject, neatly folded white linen pillows, and sheer window curtains at camera-left. Zero loose cables or cluttered items on the bedside table. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft morning sunlight diffused through sheer curtains at camera-left (key light), warm linen bounce fill from below/front, subtle rim light catching the outer edge of the creator's curls and the silk folds of `@PRODUCT_REFERENCE`. **LOOK & GRADE:** Warm, inviting morning bedroom UGC, 9:16 vertical smartphone framing, photorealistic hair curl definition and natural silk specular highlights, soft cream and champagne palette. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium chest-up shot seated in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` folded neatly at chest-right, gently brushing one thumb across the silk surface while delivering the frizz hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` lifts `@PRODUCT_REFERENCE` slightly closer toward the camera (holding steady at chest-right) to show the soft elastic band and finishes with the morning-curl benefit.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Cream ribbed cotton loungewear set.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Minimalist sunlit bedroom with crisp white linen duvet, neutral headboard, and sheer curtains (no cluttered nightstand or dangling charger cords).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean product photo of the champagne-gold silk hair bonnet with soft elastic band.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Airy minimalist bedroom (`@LOCATION_REFERENCE`). Neutral upholstered headboard centered behind the subject, neatly folded white linen pillows, and sheer window curtains at camera-left. Zero loose cables or cluttered items on the bedside table.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Warm, inviting morning bedroom UGC, 9:16 vertical smartphone framing, photorealistic hair curl definition and natural silk specular highlights, soft cream and champagne palette. Camera/Optics: Eye-level smartphone tripod framing from chest up, 35mm equivalent portrait-friendly focal length, gentle shallow depth of field (f/2.8 equivalent) that keeps both the creator's eyes and `@PRODUCT_REFERENCE` crisp while softly blurring the headboard. Lighting: Soft morning sunlight diffused through sheer curtains at camera-left (key light), warm linen bounce fill from below/front, subtle rim light catching the outer edge of the creator's curls and the silk folds of `@PRODUCT_REFERENCE`.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up shot seated in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` folded neatly at chest-right, gently brushing one thumb across the silk surface while delivering the frizz hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium chest-up shot seated in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` folded neatly at chest-right, gently brushing one thumb across the silk surface while delivering the frizz hook.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` gently glides their left thumb across the champagne silk of `@PRODUCT_REFERENCE` while delivering the opening hook with a subtle expressive tilt of the head.
+- 2.5–10.0s: Left hand lowers out of frame; right hand holds `@PRODUCT_REFERENCE` steady at chest-right while curls bounce subtly with natural head nods.
+- 10.0–15.0s: Slight 2-inch lean toward the lens on the closing benefit line, holding `@PRODUCT_REFERENCE` steady for a clear final frame.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid morphing or melting hair strands, distorted fingers holding the soft fabric, fabric color shifting away from champagne gold, dangling phone cords in the background, lip-sync lag, or flickering curtain light.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Warm, natural smartphone dialogue in `@VOICE_REFERENCE`: *"My curls used to look like a dandelion every morning until I stopped sleeping on cotton. Ten seconds before bed, zero frizz at 7 AM."* Soft bedroom room tone; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Cream ribbed cotton loungewear set.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Minimalist sunlit bedroom with crisp white linen duvet, neutral headboard, and sheer curtains (no cluttered nightstand or dangling charger cords).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean product photo of the champagne-gold silk hair bonnet with soft elastic band.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Airy minimalist bedroom (`@LOCATION_REFERENCE`). Neutral upholstered headboard centered behind the subject, neatly folded white linen pillows, and sheer window curtains at camera-left. Zero loose cables or cluttered items on the bedside table.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Warm, inviting morning bedroom UGC, 9:16 vertical smartphone framing, photorealistic hair curl definition and natural silk specular highlights, soft cream and champagne palette. Camera/Optics: Eye-level smartphone tripod framing from chest up, 35mm equivalent portrait-friendly focal length, gentle shallow depth of field (f/2.8 equivalent) that keeps both the creator's eyes and `@PRODUCT_REFERENCE` crisp while softly blurring the headboard. Lighting: Soft morning sunlight diffused through sheer curtains at camera-left (key light), warm linen bounce fill from below/front, subtle rim light catching the outer edge of the creator's curls and the silk folds of `@PRODUCT_REFERENCE`.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` lifts `@PRODUCT_REFERENCE` slightly closer toward the camera (holding steady at chest-right) to show the soft elastic band and finishes with the morning-curl benefit.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` lifts `@PRODUCT_REFERENCE` slightly closer toward the camera (holding steady at chest-right) to show the soft elastic band and finishes with the morning-curl benefit.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` gently glides their left thumb across the champagne silk of `@PRODUCT_REFERENCE` while delivering the opening hook with a subtle expressive tilt of the head.
+- 2.5–10.0s: Left hand lowers out of frame; right hand holds `@PRODUCT_REFERENCE` steady at chest-right while curls bounce subtly with natural head nods.
+- 10.0–15.0s: Slight 2-inch lean toward the lens on the closing benefit line, holding `@PRODUCT_REFERENCE` steady for a clear final frame.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid morphing or melting hair strands, distorted fingers holding the soft fabric, fabric color shifting away from champagne gold, dangling phone cords in the background, lip-sync lag, or flickering curtain light.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Warm, natural smartphone dialogue in `@VOICE_REFERENCE`: *"My curls used to look like a dandelion every morning until I stopped sleeping on cotton. Ten seconds before bed, zero frizz at 7 AM."* Soft bedroom room tone; no music.
 
 ## Main Production Prompt
 

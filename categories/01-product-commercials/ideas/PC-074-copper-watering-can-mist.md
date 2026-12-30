@@ -42,11 +42,68 @@ At `0.00–2.50s`, warm morning sunlight catches gleaming spun copper and a deli
 - Single 10-second 65mm macro-medium push-in (`8%`)
 - Raw production foley only (delicate soft rain-on-leaves patter, quiet sunny morning stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit living-room corner with lush emerald monstera leaves.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Sculptural solid-copper indoor watering can with long slender spout and perforated brass rose head. Controls copper silhouette, slender spout, and brass rose only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Sculptural solid-copper indoor watering can with long slender spout and perforated brass rose head. Controls copper silhouette, slender spout, and brass rose only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic slow-living botanical commercial, ARRI Alexa 35 120fps aesthetic. Palette: spun solid copper (`#C87644`), brass rose (`#D4A84E`), deep emerald monstera (`#245230`), and morning sunlight (`#F5D69B`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit living-room corner with lush emerald monstera leaves.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Lush emerald monstera leaves filling lower-left foreground; copper watering can poised in upper-right midground; soft sunlit cream wall blurred behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` copper body, slender spout, and brass rose head; zero harsh flooding splashes. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3600K` morning sunlight from back-left backlighting the fine falling water droplets so they sparkle brightly against the deep emerald foliage. **LOOK & GRADE:** Photorealistic slow-living botanical commercial, ARRI Alexa 35 120fps aesthetic. Palette: spun solid copper (`#C87644`), brass rose (`#D4A84E`), deep emerald monstera (`#245230`), and morning sunlight (`#F5D69B`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 65mm shot (`0–7s` `@PRODUCT_REFERENCE` tilts smoothly pouring a delicate fan of backlit water droplets over emerald monstera leaves; `7–10s` can levels cleanly as leaves glisten with fresh water beads). `END STATE`: Gleaming copper can beside dew-beaded monstera.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit living-room corner with lush emerald monstera leaves.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Sculptural solid-copper indoor watering can with long slender spout and perforated brass rose head. Controls copper silhouette, slender spout, and brass rose only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Lush emerald monstera leaves filling lower-left foreground; copper watering can poised in upper-right midground; soft sunlit cream wall blurred behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` copper body, slender spout, and brass rose head; zero harsh flooding splashes.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic slow-living botanical commercial, ARRI Alexa 35 120fps aesthetic. Palette: spun solid copper (`#C87644`), brass rose (`#D4A84E`), deep emerald monstera (`#245230`), and morning sunlight (`#F5D69B`). Camera/Optics: 65mm spherical lens at leaf elevation, shallow depth of field (`f/2.8`) keeping the sparkling water droplets and copper spout sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `3600K` morning sunlight from back-left backlighting the fine falling water droplets so they sparkle brightly against the deep emerald foliage.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 65mm shot (`0–7s` `@PRODUCT_REFERENCE` tilts smoothly pouring a delicate fan of backlit water droplets over emerald monstera leaves; `7–10s` can levels cleanly as leaves glisten with fresh water beads). `END STATE`: Gleaming copper can beside dew-beaded monstera.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 65mm shot (`0–7s` `@PRODUCT_REFERENCE` tilts smoothly pouring a delicate fan of backlit water droplets over emerald monstera leaves; `7–10s` can levels cleanly as leaves glisten with fresh water beads). `END STATE`: Gleaming copper can beside dew-beaded monstera.
+- **MOTION PROGRESSION:** - **Physics:** Fine, gentle shower of individual clear water droplets falls cleanly from the perforated brass rose head in 120fps slow motion; flexible monstera leaves dip subtly under droplet impact and glisten with fresh spherical beads.
+- **0.00–7.00s — THE GENTLE RAIN:** Copper watering can tilts smoothly, showering a delicate backlit fan of fine water droplets onto the emerald monstera leaves, which bob gently and bead with fresh moisture. `END STATE`: Leaves glistening, shower tapering.
+- **7.00–10.00s — THE FRESH GLOW:** Can levels cleanly upright beside the glistening, dew-beaded emerald foliage through `10.00s`. `END STATE`: Copper can + glistening monstera hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` copper body, slender spout, and brass rose—zero bending metal.
+2. Delicate fine droplet shower (never harsh firehose stream).
+3. Zero disembodied hands and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw botanical foley only: delicate, soothing rain-on-leaves patter (`0.5–7.2s`), soft final leaf drip (`8.2s`), quiet sunny morning stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

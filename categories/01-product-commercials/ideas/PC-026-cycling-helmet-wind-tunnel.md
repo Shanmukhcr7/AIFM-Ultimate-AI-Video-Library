@@ -42,11 +42,69 @@ At `0.00–2.50s`, razor-thin parallel smoke ribbons strike the front edge of `@
 - Single 10-second continuous 65mm profile push-in (`10%`)
 - Raw production foley only (clean, controlled aerodynamic wind rush)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark matte wind-tunnel chamber.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Matte-carbon road cycling helmet with sculpted rear exhaust vents. Controls shell silhouette, vent cutouts, and matte carbon weave only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Matte-carbon road cycling helmet with sculpted rear exhaust vents. Controls shell silhouette, vent cutouts, and matte carbon weave only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic performance-engineering commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte carbon (`#1B1D20`), crisp smoke white (`#DCE2E8`), deep wind-tunnel black (`#0D0E10`), and subtle cool steel rim (`#7A95A8`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark matte wind-tunnel chamber.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Helmet centered in midground facing left; parallel horizontal laminar smoke emitters offscreen-left; deep black wind-tunnel backdrop behind.
+- **Prop Continuity:** Rigid `@PRODUCT_REFERENCE` carbon shell and vent cutouts; zero strap flailing or helmet wobble. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Crisp `5600K` top-rear rim light sculpting the matte-carbon dome and illuminating the fine white laminar smoke ribbons brightly against the pitch-dark tunnel background. **LOOK & GRADE:** Photorealistic performance-engineering commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte carbon (`#1B1D20`), crisp smoke white (`#DCE2E8`), deep wind-tunnel black (`#0D0E10`), and subtle cool steel rim (`#7A95A8`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 65mm side-profile shot (`0–1.5s` crisp carbon helmet in dark rim light; `1.5–8.5s` parallel white laminar smoke lines flow smoothly over the dome and through internal vents in 120fps slow motion as camera glides `10%` closer; `8.5–10.0s` steady hero hold). `END STATE`: Aerodynamic helmet wrapped in clean laminar streamlines.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark matte wind-tunnel chamber.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Matte-carbon road cycling helmet with sculpted rear exhaust vents. Controls shell silhouette, vent cutouts, and matte carbon weave only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Helmet centered in midground facing left; parallel horizontal laminar smoke emitters offscreen-left; deep black wind-tunnel backdrop behind.
+- **Prop Continuity:** Rigid `@PRODUCT_REFERENCE` carbon shell and vent cutouts; zero strap flailing or helmet wobble.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic performance-engineering commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte carbon (`#1B1D20`), crisp smoke white (`#DCE2E8`), deep wind-tunnel black (`#0D0E10`), and subtle cool steel rim (`#7A95A8`). Camera/Optics: 65mm spherical lens at helmet-center height, shallow depth of field (`f/4`), slow smooth 10% forward push-in (`0–9s`). Zero shake, zero digital zoom. Lighting: Crisp `5600K` top-rear rim light sculpting the matte-carbon dome and illuminating the fine white laminar smoke ribbons brightly against the pitch-dark tunnel background.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 65mm side-profile shot (`0–1.5s` crisp carbon helmet in dark rim light; `1.5–8.5s` parallel white laminar smoke lines flow smoothly over the dome and through internal vents in 120fps slow motion as camera glides `10%` closer; `8.5–10.0s` steady hero hold). `END STATE`: Aerodynamic helmet wrapped in clean laminar streamlines.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 65mm side-profile shot (`0–1.5s` crisp carbon helmet in dark rim light; `1.5–8.5s` parallel white laminar smoke lines flow smoothly over the dome and through internal vents in 120fps slow motion as camera glides `10%` closer; `8.5–10.0s` steady hero hold). `END STATE`: Aerodynamic helmet wrapped in clean laminar streamlines.
+- **MOTION PROGRESSION:** - **Physics:** Parallel, non-turbulent laminar smoke ribbons flow left-to-right smoothly over the helmet's curved shell and thread cleanly through the front-to-rear air vents without chaotic billowing.
+- **0.00–1.50s — THE PROFILE:** Carbon helmet sits poised in dark rim light. `END STATE`: Calm engineering silhouette.
+- **1.50–8.50s — THE STREAMLINE:** Parallel white smoke ribbons stream horizontally from left to right in 120fps slow motion, hugging the aerodynamic shell and exiting cleanly from the rear vents as camera pushes in `10%`. `END STATE`: Crisp laminar flow enveloping helmet.
+- **8.50–10.00s — THE HERO HOLD:** Steady hero profile with clean airflow ribbons through `10.00s`. `END STATE`: Sleek aerodynamic hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` carbon shell and vent geometry—zero melting vents.
+2. Clean parallel laminar smoke lines (never thick chaotic fog obscuring the helmet).
+3. Zero disembodied heads/faces inside helmet and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: smooth, refined aerodynamic wind-tunnel rush (`1.5–10s`) with zero harsh static. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

@@ -42,11 +42,69 @@ At `0.00–2.50s`, a macro lens hovers inches above the matte speaker grille as 
 - Single 10-second macro push-in (`10%`)
 - Raw acoustic foley only (deep resonant 50Hz sub-bass pulse + delicate water-bead vibration)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark wet slate studio surface.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Cylindrical matte-charcoal Bluetooth speaker with exposed top passive bass radiator. Controls grille weave, logo badge, and radiator ring only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Cylindrical matte-charcoal Bluetooth speaker with exposed top passive bass radiator. Controls grille weave, logo badge, and radiator ring only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic high-speed tech commercial, ARRI Alexa 35 120fps chiaroscuro aesthetic. Palette: matte charcoal (`#1C1E21`), anodized bronze ring (`#9C7A4C`), dark slate (`#111315`), and crisp white-cyan droplet highlights (`#DCEAF2`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark wet slate studio surface.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Speaker centered on dark slate; clear water droplets resting on the top passive radiator membrane; deep dark studio background out of focus.
+- **Prop Continuity:** Rigid speaker housing, woven mesh, and bronze emblem; zero melting grille or floating caps. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Hard directional `5200K` rim backlight from behind the speaker to illuminate airborne water droplets cleanly, balanced by dark negative fill on both sides to keep the matte charcoal body rich and sculptural. **LOOK & GRADE:** Photorealistic high-speed tech commercial, ARRI Alexa 35 120fps chiaroscuro aesthetic. Palette: matte charcoal (`#1C1E21`), anodized bronze ring (`#9C7A4C`), dark slate (`#111315`), and crisp white-cyan droplet highlights (`#DCEAF2`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 100mm macro shot angled 25° down at `@PRODUCT_REFERENCE`'s top bass cone (`0–2s` still water droplets on dark membrane; `2–7s` rhythmic bass pulses launching crisp backlit droplets into vertical cymatic peaks; `7–10s` speaker settles cleanly as droplets land). `END STATE`: Crisp rim-lit speaker with glistening droplets.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark wet slate studio surface.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Cylindrical matte-charcoal Bluetooth speaker with exposed top passive bass radiator. Controls grille weave, logo badge, and radiator ring only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Speaker centered on dark slate; clear water droplets resting on the top passive radiator membrane; deep dark studio background out of focus.
+- **Prop Continuity:** Rigid speaker housing, woven mesh, and bronze emblem; zero melting grille or floating caps.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic high-speed tech commercial, ARRI Alexa 35 120fps chiaroscuro aesthetic. Palette: matte charcoal (`#1C1E21`), anodized bronze ring (`#9C7A4C`), dark slate (`#111315`), and crisp white-cyan droplet highlights (`#DCEAF2`). Camera/Optics: 100mm macro lens at 25-degree elevation, shallow depth of field (`f/3.5`), slow 10% forward push-in. Zero shake, zero digital zoom. Lighting: Hard directional `5200K` rim backlight from behind the speaker to illuminate airborne water droplets cleanly, balanced by dark negative fill on both sides to keep the matte charcoal body rich and sculptural.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 100mm macro shot angled 25° down at `@PRODUCT_REFERENCE`'s top bass cone (`0–2s` still water droplets on dark membrane; `2–7s` rhythmic bass pulses launching crisp backlit droplets into vertical cymatic peaks; `7–10s` speaker settles cleanly as droplets land). `END STATE`: Crisp rim-lit speaker with glistening droplets.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 100mm macro shot angled 25° down at `@PRODUCT_REFERENCE`'s top bass cone (`0–2s` still water droplets on dark membrane; `2–7s` rhythmic bass pulses launching crisp backlit droplets into vertical cymatic peaks; `7–10s` speaker settles cleanly as droplets land). `END STATE`: Crisp rim-lit speaker with glistening droplets.
+- **MOTION PROGRESSION:** - **Physics:** Tightly tensioned rubber-surround speaker cone pulses vertically with crisp excursion; clear water droplets bounce in symmetrical cymatic spikes under 120fps gravity.
+- **0.00–2.00s — THE STILLNESS:** Still water beads rest on the dark passive radiator membrane. `END STATE`: Tension before first bass hit.
+- **2.00–7.00s — THE CYMATIC PULSE:** Three deep rhythmic bass pulses (`2.0s`, `3.8s`, `5.5s`) flex the cone, launching glistening water droplets into crisp vertical cymatic peaks in slow motion. `END STATE`: Suspended droplet crown at `6.5s`.
+- **7.00–10.00s — THE SETTLE:** Droplets land cleanly back onto the waterproof grille as camera holds steady through `10.00s`. `END STATE`: Glistening hero speaker frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` chassis and legible brand emblem.
+2. Clear, crisp water droplets (never muddy foam or opaque smoke).
+3. Zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw acoustic sound design only: three deep, clean `50Hz` sub-bass thumps synced at `2.0s`, `3.8s`, and `5.5s` with delicate water-bead shimmer. No music track, no narrator, no subtitles.
 
 ## Main Production Prompt
 

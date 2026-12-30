@@ -42,10 +42,105 @@ At 0.5 seconds, `@PERSON_REFERENCE` gestures lightly once over their shoulder to
 - Stationary locked tripod framing (avoid walking-and-talking past columns)
 - Empty street background without cars or tourists
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Cultured, expressive character sheet of the AI architectural historian.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Quiet, sunlit historic limestone street corner with soft-focus classical stone archways and deeply recessed windows behind (zero pedestrians or cars).)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Classic camel trench coat layered over a charcoal fine-knit turtleneck.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Cultured, expressive character sheet of the AI architectural historian.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Cultured, expressive character sheet of the AI architectural historian.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Classic camel trench coat layered over a charcoal fine-knit turtleneck.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Warm, editorial cultural-documentary reel, 9:16 vertical framing, photorealistic camel trench tailoring, charcoal turtleneck, and sunlit limestone architecture tones.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Quiet, sunlit historic limestone street corner with soft-focus classical stone archways and deeply recessed windows behind (zero pedestrians or cars).. **SPATIAL LAYOUT & SURFACES:** Quiet historic European-style limestone street (`@LOCATION_REFERENCE`) with soft-focus carved stone arches and deeply recessed windows behind. Zero passing cars, zero tourists, zero street signs with garbled text. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm late-afternoon sunlight slanting from camera-left (key light), soft stone bounce fill at camera-right, crisp eye catchlights and rich shadows inside the distant window recesses. **LOOK & GRADE:** Warm, editorial cultural-documentary reel, 9:16 vertical framing, photorealistic camel trench tailoring, charcoal turtleneck, and sunlit limestone architecture tones. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` gestures lightly over their shoulder toward the historic limestone facade behind and delivers the summer-cooling hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` lowers their hand naturally and delivers the thermal-mass and deep-recess payoff.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Classic camel trench coat layered over a charcoal fine-knit turtleneck.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Quiet, sunlit historic limestone street corner with soft-focus classical stone archways and deeply recessed windows behind (zero pedestrians or cars).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Quiet historic European-style limestone street (`@LOCATION_REFERENCE`) with soft-focus carved stone arches and deeply recessed windows behind. Zero passing cars, zero tourists, zero street signs with garbled text.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Warm, editorial cultural-documentary reel, 9:16 vertical framing, photorealistic camel trench tailoring, charcoal turtleneck, and sunlit limestone architecture tones. Camera/Optics: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` razor-sharp against architectural bokeh. Lighting: Warm late-afternoon sunlight slanting from camera-left (key light), soft stone bounce fill at camera-right, crisp eye catchlights and rich shadows inside the distant window recesses.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` gestures lightly over their shoulder toward the historic limestone facade behind and delivers the summer-cooling hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` gestures lightly over their shoulder toward the historic limestone facade behind and delivers the summer-cooling hook.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` gestures lightly once toward the stone archway behind while speaking the opening hook.
+- 2.5–10.0s: Hand lowers out of frame; `@PERSON_REFERENCE` speaks engagingly to camera with poised head nods.
+- 10.0–15.0s: Knowing historian smile and steady eye contact on the closing architectural insight.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid facial identity drift, stone archways bending or shifting, tourists or cars spawning in the street, trench-coat lapels morphing, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Articulate, engaging storyteller voice in `@VOICE_REFERENCE`: *"Ever wonder why 150-year-old stone buildings stay ten degrees cooler in summer than brand-new glass towers? Thick stone thermal mass and deep shaded windows—built for the sun."* Quiet street ambience; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Classic camel trench coat layered over a charcoal fine-knit turtleneck.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Quiet, sunlit historic limestone street corner with soft-focus classical stone archways and deeply recessed windows behind (zero pedestrians or cars).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Quiet historic European-style limestone street (`@LOCATION_REFERENCE`) with soft-focus carved stone arches and deeply recessed windows behind. Zero passing cars, zero tourists, zero street signs with garbled text.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Warm, editorial cultural-documentary reel, 9:16 vertical framing, photorealistic camel trench tailoring, charcoal turtleneck, and sunlit limestone architecture tones. Camera/Optics: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` razor-sharp against architectural bokeh. Lighting: Warm late-afternoon sunlight slanting from camera-left (key light), soft stone bounce fill at camera-right, crisp eye catchlights and rich shadows inside the distant window recesses.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` lowers their hand naturally and delivers the thermal-mass and deep-recess payoff.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` lowers their hand naturally and delivers the thermal-mass and deep-recess payoff.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` gestures lightly once toward the stone archway behind while speaking the opening hook.
+- 2.5–10.0s: Hand lowers out of frame; `@PERSON_REFERENCE` speaks engagingly to camera with poised head nods.
+- 10.0–15.0s: Knowing historian smile and steady eye contact on the closing architectural insight.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid facial identity drift, stone archways bending or shifting, tourists or cars spawning in the street, trench-coat lapels morphing, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Articulate, engaging storyteller voice in `@VOICE_REFERENCE`: *"Ever wonder why 150-year-old stone buildings stay ten degrees cooler in summer than brand-new glass towers? Thick stone thermal mass and deep shaded windows—built for the sun."* Quiet street ambience; no music.
 
 ## Main Production Prompt
 

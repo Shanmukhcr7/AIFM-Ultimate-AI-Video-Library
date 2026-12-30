@@ -44,6 +44,33 @@ At `0.00s`, `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` casually near her che
 - 3 rapid shots (`2.5s + 4.5s + 3.0s = 10s`) with hard cuts
 - Raw `@VOICE_REFERENCE` audio + subtle bathroom room tone
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel 16:9 character sheet (front face erased, back, portrait). Controls face, hair, skin texture, and build only.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Bright sunlit modern bathroom mirror counter.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Glass dropper skincare serum bottle. Controls silhouette and label only.)
+- **Total Scenes Required:** 3 scene(s) (Scene 1: 0.00–2.50s, Scene 2: 2.50–7.00s, Scene 3: 7.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel 16:9 character sheet (front face erased, back, portrait). Controls face, hair, skin texture, and build only.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel 16:9 character sheet (front face erased, back, portrait). Controls face, hair, skin texture, and build only.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** clean, fitted contemporary wardrobe matching the concept aesthetic. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic organic UGC aesthetic, natural morning window light, crisp skin pores and fabric texture, zero overly airbrushed CGI glow. Palette: warm cream tile (`#F2EDE4`), soft daylight skin tones, amber serum (`#D9A441`).
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Bright sunlit modern bathroom mirror counter.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Sunlit bathroom counter with soft tiled wall behind; `@PRODUCT_REFERENCE` held steadily in right hand with label facing camera in Shots 1 and 3.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` bottle; zero extra bottles or disappearing dropper caps. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Bright diffused morning window daylight (`5200K`) from camera-left with soft white tile bounce on camera-right. **LOOK & GRADE:** Photorealistic organic UGC aesthetic, natural morning window light, crisp skin pores and fabric texture, zero overly airbrushed CGI glow. Palette: warm cream tile (`#F2EDE4`), soft daylight skin tones, amber serum (`#D9A441`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–2.50s`):
@@ -57,6 +84,124 @@ Description: 85mm close-up of hand applying one clear serum drop onto back of ha
 Scene 3 (`7.00–10.00s`):
 Duration: 3 seconds.
 Description: 50mm MCU back on `@PERSON_REFERENCE` smiling naturally beside `@PRODUCT_REFERENCE` for the CTA. `END STATE`: Warm natural smile held through `10.00s`.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–2.50s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright sunlit modern bathroom mirror counter.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Glass dropper skincare serum bottle. Controls silhouette and label only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Sunlit bathroom counter with soft tiled wall behind; `@PRODUCT_REFERENCE` held steadily in right hand with label facing camera in Shots 1 and 3.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` bottle; zero extra bottles or disappearing dropper caps.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic organic UGC aesthetic, natural morning window light, crisp skin pores and fabric texture, zero overly airbrushed CGI glow. Palette: warm cream tile (`#F2EDE4`), soft daylight skin tones, amber serum (`#D9A441`). Camera/Optics: Shots 1 & 3: 50mm eye-level selfie-distance MCU. Shot 2: 85mm macro skin/dropper close-up. Hard editorial cuts at `2.50s` and `7.00s`. Lighting: Bright diffused morning window daylight (`5200K`) from camera-left with soft white tile bounce on camera-right.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Duration: 2.5 seconds. Description: 50mm selfie-distance eye-level MCU in sunlit bathroom; `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` at chest-shoulder height (label facing lens) and delivers the objection-buster hook. `END STATE`: Slight skeptical-to-impressed brow lift. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–2.50s — SCENE 1 BEAT:** Duration: 2.5 seconds. Description: 50mm selfie-distance eye-level MCU in sunlit bathroom; `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` at chest-shoulder height (label facing lens) and delivers the objection-buster hook. `END STATE`: Slight skeptical-to-impressed brow lift. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Liquid serum drop holds cohesive viscosity on skin before spreading into a natural dewy sheen; cotton tee creases naturally; 5-finger grip holds bottle steadily without warping label.
+- **0.00–2.50s — HOOK:** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` near shoulder, speaking in `@VOICE_REFERENCE`: *"I thought this serum was total hype until week two."* `END STATE`: Natural beat. HARD CUT.
+- **2.50–7.00s — BODY DEMO:** 85mm close-up applying one golden drop onto skin, spreading cleanly into a hydrated glow: *"Zero stickiness, and my skin barrier actually feels calm."* `END STATE`: Dewy skin sheen. HARD CUT.
+- **7.00–10.00s — CTA:** Back to 50mm MCU, warm smile: *"Grab yours from the link below before it sells out."* `END STATE`: Relaxed smile held through `10.00s`.
+- **END STATE:** Clean, stable composition at `2.50s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and sage tee in Shots 1 and 3.
+2. Rigid `@PRODUCT_REFERENCE` bottle and legible front label.
+3. Natural 5-finger hand anatomy in Shot 2 texture demo.
+4. Zero airbrushed plastic skin and zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw `@VOICE_REFERENCE` conversational audio (`0.2–2.4s`, `2.7–6.8s`, `7.2–9.7s`) + quiet bathroom room tone. No music, no subtitles.
+
+### Scene 2 Prompt (`2.50–7.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright sunlit modern bathroom mirror counter.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Glass dropper skincare serum bottle. Controls silhouette and label only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Sunlit bathroom counter with soft tiled wall behind; `@PRODUCT_REFERENCE` held steadily in right hand with label facing camera in Shots 1 and 3.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` bottle; zero extra bottles or disappearing dropper caps.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic organic UGC aesthetic, natural morning window light, crisp skin pores and fabric texture, zero overly airbrushed CGI glow. Palette: warm cream tile (`#F2EDE4`), soft daylight skin tones, amber serum (`#D9A441`). Camera/Optics: Shots 1 & 3: 50mm eye-level selfie-distance MCU. Shot 2: 85mm macro skin/dropper close-up. Hard editorial cuts at `2.50s` and `7.00s`. Lighting: Bright diffused morning window daylight (`5200K`) from camera-left with soft white tile bounce on camera-right.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (Duration: 4.5 seconds. Description: 85mm close-up of hand applying one clear serum drop onto back of hand/cheek with glistening hydration sheen. `END STATE`: Smooth glowing skin texture. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **2.50–7.00s — SCENE 2 BEAT:** Duration: 4.5 seconds. Description: 85mm close-up of hand applying one clear serum drop onto back of hand/cheek with glistening hydration sheen. `END STATE`: Smooth glowing skin texture. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Liquid serum drop holds cohesive viscosity on skin before spreading into a natural dewy sheen; cotton tee creases naturally; 5-finger grip holds bottle steadily without warping label.
+- **0.00–2.50s — HOOK:** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` near shoulder, speaking in `@VOICE_REFERENCE`: *"I thought this serum was total hype until week two."* `END STATE`: Natural beat. HARD CUT.
+- **2.50–7.00s — BODY DEMO:** 85mm close-up applying one golden drop onto skin, spreading cleanly into a hydrated glow: *"Zero stickiness, and my skin barrier actually feels calm."* `END STATE`: Dewy skin sheen. HARD CUT.
+- **7.00–10.00s — CTA:** Back to 50mm MCU, warm smile: *"Grab yours from the link below before it sells out."* `END STATE`: Relaxed smile held through `10.00s`.
+- **END STATE:** Clean, stable composition at `7.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and sage tee in Shots 1 and 3.
+2. Rigid `@PRODUCT_REFERENCE` bottle and legible front label.
+3. Natural 5-finger hand anatomy in Shot 2 texture demo.
+4. Zero airbrushed plastic skin and zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw `@VOICE_REFERENCE` conversational audio (`0.2–2.4s`, `2.7–6.8s`, `7.2–9.7s`) + quiet bathroom room tone. No music, no subtitles.
+
+### Scene 3 Prompt (`7.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 2 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright sunlit modern bathroom mirror counter.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Glass dropper skincare serum bottle. Controls silhouette and label only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Sunlit bathroom counter with soft tiled wall behind; `@PRODUCT_REFERENCE` held steadily in right hand with label facing camera in Shots 1 and 3.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` bottle; zero extra bottles or disappearing dropper caps.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic organic UGC aesthetic, natural morning window light, crisp skin pores and fabric texture, zero overly airbrushed CGI glow. Palette: warm cream tile (`#F2EDE4`), soft daylight skin tones, amber serum (`#D9A441`). Camera/Optics: Shots 1 & 3: 50mm eye-level selfie-distance MCU. Shot 2: 85mm macro skin/dropper close-up. Hard editorial cuts at `2.50s` and `7.00s`. Lighting: Bright diffused morning window daylight (`5200K`) from camera-left with soft white tile bounce on camera-right.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 3 (Duration: 3 seconds. Description: 50mm MCU back on `@PERSON_REFERENCE` smiling naturally beside `@PRODUCT_REFERENCE` for the CTA. `END STATE`: Warm natural smile held through `10.00s`.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **7.00–10.00s — SCENE 3 BEAT:** Duration: 3 seconds. Description: 50mm MCU back on `@PERSON_REFERENCE` smiling naturally beside `@PRODUCT_REFERENCE` for the CTA. `END STATE`: Warm natural smile held through `10.00s`.
+- **MOTION PROGRESSION:** - **Physics:** Liquid serum drop holds cohesive viscosity on skin before spreading into a natural dewy sheen; cotton tee creases naturally; 5-finger grip holds bottle steadily without warping label.
+- **0.00–2.50s — HOOK:** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` near shoulder, speaking in `@VOICE_REFERENCE`: *"I thought this serum was total hype until week two."* `END STATE`: Natural beat. HARD CUT.
+- **2.50–7.00s — BODY DEMO:** 85mm close-up applying one golden drop onto skin, spreading cleanly into a hydrated glow: *"Zero stickiness, and my skin barrier actually feels calm."* `END STATE`: Dewy skin sheen. HARD CUT.
+- **7.00–10.00s — CTA:** Back to 50mm MCU, warm smile: *"Grab yours from the link below before it sells out."* `END STATE`: Relaxed smile held through `10.00s`.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and sage tee in Shots 1 and 3.
+2. Rigid `@PRODUCT_REFERENCE` bottle and legible front label.
+3. Natural 5-finger hand anatomy in Shot 2 texture demo.
+4. Zero airbrushed plastic skin and zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw `@VOICE_REFERENCE` conversational audio (`0.2–2.4s`, `2.7–6.8s`, `7.2–9.7s`) + quiet bathroom room tone. No music, no subtitles.
 
 ## Main Production Prompt
 

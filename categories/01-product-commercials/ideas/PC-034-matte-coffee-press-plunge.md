@@ -42,11 +42,69 @@ At `0.00–2.50s`, a clean hand rests atop `@PRODUCT_REFERENCE` as golden-brown 
 - Single 10-second continuous 65mm macro-medium shot
 - Raw production foley only (smooth pneumatic plunger press, rich espresso stream into glass, quiet morning)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit walnut kitchen counter.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Compact matte-black cylindrical coffee press resting atop a clear double-wall glass mug. Controls cylinder matte texture, plunger cap, and glass mug only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Compact matte-black cylindrical coffee press resting atop a clear double-wall glass mug. Controls cylinder matte texture, plunger cap, and glass mug only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic modern coffee gear commercial, ARRI Alexa 35 clarity. Palette: matte black (`#1D1E20`), rich espresso crema (`#B87435`), clear glass (`#EBF0F2`), and warm walnut (`#5C3E26`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit walnut kitchen counter.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Coffee press + glass mug centered on sunlit walnut counter; warm out-of-focus kitchen morning background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` cylinder and clear glass mug; zero wobbling or tipping. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3600K` morning sunlight from camera-left-rear illuminating the golden crema and rising steam inside the clear double-wall glass. **LOOK & GRADE:** Photorealistic modern coffee gear commercial, ARRI Alexa 35 clarity. Palette: matte black (`#1D1E20`), rich espresso crema (`#B87435`), clear glass (`#EBF0F2`), and warm walnut (`#5C3E26`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 65mm eye-level shot (`0–7s` steady downward palm press drives plunger smoothly down as rich dark espresso with golden crema fills the double-wall glass below; `7–10s` hand lifts cleanly off cap leaving steaming espresso mug). `END STATE`: Pressed coffee maker atop glowing espresso glass.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit walnut kitchen counter.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Compact matte-black cylindrical coffee press resting atop a clear double-wall glass mug. Controls cylinder matte texture, plunger cap, and glass mug only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Coffee press + glass mug centered on sunlit walnut counter; warm out-of-focus kitchen morning background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` cylinder and clear glass mug; zero wobbling or tipping.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic modern coffee gear commercial, ARRI Alexa 35 clarity. Palette: matte black (`#1D1E20`), rich espresso crema (`#B87435`), clear glass (`#EBF0F2`), and warm walnut (`#5C3E26`). Camera/Optics: 65mm spherical lens at glass-rim elevation, shallow depth of field (`f/2.8`), subtle 8% push-in toward the filling glass. Zero shake, zero digital zoom. Lighting: Warm `3600K` morning sunlight from camera-left-rear illuminating the golden crema and rising steam inside the clear double-wall glass.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 65mm eye-level shot (`0–7s` steady downward palm press drives plunger smoothly down as rich dark espresso with golden crema fills the double-wall glass below; `7–10s` hand lifts cleanly off cap leaving steaming espresso mug). `END STATE`: Pressed coffee maker atop glowing espresso glass.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 65mm eye-level shot (`0–7s` steady downward palm press drives plunger smoothly down as rich dark espresso with golden crema fills the double-wall glass below; `7–10s` hand lifts cleanly off cap leaving steaming espresso mug). `END STATE`: Pressed coffee maker atop glowing espresso glass.
+- **MOTION PROGRESSION:** - **Physics:** Smooth, resistance-damped vertical plunger descent (`~6cm` travel over `5.5s`); rich dark espresso streams cleanly into the glass building golden hazelnut crema on top; press stays rock-steady on the mug rim.
+- **0.00–1.50s — THE POISE:** Clean palm rests atop the matte-black plunger cap. `END STATE`: Ready to press.
+- **1.50–7.00s — THE PLUNGE:** Hand presses smoothly straight downward as rich dark coffee with golden crema fills the clear double-wall glass below. `END STATE`: Plunger fully seated, glass 80% full.
+- **7.00–10.00s — THE SETTLE:** Hand lifts smoothly out of frame as rich crema settles and delicate steam rises through `10.00s`. `END STATE`: Hero coffee press + glowing espresso glass.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` cylinder and clear glass mug—zero tipping or bending plastic.
+2. Smooth straight vertical plunger travel (`1.5–7.0s`).
+3. Natural 5-finger hand anatomy pressing cap; zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: smooth, damped pneumatic press hiss (`1.5–6.5s`), rich espresso trickle into glass, gentle final air puff at `6.8s`, quiet morning room tone. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

@@ -42,11 +42,69 @@ At `0.00–2.50s`, golden morning sunbeams skim across rumpled oatmeal linen as 
 - Single 10-second continuous 50mm lateral glide (`10%`)
 - Raw production foley only (soft airy linen rustle, gentle morning breeze, quiet distant birdsong)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit minimalist oak-floor bedroom beside a tall open window.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Stonewashed oatmeal-cream Belgian linen duvet cover and matching pillow shams. Controls slubbed linen weave, oatmeal hue, and relaxed drape only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Stonewashed oatmeal-cream Belgian linen duvet cover and matching pillow shams. Controls slubbed linen weave, oatmeal hue, and relaxed drape only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic slow-living homeware commercial, ARRI Alexa 35 120fps aesthetic. Palette: oatmeal Belgian linen (`#E3DCD0`), warm oak (`#9C7A54`), and golden morning sun (`#F5D69B`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit minimalist oak-floor bedroom beside a tall open window.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Bed filling lower-to-mid frame; open tall window on left casting golden sunbeams across the duvet; soft plaster wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` oatmeal linen duvet and two pillow shams; zero extra throws or clutter. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3600K` golden morning sunbeams slanting from camera-left across the rumpled linen folds, backlighting the airy fabric wave and casting soft organic shadows. **LOOK & GRADE:** Photorealistic slow-living homeware commercial, ARRI Alexa 35 120fps aesthetic. Palette: oatmeal Belgian linen (`#E3DCD0`), warm oak (`#9C7A54`), and golden morning sun (`#F5D69B`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 50mm bed-level shot (`0–10s`) gliding smoothly parallel to the bed as a soft morning breeze lifts a graceful wave across `@PRODUCT_REFERENCE` and settles it gently onto the mattress in warm sunbeams. `END STATE`: Softly rumpled sunlit linen bedding.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit minimalist oak-floor bedroom beside a tall open window.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Stonewashed oatmeal-cream Belgian linen duvet cover and matching pillow shams. Controls slubbed linen weave, oatmeal hue, and relaxed drape only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Bed filling lower-to-mid frame; open tall window on left casting golden sunbeams across the duvet; soft plaster wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` oatmeal linen duvet and two pillow shams; zero extra throws or clutter.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic slow-living homeware commercial, ARRI Alexa 35 120fps aesthetic. Palette: oatmeal Belgian linen (`#E3DCD0`), warm oak (`#9C7A54`), and golden morning sun (`#F5D69B`). Camera/Optics: 50mm spherical lens at mattress height, shallow depth of field (`f/2.8`) keeping the textured linen weave sharp, smooth 10% lateral glide. Zero shake, zero digital zoom. Lighting: Warm `3600K` golden morning sunbeams slanting from camera-left across the rumpled linen folds, backlighting the airy fabric wave and casting soft organic shadows.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 50mm bed-level shot (`0–10s`) gliding smoothly parallel to the bed as a soft morning breeze lifts a graceful wave across `@PRODUCT_REFERENCE` and settles it gently onto the mattress in warm sunbeams. `END STATE`: Softly rumpled sunlit linen bedding.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 50mm bed-level shot (`0–10s`) gliding smoothly parallel to the bed as a soft morning breeze lifts a graceful wave across `@PRODUCT_REFERENCE` and settles it gently onto the mattress in warm sunbeams. `END STATE`: Softly rumpled sunlit linen bedding.
+- **MOTION PROGRESSION:** - **Physics:** Heavy yet airy stonewashed linen lifts smoothly in a single graceful breeze wave (`2–6s`) with realistic textile weight and soft creasing before settling serenely back onto the bed (`6–10s`).
+- **0.00–2.00s — THE SUNLIT WEAVE:** Morning sunbeams warm the slubbed oatmeal linen folds as air stirs softly. `END STATE`: Calm sunlit linen.
+- **2.00–7.00s — THE AIRY BILLOW:** A gentle morning breeze lifts a graceful wave across the duvet in 120fps slow motion, showcasing breathable lightness. `END STATE`: Fabric cresting softly.
+- **7.00–10.00s — THE SOFT SETTLE:** Duvet settles serenely back into natural rumpled folds through `10.00s`. `END STATE`: Inviting sunlit linen bed.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Authentic matte slubbed linen texture—zero shiny satin or plastic sheen.
+2. Smooth gentle wave (never violent hurricane wind).
+3. Zero disembodied people and zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw morning foley only: soft, soothing airy linen fabric rustle (`2–8s`), gentle window breeze, ultra-faint distant birdsong. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

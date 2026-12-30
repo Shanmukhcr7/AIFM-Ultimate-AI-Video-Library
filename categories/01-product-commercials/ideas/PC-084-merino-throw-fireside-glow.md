@@ -42,11 +42,68 @@ At `0.00–2.50s`, warm flickering hearth firelight illuminates rich camel merin
 - Single 10-second 65mm macro-medium push-in (`10%`)
 - Raw production foley only (soft gentle fireplace crackle, quiet cozy winter evening stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Cream linen armchair beside a softly glowing hearth fireplace at dusk.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Chunky-weave camel merino wool throw blanket with hand-knotted fringe tassels. Controls wool weave, camel tone, and fringe tassels only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Chunky-weave camel merino wool throw blanket with hand-knotted fringe tassels. Controls wool weave, camel tone, and fringe tassels only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury winter home commercial, ARRI Alexa 35 aesthetic. Palette: camel merino wool (`#B5895A`), cream linen (`#EDE6DA`), warm `2400K` firelight (`#E8943A`), and dusk shadow (`#241E1B`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Cream linen armchair beside a softly glowing hearth fireplace at dusk.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Armchair & draped throw centered in midground; out-of-focus warm glowing hearth fireplace on far-left background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` camel wool weave and fringe tassels; zero extra pillows popping in. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `2400K` flickering fireplace glow from camera-left raking softly across the textured merino wool fibers, balanced by cool `5400K` dusk window fill from camera-right. **LOOK & GRADE:** Photorealistic luxury winter home commercial, ARRI Alexa 35 aesthetic. Palette: camel merino wool (`#B5895A`), cream linen (`#EDE6DA`), warm `2400K` firelight (`#E8943A`), and dusk shadow (`#241E1B`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 65mm shot (`0–10s`) gliding gently `10%` closer to `@PRODUCT_REFERENCE` draped across a cream linen armchair as warm `2400K` fireplace glow flickers softly across the chunky camel wool weave and fringe tassels. `END STATE`: Cozy fireside merino throw hero frame.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Cream linen armchair beside a softly glowing hearth fireplace at dusk.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Chunky-weave camel merino wool throw blanket with hand-knotted fringe tassels. Controls wool weave, camel tone, and fringe tassels only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Armchair & draped throw centered in midground; out-of-focus warm glowing hearth fireplace on far-left background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` camel wool weave and fringe tassels; zero extra pillows popping in.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury winter home commercial, ARRI Alexa 35 aesthetic. Palette: camel merino wool (`#B5895A`), cream linen (`#EDE6DA`), warm `2400K` firelight (`#E8943A`), and dusk shadow (`#241E1B`). Camera/Optics: 65mm spherical lens at armrest elevation, shallow depth of field (`f/2.8`) keeping the chunky merino knit and tassels sharp, slow serene 10% push-in. Zero shake, zero digital zoom. Lighting: Warm `2400K` flickering fireplace glow from camera-left raking softly across the textured merino wool fibers, balanced by cool `5400K` dusk window fill from camera-right.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 65mm shot (`0–10s`) gliding gently `10%` closer to `@PRODUCT_REFERENCE` draped across a cream linen armchair as warm `2400K` fireplace glow flickers softly across the chunky camel wool weave and fringe tassels. `END STATE`: Cozy fireside merino throw hero frame.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 65mm shot (`0–10s`) gliding gently `10%` closer to `@PRODUCT_REFERENCE` draped across a cream linen armchair as warm `2400K` fireplace glow flickers softly across the chunky camel wool weave and fringe tassels. `END STATE`: Cozy fireside merino throw hero frame.
+- **MOTION PROGRESSION:** - **Physics:** Heavy, plush wool blanket rests in soft natural folds; gentle thermal air current causes the fringe tassels to sway almost imperceptibly while warm firelight dances softly across the weave.
+- **0.00–5.00s — THE HEARTH GLOW:** Flickering `2400K` firelight warms the chunky camel wool fibers as camera begins a slow 10% push-in. `END STATE`: Wool texture rich and tactile.
+- **5.00–10.00s — THE COZY SETTLE:** Tassels settle gently against the cream linen chair while hearth glow continues flickering softly behind through `10.00s`. `END STATE`: Cozy fireside hero blanket.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Authentic soft matte merino wool fibers—zero shiny synthetic fleece.
+2. Zero people/pets jumping onto chair.
+3. Gentle natural firelight flicker (never harsh strobe) and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw cozy foley only: soft, soothing distant fireplace wood crackle (`0–10s`) and quiet winter evening stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

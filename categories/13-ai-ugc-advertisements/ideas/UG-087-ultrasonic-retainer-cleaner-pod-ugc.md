@@ -43,10 +43,107 @@ At 0.5 seconds, `@PERSON_REFERENCE` taps the smooth matte lid of `@PRODUCT_REFER
 - Keep `@PRODUCT_REFERENCE` closed and dry at chest-right (no open water tank or vibrating bubbles mid-dialogue)
 - Dark navy `@OUTFIT_REFERENCE` behind the matte-white pod
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Fresh, friendly portrait in casual bathroom loungewear.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Bright, clutter-free tiled bathroom wall with soft morning daylight (no mirror behind head).)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Clean studio photo of the palm-sized matte-white oval ultrasonic retainer/jewelry cleaner pod with closed lid and subtle brushed-silver trim.); `@OUTFIT_REFERENCE` (Soft navy casual crewneck top.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Fresh, friendly portrait in casual bathroom loungewear.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Fresh, friendly portrait in casual bathroom loungewear.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft navy casual crewneck top.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Clean, crisp bathroom-tech UGC, 9:16 vertical smartphone framing, photorealistic matte-white polycarbonate, brushed-silver trim, and dark navy knitwear contrast.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Bright, clutter-free tiled bathroom wall with soft morning daylight (no mirror behind head).. **SPATIAL LAYOUT & SURFACES:** Bright, minimalist tiled bathroom (`@LOCATION_REFERENCE`) with matte white subway tile behind the subject. Zero mirrors behind the head, zero running faucets or wet counters. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Bright morning daylight from a frosted bathroom window at camera-left (key light), soft wall bounce fill at camera-right, clean specular highlight along the curved lid and silver trim of `@PRODUCT_REFERENCE`. **LOOK & GRADE:** Clean, crisp bathroom-tech UGC, 9:16 vertical smartphone framing, photorealistic matte-white polycarbonate, brushed-silver trim, and dark navy knitwear contrast. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` cradles `@PRODUCT_REFERENCE` steadily at chest-right, tapping the closed lid lightly once while delivering the scratched-aligner hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right and delivers the crystal-clear, 5-minute ultrasonic payoff.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft navy casual crewneck top.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, clutter-free tiled bathroom wall with soft morning daylight (no mirror behind head).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the palm-sized matte-white oval ultrasonic retainer/jewelry cleaner pod with closed lid and subtle brushed-silver trim.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Bright, minimalist tiled bathroom (`@LOCATION_REFERENCE`) with matte white subway tile behind the subject. Zero mirrors behind the head, zero running faucets or wet counters.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Clean, crisp bathroom-tech UGC, 9:16 vertical smartphone framing, photorealistic matte-white polycarbonate, brushed-silver trim, and dark navy knitwear contrast. Camera/Optics: Eye-level smartphone tripod framing, 35mm equivalent lens, locked shot with gentle natural upper-body breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a frosted bathroom window at camera-left (key light), soft wall bounce fill at camera-right, clean specular highlight along the curved lid and silver trim of `@PRODUCT_REFERENCE`.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` cradles `@PRODUCT_REFERENCE` steadily at chest-right, tapping the closed lid lightly once while delivering the scratched-aligner hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` cradles `@PRODUCT_REFERENCE` steadily at chest-right, tapping the closed lid lightly once while delivering the scratched-aligner hook.
+- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the closed top lid of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
+- 2.0–10.0s: Right hand lowers out of frame; left palm holds `@PRODUCT_REFERENCE` steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural head nods.
+- 10.0–15.0s: Warm confident smile and slight 2-inch lean forward on the closing line, keeping `@PRODUCT_REFERENCE` crisp and legible.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid lid popping open or water splashing out, LED power rings flashing brightly, oval pod warping, mirror reflections behind the head, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If you still scrub your clear aligners or retainer with a toothbrush and toothpaste, stop—you're scratching microscopic grooves into them. Drop them in this for five minutes—crystal clear, works on rings too."* Quiet room tone; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft navy casual crewneck top.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, clutter-free tiled bathroom wall with soft morning daylight (no mirror behind head).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the palm-sized matte-white oval ultrasonic retainer/jewelry cleaner pod with closed lid and subtle brushed-silver trim.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Bright, minimalist tiled bathroom (`@LOCATION_REFERENCE`) with matte white subway tile behind the subject. Zero mirrors behind the head, zero running faucets or wet counters.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Clean, crisp bathroom-tech UGC, 9:16 vertical smartphone framing, photorealistic matte-white polycarbonate, brushed-silver trim, and dark navy knitwear contrast. Camera/Optics: Eye-level smartphone tripod framing, 35mm equivalent lens, locked shot with gentle natural upper-body breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a frosted bathroom window at camera-left (key light), soft wall bounce fill at camera-right, clean specular highlight along the curved lid and silver trim of `@PRODUCT_REFERENCE`.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right and delivers the crystal-clear, 5-minute ultrasonic payoff.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right and delivers the crystal-clear, 5-minute ultrasonic payoff.
+- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the closed top lid of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
+- 2.0–10.0s: Right hand lowers out of frame; left palm holds `@PRODUCT_REFERENCE` steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural head nods.
+- 10.0–15.0s: Warm confident smile and slight 2-inch lean forward on the closing line, keeping `@PRODUCT_REFERENCE` crisp and legible.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid lid popping open or water splashing out, LED power rings flashing brightly, oval pod warping, mirror reflections behind the head, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If you still scrub your clear aligners or retainer with a toothbrush and toothpaste, stop—you're scratching microscopic grooves into them. Drop them in this for five minutes—crystal clear, works on rings too."* Quiet room tone; no music.
 
 ## Main Production Prompt
 

@@ -42,11 +42,69 @@ At `0.00–3.00s`, a single luminous amber coffee drop swells at the glass spira
 - Single 15-second continuous 85mm macro-medium push-in (`10%`)
 - Raw production foley only (delicate resonant glass-liquid droplet plinks at `3.0s`, `7.5s`, `12.0s`, quiet morning stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark walnut coffee bar in warm morning sunbeam.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Sculptural borosilicate glass and brushed-brass cold-brew drip tower with lower glass carafe. Controls glass chambers, brass frame, and spiral coil only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–15.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Sculptural borosilicate glass and brushed-brass cold-brew drip tower with lower glass carafe. Controls glass chambers, brass frame, and spiral coil only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury culinary commercial, ARRI Alexa 35 120fps aesthetic. Palette: brushed brass (`#C69C4A`), luminous amber cold brew (`#8F4716`), crystal borosilicate (`#E8F0F2`), and dark walnut (`#362214`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark walnut coffee bar in warm morning sunbeam.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Drip tower centered on dark walnut bar; warm morning sunbeam slanting from back-left; softly blurred dark cafe wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` glass chambers and brass pillars; zero hands entering frame. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3400K` morning sunlight from back-left illuminating the translucent amber droplets and glowing richly through the glass carafe, balanced by soft brass rim highlights. **LOOK & GRADE:** Photorealistic luxury culinary commercial, ARRI Alexa 35 120fps aesthetic. Palette: brushed brass (`#C69C4A`), luminous amber cold brew (`#8F4716`), crystal borosilicate (`#E8F0F2`), and dark walnut (`#362214`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–15.00s`):
 Duration: 15 seconds.
 Description: 85mm macro-medium shot (`0–15s`) pushing gently `10%` closer to `@PRODUCT_REFERENCE` as three successive luminous amber droplets fall slowly from the central glass filter into the lower carafe, sending soft golden ripples across the dark brew. `END STATE`: Architectural cold-brew tower glowing in morning light.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark walnut coffee bar in warm morning sunbeam.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Sculptural borosilicate glass and brushed-brass cold-brew drip tower with lower glass carafe. Controls glass chambers, brass frame, and spiral coil only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Drip tower centered on dark walnut bar; warm morning sunbeam slanting from back-left; softly blurred dark cafe wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` glass chambers and brass pillars; zero hands entering frame.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury culinary commercial, ARRI Alexa 35 120fps aesthetic. Palette: brushed brass (`#C69C4A`), luminous amber cold brew (`#8F4716`), crystal borosilicate (`#E8F0F2`), and dark walnut (`#362214`). Camera/Optics: 85mm spherical lens at lower-carafe elevation, shallow depth of field (`f/2.8`) keeping the falling amber droplets and surface ripples razor-sharp, slow meditative 10% push-in. Zero shake, zero digital zoom. Lighting: Warm `3400K` morning sunlight from back-left illuminating the translucent amber droplets and glowing richly through the glass carafe, balanced by soft brass rim highlights.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 15 seconds. Description: 85mm macro-medium shot (`0–15s`) pushing gently `10%` closer to `@PRODUCT_REFERENCE` as three successive luminous amber droplets fall slowly from the central glass filter into the lower carafe, sending soft golden ripples across the dark brew. `END STATE`: Architectural cold-brew tower glowing in morning light.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–15.00s — SCENE 1 BEAT:** Duration: 15 seconds. Description: 85mm macro-medium shot (`0–15s`) pushing gently `10%` closer to `@PRODUCT_REFERENCE` as three successive luminous amber droplets fall slowly from the central glass filter into the lower carafe, sending soft golden ripples across the dark brew. `END STATE`: Architectural cold-brew tower glowing in morning light.
+- **MOTION PROGRESSION:** - **Physics:** Heavy amber coffee droplets swell gently under surface tension at the central filter tip, detach cleanly under gravity in 120fps slow motion, and trigger delicate concentric golden ripples across the carafe liquid.
+- **0.00–5.00s — DROP ONE:** First luminous amber droplet swells, detaches (`2.0s`), and strikes the dark-gold carafe surface (`3.0s`) throwing tiny concentric ripples. `END STATE`: Gentle ripples expanding.
+- **5.00–10.00s — DROP TWO:** Second droplet falls cleanly (`7.5s`) as camera pushes smoothly `10%` closer, framing both the glowing carafe and brushed-brass valve. `END STATE`: Glowing amber carafe centered.
+- **10.00–15.00s — DROP THREE:** Third droplet lands softly (`12.0s`) as calm golden ripples shimmer softly through `15.00s`. `END STATE`: Architectural cold-brew hero frame.
+- **END STATE:** Clean, stable composition at `15.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` glass chambers and brass frame—zero melting glass.
+2. Clean distinct single droplets (never chaotic pouring stream).
+3. Zero disembodied hands and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: three crisp, resonant hollow-glass liquid droplet plinks (`3.0s`, `7.5s`, `12.0s`) in serene quiet morning stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

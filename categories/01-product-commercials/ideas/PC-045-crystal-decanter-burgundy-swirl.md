@@ -42,11 +42,68 @@ At `0.00–3.00s`, deep ruby wine enters the slender crystal neck in 120fps slow
 - Single 15-second continuous 85mm macro-medium push-in (`10%`)
 - Raw production foley only (rich velvety wine pour along crystal wall, gentle swirl resonance, quiet cellar stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark honed basalt cellar table with subtle out-of-focus candle glow behind.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Wide-bellied hand-blown crystal wine decanter with slender angled neck. Controls decanter silhouette, ultra-thin rim, and wide base curve only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–15.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Wide-bellied hand-blown crystal wine decanter with slender angled neck. Controls decanter silhouette, ultra-thin rim, and wide base curve only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury cellar commercial, ARRI Alexa 35 120fps aesthetic, dark-field glass lighting. Palette: deep burgundy ruby (`#5E0B15`), backlit crimson (`#A31621`), dark basalt (`#141517`), and warm candle amber (`#D99B4E`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark honed basalt cellar table with subtle out-of-focus candle glow behind.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Decanter centered on dark basalt cellar table; two soft out-of-focus warm candle flames in far background; dark negative fill framing left and right.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` crystal decanter; zero disembodied hands gripping the bottle. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Dark-field edge lighting: narrow vertical warm `3200K` softbox strips behind the decanter edges to outline the ultra-thin crystal silhouette, with black negative fill in front and warm backlight illuminating the translucent ruby wine inside. **LOOK & GRADE:** Photorealistic luxury cellar commercial, ARRI Alexa 35 120fps aesthetic, dark-field glass lighting. Palette: deep burgundy ruby (`#5E0B15`), backlit crimson (`#A31621`), dark basalt (`#141517`), and warm candle amber (`#D99B4E`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–15.00s`):
 Duration: 15 seconds.
 Description: 85mm shot (`0–8s` deep ruby wine pours from upper-right crystal bottle lip down the inner neck of `@PRODUCT_REFERENCE` fanning into a glossy crimson sheet; `8–15s` bottle exits cleanly as the ruby wine swirls gracefully around the wide crystal belly and settles). `END STATE`: Luminous ruby wine resting in glowing crystal decanter.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark honed basalt cellar table with subtle out-of-focus candle glow behind.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Wide-bellied hand-blown crystal wine decanter with slender angled neck. Controls decanter silhouette, ultra-thin rim, and wide base curve only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Decanter centered on dark basalt cellar table; two soft out-of-focus warm candle flames in far background; dark negative fill framing left and right.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` crystal decanter; zero disembodied hands gripping the bottle.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury cellar commercial, ARRI Alexa 35 120fps aesthetic, dark-field glass lighting. Palette: deep burgundy ruby (`#5E0B15`), backlit crimson (`#A31621`), dark basalt (`#141517`), and warm candle amber (`#D99B4E`). Camera/Optics: 85mm spherical lens at decanter-belly elevation, shallow depth of field (`f/3.2`) keeping the swirling crimson wine and glowing crystal edge sharp, smooth 10% push-in. Zero shake, zero digital zoom. Lighting: Dark-field edge lighting: narrow vertical warm `3200K` softbox strips behind the decanter edges to outline the ultra-thin crystal silhouette, with black negative fill in front and warm backlight illuminating the translucent ruby wine inside.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 15 seconds. Description: 85mm shot (`0–8s` deep ruby wine pours from upper-right crystal bottle lip down the inner neck of `@PRODUCT_REFERENCE` fanning into a glossy crimson sheet; `8–15s` bottle exits cleanly as the ruby wine swirls gracefully around the wide crystal belly and settles). `END STATE`: Luminous ruby wine resting in glowing crystal decanter.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–15.00s — SCENE 1 BEAT:** Duration: 15 seconds. Description: 85mm shot (`0–8s` deep ruby wine pours from upper-right crystal bottle lip down the inner neck of `@PRODUCT_REFERENCE` fanning into a glossy crimson sheet; `8–15s` bottle exits cleanly as the ruby wine swirls gracefully around the wide crystal belly and settles). `END STATE`: Luminous ruby wine resting in glowing crystal decanter.
+- **MOTION PROGRESSION:** - **Physics:** Silky ruby wine clings smoothly to the inner curved crystal wall as it pours, fanning into a thin translucent crimson sheet that spirals cleanly around the wide belly under angular momentum before settling calmly.
+- **0.00–8.00s — THE CRYSTAL FAN:** Deep ruby wine pours smoothly from the upper-right bottle neck onto the inner curve of `@PRODUCT_REFERENCE`, fanning into a glowing crimson sheet around the glass belly. `END STATE`: Wine spiraling richly around wide base.
+- **8.00–15.00s — THE SWIRL SETTLE:** Upper bottle exits cleanly; ruby wine completes one graceful luminous swirl inside the wide crystal belly and settles into a calm, glowing ruby pool through `15.00s`. `END STATE`: Sculptural crystal decanter filled with glowing burgundy wine.
+- **END STATE:** Clean, stable composition at `15.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` crystal silhouette—zero melting glass or uneven rim.
+2. Wine stays strictly inside the decanter (zero messy overflow).
+3. Zero disembodied hands and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: rich, velvety wine gliding smoothly along thin crystal (`0.5–8.0s`), gentle hollow glass swirl resonance (`8–12s`), serene quiet cellar stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

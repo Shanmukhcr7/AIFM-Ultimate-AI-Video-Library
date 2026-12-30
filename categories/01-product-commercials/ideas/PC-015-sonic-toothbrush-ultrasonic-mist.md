@@ -42,11 +42,68 @@ At `0.00–2.50s`, a crystal-clear water drop strikes the fine bristles in 120fp
 - Single 8-second continuous macro push-in (`10%`)
 - Raw production foley only (refined high-frequency ultrasonic hum + delicate mist hiss)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark charcoal slate ledge with soft misty architectural bathroom backdrop.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Minimalist matte-white sonic electric toothbrush with brushed-silver collar and fine white/cyan bristles. Controls handle silhouette, collar, and brush head only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Minimalist matte-white sonic electric toothbrush with brushed-silver collar and fine white/cyan bristles. Controls handle silhouette, collar, and brush head only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic clinical luxury tech commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte ceramic white (`#F0F2F5`), brushed silver (`#C5CCD3`), dark slate (`#181C20`), and crisp glacial cyan rim light (`#7EC8E3`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark charcoal slate ledge with soft misty architectural bathroom backdrop.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Brush centered vertically in frame; dark charcoal slate ledge in lower background; soft out-of-focus cool architectural bathroom backdrop behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` handle, silver collar, and bristle head; zero floating heads or morphing buttons. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Crisp cool `5800K` edge rim light from back-left and back-right to make the ultrasonic mist halo glow brightly against the dark background, paired with soft clean frontal fill on the matte-white handle. **LOOK & GRADE:** Photorealistic clinical luxury tech commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte ceramic white (`#F0F2F5`), brushed silver (`#C5CCD3`), dark slate (`#181C20`), and crisp glacial cyan rim light (`#7EC8E3`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 100mm macro shot framed on the upper brush head (`0–3s` droplet strikes vibrating bristles creating radial mist halo; `3–8s` subtle 10% pull-back revealing the brushed-silver collar and clean matte-white handle). `END STATE`: Crisp hero brush standing steady with lingering micro-mist.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark charcoal slate ledge with soft misty architectural bathroom backdrop.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Minimalist matte-white sonic electric toothbrush with brushed-silver collar and fine white/cyan bristles. Controls handle silhouette, collar, and brush head only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Brush centered vertically in frame; dark charcoal slate ledge in lower background; soft out-of-focus cool architectural bathroom backdrop behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` handle, silver collar, and bristle head; zero floating heads or morphing buttons.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic clinical luxury tech commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte ceramic white (`#F0F2F5`), brushed silver (`#C5CCD3`), dark slate (`#181C20`), and crisp glacial cyan rim light (`#7EC8E3`). Camera/Optics: 100mm true macro lens at brush-head height, shallow depth of field (`f/3.5`) keeping individual bristles and atomized micro-mist droplets razor-sharp. Subtle 10% pull-back (`3–7s`). Zero shake, zero digital zoom. Lighting: Crisp cool `5800K` edge rim light from back-left and back-right to make the ultrasonic mist halo glow brightly against the dark background, paired with soft clean frontal fill on the matte-white handle.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 100mm macro shot framed on the upper brush head (`0–3s` droplet strikes vibrating bristles creating radial mist halo; `3–8s` subtle 10% pull-back revealing the brushed-silver collar and clean matte-white handle). `END STATE`: Crisp hero brush standing steady with lingering micro-mist.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 100mm macro shot framed on the upper brush head (`0–3s` droplet strikes vibrating bristles creating radial mist halo; `3–8s` subtle 10% pull-back revealing the brushed-silver collar and clean matte-white handle). `END STATE`: Crisp hero brush standing steady with lingering micro-mist.
+- **MOTION PROGRESSION:** - **Physics:** Single clear water droplet shatters instantaneously upon touching high-frequency vibrating bristles into thousands of microscopic, buoyant water-mist particles expanding in a symmetrical radial halo before dissipating gently in air.
+- **0.00–3.00s — THE ULTRASONIC BURST:** Clear water droplet lands on the brush head (`1.5s`), exploding into a luminous radial halo of ultra-fine mist in 120fps slow motion. `END STATE`: Peak spherical mist halo around bristles.
+- **3.00–8.00s — THE HERO REVEAL:** Mist dissipates gracefully as camera pulls back `10%` revealing the brushed-silver collar and matte-white handle, holding rock-steady through `8.00s`. `END STATE`: Crisp hero toothbrush frame.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` handle and silver collar—zero bending plastic.
+2. Fine mist halo stays delicate and translucent (never thick opaque smoke).
+3. Zero disembodied hands and zero white catalog cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: subtle, refined high-frequency sonic hum (`1.5–6.0s`) paired with delicate atomized mist hiss, fading to quiet clean stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

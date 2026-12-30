@@ -42,11 +42,69 @@ At `0.00–2.50s`, raking golden sunlight reveals microscopic full-grain leather
 - Single 8-second macro push-in (`10%`)
 - Raw production foley only (rich supple leather creak/flex, soft slate tap at `6.0s`)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark slate craft workbench in warm afternoon window light.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Cognac-tan full-grain leather bifold wallet with cream waxed saddle-stitching. Controls leather tone, stitch spacing, and fold silhouette only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Cognac-tan full-grain leather bifold wallet with cream waxed saddle-stitching. Controls leather tone, stitch spacing, and fold silhouette only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic heritage leathercraft commercial, ARRI Alexa 35 macro clarity. Palette: cognac leather (`#8C4A27`), cream waxed thread (`#E3D7C3`), and dark slate (`#1A1C1E`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark slate craft workbench in warm afternoon window light.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Wallet centered on dark slate workbench; softly blurred workshop background behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` wallet and stitch pattern; zero cards or cash falling out. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3400K` raking afternoon window light from camera-left sculpting the natural leather grain and raised saddle-stitching, with soft bounce fill on the right. **LOOK & GRADE:** Photorealistic heritage leathercraft commercial, ARRI Alexa 35 macro clarity. Palette: cognac leather (`#8C4A27`), cream waxed thread (`#E3D7C3`), and dark slate (`#1A1C1E`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 85mm macro shot (`0–3s` open wallet grain & stitch inspection; `3–6.5s` clean hands fold wallet smoothly shut and set it flat; `6.5–8.0s` hero hold on stitched corner). `END STATE`: Folded cognac wallet centered on dark slate.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark slate craft workbench in warm afternoon window light.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Cognac-tan full-grain leather bifold wallet with cream waxed saddle-stitching. Controls leather tone, stitch spacing, and fold silhouette only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Wallet centered on dark slate workbench; softly blurred workshop background behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` wallet and stitch pattern; zero cards or cash falling out.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic heritage leathercraft commercial, ARRI Alexa 35 macro clarity. Palette: cognac leather (`#8C4A27`), cream waxed thread (`#E3D7C3`), and dark slate (`#1A1C1E`). Camera/Optics: 85mm macro lens at 25-degree elevation, shallow depth of field (`f/3.5`), slow 10% push-in. Zero shake, zero digital zoom. Lighting: Warm `3400K` raking afternoon window light from camera-left sculpting the natural leather grain and raised saddle-stitching, with soft bounce fill on the right.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 85mm macro shot (`0–3s` open wallet grain & stitch inspection; `3–6.5s` clean hands fold wallet smoothly shut and set it flat; `6.5–8.0s` hero hold on stitched corner). `END STATE`: Folded cognac wallet centered on dark slate.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 85mm macro shot (`0–3s` open wallet grain & stitch inspection; `3–6.5s` clean hands fold wallet smoothly shut and set it flat; `6.5–8.0s` hero hold on stitched corner). `END STATE`: Folded cognac wallet centered on dark slate.
+- **MOTION PROGRESSION:** - **Physics:** Supple vegetable-tanned leather flexes smoothly along its center spine with realistic tension and soft surface creasing, settling flat with crisp contact shadow.
+- **0.00–2.50s — THE GRAIN HOOK:** Raking sunlight reveals natural leather pores and waxed stitching across the open wallet. `END STATE`: Open leather grain crisp.
+- **2.50–6.50s — THE FOLD:** Clean hands enter gently from sides, fold the bifold smoothly shut (`4.5s`), rest it flat on slate, and exit cleanly. `END STATE`: Wallet folded shut, hands out of frame.
+- **6.50–8.00s — THE HERO HOLD:** Folded cognac wallet holds rock-steady in warm raking light through `8.00s`. `END STATE`: Crisp stitched hero wallet.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid yet supple `@PRODUCT_REFERENCE` leather fold—zero rubbery stretching.
+2. Natural 5-finger hand anatomy (`2.5–6.5s`).
+3. Zero loose/unraveling threads and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: rich, supple leather flex creak (`3.5–5.0s`), soft slate placement tap (`5.5s`), quiet workshop stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

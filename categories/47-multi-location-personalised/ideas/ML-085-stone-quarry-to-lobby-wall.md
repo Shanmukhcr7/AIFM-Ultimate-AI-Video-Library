@@ -42,12 +42,85 @@ At `0.0s`, warm afternoon sun sculpts stepped geometric limestone/travertine qua
 - 4 x 5-second clips stitched in monumental quarry-to-lobby progression.
 - Explicit user consent documented for `@PERSON_REFERENCE` and `@VOICE_REFERENCE`.
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — 4 plates (sunlit stepped travertine stone quarry, towering stone-slab warehouse aisle, minimalist architectural sample desk, soaring sunlit travertine modern lobby).)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Compact square honed travertine architectural sample tile.); `@OUTFIT_REFERENCE` (Minimalist tailored charcoal blazer over crisp black knit crewneck.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0–5s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Minimalist tailored charcoal blazer over crisp black knit crewneck.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic architectural cinema, warm cream travertine and charcoal tailoring, crisp geometric shadows, natural monumental scale.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 4 plates (sunlit stepped travertine stone quarry, towering stone-slab warehouse aisle, minimalist architectural sample desk, soaring sunlit travertine modern lobby).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Open-air sunlit travertine stone quarry; monumental stepped cream rock faces 15m behind.
+- **Scene 2:** Clean stone-slab gallery warehouse; towering vertical travertine slabs 2m behind.
+- **Scene 3:** Minimalist architectural studio; `@PRODUCT_REFERENCE` compact square travertine sample tile held cleanly at chest-right.
+- **Scene 4:** Soaring modern luxury building lobby; seamless honed travertine feature wall bathed in skylight 1.5m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Crisp afternoon quarry sun (`4800K`) sculpting stepped stone ledges.
+- **Scenes 2–3:** Neutral architectural skylight (`5200K`).
+- **Scene 4:** Soft warm gallery lobby skylight (`4600K`) grazing honed stone texture. **LOOK & GRADE:** Photorealistic architectural cinema, warm cream travertine and charcoal tailoring, crisp geometric shadows, natural monumental scale. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–5s) — Sunlit Stone Quarry:** Stands calmly before stepped cream travertine quarry ledges 15m behind, speaks Line 1. `END STATE`: Confident nod, `65mm` chest-up.
 - **Scene 2 (5–10s) — Slab Warehouse Aisle:** Walks steadily between towering honed stone slabs in sunlit warehouse, speaks Line 2. `END STATE`: Smooth stride, poised posture.
 - **Scene 3 (10–15s) — Architectural Sample Desk:** Holds `@PRODUCT_REFERENCE` compact honed travertine sample tile cleanly at chest-right, speaks Line 3. `END STATE`: Tile steady, porous texture crisp.
 - **Scene 4 (15–20s) — Modern Travertine Lobby:** Stands beside soaring sunlit travertine feature wall in quiet luxury lobby, speaks Line 4 CTA. `END STATE`: Poised confident smile, monumental stone wall glowing behind.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–5s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Minimalist tailored charcoal blazer over crisp black knit crewneck.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 plates (sunlit stepped travertine stone quarry, towering stone-slab warehouse aisle, minimalist architectural sample desk, soaring sunlit travertine modern lobby).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Compact square honed travertine architectural sample tile.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Scene 1:** Open-air sunlit travertine stone quarry; monumental stepped cream rock faces 15m behind.
+- **Scene 2:** Clean stone-slab gallery warehouse; towering vertical travertine slabs 2m behind.
+- **Scene 3:** Minimalist architectural studio; `@PRODUCT_REFERENCE` compact square travertine sample tile held cleanly at chest-right.
+- **Scene 4:** Soaring modern luxury building lobby; seamless honed travertine feature wall bathed in skylight 1.5m behind.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic architectural cinema, warm cream travertine and charcoal tailoring, crisp geometric shadows, natural monumental scale. Camera/Optics: `65mm` spherical lens, `f/2.0`, chest-up framing locked across all four cuts, rock-steady level horizon, smooth `0.3 m/s` gimbal glide. Lighting: - **Scene 1:** Crisp afternoon quarry sun (`4800K`) sculpting stepped stone ledges.
+- **Scenes 2–3:** Neutral architectural skylight (`5200K`).
+- **Scene 4:** Soft warm gallery lobby skylight (`4600K`) grazing honed stone texture.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (— Sunlit Stone Quarry:** Stands calmly before stepped cream travertine quarry ledges 15m behind, speaks Line 1. `END STATE`: Confident nod, `65mm` chest-up. - **Scene 2 (5–10s) — Slab Warehouse Aisle:** Walks steadily between towering honed stone slabs in sunlit warehouse, speaks Line 2. `END STATE`: Smooth stride, poised posture. - **Scene 3 (10–15s) — Architectural Sample Desk:** Holds `@PRODUCT_REFERENCE` compact honed travertine sample tile cleanly at chest-right, speaks Line 3. `END STATE`: Tile steady, porous texture crisp. - **Scene 4 (15–20s) — Modern Travertine Lobby:** Stands beside soaring sunlit travertine feature wall in quiet luxury lobby, speaks Line 4 CTA. `END STATE`: Poised confident smile, monumental stone wall glowing behind.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–5s — SCENE 1 BEAT:** — Sunlit Stone Quarry:** Stands calmly before stepped cream travertine quarry ledges 15m behind, speaks Line 1. `END STATE`: Confident nod, `65mm` chest-up. - **Scene 2 (5–10s) — Slab Warehouse Aisle:** Walks steadily between towering honed stone slabs in sunlit warehouse, speaks Line 2. `END STATE`: Smooth stride, poised posture. - **Scene 3 (10–15s) — Architectural Sample Desk:** Holds `@PRODUCT_REFERENCE` compact honed travertine sample tile cleanly at chest-right, speaks Line 3. `END STATE`: Tile steady, porous texture crisp. - **Scene 4 (15–20s) — Modern Travertine Lobby:** Stands beside soaring sunlit travertine feature wall in quiet luxury lobby, speaks Line 4 CTA. `END STATE`: Poised confident smile, monumental stone wall glowing behind.
+- **MOTION PROGRESSION:** - `0.0–5.0s`: Speaks Line 1 with calm authority before quarry ledges. `END STATE`: Poised posture, `65mm` chest-up.
+- **HARD CUT (5.0s)** to Scene 2: `5.0–10.0s`: Walks calmly down slab warehouse aisle speaking Line 2. `END STATE`: Smooth stride, subtle nod.
+- **HARD CUT (10.0s)** to Scene 3: `10.0–15.0s`: Presents `@PRODUCT_REFERENCE` honed stone sample tile cleanly at chest-right, speaks Line 3. `END STATE`: Tile steady, texture sharp.
+- **HARD CUT (15.0s)** to Scene 4: `15.0–20.0s`: Stands poised beside soaring travertine lobby wall, speaks Line 4 CTA. `END STATE`: Confident warm smile, stone wall glowing behind.
+- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+No identity drift, no grey studio backdrop bleed, no tilting/curving vertical stone slabs, no warped tile corners on `@PRODUCT_REFERENCE`, no watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production audio only: `@VOICE_REFERENCE` resonant authoritative vocal, open quarry breeze (`0–5s`), quiet echoing stone warehouse footsteps (`5–10s`), crisp stone-tile tap (`11s`), hushed luxury lobby acoustics (`15–20s`), no background music.
 
 ## Main Production Prompt
 

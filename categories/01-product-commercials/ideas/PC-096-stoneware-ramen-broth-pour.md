@@ -42,11 +42,68 @@ At `0.00–3.00s`, warm `3200K` backlight illuminates a rich golden broth ribbon
 - Single 15-second 85mm macro-medium push-in (`8%`)
 - Raw production foley only (rich hot broth pour into ceramic bowl, quiet cozy izakaya stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark cedar ramen counter in warm `3200K` izakaya light.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Deep hand-thrown matte-charcoal stoneware ramen bowl with carved chopstick notch and matching wooden chopsticks. Controls matte bowl glaze, carved notch, and chopstick rest only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–15.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Deep hand-thrown matte-charcoal stoneware ramen bowl with carved chopstick notch and matching wooden chopsticks. Controls matte bowl glaze, carved notch, and chopstick rest only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic artisanal culinary commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte charcoal stoneware (`#222426`), rich golden broth (`#D99B38`), emerald scallions (`#3B7A3E`), and dark cedar (`#382518`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark cedar ramen counter in warm `3200K` izakaya light.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Ramen bowl centered on dark cedar counter; warm out-of-focus izakaya lantern bokeh in far background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` charcoal bowl, carved notch, and resting wooden chopsticks; zero overflowing broth. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3200K` backlight from back-left illuminating translucent rising steam wisps and glistening broth surface droplets against the matte charcoal ceramic. **LOOK & GRADE:** Photorealistic artisanal culinary commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte charcoal stoneware (`#222426`), rich golden broth (`#D99B38`), emerald scallions (`#3B7A3E`), and dark cedar (`#382518`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–15.00s`):
 Duration: 15 seconds.
 Description: 85mm shot angled 30° down (`0–9s` rich golden broth pours smoothly into `@PRODUCT_REFERENCE` around coiled noodles and scallions while backlit steam curls upward; `9–15s` pitcher exits cleanly leaving steaming ramen bowl with resting wooden chopsticks). `END STATE`: Steaming ramen bowl hero frame.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark cedar ramen counter in warm `3200K` izakaya light.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Deep hand-thrown matte-charcoal stoneware ramen bowl with carved chopstick notch and matching wooden chopsticks. Controls matte bowl glaze, carved notch, and chopstick rest only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Ramen bowl centered on dark cedar counter; warm out-of-focus izakaya lantern bokeh in far background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` charcoal bowl, carved notch, and resting wooden chopsticks; zero overflowing broth.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic artisanal culinary commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte charcoal stoneware (`#222426`), rich golden broth (`#D99B38`), emerald scallions (`#3B7A3E`), and dark cedar (`#382518`). Camera/Optics: 85mm macro-medium lens angled 30° down, shallow depth of field (`f/2.8`) keeping the pouring golden broth, scallions, and bowl rim sharp, slow 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `3200K` backlight from back-left illuminating translucent rising steam wisps and glistening broth surface droplets against the matte charcoal ceramic.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 15 seconds. Description: 85mm shot angled 30° down (`0–9s` rich golden broth pours smoothly into `@PRODUCT_REFERENCE` around coiled noodles and scallions while backlit steam curls upward; `9–15s` pitcher exits cleanly leaving steaming ramen bowl with resting wooden chopsticks). `END STATE`: Steaming ramen bowl hero frame.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–15.00s — SCENE 1 BEAT:** Duration: 15 seconds. Description: 85mm shot angled 30° down (`0–9s` rich golden broth pours smoothly into `@PRODUCT_REFERENCE` around coiled noodles and scallions while backlit steam curls upward; `9–15s` pitcher exits cleanly leaving steaming ramen bowl with resting wooden chopsticks). `END STATE`: Steaming ramen bowl hero frame.
+- **MOTION PROGRESSION:** - **Physics:** Silky hot broth weaves smoothly around noodles and toppings, raising buoyant translucent steam wisps into the `3200K` backlight; chopsticks remain steadily perched on the carved rim notch.
+- **0.00–9.00s — THE BROTH POUR:** Golden-amber broth pours steadily from upper-right into `@PRODUCT_REFERENCE`, filling around the coiled noodles and green scallions as steam billows softly upward in 120fps slow motion. `END STATE`: Bowl brimming cleanly with steaming broth.
+- **9.00–15.00s — THE STEAMING HERO:** Pitcher lifts cleanly out of frame; gentle steam continues rising off the shimmering golden broth beside the resting chopsticks through `15.00s`. `END STATE`: Steaming ramen bowl hero frame.
+- **END STATE:** Clean, stable composition at `15.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` charcoal stoneware bowl and steady chopsticks.
+2. Clean unbroken golden broth pour (zero overflowing spills).
+3. Zero disembodied hands and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw culinary foley only: rich, soothing hot broth pouring into stoneware (`0.5–8.8s`), quiet warm izakaya room stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

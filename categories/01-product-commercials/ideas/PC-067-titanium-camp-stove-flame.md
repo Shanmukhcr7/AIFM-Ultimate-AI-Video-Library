@@ -42,11 +42,68 @@ At `0.00–2.50s`, a crisp micro-spark ignites `@PRODUCT_REFERENCE`'s perforated
 - Single 8-second 85mm macro-medium push-in (`8%`)
 - Raw production foley only (crisp gas hiss, sharp piezo spark click at `1.8s`, steady jet-burner roar, faint mountain wind)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Alpine granite boulder at cool blue-hour twilight.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Ultralight folding titanium pocket stove mounted on a matte-olive gas canister. Controls folding pot-support arms, perforated burner head, and brass valve only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Ultralight folding titanium pocket stove mounted on a matte-olive gas canister. Controls folding pot-support arms, perforated burner head, and brass valve only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic backcountry tech commercial, ARRI Alexa 35 aesthetic. Palette: brushed titanium (`#8E949A`), cobalt-blue flame (`#2E8BFF`), olive canister (`#46523C`), and alpine twilight (`#1B2838`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Alpine granite boulder at cool blue-hour twilight.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Stove + canister centered on flat granite boulder; blurred misty alpine peaks in twilight background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` 3-arm pot supports and perforated burner head; zero melting metal. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Cool `5800K` alpine blue-hour ambient (`0–1.8s`), dynamically illuminated at `1.8s` by the crisp `7000K` cobalt-blue burner flame casting bright blue-cyan speculars across the titanium pot-support arms. **LOOK & GRADE:** Photorealistic backcountry tech commercial, ARRI Alexa 35 aesthetic. Palette: brushed titanium (`#8E949A`), cobalt-blue flame (`#2E8BFF`), olive canister (`#46523C`), and alpine twilight (`#1B2838`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 85mm shot (`0–2s` unlit titanium stove in cool twilight; `2–8s` sharp piezo spark ignites a steady, wind-resistant cobalt-blue flame crown glowing off the titanium arms while camera pushes in `8%`). `END STATE`: Steady blue flame crown on granite.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Alpine granite boulder at cool blue-hour twilight.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Ultralight folding titanium pocket stove mounted on a matte-olive gas canister. Controls folding pot-support arms, perforated burner head, and brass valve only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Stove + canister centered on flat granite boulder; blurred misty alpine peaks in twilight background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` 3-arm pot supports and perforated burner head; zero melting metal.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic backcountry tech commercial, ARRI Alexa 35 aesthetic. Palette: brushed titanium (`#8E949A`), cobalt-blue flame (`#2E8BFF`), olive canister (`#46523C`), and alpine twilight (`#1B2838`). Camera/Optics: 85mm macro-medium lens at burner-head elevation, shallow depth of field (`f/3.2`) keeping the perforated burner and blue flame jets razor-sharp, slow 8% push-in. Zero shake, zero digital zoom. Lighting: Cool `5800K` alpine blue-hour ambient (`0–1.8s`), dynamically illuminated at `1.8s` by the crisp `7000K` cobalt-blue burner flame casting bright blue-cyan speculars across the titanium pot-support arms.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 85mm shot (`0–2s` unlit titanium stove in cool twilight; `2–8s` sharp piezo spark ignites a steady, wind-resistant cobalt-blue flame crown glowing off the titanium arms while camera pushes in `8%`). `END STATE`: Steady blue flame crown on granite.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 85mm shot (`0–2s` unlit titanium stove in cool twilight; `2–8s` sharp piezo spark ignites a steady, wind-resistant cobalt-blue flame crown glowing off the titanium arms while camera pushes in `8%`). `END STATE`: Steady blue flame crown on granite.
+- **MOTION PROGRESSION:** - **Physics:** Crisp, high-velocity pressurized blue gas flame jets (never smoky yellow campfire flames), holding steady in light alpine breeze; titanium arms stay 100% rigid.
+- **0.00–2.00s — THE SPARK:** Unlit titanium stove sits poised in cool alpine twilight; gas hiss wakes and piezo spark flashes at `1.8s`. `END STATE`: Ignition spark.
+- **2.00–8.00s — THE BLUE CROWN:** Pressurized cobalt-blue flame jets bloom cleanly into a steady symmetrical crown, glowing against the twilight mountains as camera pushes in `8%` through `8.00s`. `END STATE`: Steady blue flame hero stove.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` folding titanium arms and olive canister.
+2. Clean pressurized cobalt-blue flame (never smoky yellow wood fire).
+3. Zero disembodied hands and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw backcountry foley only: faint valve turn (`1.2s`), sharp metallic piezo click (`1.8s`), crisp pressurized jet-burner roar (`2.0–8.0s`), subtle mountain air. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

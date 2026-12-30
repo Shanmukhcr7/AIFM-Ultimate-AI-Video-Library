@@ -42,11 +42,70 @@ At `0.00s`, a gleaming brass tumbler tilts into the upper frame above a stationa
 - Single 8-second continuous macro clip
 - Raw production foley only (pouring liquid into brass vessel, bubbling micro-foam, quiet morning kitchen ambience)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark oiled teakwood kitchen counter keyframe with morning sunbeam from back-right. Controls wood grain, background depth, and color grade only.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Polished South Indian brass davara and matching tumbler. Controls vessel shape, rim proportion, and burnished brass finish only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Polished South Indian brass davara and matching tumbler. Controls vessel shape, rim proportion, and burnished brass finish only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury food and beverage commercial photographed on ARRI Alexa 35 aesthetic, warm heritage editorial tone, subtle organic film grain, controlled metallic highlights. Palette: burnished brass gold (`#C89D54`), roasted espresso brown (`#2B1810`), caramel crema (`#B87A3D`), and dark oiled teakwood (`#1E1510`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark oiled teakwood kitchen counter keyframe with morning sunbeam from back-right. Controls wood grain, background depth, and color grade only.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Brass davara centered in the lower-middle third on a dark oiled teakwood counter; brass tumbler fixed in the upper-right third above the bowl; 3–4 roasted coffee beans resting stationary in the out-of-focus foreground-left corner; dark heritage kitchen wall softly blurred in the far background.
+- **Prop Continuity:** Exactly one brass davara (100% stationary on the counter), one brass tumbler pouring from above, and stationary foreground beans. No extra spoons, cups, or hands entering the frame. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Strong warm morning sunlight (`3400K`) streaming from back-right (3/4 backlight) to illuminate rising steam wisps and make the amber edges of the coffee stream glow; soft warm bounce fill on the front brass curve; dark negative fill on camera-left to sculpt crisp metallic reflections without blown-out glare. **LOOK & GRADE:** Photorealistic luxury food and beverage commercial photographed on ARRI Alexa 35 aesthetic, warm heritage editorial tone, subtle organic film grain, controlled metallic highlights. Palette: burnished brass gold (`#C89D54`), roasted espresso brown (`#2B1810`), caramel crema (`#B87A3D`), and dark oiled teakwood (`#1E1510`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: Dedicated 85mm–100mm macro tabletop lens at 20-degree elevation executing a slow, deliberate tilt-down with a subtle 10% push-in following the tall frothy coffee arc into the swirling brass davara. `END STATE`: Centered brass davara brimming with golden-brown crema and backlit steam rising across dark teakwood.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark oiled teakwood kitchen counter keyframe with morning sunbeam from back-right. Controls wood grain, background depth, and color grade only.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Polished South Indian brass davara and matching tumbler. Controls vessel shape, rim proportion, and burnished brass finish only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Brass davara centered in the lower-middle third on a dark oiled teakwood counter; brass tumbler fixed in the upper-right third above the bowl; 3–4 roasted coffee beans resting stationary in the out-of-focus foreground-left corner; dark heritage kitchen wall softly blurred in the far background.
+- **Prop Continuity:** Exactly one brass davara (100% stationary on the counter), one brass tumbler pouring from above, and stationary foreground beans. No extra spoons, cups, or hands entering the frame.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury food and beverage commercial photographed on ARRI Alexa 35 aesthetic, warm heritage editorial tone, subtle organic film grain, controlled metallic highlights. Palette: burnished brass gold (`#C89D54`), roasted espresso brown (`#2B1810`), caramel crema (`#B87A3D`), and dark oiled teakwood (`#1E1510`). Camera/Optics: Dedicated 85mm–100mm macro food lens at a 20-degree tabletop angle, shallow depth of field (`f/2.8` aesthetic) keeping the falling coffee stream and brass rim razor-sharp. Slow, deliberate vertical tilt-down paired with a subtle 10% push-in toward the swirling foam. Zero camera shake, zero artificial transitions, zero digital zoom. Lighting: Strong warm morning sunlight (`3400K`) streaming from back-right (3/4 backlight) to illuminate rising steam wisps and make the amber edges of the coffee stream glow; soft warm bounce fill on the front brass curve; dark negative fill on camera-left to sculpt crisp metallic reflections without blown-out glare.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: Dedicated 85mm–100mm macro tabletop lens at 20-degree elevation executing a slow, deliberate tilt-down with a subtle 10% push-in following the tall frothy coffee arc into the swirling brass davara. `END STATE`: Centered brass davara brimming with golden-brown crema and backlit steam rising across dark teakwood.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: Dedicated 85mm–100mm macro tabletop lens at 20-degree elevation executing a slow, deliberate tilt-down with a subtle 10% push-in following the tall frothy coffee arc into the swirling brass davara. `END STATE`: Centered brass davara brimming with golden-brown crema and backlit steam rising across dark teakwood.
+- **MOTION PROGRESSION:** - **Physics:** Authentic hot beverage fluid dynamics—aerated, glossy liquid stream with realistic gravity acceleration, natural splash crown on impact, swirling vortex inertia inside the round davara, fine popping micro-bubbles on the crema, and buoyant translucent steam curling upward through the sunbeam. Brass davara remains heavy and stationary with true contact shadow on the teakwood.
+- **0.00–2.00s — SHOT 1 (THE POUR BEGINS):** Brass tumbler tilts slightly in upper frame as a smooth, glossy ribbon of dark coffee descends through the warm backlight toward the empty davara center. `END STATE`: Leading edge of the coffee stream striking the brass bowl bottom.
+- **2.00–6.00s — SHOT 1 CONTINUOUS (THE FROTH BUILD):** Camera tilts gently down as the tall stream splashes cleanly, swirling inside the davara into thick, velvety caramel-brown froth while delicate translucent steam rises through the back-right sunbeam. `END STATE`: Davara 85% filled with swirling golden crema.
+- **6.00–8.00s — SHOT 1 FINISH (THE HERO SETTLE):** Pour tapers cleanly without drips; camera settles on the brim-full davara as micro-bubbles shimmer and steam curls gently upward through `8.00s`. `END STATE`: Stationary hero davara centered in frame with clean upper space for brand logo.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Exactly one brass davara and one upper brass tumbler (`@PRODUCT_REFERENCE`); circular rim geometry remains 100% symmetrical.
+2. Continuous, unbroken liquid stream (no teleporting or disconnected droplets mid-air).
+3. No stiff solid foam, no plastic-looking opaque steam clouds, and no disembodied fingers or hands.
+4. Zero flickering wood grain or shifting coffee beans.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: crisp, resonant sound of hot liquid pouring into a hollow brass vessel, delicate bubbling crema fizz from `4.0s` to `8.0s`, and quiet morning kitchen room tone. No music, no narrator, no voiceover, no subtitles.
 
 ## Main Production Prompt
 

@@ -41,11 +41,72 @@ At `0.0s`, warm 4 PM golden sunbeams cross a tidy oak study behind as the speake
 - 3 x 5-second clips stitched seamlessly in golden 4 PM study light.
 - Explicit user consent documented for `@PERSON_REFERENCE` and `@VOICE_REFERENCE`.
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Warm 4 PM sunlit home study with golden window light rays and oak bookshelves blurred 2m behind.)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Soft oatmeal or charcoal knit polo over clean tee.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0–5s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft oatmeal or charcoal knit polo over clean tee.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic warm late-afternoon editorial, golden 4 PM sunbeams, rich oak and oatmeal knit tones, shallow `f/2.0` depth.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Warm 4 PM sunlit home study with golden window light rays and oak bookshelves blurred 2m behind.. **SPATIAL LAYOUT & SURFACES:** - **4 PM Home Study:** Warm sunlit home office; golden late-afternoon window rays and blurred oak bookshelves 2m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm golden 4 PM afternoon window sun (`4000K`) from camera-left with soft oak interior bounce fill. **LOOK & GRADE:** Photorealistic warm late-afternoon editorial, golden 4 PM sunbeams, rich oak and oatmeal knit tones, shallow `f/2.0` depth. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–5s) — Friday Wind-Down Hook:** Relaxed posture at golden 4 PM desk, speaks Line 1 Friday hook. `END STATE`: Warm friendly eye contact, `65mm` chest-up.
 - **Scene 2 (5–10s) — The 2-Line Log:** Subtle open-hand gesture below chest, shares Line 2 exact 5-minute habit. `END STATE`: Hand lowered cleanly.
 - **Scene 3 (10–15s) — Weekend Peace CTA:** Warm relieved smile, delivers Line 3 weekend-rest payoff + save CTA. `END STATE`: Golden afternoon portrait.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–5s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft oatmeal or charcoal knit polo over clean tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Warm 4 PM sunlit home study with golden window light rays and oak bookshelves blurred 2m behind.; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **4 PM Home Study:** Warm sunlit home office; golden late-afternoon window rays and blurred oak bookshelves 2m behind.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic warm late-afternoon editorial, golden 4 PM sunbeams, rich oak and oatmeal knit tones, shallow `f/2.0` depth. Camera/Optics: `65mm` spherical lens, `f/2.0`, rock-steady chest-up framing across all three beats, static tripod. Lighting: Warm golden 4 PM afternoon window sun (`4000K`) from camera-left with soft oak interior bounce fill.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (— Friday Wind-Down Hook:** Relaxed posture at golden 4 PM desk, speaks Line 1 Friday hook. `END STATE`: Warm friendly eye contact, `65mm` chest-up. - **Scene 2 (5–10s) — The 2-Line Log:** Subtle open-hand gesture below chest, shares Line 2 exact 5-minute habit. `END STATE`: Hand lowered cleanly. - **Scene 3 (10–15s) — Weekend Peace CTA:** Warm relieved smile, delivers Line 3 weekend-rest payoff + save CTA. `END STATE`: Golden afternoon portrait.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–5s — SCENE 1 BEAT:** — Friday Wind-Down Hook:** Relaxed posture at golden 4 PM desk, speaks Line 1 Friday hook. `END STATE`: Warm friendly eye contact, `65mm` chest-up. - **Scene 2 (5–10s) — The 2-Line Log:** Subtle open-hand gesture below chest, shares Line 2 exact 5-minute habit. `END STATE`: Hand lowered cleanly. - **Scene 3 (10–15s) — Weekend Peace CTA:** Warm relieved smile, delivers Line 3 weekend-rest payoff + save CTA. `END STATE`: Golden afternoon portrait.
+- **MOTION PROGRESSION:** - `0.0–5.0s`: Relaxed posture, speaks Line 1 Friday hook warmly. `END STATE`: Friendly eye contact, `65mm` chest-up.
+- `5.0–10.0s`: Subtle open-hand gesture below chest speaking Line 2 5-minute log. `END STATE`: Hand lowered cleanly.
+- `10.0–15.0s`: Warm relieved smile delivering Line 3 weekend payoff CTA. `END STATE`: Golden afternoon portrait.
+- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+No identity drift, no grey studio backdrop bleed, no garbled sharp book titles behind, no watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production audio only: `@VOICE_REFERENCE` warm, relaxed close-mic vocal, quiet late-afternoon home room tone, no background music.
 
 ## Main Production Prompt
 

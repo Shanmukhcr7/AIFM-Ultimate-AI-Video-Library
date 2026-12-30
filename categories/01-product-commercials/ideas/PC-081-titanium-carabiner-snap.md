@@ -42,11 +42,68 @@ At `0.00–2.50s`, alpine morning sun glints off anodized burnt-bronze titanium 
 - Single 8-second 85mm macro-medium shot
 - Raw production foley only (crisp metallic spring-gate snap at `3.5s`, taut rope fiber creak, mountain wind)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Braided cobalt-blue climbing rope against blurred granite cliffside.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Burnt-bronze anodized titanium D-ring carabiner with precision wire gate. Controls carabiner silhouette, anodized finish, and gate only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Burnt-bronze anodized titanium D-ring carabiner with precision wire gate. Controls carabiner silhouette, anodized finish, and gate only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic alpine climbing commercial, ARRI Alexa 35 120fps aesthetic. Palette: burnt-bronze titanium (`#9C6F44`), cobalt climbing rope (`#24568C`), and alpine granite (`#4C5258`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Braided cobalt-blue climbing rope against blurred granite cliffside.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Carabiner centered in midground; cobalt rope curving through bottom-to-top axis; blurred sunlit alpine granite behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` titanium carabiner and single cobalt rope; zero extra ropes. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Crisp `5200K` alpine morning sun from camera-left sculpting the anodized metallic bevels and braided rope texture. **LOOK & GRADE:** Photorealistic alpine climbing commercial, ARRI Alexa 35 120fps aesthetic. Palette: burnt-bronze titanium (`#9C6F44`), cobalt climbing rope (`#24568C`), and alpine granite (`#4C5258`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 85mm macro shot (`0–4.5s` clean hand clips `@PRODUCT_REFERENCE` onto cobalt rope loop and snaps gate shut; `4.5–8s` hand exits as carabiner pulls taut against blurred alpine cliff). `END STATE`: Locked titanium carabiner under taut rope tension.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Braided cobalt-blue climbing rope against blurred granite cliffside.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Burnt-bronze anodized titanium D-ring carabiner with precision wire gate. Controls carabiner silhouette, anodized finish, and gate only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Carabiner centered in midground; cobalt rope curving through bottom-to-top axis; blurred sunlit alpine granite behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` titanium carabiner and single cobalt rope; zero extra ropes.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic alpine climbing commercial, ARRI Alexa 35 120fps aesthetic. Palette: burnt-bronze titanium (`#9C6F44`), cobalt climbing rope (`#24568C`), and alpine granite (`#4C5258`). Camera/Optics: 85mm macro lens at carabiner height, shallow depth of field (`f/3.2`) keeping the gate and rope weave sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Crisp `5200K` alpine morning sun from camera-left sculpting the anodized metallic bevels and braided rope texture.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 85mm macro shot (`0–4.5s` clean hand clips `@PRODUCT_REFERENCE` onto cobalt rope loop and snaps gate shut; `4.5–8s` hand exits as carabiner pulls taut against blurred alpine cliff). `END STATE`: Locked titanium carabiner under taut rope tension.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 85mm macro shot (`0–4.5s` clean hand clips `@PRODUCT_REFERENCE` onto cobalt rope loop and snaps gate shut; `4.5–8s` hand exits as carabiner pulls taut against blurred alpine cliff). `END STATE`: Locked titanium carabiner under taut rope tension.
+- **MOTION PROGRESSION:** - **Physics:** Rigid forged titanium frame never bends; spring gate snaps shut crisply against the nose notch (`3.5s`); braided rope pulls taut cleanly under load (`4.5–7s`).
+- **0.00–4.00s — THE GATE SNAP:** Clean hand feeds the cobalt rope cleanly past the open wire gate; gate snaps briskly shut (`3.5s`) and hand releases cleanly. `END STATE`: Carabiner clipped and closed.
+- **4.00–8.00s — THE TAUT LOAD:** Rope pulls smoothly taut as camera pushes in `8%`, holding steady against alpine granite bokeh through `8.00s`. `END STATE`: Locked carabiner under load.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` titanium frame—zero bending metal.
+2. Natural 5-finger hand anatomy (`0–4.5s`).
+3. Gate stays firmly closed after `3.5s` and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw alpine foley only: crisp metallic spring-gate snap (`3.5s`), taut woven rope creak (`4.5–6.0s`), faint mountain wind. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

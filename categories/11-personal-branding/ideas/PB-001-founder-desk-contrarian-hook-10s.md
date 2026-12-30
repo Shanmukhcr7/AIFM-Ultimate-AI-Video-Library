@@ -44,11 +44,78 @@ At `0.00s`, `@PERSON_REFERENCE` leans slightly forward toward the lens in warm k
 - Single 10-second continuous 75mm portrait shot (18–22 words total for natural lip sync)
 - Raw production sound only (`@VOICE_REFERENCE` + quiet studio room tone; no music)
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel 16:9 character sheet (front face erased, back, right-half portrait). Controls exact facial identity, hair, and build only.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Minimalist sunlit creative studio desk.)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Tailored slate-navy crewneck sweater over white tee.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel 16:9 character sheet (front face erased, back, right-half portrait). Controls exact facial identity, hair, and build only.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel 16:9 character sheet (front face erased, back, right-half portrait). Controls exact facial identity, hair, and build only.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Tailored slate-navy crewneck sweater over white tee.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic contemporary founder documentary, ARRI Alexa 35 portrait aesthetic, subtle organic film grain. Palette: warm walnut wood (`#5C4028`), slate-navy knit (`#243242`), soft cream wall (`#E8E4DC`), and natural skin tones.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Minimalist sunlit creative studio desk.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** `@PERSON_REFERENCE` centered chest-up behind a clean walnut desk; closed matte laptop and ceramic mug resting stationary on the lower-left desk edge; softly blurred sunlit studio bookshelf behind.
+- **Prop Continuity:** Laptop and mug remain stationary; zero extra props appear. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft diffused window key light (`5000K`) from camera-left with gentle cheek wrap, subtle warm practical lamp (`2800K`) on the background shelf, and clean rim separation on hair and shoulders. **LOOK & GRADE:** Photorealistic contemporary founder documentary, ARRI Alexa 35 portrait aesthetic, subtle organic film grain. Palette: warm walnut wood (`#5C4028`), slate-navy knit (`#243242`), soft cream wall (`#E8E4DC`), and natural skin tones. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: Eye-level 75mm chest-up portrait at a clean studio desk (`0.00–2.50s` contrarian hook; `2.50–7.50s` core insight; `7.50–10.00s` calm closing beat). `END STATE`: Confident eye-level gaze held through `10.00s`.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Tailored slate-navy crewneck sweater over white tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Minimalist sunlit creative studio desk.; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered chest-up behind a clean walnut desk; closed matte laptop and ceramic mug resting stationary on the lower-left desk edge; softly blurred sunlit studio bookshelf behind.
+- **Prop Continuity:** Laptop and mug remain stationary; zero extra props appear.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic contemporary founder documentary, ARRI Alexa 35 portrait aesthetic, subtle organic film grain. Palette: warm walnut wood (`#5C4028`), slate-navy knit (`#243242`), soft cream wall (`#E8E4DC`), and natural skin tones. Camera/Optics: 75mm spherical portrait lens at eye level, comfortable conversational distance, shallow depth of field (`f/2.4`) keeping complete head, hair, ears, jawline, chin, and shoulders naturally framed. Subtle 5% slow dolly-in (`0–10s`). Zero shake, zero digital zoom. Lighting: Soft diffused window key light (`5000K`) from camera-left with gentle cheek wrap, subtle warm practical lamp (`2800K`) on the background shelf, and clean rim separation on hair and shoulders.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Duration: 10 seconds. Description: Eye-level 75mm chest-up portrait at a clean studio desk (`0.00–2.50s` contrarian hook; `2.50–7.50s` core insight; `7.50–10.00s` calm closing beat). `END STATE`: Confident eye-level gaze held through `10.00s`.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: Eye-level 75mm chest-up portrait at a clean studio desk (`0.00–2.50s` contrarian hook; `2.50–7.50s` core insight; `7.50–10.00s` calm closing beat). `END STATE`: Confident eye-level gaze held through `10.00s`.
+- **MOTION PROGRESSION:** - **Physics:** Knit sweater fabric creases naturally as shoulders lean slightly forward; subtle chest breathing; natural lip and jaw articulation matching `@VOICE_REFERENCE` cadence.
+- **0.00–2.50s — THE HOOK:** `@PERSON_REFERENCE` leans gently forward, speaking cleanly: *"Stop posting every day if your first three seconds look like everyone else's."* `END STATE`: Slight beat pause, eyebrow subtly raised.
+- **2.50–7.50s — THE INSIGHT:** Settling back slightly with one natural open-palm gesture below chest height: *"One sharp visual hook beats ten average uploads."* `END STATE`: Hand rests calmly back on desk.
+- **7.50–10.00s — THE LANDING:** Calm, direct gaze into lens: *"Follow for the exact framework."* Holds composed, slight natural nod through `10.00s`. `END STATE`: Steady confident portrait.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face, jawline, and `@OUTFIT_REFERENCE` across all 10 seconds.
+2. Zero studio grey backdrop bleed from character sheet.
+3. Natural 5-finger hand anatomy; keep hands below chin level (never occluding face).
+4. Zero robotic stiffness, zero mouth blur, and zero floating text.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production dialogue only using `@VOICE_REFERENCE`, intimate close-mic room tone, clearly intelligible, natural British/neutral conversational pacing, accurately lip-synced at exact timestamps (`0.3–2.5s`, `2.9–7.2s`, `7.6–9.5s`). No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

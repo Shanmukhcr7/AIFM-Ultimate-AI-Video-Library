@@ -42,11 +42,68 @@ At `0.00–2.50s`, dusk river mist drifts past `@PRODUCT_REFERENCE` as a crisp c
 - Single 10-second 65mm macro-medium push-in (`8%`)
 - Raw production foley only (soft touch-sensor chime at `1.8s`, gentle mountain stream flow)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Wet granite rock beside a clear mountain stream at blue-hour dusk.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Matte-slate insulated water bottle with sleek cap featuring a recessed circular cyan LED ring. Controls bottle silhouette, matte finish, and cap ring only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Matte-slate insulated water bottle with sleek cap featuring a recessed circular cyan LED ring. Controls bottle silhouette, matte finish, and cap ring only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic outdoor tech commercial, ARRI Alexa 35 aesthetic. Palette: matte slate (`#2B3036`), crisp cyan LED (`#2BE0E8`), wet river granite (`#1E2226`), and cool twilight (`#233342`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Wet granite rock beside a clear mountain stream at blue-hour dusk.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Bottle centered on flat wet river rock; blurred flowing mountain stream in background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` matte-slate bottle and cap LED ring; zero floating holograms. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Cool `5800K` blue-hour mountain twilight filling the river valley, punctuated by the crisp `7000K` cyan LED ring illuminating the cap bevels and casting a subtle cyan glint on wet granite. **LOOK & GRADE:** Photorealistic outdoor tech commercial, ARRI Alexa 35 aesthetic. Palette: matte slate (`#2B3036`), crisp cyan LED (`#2BE0E8`), wet river granite (`#1E2226`), and cool twilight (`#233342`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 65mm shot (`0–2.5s` clean hand taps top cap sensor and exits; `2.5–10s` recessed cyan UV-C ring pulses smoothly in rhythmic breathing cadence while clear mountain stream ripples softly behind and camera pushes in `8%`). `END STATE`: Sleek pulsing UV-C bottle on wet granite.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Wet granite rock beside a clear mountain stream at blue-hour dusk.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Matte-slate insulated water bottle with sleek cap featuring a recessed circular cyan LED ring. Controls bottle silhouette, matte finish, and cap ring only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Bottle centered on flat wet river rock; blurred flowing mountain stream in background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` matte-slate bottle and cap LED ring; zero floating holograms.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic outdoor tech commercial, ARRI Alexa 35 aesthetic. Palette: matte slate (`#2B3036`), crisp cyan LED (`#2BE0E8`), wet river granite (`#1E2226`), and cool twilight (`#233342`). Camera/Optics: 65mm spherical lens at cap elevation, shallow depth of field (`f/2.8`) keeping the glowing cyan ring and matte slate finish sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Cool `5800K` blue-hour mountain twilight filling the river valley, punctuated by the crisp `7000K` cyan LED ring illuminating the cap bevels and casting a subtle cyan glint on wet granite.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 65mm shot (`0–2.5s` clean hand taps top cap sensor and exits; `2.5–10s` recessed cyan UV-C ring pulses smoothly in rhythmic breathing cadence while clear mountain stream ripples softly behind and camera pushes in `8%`). `END STATE`: Sleek pulsing UV-C bottle on wet granite.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 65mm shot (`0–2.5s` clean hand taps top cap sensor and exits; `2.5–10s` recessed cyan UV-C ring pulses smoothly in rhythmic breathing cadence while clear mountain stream ripples softly behind and camera pushes in `8%`). `END STATE`: Sleek pulsing UV-C bottle on wet granite.
+- **MOTION PROGRESSION:** - **Physics:** Bottle remains 100% planted on wet granite; recessed cyan LED ring pulses smoothly in a calm `2-second` breathing cycle; mountain stream ripples naturally out of focus behind.
+- **0.00–2.50s — THE SENSOR TAP:** Clean fingertip taps the cap top (`1.5s`) and exits cleanly frame-right as the recessed cyan LED ring ignites (`2.0s`). `END STATE`: Ring lit, hand out of frame.
+- **2.50–10.00s — THE PURIFY PULSE:** Cyan LED ring pulses smoothly in calm breathing cycles against the flowing twilight stream while camera pushes in `8%` through `10.00s`. `END STATE`: Glowing UV-C hero bottle.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` bottle and recessed cap LED ring.
+2. Natural 5-finger hand anatomy (`0–2.5s`).
+3. Zero sci-fi hologram UI text and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw backcountry foley only: delicate refined electronic touch chime (`1.8s`), gentle natural mountain stream flow (`0–10s`). No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

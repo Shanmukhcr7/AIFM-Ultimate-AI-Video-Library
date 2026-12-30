@@ -42,11 +42,68 @@ At `0.00–2.50s`, warm morning sunlight grazes `@PRODUCT_REFERENCE`'s matte spe
 - Single 10-second 65mm macro-medium push-in (`8%`)
 - Raw production foley only (soft stem-in-water dip at `3.0s`, quiet morning room stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit travertine dining table against warm plaster wall.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Sculptural matte-speckled cream stoneware vase with narrow neck. Controls vase silhouette, speckled glaze, and neck opening only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Sculptural matte-speckled cream stoneware vase with narrow neck. Controls vase silhouette, speckled glaze, and neck opening only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic architectural digest commercial, ARRI Alexa 35 aesthetic. Palette: speckled cream stoneware (`#E5DED2`), soft petal white (`#F6F4EF`), sage stem (`#5D7458`), and travertine (`#D8CFC2`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit travertine dining table against warm plaster wall.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Vase centered on sunlit travertine table; warm cream plaster wall softly out of focus behind with gentle diagonal morning shadow.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` speckled ceramic vase and single white ranunculus stem; zero extra flowers appearing. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3600K` morning sunlight from camera-left grazing the speckled ceramic texture and illuminating the translucent white petals. **LOOK & GRADE:** Photorealistic architectural digest commercial, ARRI Alexa 35 aesthetic. Palette: speckled cream stoneware (`#E5DED2`), soft petal white (`#F6F4EF`), sage stem (`#5D7458`), and travertine (`#D8CFC2`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 65mm shot (`0–4.5s` clean hand lowers white ranunculus stem gently into `@PRODUCT_REFERENCE` and exits; `4.5–10.0s` flower settles gracefully in morning sunbeam with gentle 8% push-in). `END STATE`: Sculptural stoneware vase holding single ranunculus in sunlit calm.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit travertine dining table against warm plaster wall.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Sculptural matte-speckled cream stoneware vase with narrow neck. Controls vase silhouette, speckled glaze, and neck opening only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Vase centered on sunlit travertine table; warm cream plaster wall softly out of focus behind with gentle diagonal morning shadow.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` speckled ceramic vase and single white ranunculus stem; zero extra flowers appearing.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic architectural digest commercial, ARRI Alexa 35 aesthetic. Palette: speckled cream stoneware (`#E5DED2`), soft petal white (`#F6F4EF`), sage stem (`#5D7458`), and travertine (`#D8CFC2`). Camera/Optics: 65mm spherical lens at vase-shoulder elevation, shallow depth of field (`f/2.8`) keeping the speckled glaze and delicate petals sharp, slow 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `3600K` morning sunlight from camera-left grazing the speckled ceramic texture and illuminating the translucent white petals.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 65mm shot (`0–4.5s` clean hand lowers white ranunculus stem gently into `@PRODUCT_REFERENCE` and exits; `4.5–10.0s` flower settles gracefully in morning sunbeam with gentle 8% push-in). `END STATE`: Sculptural stoneware vase holding single ranunculus in sunlit calm.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 65mm shot (`0–4.5s` clean hand lowers white ranunculus stem gently into `@PRODUCT_REFERENCE` and exits; `4.5–10.0s` flower settles gracefully in morning sunbeam with gentle 8% push-in). `END STATE`: Sculptural stoneware vase holding single ranunculus in sunlit calm.
+- **MOTION PROGRESSION:** - **Physics:** Slender green stem slides smoothly into the narrow ceramic neck, resting gently against the inner rim as petals sway faintly and settle cleanly.
+- **0.00–4.50s — THE STEM PLACEMENT:** Clean hand lowers the white ranunculus stem smoothly into `@PRODUCT_REFERENCE` (`3.0s`) and exits cleanly frame-right. `END STATE`: Stem seated in vase, hand out of frame.
+- **4.50–10.00s — THE MORNING SETTLE:** Flower sways gently to rest in the warm sunbeam while camera pushes in `8%` through `10.00s`. `END STATE`: Serene ceramic centerpiece.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` ceramic vase—zero warping neck or shifting glaze speckles.
+2. Natural 5-finger hand anatomy (`0–4.5s`).
+3. Zero extra flowers and zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: delicate soft water-stem dip (`3.0s`), faint ceramic rim touch, quiet morning stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

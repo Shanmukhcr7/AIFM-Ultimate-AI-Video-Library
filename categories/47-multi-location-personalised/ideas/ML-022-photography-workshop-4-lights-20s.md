@@ -44,6 +44,33 @@ At `0.00s`, `@PERSON_REFERENCE` stands in soft studio window light speaking imme
 - 4 shots (`5s + 5s + 5s + 5s = 20s`) at locked 65mm MCU
 - Continuous `@VOICE_REFERENCE` track
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel 16:9 character sheet. Controls face, hair, and build only.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — 4 lighting setups (Window Studio, High-Contrast Alley, Golden Field, Blue-Hour Rooftop).)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Olive field overshirt over black tee.)
+- **Total Scenes Required:** 4 scene(s) (Scene 1: 0.00–5.00s, Scene 2: 5.00–10.00s, Scene 3: 10.00–15.00s, Scene 4: 15.00–20.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel 16:9 character sheet. Controls face, hair, and build only.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel 16:9 character sheet. Controls face, hair, and build only.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Olive field overshirt over black tee.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic cinematography showcase, ARRI Alexa 35 aesthetic, showcasing 4 intentional lighting contrasts on the exact same subject.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 4 lighting setups (Window Studio, High-Contrast Alley, Golden Field, Blue-Hour Rooftop).. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 locations.
+- **Prop Continuity:** Identical olive field overshirt and black tee across all 4 shots. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Shot 1: Soft diffused `5000K` window wrap. Shot 2: Hard `5200K` chiaroscuro alley slash. Shot 3: Warm `3300K` golden backlight. Shot 4: Cool `5800K` blue hour + warm city bokeh. **LOOK & GRADE:** Photorealistic cinematography showcase, ARRI Alexa 35 aesthetic, showcasing 4 intentional lighting contrasts on the exact same subject. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–5.00s`):
@@ -61,6 +88,159 @@ Description: Golden Open Field — 65mm MCU backlit by `3300K` warm golden-hour 
 Scene 4 (`15.00–20.00s`):
 Duration: 5 seconds.
 Description: Blue-Hour Rooftop — 65mm MCU in cool `5800K` twilight with warm city bokeh behind. `END STATE`: Confident smile through `20.00s`.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–5.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Olive field overshirt over black tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 lighting setups (Window Studio, High-Contrast Alley, Golden Field, Blue-Hour Rooftop).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 locations.
+- **Prop Continuity:** Identical olive field overshirt and black tee across all 4 shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic cinematography showcase, ARRI Alexa 35 aesthetic, showcasing 4 intentional lighting contrasts on the exact same subject. Camera/Optics: 65mm spherical portrait lens locked across all 4 shots. Hard cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Shot 1: Soft diffused `5000K` window wrap. Shot 2: Hard `5200K` chiaroscuro alley slash. Shot 3: Warm `3300K` golden backlight. Shot 4: Cool `5800K` blue hour + warm city bokeh.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Duration: 5 seconds. Description: Window Studio — 65mm MCU in soft diffused `5000K` side light. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–5.00s — SCENE 1 BEAT:** Duration: 5 seconds. Description: Window Studio — 65mm MCU in soft diffused `5000K` side light. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Olive overshirt creases naturally; golden-hour breeze stirs hair in Shot 3.
+- **0.00–5.00s — SOFT WINDOW:** *"Camera gear doesn't make the shot—light does."* HARD CUT.
+- **5.00–10.00s — HARD ALLEY:** *"Learn to shape hard afternoon contrast..."* HARD CUT.
+- **10.00–15.00s — GOLDEN BACKLIGHT:** *"...glowing golden-hour rim light..."* HARD CUT.
+- **15.00–20.00s — BLUE HOUR:** *"...and moody blue-hour portraits. Join the workshop below."* `END STATE`: Warm smile through `20.00s`.
+- **END STATE:** Clean, stable composition at `5.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and olive overshirt across all 4 lighting setups.
+2. Zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.5s`) + subtle ambient air shifts. No music, no subtitles.
+
+### Scene 2 Prompt (`5.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Olive field overshirt over black tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 lighting setups (Window Studio, High-Contrast Alley, Golden Field, Blue-Hour Rooftop).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 locations.
+- **Prop Continuity:** Identical olive field overshirt and black tee across all 4 shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic cinematography showcase, ARRI Alexa 35 aesthetic, showcasing 4 intentional lighting contrasts on the exact same subject. Camera/Optics: 65mm spherical portrait lens locked across all 4 shots. Hard cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Shot 1: Soft diffused `5000K` window wrap. Shot 2: Hard `5200K` chiaroscuro alley slash. Shot 3: Warm `3300K` golden backlight. Shot 4: Cool `5800K` blue hour + warm city bokeh.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (Duration: 5 seconds. Description: High-Contrast Alley — 65mm MCU with crisp directional afternoon sun & deep shadow. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **5.00–10.00s — SCENE 2 BEAT:** Duration: 5 seconds. Description: High-Contrast Alley — 65mm MCU with crisp directional afternoon sun & deep shadow. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Olive overshirt creases naturally; golden-hour breeze stirs hair in Shot 3.
+- **0.00–5.00s — SOFT WINDOW:** *"Camera gear doesn't make the shot—light does."* HARD CUT.
+- **5.00–10.00s — HARD ALLEY:** *"Learn to shape hard afternoon contrast..."* HARD CUT.
+- **10.00–15.00s — GOLDEN BACKLIGHT:** *"...glowing golden-hour rim light..."* HARD CUT.
+- **15.00–20.00s — BLUE HOUR:** *"...and moody blue-hour portraits. Join the workshop below."* `END STATE`: Warm smile through `20.00s`.
+- **END STATE:** Clean, stable composition at `10.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and olive overshirt across all 4 lighting setups.
+2. Zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.5s`) + subtle ambient air shifts. No music, no subtitles.
+
+### Scene 3 Prompt (`10.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 2 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Olive field overshirt over black tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 lighting setups (Window Studio, High-Contrast Alley, Golden Field, Blue-Hour Rooftop).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 locations.
+- **Prop Continuity:** Identical olive field overshirt and black tee across all 4 shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic cinematography showcase, ARRI Alexa 35 aesthetic, showcasing 4 intentional lighting contrasts on the exact same subject. Camera/Optics: 65mm spherical portrait lens locked across all 4 shots. Hard cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Shot 1: Soft diffused `5000K` window wrap. Shot 2: Hard `5200K` chiaroscuro alley slash. Shot 3: Warm `3300K` golden backlight. Shot 4: Cool `5800K` blue hour + warm city bokeh.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 3 (Duration: 5 seconds. Description: Golden Open Field — 65mm MCU backlit by `3300K` warm golden-hour sun. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **10.00–15.00s — SCENE 3 BEAT:** Duration: 5 seconds. Description: Golden Open Field — 65mm MCU backlit by `3300K` warm golden-hour sun. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Olive overshirt creases naturally; golden-hour breeze stirs hair in Shot 3.
+- **0.00–5.00s — SOFT WINDOW:** *"Camera gear doesn't make the shot—light does."* HARD CUT.
+- **5.00–10.00s — HARD ALLEY:** *"Learn to shape hard afternoon contrast..."* HARD CUT.
+- **10.00–15.00s — GOLDEN BACKLIGHT:** *"...glowing golden-hour rim light..."* HARD CUT.
+- **15.00–20.00s — BLUE HOUR:** *"...and moody blue-hour portraits. Join the workshop below."* `END STATE`: Warm smile through `20.00s`.
+- **END STATE:** Clean, stable composition at `15.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and olive overshirt across all 4 lighting setups.
+2. Zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.5s`) + subtle ambient air shifts. No music, no subtitles.
+
+### Scene 4 Prompt (`15.00–20.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 3 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Olive field overshirt over black tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 lighting setups (Window Studio, High-Contrast Alley, Golden Field, Blue-Hour Rooftop).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 locations.
+- **Prop Continuity:** Identical olive field overshirt and black tee across all 4 shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic cinematography showcase, ARRI Alexa 35 aesthetic, showcasing 4 intentional lighting contrasts on the exact same subject. Camera/Optics: 65mm spherical portrait lens locked across all 4 shots. Hard cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Shot 1: Soft diffused `5000K` window wrap. Shot 2: Hard `5200K` chiaroscuro alley slash. Shot 3: Warm `3300K` golden backlight. Shot 4: Cool `5800K` blue hour + warm city bokeh.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 4 (Duration: 5 seconds. Description: Blue-Hour Rooftop — 65mm MCU in cool `5800K` twilight with warm city bokeh behind. `END STATE`: Confident smile through `20.00s`.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **15.00–20.00s — SCENE 4 BEAT:** Duration: 5 seconds. Description: Blue-Hour Rooftop — 65mm MCU in cool `5800K` twilight with warm city bokeh behind. `END STATE`: Confident smile through `20.00s`.
+- **MOTION PROGRESSION:** - **Physics:** Olive overshirt creases naturally; golden-hour breeze stirs hair in Shot 3.
+- **0.00–5.00s — SOFT WINDOW:** *"Camera gear doesn't make the shot—light does."* HARD CUT.
+- **5.00–10.00s — HARD ALLEY:** *"Learn to shape hard afternoon contrast..."* HARD CUT.
+- **10.00–15.00s — GOLDEN BACKLIGHT:** *"...glowing golden-hour rim light..."* HARD CUT.
+- **15.00–20.00s — BLUE HOUR:** *"...and moody blue-hour portraits. Join the workshop below."* `END STATE`: Warm smile through `20.00s`.
+- **END STATE:** Clean, stable composition at `20.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and olive overshirt across all 4 lighting setups.
+2. Zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.5s`) + subtle ambient air shifts. No music, no subtitles.
 
 ## Main Production Prompt
 

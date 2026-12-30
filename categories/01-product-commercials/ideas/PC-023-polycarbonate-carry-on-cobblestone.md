@@ -42,6 +42,30 @@ At `0.00–2.50s`, a low ground-level 50mm tracking shot follows dual spinner wh
 - 2 chained shots (`8s` cobblestone wheel glide + `7s` lounge handle click-down)
 - Raw production foley only (whisper-quiet rubber wheel roll over stone -> crisp telescoping aluminum handle click)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Golden-hour cobblestone street + sleek limestone airport lounge.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Ribbed brushed-slate polycarbonate carry-on suitcase with matte-black telescoping handle and dual spinner wheels. Controls shell ribbing, wheel housing, and logo badge only.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0.00–8.00s, Scene 2: 8.00–15.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Ribbed brushed-slate polycarbonate carry-on suitcase with matte-black telescoping handle and dual spinner wheels. Controls shell ribbing, wheel housing, and logo badge only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury travel commercial, ARRI Alexa 35 aesthetic. Palette: brushed slate polycarbonate (`#3E454C`), warm golden cobblestone (`#8C7A65`), matte black hardware (`#161719`), and sunlit limestone (`#DFD8CC`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Golden-hour cobblestone street + sleek limestone airport lounge.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Shot 1: Textured cobblestones filling lower third, warm European street bokeh behind. Shot 2: Smooth limestone terminal floor with soft morning window light.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` ribbed shell, logo badge, and 4 dual spinner wheels across both shots. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Shot 1: Warm `3400K` low-angle golden-hour sun raking across the cobblestone texture and ribbed polycarbonate shell. Shot 2: Soft `5000K` architectural terminal daylight. **LOOK & GRADE:** Photorealistic luxury travel commercial, ARRI Alexa 35 aesthetic. Palette: brushed slate polycarbonate (`#3E454C`), warm golden cobblestone (`#8C7A65`), matte black hardware (`#161719`), and sunlit limestone (`#DFD8CC`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
@@ -51,6 +75,71 @@ Description: Low 50mm tracking shot (`10cm` above cobblestones) gliding beside `
 Scene 2 (`8.00–15.00s`):
 Duration: 7 seconds.
 Description: 50mm eye-level medium shot inside a sunlit airport terminal lounge; `@PRODUCT_REFERENCE` rolls to a crisp stop beside a travertine bench and a hand retracts the telescoping handle cleanly with a metallic click. `END STATE`: Sleek upright carry-on hero frame held through `15.00s`.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Golden-hour cobblestone street + sleek limestone airport lounge.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Ribbed brushed-slate polycarbonate carry-on suitcase with matte-black telescoping handle and dual spinner wheels. Controls shell ribbing, wheel housing, and logo badge only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Shot 1: Textured cobblestones filling lower third, warm European street bokeh behind. Shot 2: Smooth limestone terminal floor with soft morning window light.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` ribbed shell, logo badge, and 4 dual spinner wheels across both shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury travel commercial, ARRI Alexa 35 aesthetic. Palette: brushed slate polycarbonate (`#3E454C`), warm golden cobblestone (`#8C7A65`), matte black hardware (`#161719`), and sunlit limestone (`#DFD8CC`). Camera/Optics: Shot 1: 50mm gimbal tracking shot `10cm` above ground level. Shot 2: 50mm medium shot at suitcase-handle height. Hard cut at `8.00s`. Lighting: Shot 1: Warm `3400K` low-angle golden-hour sun raking across the cobblestone texture and ribbed polycarbonate shell. Shot 2: Soft `5000K` architectural terminal daylight.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: Low 50mm tracking shot (`10cm` above cobblestones) gliding beside `@PRODUCT_REFERENCE` as its dual rubberized spinner wheels roll smoothly over uneven stone without bouncing. `END STATE`: Smooth forward wheel glide. HARD CUT.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: Low 50mm tracking shot (`10cm` above cobblestones) gliding beside `@PRODUCT_REFERENCE` as its dual rubberized spinner wheels roll smoothly over uneven stone without bouncing. `END STATE`: Smooth forward wheel glide. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Dual rubberized spinner wheels rotate smoothly over uneven cobblestones with zero violent wobble or tipping; aluminum telescoping handle retracts straight down with crisp mechanical stop.
+- **0.00–8.00s — THE COBBLESTONE GLIDE:** Low gimbal tracks beside `@PRODUCT_REFERENCE` rolling effortlessly across sunlit cobblestones. `END STATE`: Smooth steady roll. HARD CUT.
+- **8.00–15.00s — THE LOUNGE ARRIVAL:** Suitcase rolls to a smooth stop on limestone floor; clean hand presses top button and slides telescoping handle smoothly down (`11.0s`), exiting frame cleanly for a steady hero hold through `15.00s`. `END STATE`: Sleek upright carry-on.
+- **END STATE:** Clean, stable composition at `8.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` ribbed polycarbonate shell and 4 intact spinner wheels.
+2. Natural 5-finger hand retracting handle in Shot 2.
+3. Zero wobbling/bending handles and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: remarkably quiet, damped rubber wheel hum over cobblestones (`0–8s`), smooth stop, and crisp metallic handle retraction click (`11.0s`). No music, no narrator, no subtitles.
+
+### Scene 2 Prompt (`8.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Golden-hour cobblestone street + sleek limestone airport lounge.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Ribbed brushed-slate polycarbonate carry-on suitcase with matte-black telescoping handle and dual spinner wheels. Controls shell ribbing, wheel housing, and logo badge only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Shot 1: Textured cobblestones filling lower third, warm European street bokeh behind. Shot 2: Smooth limestone terminal floor with soft morning window light.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` ribbed shell, logo badge, and 4 dual spinner wheels across both shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury travel commercial, ARRI Alexa 35 aesthetic. Palette: brushed slate polycarbonate (`#3E454C`), warm golden cobblestone (`#8C7A65`), matte black hardware (`#161719`), and sunlit limestone (`#DFD8CC`). Camera/Optics: Shot 1: 50mm gimbal tracking shot `10cm` above ground level. Shot 2: 50mm medium shot at suitcase-handle height. Hard cut at `8.00s`. Lighting: Shot 1: Warm `3400K` low-angle golden-hour sun raking across the cobblestone texture and ribbed polycarbonate shell. Shot 2: Soft `5000K` architectural terminal daylight.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 2 (Duration: 7 seconds. Description: 50mm eye-level medium shot inside a sunlit airport terminal lounge; `@PRODUCT_REFERENCE` rolls to a crisp stop beside a travertine bench and a hand retracts the telescoping handle cleanly with a metallic click. `END STATE`: Sleek upright carry-on hero frame held through `15.00s`.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **8.00–15.00s — SCENE 2 BEAT:** Duration: 7 seconds. Description: 50mm eye-level medium shot inside a sunlit airport terminal lounge; `@PRODUCT_REFERENCE` rolls to a crisp stop beside a travertine bench and a hand retracts the telescoping handle cleanly with a metallic click. `END STATE`: Sleek upright carry-on hero frame held through `15.00s`.
+- **MOTION PROGRESSION:** - **Physics:** Dual rubberized spinner wheels rotate smoothly over uneven cobblestones with zero violent wobble or tipping; aluminum telescoping handle retracts straight down with crisp mechanical stop.
+- **0.00–8.00s — THE COBBLESTONE GLIDE:** Low gimbal tracks beside `@PRODUCT_REFERENCE` rolling effortlessly across sunlit cobblestones. `END STATE`: Smooth steady roll. HARD CUT.
+- **8.00–15.00s — THE LOUNGE ARRIVAL:** Suitcase rolls to a smooth stop on limestone floor; clean hand presses top button and slides telescoping handle smoothly down (`11.0s`), exiting frame cleanly for a steady hero hold through `15.00s`. `END STATE`: Sleek upright carry-on.
+- **END STATE:** Clean, stable composition at `15.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` ribbed polycarbonate shell and 4 intact spinner wheels.
+2. Natural 5-finger hand retracting handle in Shot 2.
+3. Zero wobbling/bending handles and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: remarkably quiet, damped rubber wheel hum over cobblestones (`0–8s`), smooth stop, and crisp metallic handle retraction click (`11.0s`). No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

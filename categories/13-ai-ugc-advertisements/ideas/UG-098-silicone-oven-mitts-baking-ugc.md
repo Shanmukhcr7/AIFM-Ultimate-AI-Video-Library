@@ -43,10 +43,107 @@ At 0.5 seconds, `@PERSON_REFERENCE` taps the textured honeycomb silicone palm of
 - Single mitt worn neatly on left hand at chest-right (right hand bare and natural)
 - Dark navy `@OUTFIT_REFERENCE` behind the sage-and-cream mitt
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Warm, relatable home-baker portrait.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Bright, tidy modern kitchen with pale subway tile behind (no open hot ovens or sizzling pans).)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Clean studio photo of a single matte-sage honeycomb-textured silicone oven mitt with quilted cream cotton wrist cuff.); `@OUTFIT_REFERENCE` (Soft navy casual crewneck shirt or chambray top.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Warm, relatable home-baker portrait.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Warm, relatable home-baker portrait.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft navy casual crewneck shirt or chambray top.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Bright, practical kitchen-safety UGC, 9:16 vertical smartphone framing, photorealistic matte-sage honeycomb silicone, quilted cream cotton cuff, and navy shirt contrast.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Bright, tidy modern kitchen with pale subway tile behind (no open hot ovens or sizzling pans).. **SPATIAL LAYOUT & SURFACES:** Bright, uncluttered modern kitchen (`@LOCATION_REFERENCE`) with soft-focus pale subway tile behind. Zero hot pans, steam, or open oven doors. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Bright morning daylight from a kitchen window at camera-left (key light), soft wall bounce fill at camera-right, raking highlights defining the honeycomb grip texture on `@PRODUCT_REFERENCE`. **LOOK & GRADE:** Bright, practical kitchen-safety UGC, 9:16 vertical smartphone framing, photorealistic matte-sage honeycomb silicone, quilted cream cotton cuff, and navy shirt contrast. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds their left hand wearing `@PRODUCT_REFERENCE` upright at chest-right, tapping the honeycomb silicone palm once with their bare right index finger while delivering the burned-cloth-mitt hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with a subtle open-and-close finger flex inside the mitt to show flexibility and delivers the 500°F waterproof rinse payoff.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft navy casual crewneck shirt or chambray top.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, tidy modern kitchen with pale subway tile behind (no open hot ovens or sizzling pans).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of a single matte-sage honeycomb-textured silicone oven mitt with quilted cream cotton wrist cuff.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Bright, uncluttered modern kitchen (`@LOCATION_REFERENCE`) with soft-focus pale subway tile behind. Zero hot pans, steam, or open oven doors.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Bright, practical kitchen-safety UGC, 9:16 vertical smartphone framing, photorealistic matte-sage honeycomb silicone, quilted cream cotton cuff, and navy shirt contrast. Camera/Optics: Eye-level smartphone tripod framing, 28mm equivalent lens, locked shot with gentle natural upper-body breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a kitchen window at camera-left (key light), soft wall bounce fill at camera-right, raking highlights defining the honeycomb grip texture on `@PRODUCT_REFERENCE`.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds their left hand wearing `@PRODUCT_REFERENCE` upright at chest-right, tapping the honeycomb silicone palm once with their bare right index finger while delivering the burned-cloth-mitt hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds their left hand wearing `@PRODUCT_REFERENCE` upright at chest-right, tapping the honeycomb silicone palm once with their bare right index finger while delivering the burned-cloth-mitt hook.
+- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the textured honeycomb palm of `@PRODUCT_REFERENCE` lightly once with their bare right index finger while speaking the opening hook.
+- 2.0–10.0s: Bare right hand lowers out of frame; left hand wearing `@PRODUCT_REFERENCE` stays steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural head nods.
+- 10.0–15.0s: Subtle 10-degree wrist turn and warm smile on the closing line, keeping `@PRODUCT_REFERENCE` crisp and legible.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid mitt thumb splitting into extra fingers, bare right hand spawning a second mitt, quilted cuff detaching, steam clouds, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If your cloth oven mitts have dark burn marks and soak up hot steam every time you pull a pan out, swap to waterproof silicone. Rated to 500 degrees, non-slip grip, rinses clean."* Quiet kitchen tone; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft navy casual crewneck shirt or chambray top.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, tidy modern kitchen with pale subway tile behind (no open hot ovens or sizzling pans).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of a single matte-sage honeycomb-textured silicone oven mitt with quilted cream cotton wrist cuff.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Bright, uncluttered modern kitchen (`@LOCATION_REFERENCE`) with soft-focus pale subway tile behind. Zero hot pans, steam, or open oven doors.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Bright, practical kitchen-safety UGC, 9:16 vertical smartphone framing, photorealistic matte-sage honeycomb silicone, quilted cream cotton cuff, and navy shirt contrast. Camera/Optics: Eye-level smartphone tripod framing, 28mm equivalent lens, locked shot with gentle natural upper-body breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a kitchen window at camera-left (key light), soft wall bounce fill at camera-right, raking highlights defining the honeycomb grip texture on `@PRODUCT_REFERENCE`.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with a subtle open-and-close finger flex inside the mitt to show flexibility and delivers the 500°F waterproof rinse payoff.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with a subtle open-and-close finger flex inside the mitt to show flexibility and delivers the 500°F waterproof rinse payoff.
+- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the textured honeycomb palm of `@PRODUCT_REFERENCE` lightly once with their bare right index finger while speaking the opening hook.
+- 2.0–10.0s: Bare right hand lowers out of frame; left hand wearing `@PRODUCT_REFERENCE` stays steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural head nods.
+- 10.0–15.0s: Subtle 10-degree wrist turn and warm smile on the closing line, keeping `@PRODUCT_REFERENCE` crisp and legible.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid mitt thumb splitting into extra fingers, bare right hand spawning a second mitt, quilted cuff detaching, steam clouds, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If your cloth oven mitts have dark burn marks and soak up hot steam every time you pull a pan out, swap to waterproof silicone. Rated to 500 degrees, non-slip grip, rinses clean."* Quiet kitchen tone; no music.
 
 ## Main Production Prompt
 

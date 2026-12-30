@@ -42,11 +42,68 @@ At `0.00–2.50s`, golden butter foams briskly around bright green rosemary need
 - Single 15-second continuous macro glide + slight upward tilt
 - Raw production foley only (rich butter sizzle, gentle rosemary crackle, low gas burner hiss)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark restaurant range grate with subtle gas burner glow.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Heavy matte-black seasoned cast iron skillet with twin pour spouts and long handle. Controls skillet geometry, iron grain texture, and handle shape only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–15.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Heavy matte-black seasoned cast iron skillet with twin pour spouts and long handle. Controls skillet geometry, iron grain texture, and handle shape only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic heritage cookware commercial, ARRI Alexa 35 aesthetic, organic film grain. Palette: matte seasoned iron (`#161719`), foaming golden butter (`#E5B84B`), fresh rosemary (`#3A5F36`), and warm gas-flame amber (`#E07A2B`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark restaurant range grate with subtle gas burner glow.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Skillet centered on dark stove grate; rosemary and garlic nestled in the lower-right pan curve; faint blue-amber gas burner glow visible beneath the left pan edge; dark kitchen range out of focus behind.
+- **Prop Continuity:** Exact same skillet with twin pour spouts; zero extra utensils or disembodied hands entering frame. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3200K` backlight illuminating translucent rising steam wisps and bubbling butter foam, balanced by soft warm overhead range light sculpting the rough cast-iron grain. **LOOK & GRADE:** Photorealistic heritage cookware commercial, ARRI Alexa 35 aesthetic, organic film grain. Palette: matte seasoned iron (`#161719`), foaming golden butter (`#E5B84B`), fresh rosemary (`#3A5F36`), and warm gas-flame amber (`#E07A2B`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–15.00s`):
 Duration: 15 seconds.
 Description: 85mm macro shot (`0.00–8.00s` low angle skimming across foaming butter, rosemary sprigs, and sizzling garlic; `8.00–15.00s` smooth 15cm pull-back and slight upward tilt revealing the full cast iron skillet rim, pour spouts, and handle). `END STATE`: Hero skillet sizzling cleanly over dark range.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark restaurant range grate with subtle gas burner glow.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Heavy matte-black seasoned cast iron skillet with twin pour spouts and long handle. Controls skillet geometry, iron grain texture, and handle shape only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Skillet centered on dark stove grate; rosemary and garlic nestled in the lower-right pan curve; faint blue-amber gas burner glow visible beneath the left pan edge; dark kitchen range out of focus behind.
+- **Prop Continuity:** Exact same skillet with twin pour spouts; zero extra utensils or disembodied hands entering frame.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic heritage cookware commercial, ARRI Alexa 35 aesthetic, organic film grain. Palette: matte seasoned iron (`#161719`), foaming golden butter (`#E5B84B`), fresh rosemary (`#3A5F36`), and warm gas-flame amber (`#E07A2B`). Camera/Optics: 85mm macro spherical lens starting at 20-degree rim elevation (`0–8s`), then executing a smooth `15cm` backward pull and gentle upward tilt (`8–14s`) to frame the full skillet silhouette and handle. Zero shake, zero digital zoom. Lighting: Warm `3200K` backlight illuminating translucent rising steam wisps and bubbling butter foam, balanced by soft warm overhead range light sculpting the rough cast-iron grain.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 15 seconds. Description: 85mm macro shot (`0.00–8.00s` low angle skimming across foaming butter, rosemary sprigs, and sizzling garlic; `8.00–15.00s` smooth 15cm pull-back and slight upward tilt revealing the full cast iron skillet rim, pour spouts, and handle). `END STATE`: Hero skillet sizzling cleanly over dark range.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–15.00s — SCENE 1 BEAT:** Duration: 15 seconds. Description: 85mm macro shot (`0.00–8.00s` low angle skimming across foaming butter, rosemary sprigs, and sizzling garlic; `8.00–15.00s` smooth 15cm pull-back and slight upward tilt revealing the full cast iron skillet rim, pour spouts, and handle). `END STATE`: Hero skillet sizzling cleanly over dark range.
+- **MOTION PROGRESSION:** - **Physics:** Rapidly foaming butter bubbles burst realistically with surface tension; rosemary needles glisten with hot oil; buoyant fragrant steam rises naturally into the `3200K` backlight; heavy iron pan remains 100% stationary on the grate.
+- **0.00–8.00s — THE SIZZLE MACRO:** 85mm macro glides slowly above the foaming golden butter and rosemary sprigs as steam curls upward through warm backlight. `END STATE`: Richly bubbling butter and herbs filling lower frame.
+- **8.00–15.00s — THE SKILLET REVEAL:** Smooth `15cm` pull-back and gentle upward tilt reveals the full matte-black `@PRODUCT_REFERENCE` skillet rim, pour spouts, and handle resting solidly over the range, holding steady through `15.00s`. `END STATE`: Hero skillet sizzling cleanly.
+- **END STATE:** Clean, stable composition at `15.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid matte-black `@PRODUCT_REFERENCE` skillet geometry—zero warping rim or handle.
+2. Zero disembodied spoons or hands entering frame.
+3. Realistic foaming butter physics (never static frozen foam) and no studio white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: rich, crisp butter sizzle and gentle herb crackle (`0–15s`), subtle low gas burner warmth. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

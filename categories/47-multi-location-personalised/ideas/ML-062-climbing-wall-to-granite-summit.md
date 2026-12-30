@@ -41,10 +41,76 @@ At `0.0s`, colorful resin climbing holds blur behind as the climber dusts chalk 
 - 2 x 5-second clips joined by an upward-gaze / shoulder-open match-cut at `5.0s`.
 - Explicit user consent documented for `@PERSON_REFERENCE` and `@VOICE_REFERENCE`.
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — 2 plates (modern indoor bouldering gym wall with blurred holds, sunlit high-altitude granite mountain ridge).)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Breathable rust-ochre technical climbing tee/pullover with subtle harness-free clean neckline.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0–5s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Breathable rust-ochre technical climbing tee/pullover with subtle harness-free clean neckline.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic outdoor adventure commercial, punchy indoor gym colors shifting to crisp high-altitude granite sunlight.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (modern indoor bouldering gym wall with blurred holds, sunlit high-altitude granite mountain ridge).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Modern indoor bouldering gym; matte plywood climbing wall with blurred colorful resin holds 2m behind.
+- **Scene 2:** Sunlit granite alpine ridge; dramatic jagged peaks and deep blue sky 40m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Crisp overhead gym LED bays (`5000K`) with soft floor-mat bounce.
+- **Scene 2:** Bright high-altitude afternoon sun (`5400K`) rimming rust-ochre shoulders and hair. **LOOK & GRADE:** Photorealistic outdoor adventure commercial, punchy indoor gym colors shifting to crisp high-altitude granite sunlight. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–5s) — Indoor Bouldering Wall:** Rubs chalk lightly off fingertips at chest height in front of blurred bouldering holds, speaks Line 1, lifts chin slightly upward at `4.6s`. `END STATE`: Hands lowering, chin lifting slightly, `65mm` chest-up.
 - **Scene 2 (5–10s) — Granite Ridge Summit:** Completes upward gaze into bright alpine sun with sweeping granite peaks behind, speaks Line 2 CTA with exhilarated smile. `END STATE`: Crisp sunlit summit portrait, mountain wind in hair.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–5s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Breathable rust-ochre technical climbing tee/pullover with subtle harness-free clean neckline.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (2 plates (modern indoor bouldering gym wall with blurred holds, sunlit high-altitude granite mountain ridge).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Scene 1:** Modern indoor bouldering gym; matte plywood climbing wall with blurred colorful resin holds 2m behind.
+- **Scene 2:** Sunlit granite alpine ridge; dramatic jagged peaks and deep blue sky 40m behind.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic outdoor adventure commercial, punchy indoor gym colors shifting to crisp high-altitude granite sunlight. Camera/Optics: `65mm` spherical lens, `f/2.0`, locked chest-up framing across both cuts, subtle `3-degree` upward tilt across `4.5–5.5s`. Lighting: - **Scene 1:** Crisp overhead gym LED bays (`5000K`) with soft floor-mat bounce.
+- **Scene 2:** Bright high-altitude afternoon sun (`5400K`) rimming rust-ochre shoulders and hair.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (— Indoor Bouldering Wall:** Rubs chalk lightly off fingertips at chest height in front of blurred bouldering holds, speaks Line 1, lifts chin slightly upward at `4.6s`. `END STATE`: Hands lowering, chin lifting slightly, `65mm` chest-up. - **Scene 2 (5–10s) — Granite Ridge Summit:** Completes upward gaze into bright alpine sun with sweeping granite peaks behind, speaks Line 2 CTA with exhilarated smile. `END STATE`: Crisp sunlit summit portrait, mountain wind in hair.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–5s — SCENE 1 BEAT:** — Indoor Bouldering Wall:** Rubs chalk lightly off fingertips at chest height in front of blurred bouldering holds, speaks Line 1, lifts chin slightly upward at `4.6s`. `END STATE`: Hands lowering, chin lifting slightly, `65mm` chest-up. - **Scene 2 (5–10s) — Granite Ridge Summit:** Completes upward gaze into bright alpine sun with sweeping granite peaks behind, speaks Line 2 CTA with exhilarated smile. `END STATE`: Crisp sunlit summit portrait, mountain wind in hair.
+- **MOTION PROGRESSION:** - `0.0–4.4s`: Rubs chalk lightly off fingers below chest, speaks Line 1 with grit.
+- `4.4–5.0s`: Drops hands cleanly and lifts chin slightly toward sky. `END STATE`: Chin lifting, `65mm` chest-up.
+- **HARD CUT (5.0s)** to Scene 2: `5.0–6.2s`: Settles gaze onto camera in bright alpine breeze on granite ridge.
+- `6.2–10.0s`: Speaks Line 2 CTA with genuine outdoor joy. `END STATE`: Sunlit summit smile, granite peaks behind.
+- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+No identity drift, no grey studio backdrop bleed, no messy floating chalk blobs, no extra fingers, no watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production audio only: `@VOICE_REFERENCE` energetic close-mic vocal, dry chalk rub (`0.6s`), distant gym murmur (`0–5s`) cutting to crisp high-altitude ridge wind (`5–10s`), no background music.
 
 ## Main Production Prompt
 

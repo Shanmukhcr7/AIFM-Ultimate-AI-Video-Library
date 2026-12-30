@@ -43,10 +43,107 @@ At 0.5 seconds, `@PERSON_REFERENCE` taps the side of their own neck lightly once
 - Stationary desk placement of `@PRODUCT_REFERENCE` supporting the laptop (no mid-clip folding/unfolding of thin metal hinges)
 - Clean, uncluttered desk surface
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Natural portrait of the creator in smart-casual WFH attire.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Clean walnut desk by a bright window, matte white wall behind, zero dangling charger cables.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Studio image of the sleek anodized-silver folding aluminum laptop stand supporting a closed/idle silver laptop (or folded flat in hand).); `@OUTFIT_REFERENCE` (Soft navy knit crewneck sweater.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Natural portrait of the creator in smart-casual WFH attire.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Natural portrait of the creator in smart-casual WFH attire.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft navy knit crewneck sweater.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Clean, natural desk-setup UGC, 9:16 vertical smartphone framing, photorealistic brushed anodized aluminum and warm walnut wood textures, crisp daylight palette.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Clean walnut desk by a bright window, matte white wall behind, zero dangling charger cables.. **SPATIAL LAYOUT & SURFACES:** Sunlit home-office desk (`@LOCATION_REFERENCE`). `@PRODUCT_REFERENCE` sits completely stationary at foreground-right, supporting a matte-silver laptop with a dark idle screen angled away from the camera. Zero loose cords or cluttered sticky notes. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Bright natural daylight from a window at camera-left (key light), crisp metallic highlights along the anodized aluminum struts of `@PRODUCT_REFERENCE`, soft wall bounce fill. **LOOK & GRADE:** Clean, natural desk-setup UGC, 9:16 vertical smartphone framing, photorealistic brushed anodized aluminum and warm walnut wood textures, crisp daylight palette. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium chest-up shot at the desk (`@LOCATION_REFERENCE`). `@PRODUCT_REFERENCE` sits stationary on the walnut desk at foreground-right elevating the laptop; `@PERSON_REFERENCE` touches their collar/neck lightly once, then gestures toward the stand while delivering the tech-neck hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` sits upright with confident posture, resting one hand lightly near the base of `@PRODUCT_REFERENCE` and delivering the pocket-portable payoff.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft navy knit crewneck sweater.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Clean walnut desk by a bright window, matte white wall behind, zero dangling charger cables.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Studio image of the sleek anodized-silver folding aluminum laptop stand supporting a closed/idle silver laptop (or folded flat in hand).).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Sunlit home-office desk (`@LOCATION_REFERENCE`). `@PRODUCT_REFERENCE` sits completely stationary at foreground-right, supporting a matte-silver laptop with a dark idle screen angled away from the camera. Zero loose cords or cluttered sticky notes.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Clean, natural desk-setup UGC, 9:16 vertical smartphone framing, photorealistic brushed anodized aluminum and warm walnut wood textures, crisp daylight palette. Camera/Optics: Eye-level smartphone tripod framing angled across the desk, 28mm equivalent lens, locked shot keeping both `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` crisp. Lighting: Bright natural daylight from a window at camera-left (key light), crisp metallic highlights along the anodized aluminum struts of `@PRODUCT_REFERENCE`, soft wall bounce fill.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up shot at the desk (`@LOCATION_REFERENCE`). `@PRODUCT_REFERENCE` sits stationary on the walnut desk at foreground-right elevating the laptop; `@PERSON_REFERENCE` touches their collar/neck lightly once, then gestures toward the stand while delivering the tech-neck hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium chest-up shot at the desk (`@LOCATION_REFERENCE`). `@PRODUCT_REFERENCE` sits stationary on the walnut desk at foreground-right elevating the laptop; `@PERSON_REFERENCE` touches their collar/neck lightly once, then gestures toward the stand while delivering the tech-neck hook.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` lightly touches the side of their neck with two fingers while speaking the opening hook, then gestures toward `@PRODUCT_REFERENCE`.
+- 2.5–10.0s: Hand rests gently on the walnut desk near the stand base; `@PERSON_REFERENCE` sits upright and speaks directly to camera with natural head nods.
+- 10.0–15.0s: Confident smile and subtle nod toward `@PRODUCT_REFERENCE` on the closing line.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid aluminum stand hinges collapsing or bending, laptop sliding off `@PRODUCT_REFERENCE`, garbled text on the laptop screen, dangling wires, distorted fingers, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If your neck feels wrecked by 4 PM every day, it's because you're staring down at your laptop. Raising your screen 6 inches fixes your posture immediately."* Quiet office ambience; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft navy knit crewneck sweater.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Clean walnut desk by a bright window, matte white wall behind, zero dangling charger cables.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Studio image of the sleek anodized-silver folding aluminum laptop stand supporting a closed/idle silver laptop (or folded flat in hand).).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Sunlit home-office desk (`@LOCATION_REFERENCE`). `@PRODUCT_REFERENCE` sits completely stationary at foreground-right, supporting a matte-silver laptop with a dark idle screen angled away from the camera. Zero loose cords or cluttered sticky notes.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Clean, natural desk-setup UGC, 9:16 vertical smartphone framing, photorealistic brushed anodized aluminum and warm walnut wood textures, crisp daylight palette. Camera/Optics: Eye-level smartphone tripod framing angled across the desk, 28mm equivalent lens, locked shot keeping both `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` crisp. Lighting: Bright natural daylight from a window at camera-left (key light), crisp metallic highlights along the anodized aluminum struts of `@PRODUCT_REFERENCE`, soft wall bounce fill.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` sits upright with confident posture, resting one hand lightly near the base of `@PRODUCT_REFERENCE` and delivering the pocket-portable payoff.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` sits upright with confident posture, resting one hand lightly near the base of `@PRODUCT_REFERENCE` and delivering the pocket-portable payoff.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` lightly touches the side of their neck with two fingers while speaking the opening hook, then gestures toward `@PRODUCT_REFERENCE`.
+- 2.5–10.0s: Hand rests gently on the walnut desk near the stand base; `@PERSON_REFERENCE` sits upright and speaks directly to camera with natural head nods.
+- 10.0–15.0s: Confident smile and subtle nod toward `@PRODUCT_REFERENCE` on the closing line.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid aluminum stand hinges collapsing or bending, laptop sliding off `@PRODUCT_REFERENCE`, garbled text on the laptop screen, dangling wires, distorted fingers, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If your neck feels wrecked by 4 PM every day, it's because you're staring down at your laptop. Raising your screen 6 inches fixes your posture immediately."* Quiet office ambience; no music.
 
 ## Main Production Prompt
 

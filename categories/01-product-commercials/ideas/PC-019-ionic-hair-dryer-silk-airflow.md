@@ -42,11 +42,69 @@ At `0.00–2.50s`, a still champagne-silk ribbon hangs inches from the precision
 - Single 10-second continuous 85mm tracking/push-in
 - Raw production foley only (refined, quiet brushless-motor whoosh ramping smoothly from whisper to controlled wind)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Minimalist dark-warm charcoal studio backdrop.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Sleek matte-charcoal and rose-gold hollow-core hair dryer with magnetic smoothing nozzle. Controls dryer silhouette, metallic ring, and nozzle only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Sleek matte-charcoal and rose-gold hollow-core hair dryer with magnetic smoothing nozzle. Controls dryer silhouette, metallic ring, and nozzle only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury beauty-tech commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte charcoal (`#232528`), brushed rose-gold (`#C99789`), champagne silk (`#EAD9C7`), and deep warm studio shadow (`#141312`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Minimalist dark-warm charcoal studio backdrop.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** `@PRODUCT_REFERENCE` nozzle on frame-left pointing right; silk ribbon hanging `12cm` in front of the nozzle across frame-right; dark seamless studio background behind.
+- **Prop Continuity:** Rigid `@PRODUCT_REFERENCE` chassis and magnetic nozzle; one continuous silk ribbon (never tearing or multiplying). Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3800K` top-rear rim light skimming the silk ribbon's translucent folds and rose-gold nozzle ring, balanced by soft neutral fill on the matte charcoal body. **LOOK & GRADE:** Photorealistic luxury beauty-tech commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte charcoal (`#232528`), brushed rose-gold (`#C99789`), champagne silk (`#EAD9C7`), and deep warm studio shadow (`#141312`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm macro-medium profile shot (`0–1.5s` still silk ribbon beside unpowered nozzle; `1.5–8.0s` focused laminar airflow ripples the champagne-silk ribbon in smooth aerodynamic waves while camera glides slightly right; `8.0–10.0s` clean hero frame). `END STATE`: Dryer + billowing silk ribbon held in balanced composition.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Minimalist dark-warm charcoal studio backdrop.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Sleek matte-charcoal and rose-gold hollow-core hair dryer with magnetic smoothing nozzle. Controls dryer silhouette, metallic ring, and nozzle only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PRODUCT_REFERENCE` nozzle on frame-left pointing right; silk ribbon hanging `12cm` in front of the nozzle across frame-right; dark seamless studio background behind.
+- **Prop Continuity:** Rigid `@PRODUCT_REFERENCE` chassis and magnetic nozzle; one continuous silk ribbon (never tearing or multiplying).
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury beauty-tech commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte charcoal (`#232528`), brushed rose-gold (`#C99789`), champagne silk (`#EAD9C7`), and deep warm studio shadow (`#141312`). Camera/Optics: 85mm spherical lens at nozzle height, shallow depth of field (`f/2.8`), executing a slow, smooth 10% lateral glide following the silk wave from left to right. Zero shake, zero digital zoom. Lighting: Warm `3800K` top-rear rim light skimming the silk ribbon's translucent folds and rose-gold nozzle ring, balanced by soft neutral fill on the matte charcoal body.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm macro-medium profile shot (`0–1.5s` still silk ribbon beside unpowered nozzle; `1.5–8.0s` focused laminar airflow ripples the champagne-silk ribbon in smooth aerodynamic waves while camera glides slightly right; `8.0–10.0s` clean hero frame). `END STATE`: Dryer + billowing silk ribbon held in balanced composition.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm macro-medium profile shot (`0–1.5s` still silk ribbon beside unpowered nozzle; `1.5–8.0s` focused laminar airflow ripples the champagne-silk ribbon in smooth aerodynamic waves while camera glides slightly right; `8.0–10.0s` clean hero frame). `END STATE`: Dryer + billowing silk ribbon held in balanced composition.
+- **MOTION PROGRESSION:** - **Physics:** Focused, non-turbulent laminar wind stream pushes the lightweight champagne silk into smooth, sinuous, continuous aerodynamic waves (never chaotic tangling). Dryer remains 100% rigid and vibration-free.
+- **0.00–1.50s — THE STILLNESS:** Champagne-silk ribbon hangs still beside the precision nozzle. `END STATE`: Calm tension before airflow starts.
+- **1.50–8.00s — THE LAMINAR WAVE:** Airflow engages smoothly at `1.5s`; the silk ribbon lifts horizontally and ripples into gorgeous, backlit slow-motion waves as the camera glides 10% right. `END STATE`: Graceful horizontal silk wave.
+- **8.00–10.00s — THE HERO SETTLE:** Smooth continuous wave holds balanced composition alongside `@PRODUCT_REFERENCE` through `10.00s`. `END STATE`: Sculptural tech + silk hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` dryer body and attached magnetic nozzle.
+2. Smooth, unbroken champagne-silk ribbon (no tearing, knotting, or extra ribbons).
+3. Zero disembodied hands and zero white cutout borders.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production sound only: refined, whisper-quiet brushless turbine hum ramping smoothly at `1.5s` into a controlled, airy laminar wind rush. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

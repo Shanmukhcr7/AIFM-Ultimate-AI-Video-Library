@@ -42,11 +42,69 @@ At `0.00–2.50s`, the macro lens glides right across matte PBT keycap legends a
 - Single 10-second low-angle macro glide
 - Raw production foley only (deep, crisp, damped mechanical "thock" keystrokes)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark charcoal wool-felt desk mat on walnut wood.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (75% CNC-aluminum mechanical keyboard with matte charcoal/cream PBT keycaps. Controls chassis chamfer, keycap profile, and subtle warm-amber underglow only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (75% CNC-aluminum mechanical keyboard with matte charcoal/cream PBT keycaps. Controls chassis chamfer, keycap profile, and subtle warm-amber underglow only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic minimalist desk-setup commercial, ARRI Alexa 35 macro clarity. Palette: anodized gunmetal (`#2C3035`), matte cream keycaps (`#EAE5DC`), charcoal felt mat (`#1B1D1F`), and subtle warm amber underglow (`#E09848`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark charcoal wool-felt desk mat on walnut wood.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Keyboard angled slightly across the charcoal felt desk mat; softly blurred walnut desk edge and warm desk lamp glow in background.
+- **Prop Continuity:** Rigid keycaps and chassis; zero floating keys or scrambled keycap rows. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft overhead diffused key light (`4600K`) sculpting the matte PBT keycap tops and CNC-aluminum bevel, paired with warm `2900K` practical desk-lamp rim light from behind and subtle warm amber switch underglow beneath the keys. **LOOK & GRADE:** Photorealistic minimalist desk-setup commercial, ARRI Alexa 35 macro clarity. Palette: anodized gunmetal (`#2C3035`), matte cream keycaps (`#EAE5DC`), charcoal felt mat (`#1B1D1F`), and subtle warm amber underglow (`#E09848`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm macro low-angle glide left-to-right across `@PRODUCT_REFERENCE` (`0–7s`) as one clean index finger taps 3 sequential keys and the spacebar with crisp vertical travel; (`7–10s`) hand exits cleanly as warm underglow holds steady. `END STATE`: Sleek chamfered keyboard corner in soft desk light.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark charcoal wool-felt desk mat on walnut wood.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (75% CNC-aluminum mechanical keyboard with matte charcoal/cream PBT keycaps. Controls chassis chamfer, keycap profile, and subtle warm-amber underglow only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Keyboard angled slightly across the charcoal felt desk mat; softly blurred walnut desk edge and warm desk lamp glow in background.
+- **Prop Continuity:** Rigid keycaps and chassis; zero floating keys or scrambled keycap rows.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic minimalist desk-setup commercial, ARRI Alexa 35 macro clarity. Palette: anodized gunmetal (`#2C3035`), matte cream keycaps (`#EAE5DC`), charcoal felt mat (`#1B1D1F`), and subtle warm amber underglow (`#E09848`). Camera/Optics: 85mm macro lens positioned `4cm` above the desk mat, executing a smooth slow lateral glide left-to-right along the keycap rows, shallow depth of field keeping the pressed keycap razor-sharp. Zero shake, zero digital zoom. Lighting: Soft overhead diffused key light (`4600K`) sculpting the matte PBT keycap tops and CNC-aluminum bevel, paired with warm `2900K` practical desk-lamp rim light from behind and subtle warm amber switch underglow beneath the keys.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm macro low-angle glide left-to-right across `@PRODUCT_REFERENCE` (`0–7s`) as one clean index finger taps 3 sequential keys and the spacebar with crisp vertical travel; (`7–10s`) hand exits cleanly as warm underglow holds steady. `END STATE`: Sleek chamfered keyboard corner in soft desk light.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm macro low-angle glide left-to-right across `@PRODUCT_REFERENCE` (`0–7s`) as one clean index finger taps 3 sequential keys and the spacebar with crisp vertical travel; (`7–10s`) hand exits cleanly as warm underglow holds steady. `END STATE`: Sleek chamfered keyboard corner in soft desk light.
+- **MOTION PROGRESSION:** - **Physics:** Crisp, linear vertical keystroke travel (`3.5mm` down and snappy rebound up) with zero keycap wobble; natural 5-finger hand hovering cleanly over the lower edge.
+- **0.00–2.00s — THE BEVEL GLIDE:** Macro camera glides smoothly onto the anodized aluminum corner and matte keycaps. `END STATE`: Keys sharp in foreground.
+- **2.00–7.00s — THE TACTILE PRESS:** Index finger presses three adjacent keys and the spacebar in crisp rhythmic sequence (`2.2s`, `3.4s`, `4.6s`, `5.8s`), each key depressing `3.5mm` and rebounding cleanly. `END STATE`: Hand lifts smoothly out of frame.
+- **7.00–10.00s — THE HERO SETTLE:** Camera completes glide onto the chamfered aluminum profile with warm amber underglow shimmering softly beneath the keys through `10.00s`. `END STATE`: Sleek minimalist keyboard hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` keyboard layout and clean keycap rows (zero melting letters or warped spacebar).
+2. Natural 5-finger hand anatomy pressing only 1 key at a time.
+3. No garish rainbow strobe lights and no white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: four deep, crisp, damped mechanical keyboard "thock" keystrokes synced at `2.2s`, `3.4s`, `4.6s`, and `5.8s`, plus quiet studio room tone. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

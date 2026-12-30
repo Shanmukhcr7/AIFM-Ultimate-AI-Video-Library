@@ -42,11 +42,68 @@ At `0.00–2.50s`, bright misty daylight catches crystal rainwater droplets boun
 - Single 10-second 85mm macro shot
 - Raw production foley only (soft rain patter on wool, gentle coastal wind)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Misty coastal cliffside backdrop.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Slate-blue fine-knit merino wool travel hoodie. Controls knit texture, seam stitching, and slate-blue color only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Slate-blue fine-knit merino wool travel hoodie. Controls knit texture, seam stitching, and slate-blue color only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic outdoor apparel commercial, ARRI Alexa 35 120fps aesthetic. Palette: slate-blue merino (`#3B5266`), crystal water pearls (`#E6F0F5`), and misty coastal grey (`#6E7A82`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Misty coastal cliffside backdrop.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Hoodie shoulder filling left-to-center foreground; blurred misty coastal horizon in far background.
+- **Prop Continuity:** Exact same slate-blue knit weave and flatlock shoulder seam; fabric stays 100% dry (no dark soaked patches). Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Cool diffused `5800K` misty daylight from above-rear backlighting the rolling spherical water droplets so they sparkle cleanly against the matte slate-blue wool. **LOOK & GRADE:** Photorealistic outdoor apparel commercial, ARRI Alexa 35 120fps aesthetic. Palette: slate-blue merino (`#3B5266`), crystal water pearls (`#E6F0F5`), and misty coastal grey (`#6E7A82`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm macro shot cropped cleanly on the hoodie shoulder/collar (`0–7s` fine rain droplets strike the slate-blue merino knit in 120fps slow motion and roll cleanly downward as spherical pearls; `7–10s` fabric remains completely dry and crisp). `END STATE`: Dry textured merino shoulder with sparkling water pearls.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Misty coastal cliffside backdrop.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Slate-blue fine-knit merino wool travel hoodie. Controls knit texture, seam stitching, and slate-blue color only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Hoodie shoulder filling left-to-center foreground; blurred misty coastal horizon in far background.
+- **Prop Continuity:** Exact same slate-blue knit weave and flatlock shoulder seam; fabric stays 100% dry (no dark soaked patches).
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic outdoor apparel commercial, ARRI Alexa 35 120fps aesthetic. Palette: slate-blue merino (`#3B5266`), crystal water pearls (`#E6F0F5`), and misty coastal grey (`#6E7A82`). Camera/Optics: 85mm macro lens at shoulder height, shallow depth of field (`f/2.8`) keeping individual wool fibers and rolling water pearls razor-sharp, subtle 8% lateral glide. Zero shake, zero digital zoom. Lighting: Cool diffused `5800K` misty daylight from above-rear backlighting the rolling spherical water droplets so they sparkle cleanly against the matte slate-blue wool.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm macro shot cropped cleanly on the hoodie shoulder/collar (`0–7s` fine rain droplets strike the slate-blue merino knit in 120fps slow motion and roll cleanly downward as spherical pearls; `7–10s` fabric remains completely dry and crisp). `END STATE`: Dry textured merino shoulder with sparkling water pearls.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm macro shot cropped cleanly on the hoodie shoulder/collar (`0–7s` fine rain droplets strike the slate-blue merino knit in 120fps slow motion and roll cleanly downward as spherical pearls; `7–10s` fabric remains completely dry and crisp). `END STATE`: Dry textured merino shoulder with sparkling water pearls.
+- **MOTION PROGRESSION:** - **Physics:** Hydrophobic DWR coating keeps surface tension high—raindrops form perfect spherical pearls that bounce lightly and roll down the sloped shoulder knit without flattening or soaking in.
+- **0.00–7.00s — THE ROLL-OFF:** Fine rain droplets land on the merino wool shoulder in 120fps slow motion, beading into crystal pearls and rolling cleanly down the knit slope. `END STATE`: Beads rolling cleanly off lower seam.
+- **7.00–10.00s — THE DRY PROOF:** Final pair of droplets glides off cleanly, leaving the slate-blue merino weave bone-dry and textured through `10.00s`. `END STATE`: Dry textured merino macro.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Fabric remains 100% dry—zero dark wet stain patches.
+2. Spherical rolling water pearls (never flat smears).
+3. Zero disembodied necks/heads and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: soft, gentle rain mist patter on fabric (`0–10s`) and faint coastal wind. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

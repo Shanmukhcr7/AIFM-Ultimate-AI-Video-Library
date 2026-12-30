@@ -42,11 +42,69 @@ At `0.00–2.50s`, golden morning sunbeams stripe a pale oak floor as `@PRODUCT_
 - Single 10-second low-angle studio shot
 - Raw production foley only (soft natural cork-on-oak unroll whoosh, gentle studio morning stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit pale-oak minimalist yoga studio floor.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Natural Portuguese cork yoga mat with matte-black rubber underside and subtle laser-etched center mark. Controls cork grain, black rubber edge, and rolled thickness only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Natural Portuguese cork yoga mat with matte-black rubber underside and subtle laser-etched center mark. Controls cork grain, black rubber edge, and rolled thickness only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic mindful movement commercial, ARRI Alexa 35 aesthetic. Palette: warm natural cork (`#C29B6B`), pale oak floor (`#DFD2BE`), matte black rubber (`#1C1E20`), and golden morning sun (`#F2CF91`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit pale-oak minimalist yoga studio floor.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Mat aligned straight down the center of a pale oak studio floor; warm diagonal sunlight stripes crossing the planks; minimalist sunlit plaster wall in far background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` cork mat; zero curled corners once unrolled. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3600K` morning sunbeams slanting through tall studio windows from camera-left, casting crisp golden light stripes across the cork mat and pale oak planks. **LOOK & GRADE:** Photorealistic mindful movement commercial, ARRI Alexa 35 aesthetic. Palette: warm natural cork (`#C29B6B`), pale oak floor (`#DFD2BE`), matte black rubber (`#1C1E20`), and golden morning sun (`#F2CF91`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 50mm low-angle floor shot (`0–2s` rolled cork mat in morning sunbeams; `2–6.5s` mat unrolls smoothly forward lying 100% flat on oak; `6.5–10s` subtle 8% push-in across warm cork grain). `END STATE`: Flat unrolled cork mat bathed in morning window stripes.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit pale-oak minimalist yoga studio floor.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Natural Portuguese cork yoga mat with matte-black rubber underside and subtle laser-etched center mark. Controls cork grain, black rubber edge, and rolled thickness only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Mat aligned straight down the center of a pale oak studio floor; warm diagonal sunlight stripes crossing the planks; minimalist sunlit plaster wall in far background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` cork mat; zero curled corners once unrolled.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic mindful movement commercial, ARRI Alexa 35 aesthetic. Palette: warm natural cork (`#C29B6B`), pale oak floor (`#DFD2BE`), matte black rubber (`#1C1E20`), and golden morning sun (`#F2CF91`). Camera/Optics: 50mm spherical lens `12cm` above the oak floor, shallow depth of field (`f/3.2`) keeping the cork grain sharp, gentle 8% push-in as the mat unrolls. Zero shake, zero digital zoom. Lighting: Warm `3600K` morning sunbeams slanting through tall studio windows from camera-left, casting crisp golden light stripes across the cork mat and pale oak planks.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 50mm low-angle floor shot (`0–2s` rolled cork mat in morning sunbeams; `2–6.5s` mat unrolls smoothly forward lying 100% flat on oak; `6.5–10s` subtle 8% push-in across warm cork grain). `END STATE`: Flat unrolled cork mat bathed in morning window stripes.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 50mm low-angle floor shot (`0–2s` rolled cork mat in morning sunbeams; `2–6.5s` mat unrolls smoothly forward lying 100% flat on oak; `6.5–10s` subtle 8% push-in across warm cork grain). `END STATE`: Flat unrolled cork mat bathed in morning window stripes.
+- **MOTION PROGRESSION:** - **Physics:** Heavy natural cork-and-rubber mat rolls forward with realistic momentum, unspooling smoothly into a completely flat, curl-free lie on the oak floor (`6.5s`).
+- **0.00–2.00s — THE ROLL START:** Rolled cork mat sits poised in morning sunbeams; clean hand nudges the top roll gently forward (`1.5s`) and exits frame immediately. `END STATE`: Mat beginning to unroll.
+- **2.00–6.50s — THE FLAT UNROLL:** Cork mat unrolls smoothly forward down the oak floor, landing 100% flat with zero upturned edges. `END STATE`: Mat unrolled completely flat.
+- **6.50–10.00s — THE SUNLIT CALM:** Camera pushes gently `8%` across the warm textured cork grain bathed in golden window stripes through `10.00s`. `END STATE`: Serene unrolled yoga mat hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid yet supple `@PRODUCT_REFERENCE` cork mat—zero curled/flipped corners at the end.
+2. Clean hand exit by `2.5s` (no awkward crawling hands following the mat).
+3. Zero people and zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw studio foley only: soft, soothing cork-on-oak unroll whisper (`2.0–6.0s`), gentle final flat settle (`6.3s`), quiet sunlit studio stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

@@ -42,12 +42,85 @@ At `0.0s`, warm amber darkroom safe-light rims the photographer's silhouette bes
 - 4 x 5-second clips stitched in print-to-exhibition progression.
 - Explicit user consent documented for `@PERSON_REFERENCE` and `@VOICE_REFERENCE`.
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — 4 plates (moody amber darkroom, print-mounting studio table, sunlit framing inspection bench, bright minimalist white-cube art gallery).)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Clean archival-matted oak-framed fine-art photograph.); `@OUTFIT_REFERENCE` (Minimalist matte-black utility overshirt over charcoal crewneck tee.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0–5s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Minimalist matte-black utility overshirt over charcoal crewneck tee.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic fine-art documentary, moody darkroom amber shifting cleanly to crisp museum-grade gallery daylight.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 4 plates (moody amber darkroom, print-mounting studio table, sunlit framing inspection bench, bright minimalist white-cube art gallery).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Analog photography darkroom; hanging film strips blurred 1.5m behind; warm amber safe-light glow.
+- **Scene 2:** Quiet print-finishing room; stacked archival portfolio boxes 1.5m behind.
+- **Scene 3:** Bright studio framing table; `@PRODUCT_REFERENCE` oak-framed matted print held cleanly at chest-right.
+- **Scene 4:** Minimalist white-cube art gallery; `@PRODUCT_REFERENCE` mounted squarely on white wall 1m behind left shoulder. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Warm amber darkroom safe-light rim (`2400K`) + soft neutral facial fill (`4200K`).
+- **Scenes 2–3:** Clean north-facing studio daylight (`5200K`).
+- **Scene 4:** Warm museum gallery track spot (`3600K`) illuminating print and face evenly. **LOOK & GRADE:** Photorealistic fine-art documentary, moody darkroom amber shifting cleanly to crisp museum-grade gallery daylight. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–5s) — Analog Darkroom:** Stands calmly in soft amber safe-light with blurred hanging film negatives behind, speaks Line 1. `END STATE`: Calm nod, `65mm` chest-up.
 - **Scene 2 (5–10s) — Print-Mounting Workroom:** Walks steadily past archival mat-board shelves, speaks Line 2. `END STATE`: Smooth stride, relaxed shoulders.
 - **Scene 3 (10–15s) — Sunlit Inspection Bench:** Holds `@PRODUCT_REFERENCE` framed print corner gently at chest-right catching natural window light, speaks Line 3. `END STATE`: Frame steady, mat clean.
 - **Scene 4 (15–20s) — White-Cube Gallery:** Stands beside `@PRODUCT_REFERENCE` hung cleanly on white gallery wall 1m behind left shoulder, speaks Line 4 CTA. `END STATE`: Warm proud smile, gallery spotlight glow.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–5s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Minimalist matte-black utility overshirt over charcoal crewneck tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 plates (moody amber darkroom, print-mounting studio table, sunlit framing inspection bench, bright minimalist white-cube art gallery).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean archival-matted oak-framed fine-art photograph.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Scene 1:** Analog photography darkroom; hanging film strips blurred 1.5m behind; warm amber safe-light glow.
+- **Scene 2:** Quiet print-finishing room; stacked archival portfolio boxes 1.5m behind.
+- **Scene 3:** Bright studio framing table; `@PRODUCT_REFERENCE` oak-framed matted print held cleanly at chest-right.
+- **Scene 4:** Minimalist white-cube art gallery; `@PRODUCT_REFERENCE` mounted squarely on white wall 1m behind left shoulder.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic fine-art documentary, moody darkroom amber shifting cleanly to crisp museum-grade gallery daylight. Camera/Optics: `65mm` spherical lens, `f/2.0`, chest-up framing locked across all four cuts, smooth `0.3 m/s` gimbal drift, shallow depth of field. Lighting: - **Scene 1:** Warm amber darkroom safe-light rim (`2400K`) + soft neutral facial fill (`4200K`).
+- **Scenes 2–3:** Clean north-facing studio daylight (`5200K`).
+- **Scene 4:** Warm museum gallery track spot (`3600K`) illuminating print and face evenly.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (— Analog Darkroom:** Stands calmly in soft amber safe-light with blurred hanging film negatives behind, speaks Line 1. `END STATE`: Calm nod, `65mm` chest-up. - **Scene 2 (5–10s) — Print-Mounting Workroom:** Walks steadily past archival mat-board shelves, speaks Line 2. `END STATE`: Smooth stride, relaxed shoulders. - **Scene 3 (10–15s) — Sunlit Inspection Bench:** Holds `@PRODUCT_REFERENCE` framed print corner gently at chest-right catching natural window light, speaks Line 3. `END STATE`: Frame steady, mat clean. - **Scene 4 (15–20s) — White-Cube Gallery:** Stands beside `@PRODUCT_REFERENCE` hung cleanly on white gallery wall 1m behind left shoulder, speaks Line 4 CTA. `END STATE`: Warm proud smile, gallery spotlight glow.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–5s — SCENE 1 BEAT:** — Analog Darkroom:** Stands calmly in soft amber safe-light with blurred hanging film negatives behind, speaks Line 1. `END STATE`: Calm nod, `65mm` chest-up. - **Scene 2 (5–10s) — Print-Mounting Workroom:** Walks steadily past archival mat-board shelves, speaks Line 2. `END STATE`: Smooth stride, relaxed shoulders. - **Scene 3 (10–15s) — Sunlit Inspection Bench:** Holds `@PRODUCT_REFERENCE` framed print corner gently at chest-right catching natural window light, speaks Line 3. `END STATE`: Frame steady, mat clean. - **Scene 4 (15–20s) — White-Cube Gallery:** Stands beside `@PRODUCT_REFERENCE` hung cleanly on white gallery wall 1m behind left shoulder, speaks Line 4 CTA. `END STATE`: Warm proud smile, gallery spotlight glow.
+- **MOTION PROGRESSION:** - `0.0–5.0s`: Turns lightly toward lens in darkroom, speaks Line 1. `END STATE`: Calm posture, `65mm` chest-up.
+- **HARD CUT (5.0s)** to Scene 2: `5.0–10.0s`: Walks calmly past archival print shelves speaking Line 2. `END STATE`: Smooth stride, subtle nod.
+- **HARD CUT (10.0s)** to Scene 3: `10.0–15.0s`: Holds `@PRODUCT_REFERENCE` framed print steady at chest-right, speaks Line 3. `END STATE`: Frame corner crisp.
+- **HARD CUT (15.0s)** to Scene 4: `15.0–20.0s`: Stands poised beside mounted `@PRODUCT_REFERENCE` in gallery, speaks Line 4 CTA. `END STATE`: Warm smile, print sharp behind left shoulder.
+- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+No identity drift, no grey studio backdrop bleed, no neon-red skin cast in Scene 1, no warped frame corners on `@PRODUCT_REFERENCE`, no watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production audio only: `@VOICE_REFERENCE` calm close-mic vocal, soft water-tray lap (`0–5s`), quiet footsteps (`6s`), subtle mat-board rustle (`11s`), hushed gallery room tone (`15–20s`), no background music.
 
 ## Main Production Prompt
 

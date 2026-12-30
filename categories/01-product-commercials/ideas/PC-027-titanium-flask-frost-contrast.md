@@ -42,11 +42,69 @@ At `0.00–2.50s`, bright desert sunrays hit glistening ice cubes melting beside
 - Single 10-second continuous upward crane glide
 - Raw production foley only (delicate ice crackle, quiet desert breeze, clean metallic stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit dark desert river stones with two small melting ice cubes beside the base.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Matte-brushed titanium insulated flask with knurled leakproof cap. Controls flask silhouette, cap knurling, and subtle laser-etched mark only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Matte-brushed titanium insulated flask with knurled leakproof cap. Controls flask silhouette, cap knurling, and subtle laser-etched mark only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic outdoor gear commercial, ARRI Alexa 35 aesthetic. Palette: brushed titanium (`#9DA3A8`), sunlit dark river stone (`#282624`), warm desert gold (`#E3B469`), and crystal ice (`#E6F2F8`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit dark desert river stones with two small melting ice cubes beside the base.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Flask centered in midground on flat dark river stone; two small clear ice cubes resting in foreground-left (`4cm` from flask base); blurred warm canyon horizon in far background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` flask and knurled cap; flask exterior stays 100% dry (no sweat beads). Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Bright warm `3600K` late-afternoon sun from camera-right-rear backlighting the melting ice droplets and skimming the brushed titanium grain with crisp specular edge light. **LOOK & GRADE:** Photorealistic outdoor gear commercial, ARRI Alexa 35 aesthetic. Palette: brushed titanium (`#9DA3A8`), sunlit dark river stone (`#282624`), warm desert gold (`#E3B469`), and crystal ice (`#E6F2F8`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm macro upward crane glide (`0–3.5s` glistening ice cubes melting on sunlit dark rock beside flask base; `3.5–8.5s` smooth upward glide along bone-dry brushed titanium body; `8.5–10.0s` settle on knurled cap & laser mark). `END STATE`: Crisp sunlit hero flask.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit dark desert river stones with two small melting ice cubes beside the base.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Matte-brushed titanium insulated flask with knurled leakproof cap. Controls flask silhouette, cap knurling, and subtle laser-etched mark only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Flask centered in midground on flat dark river stone; two small clear ice cubes resting in foreground-left (`4cm` from flask base); blurred warm canyon horizon in far background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` flask and knurled cap; flask exterior stays 100% dry (no sweat beads).
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic outdoor gear commercial, ARRI Alexa 35 aesthetic. Palette: brushed titanium (`#9DA3A8`), sunlit dark river stone (`#282624`), warm desert gold (`#E3B469`), and crystal ice (`#E6F2F8`). Camera/Optics: 85mm macro lens starting low beside the melting ice (`0–3.5s`), then executing a smooth upward crane glide (`3.5–8.5s`) to frame the full flask silhouette and knurled cap cleanly. Zero shake, zero digital zoom. Lighting: Bright warm `3600K` late-afternoon sun from camera-right-rear backlighting the melting ice droplets and skimming the brushed titanium grain with crisp specular edge light.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm macro upward crane glide (`0–3.5s` glistening ice cubes melting on sunlit dark rock beside flask base; `3.5–8.5s` smooth upward glide along bone-dry brushed titanium body; `8.5–10.0s` settle on knurled cap & laser mark). `END STATE`: Crisp sunlit hero flask.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm macro upward crane glide (`0–3.5s` glistening ice cubes melting on sunlit dark rock beside flask base; `3.5–8.5s` smooth upward glide along bone-dry brushed titanium body; `8.5–10.0s` settle on knurled cap & laser mark). `END STATE`: Crisp sunlit hero flask.
+- **MOTION PROGRESSION:** - **Physics:** Foreground ice cubes glisten and shed tiny clear meltwater droplets onto hot dark stone; brushed titanium flask remains completely rigid and condensation-free.
+- **0.00–3.50s — THE HEAT CONTRAST:** Macro focus on two ice cubes glistening and melting in warm desert sun beside the bone-dry flask base. `END STATE`: Meltwater ring on stone, flask dry.
+- **3.50–8.50s — THE TITANIUM ASCENT:** Camera cranes smoothly upward along the brushed titanium cylinder, catching crisp metallic grain and clean laser mark. `END STATE`: Full flask centered.
+- **8.50–10.00s — THE CAP SETTLE:** Camera settles rock-steady on the knurled titanium cap and upper silhouette through `10.00s`. `END STATE`: Hero outdoor flask.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` titanium cylinder and knurled cap.
+2. Flask exterior stays 100% dry (zero sweat/condensation droplets on metal).
+3. Zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: delicate, crisp ice-crystal thermal crackle (`0.5–3.0s`), soft dry desert breeze, quiet outdoor stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

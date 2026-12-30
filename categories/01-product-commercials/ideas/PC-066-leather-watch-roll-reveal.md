@@ -42,11 +42,69 @@ At `0.00–2.50s`, warm `3000K` light catches brushed brass snaps on dark espres
 - Single 10-second 65mm tabletop macro-medium shot
 - Raw production foley only (crisp twin brass snap pops at `2.0s`, soft supple leather unroll, quiet evening study)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Warm walnut valet surface in evening study light.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Dark espresso full-grain leather travel watch roll with twin solid-brass snaps and camel suede interior cushion. Controls leather texture, brass snap hardware, and suede lining only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Dark espresso full-grain leather travel watch roll with twin solid-brass snaps and camel suede interior cushion. Controls leather texture, brass snap hardware, and suede lining only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury menswear/horology commercial, ARRI Alexa 35 aesthetic. Palette: dark espresso leather (`#2B1C14`), camel suede (`#B88D5E`), solid brass (`#C69D48`), and steel watch (`#C0C6CC`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Warm walnut valet surface in evening study light.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Watch roll centered on warm walnut study table; softly blurred leather-bound books in far background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` espresso leather roll, twin brass snaps, and camel suede cushion holding one steel dress watch. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3000K` study desk lamp from camera-left grazing the pebble-grain espresso leather and catching soft metallic highlights on the brass snaps and steel watch bezel. **LOOK & GRADE:** Photorealistic luxury menswear/horology commercial, ARRI Alexa 35 aesthetic. Palette: dark espresso leather (`#2B1C14`), camel suede (`#B88D5E`), solid brass (`#C69D48`), and steel watch (`#C0C6CC`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 65mm shot (`0–2.5s` clean hands pop twin brass snaps open; `2.5–7.5s` hands unroll the supple leather flap smoothly revealing camel suede cushions cradling a classic steel watch; `7.5–10s` hands exit cleanly). `END STATE`: Open suede-lined watch roll displaying timepiece.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Warm walnut valet surface in evening study light.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Dark espresso full-grain leather travel watch roll with twin solid-brass snaps and camel suede interior cushion. Controls leather texture, brass snap hardware, and suede lining only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Watch roll centered on warm walnut study table; softly blurred leather-bound books in far background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` espresso leather roll, twin brass snaps, and camel suede cushion holding one steel dress watch.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury menswear/horology commercial, ARRI Alexa 35 aesthetic. Palette: dark espresso leather (`#2B1C14`), camel suede (`#B88D5E`), solid brass (`#C69D48`), and steel watch (`#C0C6CC`). Camera/Optics: 65mm spherical lens at 30-degree elevation, shallow depth of field (`f/3.2`) keeping the brass snaps and revealed suede cushion sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `3000K` study desk lamp from camera-left grazing the pebble-grain espresso leather and catching soft metallic highlights on the brass snaps and steel watch bezel.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 65mm shot (`0–2.5s` clean hands pop twin brass snaps open; `2.5–7.5s` hands unroll the supple leather flap smoothly revealing camel suede cushions cradling a classic steel watch; `7.5–10s` hands exit cleanly). `END STATE`: Open suede-lined watch roll displaying timepiece.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 65mm shot (`0–2.5s` clean hands pop twin brass snaps open; `2.5–7.5s` hands unroll the supple leather flap smoothly revealing camel suede cushions cradling a classic steel watch; `7.5–10s` hands exit cleanly). `END STATE`: Open suede-lined watch roll displaying timepiece.
+- **MOTION PROGRESSION:** - **Physics:** Supple leather flap unrolls smoothly with natural curved weight onto the walnut desk; camel suede cushions cradle the steel watch steadily without rolling away.
+- **0.00–2.50s — THE BRASS SNAP:** Clean fingertips unfasten the twin solid-brass snaps cleanly (`2.0s`). `END STATE`: Snaps open, flap ready to unroll.
+- **2.50–7.50s — THE SUEDE REVEAL:** Hands unroll the supple leather flap smoothly forward, revealing the plush camel suede interior and steel dress watch (`6.5s`) before exiting cleanly. `END STATE`: Open watch roll, hands out of frame.
+- **7.50–10.00s — THE HERO HOLD:** Open watch roll glows warmly under `3000K` study light through `10.00s`. `END STATE`: Luxury open watch roll hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Exact same `@PRODUCT_REFERENCE` espresso leather roll and twin brass snaps.
+2. Natural 5-finger hand anatomy (`0–7.5s`).
+3. Strictly one steel watch inside cushion (no multiplying watches) and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: crisp twin brass snap pops (`1.8s`, `2.2s`), soft supple leather-on-walnut unroll (`3–6s`), quiet evening study stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

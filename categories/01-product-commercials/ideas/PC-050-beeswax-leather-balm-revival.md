@@ -42,11 +42,69 @@ At `0.00–2.50s`, a dry, scuffed brown leather boot toe sits beside open golden
 - Single 10-second 85mm macro-medium shot
 - Raw production foley only (brisk rhythmic horsehair brush-on-leather buffing swish, quiet workshop stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark oak cobbler workbench with scuffed brown leather boot toe in foreground-right.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Brushed-metal round tin of golden beeswax leather balm with vintage minimalist lid label. Controls tin geometry, golden balm wax, and label only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Brushed-metal round tin of golden beeswax leather balm with vintage minimalist lid label. Controls tin geometry, golden balm wax, and label only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic heritage cobbler commercial, ARRI Alexa 35 macro clarity. Palette: rich revived mahogany leather (`#5E2C18`), golden beeswax (`#D4A045`), brushed tin (`#A8ADB2`), and dark oak (`#332216`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark oak cobbler workbench with scuffed brown leather boot toe in foreground-right.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Open balm tin positioned left midground; brown leather boot toe centered-right foreground on dark oak bench; softly blurred workshop tools behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` balm tin and boot; zero extra tins or floating brushes. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3400K` workshop lamp from camera-left grazing across the leather boot toe so the revived satin patina gleams brightly as the brush buffs it. **LOOK & GRADE:** Photorealistic heritage cobbler commercial, ARRI Alexa 35 macro clarity. Palette: rich revived mahogany leather (`#5E2C18`), golden beeswax (`#D4A045`), brushed tin (`#A8ADB2`), and dark oak (`#332216`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm macro shot (`0–2s` open balm tin beside dry scuffed boot toe; `2–7.5s` horsehair brush sweeps briskly back-and-forth across the leather toe transforming dull scuffs into a rich, warm satin sheen; `7.5–10s` brush exits cleanly). `END STATE`: Revived glossy-satin leather boot toe beside open balm tin.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark oak cobbler workbench with scuffed brown leather boot toe in foreground-right.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Brushed-metal round tin of golden beeswax leather balm with vintage minimalist lid label. Controls tin geometry, golden balm wax, and label only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Open balm tin positioned left midground; brown leather boot toe centered-right foreground on dark oak bench; softly blurred workshop tools behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` balm tin and boot; zero extra tins or floating brushes.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic heritage cobbler commercial, ARRI Alexa 35 macro clarity. Palette: rich revived mahogany leather (`#5E2C18`), golden beeswax (`#D4A045`), brushed tin (`#A8ADB2`), and dark oak (`#332216`). Camera/Optics: 85mm macro lens at 25-degree elevation, shallow depth of field (`f/3.5`), locked tripod with subtle 5% push-in. Zero shake, zero digital zoom. Lighting: Warm `3400K` workshop lamp from camera-left grazing across the leather boot toe so the revived satin patina gleams brightly as the brush buffs it.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm macro shot (`0–2s` open balm tin beside dry scuffed boot toe; `2–7.5s` horsehair brush sweeps briskly back-and-forth across the leather toe transforming dull scuffs into a rich, warm satin sheen; `7.5–10s` brush exits cleanly). `END STATE`: Revived glossy-satin leather boot toe beside open balm tin.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm macro shot (`0–2s` open balm tin beside dry scuffed boot toe; `2–7.5s` horsehair brush sweeps briskly back-and-forth across the leather toe transforming dull scuffs into a rich, warm satin sheen; `7.5–10s` brush exits cleanly). `END STATE`: Revived glossy-satin leather boot toe beside open balm tin.
+- **MOTION PROGRESSION:** - **Physics:** Stiff horsehair bristles flex smoothly against curved leather; dull matte scuffs visibly deepen into a nourished, glowing satin mahogany patina with each brisk brush pass.
+- **0.00–2.00s — THE DRY SCUFF:** Dry scuffed brown leather boot toe sits beside the open golden beeswax tin `@PRODUCT_REFERENCE`. `END STATE`: Scuffs clearly visible.
+- **2.00–7.50s — THE BRUSH REVIVAL:** Clean hand sweeps the horsehair brush briskly back and forth across the boot toe, buffing dull scuffs into a deep, rich satin mahogany glow. `END STATE`: Leather richly conditioned and gleaming.
+- **7.50–10.00s — THE HERO REST:** Hand lifts the brush cleanly out of frame, leaving the gleaming revived leather beside the open balm tin through `10.00s`. `END STATE`: Nourished leather + balm tin hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` balm tin and legible label where visible.
+2. Natural 5-finger hand gripping brush handle (`2–7.5s`).
+3. Zero messy white wax clumps and zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: crisp, rhythmic horsehair-on-leather buffing swishes (`2.2–7.2s`) and quiet warm workshop stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

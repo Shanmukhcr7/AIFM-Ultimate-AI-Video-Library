@@ -42,11 +42,68 @@ At `0.00–3.00s`, a glowing orange incense ember sends a razor-thin silver smok
 - Single 15-second continuous 65mm upward glide (`15cm`)
 - Raw production acoustics only (total serene silence—gentle quiet room tone)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark honed basalt shelf in a quiet sun-shafted room.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Slender machined solid-brass linear incense holder tray with angled stick socket. Controls brass tray length, chamfered groove, and finish only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–15.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Slender machined solid-brass linear incense holder tray with angled stick socket. Controls brass tray length, chamfered groove, and finish only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury mindfulness commercial, ARRI Alexa 35 aesthetic, organic grain. Palette: brushed solid brass (`#C9A04E`), dark honed basalt (`#151719`), glowing ember (`#E86A2B`), and silver-blue backlit smoke (`#C8D2DC`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark honed basalt shelf in a quiet sun-shafted room.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Brass tray centered along lower-third basalt shelf; dark minimalist plaster shadow behind; narrow diagonal shaft of afternoon sunlight illuminating only the smoke column and brass edge.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` brass tray and single incense stick; zero extra sticks or hands. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Crisp `4200K` narrow shaft of afternoon sunlight from back-left illuminating the delicate silver smoke ribbon brightly against deep shadow, while warm brass speculars gleam along the tray groove. **LOOK & GRADE:** Photorealistic luxury mindfulness commercial, ARRI Alexa 35 aesthetic, organic grain. Palette: brushed solid brass (`#C9A04E`), dark honed basalt (`#151719`), glowing ember (`#E86A2B`), and silver-blue backlit smoke (`#C8D2DC`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–15.00s`):
 Duration: 15 seconds.
 Description: 65mm shot (`0–15s`) tracking smoothly upward along a single thin laminar smoke ribbon rising from the glowing sandalwood stick mounted in `@PRODUCT_REFERENCE`, coiling into delicate backlit curls against dark basalt and shadow. `END STATE`: Brass holder + graceful curling smoke ribbon.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark honed basalt shelf in a quiet sun-shafted room.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Slender machined solid-brass linear incense holder tray with angled stick socket. Controls brass tray length, chamfered groove, and finish only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Brass tray centered along lower-third basalt shelf; dark minimalist plaster shadow behind; narrow diagonal shaft of afternoon sunlight illuminating only the smoke column and brass edge.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` brass tray and single incense stick; zero extra sticks or hands.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury mindfulness commercial, ARRI Alexa 35 aesthetic, organic grain. Palette: brushed solid brass (`#C9A04E`), dark honed basalt (`#151719`), glowing ember (`#E86A2B`), and silver-blue backlit smoke (`#C8D2DC`). Camera/Optics: 65mm spherical lens at tray elevation, shallow depth of field (`f/2.8`) keeping the glowing ember and thin curling smoke ribbon razor-sharp, slow meditative `15cm` upward-and-push glide. Zero shake, zero digital zoom. Lighting: Crisp `4200K` narrow shaft of afternoon sunlight from back-left illuminating the delicate silver smoke ribbon brightly against deep shadow, while warm brass speculars gleam along the tray groove.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 15 seconds. Description: 65mm shot (`0–15s`) tracking smoothly upward along a single thin laminar smoke ribbon rising from the glowing sandalwood stick mounted in `@PRODUCT_REFERENCE`, coiling into delicate backlit curls against dark basalt and shadow. `END STATE`: Brass holder + graceful curling smoke ribbon.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–15.00s — SCENE 1 BEAT:** Duration: 15 seconds. Description: 65mm shot (`0–15s`) tracking smoothly upward along a single thin laminar smoke ribbon rising from the glowing sandalwood stick mounted in `@PRODUCT_REFERENCE`, coiling into delicate backlit curls against dark basalt and shadow. `END STATE`: Brass holder + graceful curling smoke ribbon.
+- **MOTION PROGRESSION:** - **Physics:** Single thin, unbroken laminar smoke thread rises vertically `8cm` from the glowing ember before curling smoothly into delicate, buoyant wisps under subtle room air currents; brass tray stays 100% rigid.
+- **0.00–7.00s — THE LAMINAR THREAD:** Camera frames the glowing ember and brass socket as a razor-thin silver smoke thread rises steadily into the sunlit shaft. `END STATE`: Graceful curling smoke column.
+- **7.00–15.00s — THE MEDITATIVE ASCENT:** Camera glides gently upward and slightly back (`15cm`) framing both the full `@PRODUCT_REFERENCE` brass tray and the delicate backlit smoke ribbons through `15.00s`. `END STATE`: Sculptural brass tray + curling smoke hero frame.
+- **END STATE:** Clean, stable composition at `15.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` solid-brass tray—zero bending metal.
+2. Thin, delicate translucent smoke ribbon (never thick foggy campfire smoke).
+3. Zero disembodied hands and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw room acoustics only: serene, dead-quiet afternoon room stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

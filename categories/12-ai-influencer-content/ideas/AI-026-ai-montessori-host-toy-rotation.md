@@ -42,10 +42,105 @@ At 0.5 seconds, `@PERSON_REFERENCE` gestures lightly with one open hand toward t
 - Calm, empty playroom (zero moving toddlers in frame)
 - Soft-focus (`f/2.4`) low birch shelf with just a few simple wooden shapes
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Warm, gentle, reassuring character sheet of the AI parenting host.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Bright, calm Scandinavian-style playroom with a low birch shelf holding 4 spaced wooden toys softly out of focus at frame-left background (no moving children).)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Soft oatmeal-cream ribbed cardigan over a white tee.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Warm, gentle, reassuring character sheet of the AI parenting host.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Warm, gentle, reassuring character sheet of the AI parenting host.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft oatmeal-cream ribbed cardigan over a white tee.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Warm, serene Montessori-home reel, 9:16 vertical framing, photorealistic oatmeal knitwear, natural birch wood tones, and soft morning daylight.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Bright, calm Scandinavian-style playroom with a low birch shelf holding 4 spaced wooden toys softly out of focus at frame-left background (no moving children).. **SPATIAL LAYOUT & SURFACES:** Calm sunlit playroom (`@LOCATION_REFERENCE`) with warm cream plaster wall behind and a low birch-wood shelf holding 4 spaced wooden toys softly out of focus at frame-left background. Zero moving children or scattered plastic clutter. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft morning daylight from a window at camera-left (key light), warm wall bounce fill at camera-right, gentle eye catchlights. **LOOK & GRADE:** Warm, serene Montessori-home reel, 9:16 vertical framing, photorealistic oatmeal knitwear, natural birch wood tones, and soft morning daylight. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` gestures lightly toward the calm birch shelf behind them and delivers the toy-dumping hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` faces forward with warm, reassuring eye contact and delivers the 4-toy weekly rotation payoff.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft oatmeal-cream ribbed cardigan over a white tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, calm Scandinavian-style playroom with a low birch shelf holding 4 spaced wooden toys softly out of focus at frame-left background (no moving children).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Calm sunlit playroom (`@LOCATION_REFERENCE`) with warm cream plaster wall behind and a low birch-wood shelf holding 4 spaced wooden toys softly out of focus at frame-left background. Zero moving children or scattered plastic clutter.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Warm, serene Montessori-home reel, 9:16 vertical framing, photorealistic oatmeal knitwear, natural birch wood tones, and soft morning daylight. Camera/Optics: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` sharp against serene room bokeh. Lighting: Soft morning daylight from a window at camera-left (key light), warm wall bounce fill at camera-right, gentle eye catchlights.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` gestures lightly toward the calm birch shelf behind them and delivers the toy-dumping hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` gestures lightly toward the calm birch shelf behind them and delivers the toy-dumping hook.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` gestures lightly once toward the calm birch shelf behind them while speaking the opening hook.
+- 2.5–10.0s: Hand lowers out of frame; `@PERSON_REFERENCE` speaks warmly and calmly to camera with reassuring head nods.
+- 10.0–15.0s: Gentle, encouraging smile and steady eye contact on the closing rotation tip.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid facial identity drift, children suddenly walking into frame, wooden toys shifting on the shelf, distorted fingers, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Calm, empathetic voice in `@VOICE_REFERENCE`: *"If your toddler dumps out forty toys and plays with none of them, put 80% of them in a closet today. Four toys on a low shelf sparks twice the focus."* Quiet home tone; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft oatmeal-cream ribbed cardigan over a white tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, calm Scandinavian-style playroom with a low birch shelf holding 4 spaced wooden toys softly out of focus at frame-left background (no moving children).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Calm sunlit playroom (`@LOCATION_REFERENCE`) with warm cream plaster wall behind and a low birch-wood shelf holding 4 spaced wooden toys softly out of focus at frame-left background. Zero moving children or scattered plastic clutter.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Warm, serene Montessori-home reel, 9:16 vertical framing, photorealistic oatmeal knitwear, natural birch wood tones, and soft morning daylight. Camera/Optics: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` sharp against serene room bokeh. Lighting: Soft morning daylight from a window at camera-left (key light), warm wall bounce fill at camera-right, gentle eye catchlights.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` faces forward with warm, reassuring eye contact and delivers the 4-toy weekly rotation payoff.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` faces forward with warm, reassuring eye contact and delivers the 4-toy weekly rotation payoff.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` gestures lightly once toward the calm birch shelf behind them while speaking the opening hook.
+- 2.5–10.0s: Hand lowers out of frame; `@PERSON_REFERENCE` speaks warmly and calmly to camera with reassuring head nods.
+- 10.0–15.0s: Gentle, encouraging smile and steady eye contact on the closing rotation tip.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid facial identity drift, children suddenly walking into frame, wooden toys shifting on the shelf, distorted fingers, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Calm, empathetic voice in `@VOICE_REFERENCE`: *"If your toddler dumps out forty toys and plays with none of them, put 80% of them in a closet today. Four toys on a low shelf sparks twice the focus."* Quiet home tone; no music.
 
 ## Main Production Prompt
 

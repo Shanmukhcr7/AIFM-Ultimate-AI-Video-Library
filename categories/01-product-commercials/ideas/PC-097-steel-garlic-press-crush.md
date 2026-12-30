@@ -42,11 +42,69 @@ At `0.00–2.50s`, warm kitchen light gleams off brushed stainless steel as clea
 - Single 8-second 100mm macro close-up
 - Raw production foley only (soft crisp garlic crush at `3.0s`, quiet kitchen stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — End-grain walnut cutting board in warm prep kitchen.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Heavy-duty brushed-stainless-steel garlic press with perforated basket. Controls steel handles, hinge, and perforated grid only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Heavy-duty brushed-stainless-steel garlic press with perforated basket. Controls steel handles, hinge, and perforated grid only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic culinary hardware commercial, ARRI Alexa 35 macro clarity. Palette: brushed stainless steel (`#B8BDC2`), fresh ivory garlic (`#F0EAD8`), and end-grain walnut (`#4A301E`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: End-grain walnut cutting board in warm prep kitchen.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Garlic press centered `6cm` above end-grain walnut cutting board; warm kitchen background softly out of focus.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` steel press; zero extra knives or clutter. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3600K` kitchen window light from camera-left grazing the brushed steel texture and illuminating the translucent ivory garlic ribbons. **LOOK & GRADE:** Photorealistic culinary hardware commercial, ARRI Alexa 35 macro clarity. Palette: brushed stainless steel (`#B8BDC2`), fresh ivory garlic (`#F0EAD8`), and end-grain walnut (`#4A301E`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 100mm macro shot (`0–5.5s` clean hands squeeze `@PRODUCT_REFERENCE` handles smoothly together extruding fresh ivory garlic ribbons onto walnut board; `5.5–8s` hands hold/lift press cleanly revealing fresh minced garlic). `END STATE`: Fresh minced garlic beneath brushed steel press.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (End-grain walnut cutting board in warm prep kitchen.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Heavy-duty brushed-stainless-steel garlic press with perforated basket. Controls steel handles, hinge, and perforated grid only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Garlic press centered `6cm` above end-grain walnut cutting board; warm kitchen background softly out of focus.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` steel press; zero extra knives or clutter.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic culinary hardware commercial, ARRI Alexa 35 macro clarity. Palette: brushed stainless steel (`#B8BDC2`), fresh ivory garlic (`#F0EAD8`), and end-grain walnut (`#4A301E`). Camera/Optics: 100mm macro lens at grid elevation, shallow depth of field (`f/3.2`) keeping the perforated steel grid and extruding garlic ribbons sharp, subtle 5% push-in. Zero shake, zero digital zoom. Lighting: Warm `3600K` kitchen window light from camera-left grazing the brushed steel texture and illuminating the translucent ivory garlic ribbons.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 100mm macro shot (`0–5.5s` clean hands squeeze `@PRODUCT_REFERENCE` handles smoothly together extruding fresh ivory garlic ribbons onto walnut board; `5.5–8s` hands hold/lift press cleanly revealing fresh minced garlic). `END STATE`: Fresh minced garlic beneath brushed steel press.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 100mm macro shot (`0–5.5s` clean hands squeeze `@PRODUCT_REFERENCE` handles smoothly together extruding fresh ivory garlic ribbons onto walnut board; `5.5–8s` hands hold/lift press cleanly revealing fresh minced garlic). `END STATE`: Fresh minced garlic beneath brushed steel press.
+- **MOTION PROGRESSION:** - **Physics:** Rigid stainless handles pivot smoothly together with zero flex; crisp, uniform ivory garlic ribbons extrude cleanly from the perforated basket holes (`2.5–5s`) and drop gently onto the walnut board (`5.5s`).
+- **0.00–2.00s — THE SQUEEZE START:** Hands grip `@PRODUCT_REFERENCE` handles steadily above the walnut board and begin squeezing smoothly. `END STATE`: Handles closing smoothly.
+- **2.00–5.50s — THE GARLIC EXTRUSION:** Clean uniform ivory garlic ribbons extrude briskly through the precision steel grid and drop neatly onto the walnut board. `END STATE`: Fresh minced garlic pile on board.
+- **5.50–8.00s — THE HERO HOLD:** Hands lift the closed steel press slightly beside the fresh minced garlic through `8.00s`. `END STATE`: Brushed steel press + minced garlic hero frame.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` brushed-steel handles—zero bending metal.
+2. Natural 5-finger hand anatomy (`0–8s`).
+3. Zero messy skin husks sticking everywhere and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw kitchen foley only: crisp wet garlic-clove crush (`2.5–4.5s`), soft garlic drop onto walnut (`5.2s`), quiet kitchen stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

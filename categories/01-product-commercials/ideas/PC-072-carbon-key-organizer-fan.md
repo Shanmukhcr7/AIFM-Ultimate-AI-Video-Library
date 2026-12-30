@@ -42,11 +42,69 @@ At `0.00–2.50s`, crisp overhead light catches woven carbon-fiber plates as a c
 - Single 8-second 85mm macro-medium shot
 - Raw production foley only (quiet precision pivot glide, soft metallic key touch, zero loud jingling)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark brushed slate EDC tray.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Slim woven carbon-fiber key organizer with brushed titanium pivot screws and pocket clip. Controls carbon weave, screw heads, and slim profile only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Slim woven carbon-fiber key organizer with brushed titanium pivot screws and pocket clip. Controls carbon weave, screw heads, and slim profile only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic precision EDC commercial, ARRI Alexa 35 macro clarity. Palette: woven carbon fiber (`#222528`), brushed titanium (`#9BA1A6`), brass key (`#C49A45`), and dark slate (`#141618`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark brushed slate EDC tray.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Key organizer centered `3cm` above dark slate tray; softly blurred dark desk background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` carbon plates, titanium screws, and 2 keys (never multiplying into 10 keys). Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Crisp `4800K` overhead strip light catching the glossy-matte carbon weave and brushed titanium screw chamfers. **LOOK & GRADE:** Photorealistic precision EDC commercial, ARRI Alexa 35 macro clarity. Palette: woven carbon fiber (`#222528`), brushed titanium (`#9BA1A6`), brass key (`#C49A45`), and dark slate (`#141618`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 85mm macro shot (`0–5.5s` clean hand holds `@PRODUCT_REFERENCE` steadily while thumb fans two keys smoothly outward and folds them silently back in; `5.5–8s` hand sets organizer neatly on dark slate and exits). `END STATE`: Sleek closed carbon key organizer on slate.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark brushed slate EDC tray.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Slim woven carbon-fiber key organizer with brushed titanium pivot screws and pocket clip. Controls carbon weave, screw heads, and slim profile only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Key organizer centered `3cm` above dark slate tray; softly blurred dark desk background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` carbon plates, titanium screws, and 2 keys (never multiplying into 10 keys).
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic precision EDC commercial, ARRI Alexa 35 macro clarity. Palette: woven carbon fiber (`#222528`), brushed titanium (`#9BA1A6`), brass key (`#C49A45`), and dark slate (`#141618`). Camera/Optics: 85mm macro lens at 30-degree elevation, shallow depth of field (`f/3.5`), locked tripod with subtle 5% push-in. Zero shake, zero digital zoom. Lighting: Crisp `4800K` overhead strip light catching the glossy-matte carbon weave and brushed titanium screw chamfers.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 85mm macro shot (`0–5.5s` clean hand holds `@PRODUCT_REFERENCE` steadily while thumb fans two keys smoothly outward and folds them silently back in; `5.5–8s` hand sets organizer neatly on dark slate and exits). `END STATE`: Sleek closed carbon key organizer on slate.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 85mm macro shot (`0–5.5s` clean hand holds `@PRODUCT_REFERENCE` steadily while thumb fans two keys smoothly outward and folds them silently back in; `5.5–8s` hand sets organizer neatly on dark slate and exits). `END STATE`: Sleek closed carbon key organizer on slate.
+- **MOTION PROGRESSION:** - **Physics:** Tightly tensioned pivot screws allow smooth, controlled radial key rotation without floppy rattling; carbon plates remain 100% rigid.
+- **0.00–3.50s — THE PIVOT FAN:** Thumb smoothly rotates one brass and one steel key `90°` outward from between the carbon plates. `END STATE`: Two keys fanned cleanly out.
+- **3.50–6.50s — THE SILENT FOLD:** Thumb folds both keys smoothly back inside the slim carbon chassis and sets the organizer onto slate. `END STATE`: Keys tucked silently inside.
+- **6.50–8.00s — THE HERO HOLD:** Hand exits cleanly leaving the ultra-slim carbon organizer resting on dark slate through `8.00s`. `END STATE`: Sleek EDC hero frame.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` carbon plates and strictly 2 keys.
+2. Natural 5-finger hand anatomy (`0–6.5s`).
+3. Zero tangled keyrings and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw EDC foley only: smooth, damped precision pivot rotation (`1.5–5.5s`), soft quiet slate rest tap (`6.2s`), **zero chaotic keychain jingling**. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

@@ -42,11 +42,69 @@ At `0.00–2.50s`, crisp desk rim light catches ribbed gunmetal aluminum as fing
 - Single 8-second 65mm macro-medium shot
 - Raw production foley only (crisp magnetic snap at `2.0s`, clean USB-C click at `4.5s`, quiet studio)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark charcoal studio desk with matte-black smartphone face-down.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Compact ribbed gunmetal anodized-aluminum portable SSD with tiny recessed status LED. Controls aluminum ribbing, compact size, and LED position only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Compact ribbed gunmetal anodized-aluminum portable SSD with tiny recessed status LED. Controls aluminum ribbing, compact size, and LED position only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic creator-hardware commercial, ARRI Alexa 35 clarity. Palette: gunmetal aluminum (`#43484E`), matte black (`#181A1C`), emerald LED (`#2ECC71`), and dark studio desk (`#121315`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark charcoal studio desk with matte-black smartphone face-down.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Matte-black smartphone centered face-down on dark desk; short braided USB-C cable resting cleanly lower-right.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` ribbed SSD and single smartphone; zero tangled cables. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Cool `5200K` overhead strip light sculpting the ribbed aluminum heat-sink fins and matte phone bevels, balanced by dark negative fill. **LOOK & GRADE:** Photorealistic creator-hardware commercial, ARRI Alexa 35 clarity. Palette: gunmetal aluminum (`#43484E`), matte black (`#181A1C`), emerald LED (`#2ECC71`), and dark studio desk (`#121315`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 65mm shot (`0–5.5s` hand snaps `@PRODUCT_REFERENCE` onto phone back and seats short braided USB-C plug cleanly; `5.5–8.0s` hand exits cleanly as tiny emerald LED pulses softly). `END STATE`: Sleek rigged SSD pulsing emerald on phone.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark charcoal studio desk with matte-black smartphone face-down.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Compact ribbed gunmetal anodized-aluminum portable SSD with tiny recessed status LED. Controls aluminum ribbing, compact size, and LED position only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Matte-black smartphone centered face-down on dark desk; short braided USB-C cable resting cleanly lower-right.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` ribbed SSD and single smartphone; zero tangled cables.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic creator-hardware commercial, ARRI Alexa 35 clarity. Palette: gunmetal aluminum (`#43484E`), matte black (`#181A1C`), emerald LED (`#2ECC71`), and dark studio desk (`#121315`). Camera/Optics: 65mm spherical lens at 25-degree elevation, shallow depth of field (`f/3.5`), subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Cool `5200K` overhead strip light sculpting the ribbed aluminum heat-sink fins and matte phone bevels, balanced by dark negative fill.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 65mm shot (`0–5.5s` hand snaps `@PRODUCT_REFERENCE` onto phone back and seats short braided USB-C plug cleanly; `5.5–8.0s` hand exits cleanly as tiny emerald LED pulses softly). `END STATE`: Sleek rigged SSD pulsing emerald on phone.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 65mm shot (`0–5.5s` hand snaps `@PRODUCT_REFERENCE` onto phone back and seats short braided USB-C plug cleanly; `5.5–8.0s` hand exits cleanly as tiny emerald LED pulses softly). `END STATE`: Sleek rigged SSD pulsing emerald on phone.
+- **MOTION PROGRESSION:** - **Physics:** Rigid aluminum SSD snaps crisply flush onto phone back; short USB-C connector seats straight into port with clean mechanical click; tiny 2mm emerald LED pulses gently (`5.5–8s`).
+- **0.00–2.50s — THE MAG-SNAP:** Fingertips lower `@PRODUCT_REFERENCE` and snap it crisply flush onto the phone center (`2.0s`). `END STATE`: SSD locked flush.
+- **2.50–5.50s — THE USB-C LOCK:** Hand seats the short braided USB-C plug cleanly into the SSD port (`4.5s`) and exits cleanly. `END STATE`: Connected rig, hand out of frame.
+- **5.50–8.00s — THE DATA PULSE:** Tiny recessed emerald LED pulses smoothly twice (`6.0s`, `7.0s`) as camera pushes in `8%` through `8.00s`. `END STATE`: Sleek pulsing creator SSD rig.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` ribbed aluminum drive—zero bending metal.
+2. Natural 5-finger hand anatomy (`0–5.5s`).
+3. Zero tangled extra wires and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: crisp solid magnetic snap (`2.0s`), clean USB-C click (`4.5s`), quiet studio stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

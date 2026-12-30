@@ -42,11 +42,68 @@ At `0.00–2.50s`, golden morning sunlight illuminates a delicate, sparkling mis
 - Single 8-second continuous 65mm macro-medium shot
 - Raw production foley only (crisp delicate fine-mist atomizer spritz at `2.0s`, quiet airy morning bedroom)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Rumpled cream Belgian linen bedding in warm morning window sunbeam.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Frosted sage-green glass spray bottle with brushed brass atomizer nozzle and minimalist cream label. Controls bottle shape, nozzle, and front label only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Frosted sage-green glass spray bottle with brushed brass atomizer nozzle and minimalist cream label. Controls bottle shape, nozzle, and front label only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic slow-living wellness commercial, ARRI Alexa 35 120fps aesthetic. Palette: frosted sage glass (`#7A8C7B`), cream Belgian linen (`#EFEAE0`), brushed brass nozzle (`#C8A45B`), and warm morning sun (`#F2D29B`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Rumpled cream Belgian linen bedding in warm morning window sunbeam.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Bottle positioned left-of-center on a sunlit wooden bedside tray; rumpled cream linen pillows filling right midground; warm morning sunbeam from back-right.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` bottle and legible front label; zero extra bottles or flying caps. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3600K` morning sunlight streaming from back-right to backlight the fine mist plume like sparkling dust, balanced by soft cream linen bounce fill on the frosted sage bottle face. **LOOK & GRADE:** Photorealistic slow-living wellness commercial, ARRI Alexa 35 120fps aesthetic. Palette: frosted sage glass (`#7A8C7B`), cream Belgian linen (`#EFEAE0`), brushed brass nozzle (`#C8A45B`), and warm morning sun (`#F2D29B`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 65mm shot (`0–3.5s` clean index finger presses atomizer releasing a backlit cloud of sparkling micro-mist across rumpled cream linen; `3.5–8.0s` hand exits cleanly while mist drifts gracefully down onto the fabric beside `@PRODUCT_REFERENCE`). `END STATE`: Frosted sage bottle in sunlit linen mist.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Rumpled cream Belgian linen bedding in warm morning window sunbeam.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Frosted sage-green glass spray bottle with brushed brass atomizer nozzle and minimalist cream label. Controls bottle shape, nozzle, and front label only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Bottle positioned left-of-center on a sunlit wooden bedside tray; rumpled cream linen pillows filling right midground; warm morning sunbeam from back-right.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` bottle and legible front label; zero extra bottles or flying caps.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic slow-living wellness commercial, ARRI Alexa 35 120fps aesthetic. Palette: frosted sage glass (`#7A8C7B`), cream Belgian linen (`#EFEAE0`), brushed brass nozzle (`#C8A45B`), and warm morning sun (`#F2D29B`). Camera/Optics: 65mm spherical lens at nozzle elevation, shallow depth of field (`f/2.8`) keeping the front label and backlit mist droplets sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `3600K` morning sunlight streaming from back-right to backlight the fine mist plume like sparkling dust, balanced by soft cream linen bounce fill on the frosted sage bottle face.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 65mm shot (`0–3.5s` clean index finger presses atomizer releasing a backlit cloud of sparkling micro-mist across rumpled cream linen; `3.5–8.0s` hand exits cleanly while mist drifts gracefully down onto the fabric beside `@PRODUCT_REFERENCE`). `END STATE`: Frosted sage bottle in sunlit linen mist.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 65mm shot (`0–3.5s` clean index finger presses atomizer releasing a backlit cloud of sparkling micro-mist across rumpled cream linen; `3.5–8.0s` hand exits cleanly while mist drifts gracefully down onto the fabric beside `@PRODUCT_REFERENCE`). `END STATE`: Frosted sage bottle in sunlit linen mist.
+- **MOTION PROGRESSION:** - **Physics:** Fine, airy aerosol micro-mist disperses in a conical plume of microscopic translucent droplets (never thick smoke), drifting slowly under gentle morning air currents onto the linen weave.
+- **0.00–3.50s — THE BOTANICAL SPRITZ:** Index finger depresses the brass atomizer (`2.0s`) releasing a sparkling, backlit plume of ultra-fine mist diagonally across the rumpled cream linen. `END STATE`: Sparkling mist cone suspended in sunbeam.
+- **3.50–8.00s — THE MIST SETTLE:** Hand lifts cleanly out of frame while the fine sunlit mist drifts gently down onto the pillows beside `@PRODUCT_REFERENCE` through `8.00s`. `END STATE`: Serene sunlit sage bottle hero frame.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` bottle and legible front label typography.
+2. Fine translucent micro-mist droplets (never thick white smoke or messy wet puddles).
+3. Natural 5-finger hand anatomy (`0–4.5s`) and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: crisp, delicate fine-mist atomizer spritz (`2.0–2.8s`) and quiet airy morning bedroom stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

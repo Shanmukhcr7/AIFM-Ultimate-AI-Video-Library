@@ -42,11 +42,68 @@ At `0.00–2.50s`, vibrant emerald-jade matcha splashes gently around fine bambo
 - Single 10-second tabletop macro shot
 - Raw production foley only (rhythmic bamboo-on-ceramic whisking swish, gentle warm water resonance)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Natural hinoki-wood tea counter with dark stoneware chawan bowl and bamboo whisk.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Matte-forest-green minimalist cylindrical matcha tin with clean front label. Controls tin geometry, cap, and label typography only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Matte-forest-green minimalist cylindrical matcha tin with clean front label. Controls tin geometry, cap, and label typography only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic Japanese artisanal tea commercial, ARRI Alexa 35 120fps aesthetic. Palette: vibrant jade matcha (`#4A8C3C`), dark stoneware (`#222426`), warm hinoki wood (`#D4B895`), and matte forest tin (`#213829`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Natural hinoki-wood tea counter with dark stoneware chawan bowl and bamboo whisk.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Dark chawan bowl centered-right in foreground; `@PRODUCT_REFERENCE` matcha tin stationary on left midground; warm diffused shoji-screen morning light behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` tin and legible label; one bamboo whisk only. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft warm morning daylight (`4800K`) filtering through a back-left shoji screen, illuminating subtle wisps of steam and making the jade green glow richly against the dark stoneware. **LOOK & GRADE:** Photorealistic Japanese artisanal tea commercial, ARRI Alexa 35 120fps aesthetic. Palette: vibrant jade matcha (`#4A8C3C`), dark stoneware (`#222426`), warm hinoki wood (`#D4B895`), and matte forest tin (`#213829`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm macro 25-degree tabletop shot (`0–6.5s` bamboo whisk briskly aerates vibrant jade matcha into velvety micro-foam beside stationary `@PRODUCT_REFERENCE`; `6.5–10.0s` whisk lifts cleanly out of bowl leaving glowing jade crema). `END STATE`: Frothy jade chawan beside crisp matcha tin.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Natural hinoki-wood tea counter with dark stoneware chawan bowl and bamboo whisk.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Matte-forest-green minimalist cylindrical matcha tin with clean front label. Controls tin geometry, cap, and label typography only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Dark chawan bowl centered-right in foreground; `@PRODUCT_REFERENCE` matcha tin stationary on left midground; warm diffused shoji-screen morning light behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` tin and legible label; one bamboo whisk only.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic Japanese artisanal tea commercial, ARRI Alexa 35 120fps aesthetic. Palette: vibrant jade matcha (`#4A8C3C`), dark stoneware (`#222426`), warm hinoki wood (`#D4B895`), and matte forest tin (`#213829`). Camera/Optics: 85mm macro lens at 25-degree tabletop angle, shallow depth of field (`f/3.5`) keeping jade micro-foam and tin front label sharp. Subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Soft warm morning daylight (`4800K`) filtering through a back-left shoji screen, illuminating subtle wisps of steam and making the jade green glow richly against the dark stoneware.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm macro 25-degree tabletop shot (`0–6.5s` bamboo whisk briskly aerates vibrant jade matcha into velvety micro-foam beside stationary `@PRODUCT_REFERENCE`; `6.5–10.0s` whisk lifts cleanly out of bowl leaving glowing jade crema). `END STATE`: Frothy jade chawan beside crisp matcha tin.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm macro 25-degree tabletop shot (`0–6.5s` bamboo whisk briskly aerates vibrant jade matcha into velvety micro-foam beside stationary `@PRODUCT_REFERENCE`; `6.5–10.0s` whisk lifts cleanly out of bowl leaving glowing jade crema). `END STATE`: Frothy jade chawan beside crisp matcha tin.
+- **MOTION PROGRESSION:** - **Physics:** Fine bamboo tines agitate liquid cleanly into dense, uniform jade micro-foam bubbles; surface ripples settle smoothly once whisk lifts; tin remains 100% stationary.
+- **0.00–6.50s — THE WHISK:** Bamboo chasen whisks briskly in a tight W-motion inside the dark bowl, transforming liquid into glossy jade micro-foam with delicate steam rising. `END STATE`: Velvety jade foam filling bowl.
+- **6.50–10.00s — THE LIFT:** Hand lifts the bamboo whisk cleanly upward out of frame (`7.5s`), leaving a single glossy drop falling back into the vibrant jade crema beside `@PRODUCT_REFERENCE` through `10.00s`. `END STATE`: Hero chawan + matcha tin.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Stationary `@PRODUCT_REFERENCE` tin with crisp front label typography.
+2. Natural 5-finger wrist/hand grip on whisk—zero extra fingers.
+3. Vibrant natural jade matcha (never muddy brown) and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: crisp rhythmic bamboo-on-stoneware whisking (`0–6.5s`), delicate final drop plink at `8.0s`, quiet morning stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

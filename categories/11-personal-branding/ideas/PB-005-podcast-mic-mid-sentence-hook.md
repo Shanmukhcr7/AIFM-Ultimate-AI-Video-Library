@@ -41,10 +41,71 @@ At `0.0s`, warm studio rim light frames the speaker mid-thought beside a broadca
 - 2 x 5-second clips: Angle A (3/4 off-axis gaze `65mm`) + Angle B (direct-to-lens `85mm` punch-in).
 - Explicit user consent documented for `@PERSON_REFERENCE` and `@VOICE_REFERENCE`.
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Moody acoustic-panelled podcast studio with warm LED shelf accent and dark broadcast mic on boom arm.)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Minimalist matte charcoal crewneck sweater with subtle wristwatch.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0–5s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Minimalist matte charcoal crewneck sweater with subtle wristwatch.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic studio podcast cinema, warm tungsten key with cool slate acoustic-wall fill, crisp broadcast depth.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Moody acoustic-panelled podcast studio with warm LED shelf accent and dark broadcast mic on boom arm.. **SPATIAL LAYOUT & SURFACES:** - **Podcast Studio:** Acoustic slatted wood and dark felt panels 1.8m behind; warm `3000K` LED shelf strip behind right shoulder; dark broadcast condenser mic on boom arm 25cm camera-left. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft `4600K` key light from camera-right, warm `3000K` practical rim on hair and shoulders from behind left. **LOOK & GRADE:** Photorealistic studio podcast cinema, warm tungsten key with cool slate acoustic-wall fill, crisp broadcast depth. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–5s) — Off-Axis 3/4 Podcast Angle:** Looks 15 degrees camera-right as if answering a host, speaks Line 1 naturally with subtle hand gesture below chin. `END STATE`: Mid-nod, 15 degrees right, `65mm` chest-up.
 - **Scene 2 (5–10s) — Direct-to-Lens 85mm Punch-In:** Slightly tighter `85mm` framing; speaker turns eyes directly into the lens and delivers Line 2 punchline with calm conviction. `END STATE`: Direct confident eye contact, subtle smile.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–5s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Minimalist matte charcoal crewneck sweater with subtle wristwatch.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Moody acoustic-panelled podcast studio with warm LED shelf accent and dark broadcast mic on boom arm.; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Podcast Studio:** Acoustic slatted wood and dark felt panels 1.8m behind; warm `3000K` LED shelf strip behind right shoulder; dark broadcast condenser mic on boom arm 25cm camera-left.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic studio podcast cinema, warm tungsten key with cool slate acoustic-wall fill, crisp broadcast depth. Camera/Optics: - **Scene 1:** `65mm` spherical lens, `f/2.0`, chest-up framing, static tripod.
+- **Scene 2:** `85mm` spherical lens, `f/2.0`, slightly tighter shoulders-up punch-in, static tripod. Lighting: Soft `4600K` key light from camera-right, warm `3000K` practical rim on hair and shoulders from behind left.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (— Off-Axis 3/4 Podcast Angle:** Looks 15 degrees camera-right as if answering a host, speaks Line 1 naturally with subtle hand gesture below chin. `END STATE`: Mid-nod, 15 degrees right, `65mm` chest-up. - **Scene 2 (5–10s) — Direct-to-Lens 85mm Punch-In:** Slightly tighter `85mm` framing; speaker turns eyes directly into the lens and delivers Line 2 punchline with calm conviction. `END STATE`: Direct confident eye contact, subtle smile.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–5s — SCENE 1 BEAT:** — Off-Axis 3/4 Podcast Angle:** Looks 15 degrees camera-right as if answering a host, speaks Line 1 naturally with subtle hand gesture below chin. `END STATE`: Mid-nod, 15 degrees right, `65mm` chest-up. - **Scene 2 (5–10s) — Direct-to-Lens 85mm Punch-In:** Slightly tighter `85mm` framing; speaker turns eyes directly into the lens and delivers Line 2 punchline with calm conviction. `END STATE`: Direct confident eye contact, subtle smile.
+- **MOTION PROGRESSION:** - `0.0–5.0s`: Speaks Line 1 looking 15 degrees camera-right with natural conversational head/hand micro-motion. `END STATE`: Calm nod, `65mm` chest-up.
+- **HARD CUT (5.0s)** to Scene 2 (`85mm` punch-in): `5.0–10.0s`: Locks eyes directly into lens and delivers Line 2 punchline. `END STATE`: Confident steady gaze.
+- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+No identity drift, no grey studio backdrop bleed, no mic boom drifting across mouth/chin, no warped acoustic slats, no watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production audio only: `@VOICE_REFERENCE` rich broadcast-condenser close-mic vocal, zero room echo, no background music.
 
 ## Main Production Prompt
 

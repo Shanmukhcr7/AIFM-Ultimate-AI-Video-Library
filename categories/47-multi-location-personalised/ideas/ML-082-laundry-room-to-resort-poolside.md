@@ -41,10 +41,76 @@ At `0.0s`, folded laundry blurs behind as the speaker smooths their crisp linen 
 - 2 x 5-second clips joined by a chest-level collar-smooth match-cut at `5.0s`.
 - Explicit user consent documented for `@PERSON_REFERENCE` and `@VOICE_REFERENCE`.
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — 2 plates (bright mundane home laundry room, sunlit turquoise boutique resort pool with palm trees).)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Crisp breeze-weight terracotta or sky-blue linen camp-collar shirt.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0–5s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Crisp breeze-weight terracotta or sky-blue linen camp-collar shirt.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic resort lifestyle commercial, cool neutral laundry-room tones shifting instantaneously to vibrant turquoise water and warm tropical sun.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (bright mundane home laundry room, sunlit turquoise boutique resort pool with palm trees).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Clean modern home laundry room; front-load washer edge and folded towels blurred 2m behind.
+- **Scene 2:** Sunlit boutique resort pool terrace; shimmering turquoise pool water and palm fronds 8m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Cool neutral laundry-room ceiling LED (`5200K`).
+- **Scene 2:** Bright warm tropical afternoon sun (`4600K`) with shimmering turquoise water bounce from below. **LOOK & GRADE:** Photorealistic resort lifestyle commercial, cool neutral laundry-room tones shifting instantaneously to vibrant turquoise water and warm tropical sun. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–5s) — Home Laundry Room:** Stands in tidy home laundry room, speaks Line 1 playfully, brings hands lightly to smooth camp collar at `4.6s`. `END STATE`: Fingertips lightly touching shirt collar, `65mm` chest-up.
 - **Scene 2 (5–10s) — Resort Poolside:** Drops hands smoothly down into warm tropical pool breeze with shimmering turquoise water and palms behind, speaks Line 2 CTA with bright vacation smile. `END STATE`: Sunlit relaxed smile, turquoise pool glowing behind.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–5s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Crisp breeze-weight terracotta or sky-blue linen camp-collar shirt.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (2 plates (bright mundane home laundry room, sunlit turquoise boutique resort pool with palm trees).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Scene 1:** Clean modern home laundry room; front-load washer edge and folded towels blurred 2m behind.
+- **Scene 2:** Sunlit boutique resort pool terrace; shimmering turquoise pool water and palm fronds 8m behind.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic resort lifestyle commercial, cool neutral laundry-room tones shifting instantaneously to vibrant turquoise water and warm tropical sun. Camera/Optics: `65mm` spherical lens, `f/2.0`, rock-steady locked tripod framing across both clips so the shirt collar aligns seamlessly at `5.0s`. Lighting: - **Scene 1:** Cool neutral laundry-room ceiling LED (`5200K`).
+- **Scene 2:** Bright warm tropical afternoon sun (`4600K`) with shimmering turquoise water bounce from below.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (— Home Laundry Room:** Stands in tidy home laundry room, speaks Line 1 playfully, brings hands lightly to smooth camp collar at `4.6s`. `END STATE`: Fingertips lightly touching shirt collar, `65mm` chest-up. - **Scene 2 (5–10s) — Resort Poolside:** Drops hands smoothly down into warm tropical pool breeze with shimmering turquoise water and palms behind, speaks Line 2 CTA with bright vacation smile. `END STATE`: Sunlit relaxed smile, turquoise pool glowing behind.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–5s — SCENE 1 BEAT:** — Home Laundry Room:** Stands in tidy home laundry room, speaks Line 1 playfully, brings hands lightly to smooth camp collar at `4.6s`. `END STATE`: Fingertips lightly touching shirt collar, `65mm` chest-up. - **Scene 2 (5–10s) — Resort Poolside:** Drops hands smoothly down into warm tropical pool breeze with shimmering turquoise water and palms behind, speaks Line 2 CTA with bright vacation smile. `END STATE`: Sunlit relaxed smile, turquoise pool glowing behind.
+- **MOTION PROGRESSION:** - `0.0–4.4s`: Speaks Line 1 playfully in laundry room.
+- `4.4–5.0s`: Lightly smooths camp-collar lapels with both hands. `END STATE`: Hands at collar, `65mm` chest-up.
+- **HARD CUT (5.0s)** to Scene 2: `5.0–6.2s`: Drops hands cleanly out of frame as warm poolside breeze catches linen collar.
+- `6.2–10.0s`: Speaks Line 2 CTA with bright resort grin. `END STATE`: Relaxed smile, turquoise pool behind.
+- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+No identity drift, no grey studio backdrop bleed, no warping camp-collar geometry, no extra fingers, no watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production audio only: `@VOICE_REFERENCE` upbeat close-mic vocal, soft washing-machine hum (`0–5s`), crisp linen fabric brush (`4.8s`) cutting to gentle poolside water lap and tropical breeze (`5–10s`), no background music.
 
 ## Main Production Prompt
 

@@ -42,11 +42,68 @@ At `0.00–2.50s`, warm dappled tree sunlight falls directly across `@PRODUCT_RE
 - Single 10-second tabletop macro-medium shot
 - Raw production foley only (crisp dry pencil-on-paper stylus friction, soft outdoor breeze)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Outdoor teak cafe table with dappled afternoon tree sunlight.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Ultra-thin brushed-aluminum and matte-cream E-Ink tablet with slender graphite stylus. Controls thin bezel, matte paper screen, and stylus shape only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Ultra-thin brushed-aluminum and matte-cream E-Ink tablet with slender graphite stylus. Controls thin bezel, matte paper screen, and stylus shape only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic modern productivity commercial, ARRI Alexa 35 aesthetic. Palette: matte paper-grey (`#DFDDD6`), graphite ink (`#222426`), brushed aluminum bezel (`#B2B6BA`), and warm dappled teak (`#7D5A38`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Outdoor teak cafe table with dappled afternoon tree sunlight.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Tablet centered on teak table; dappled leaf sunlight patterns falling gently across table and screen; blurred outdoor cafe greenery behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` ultra-thin bezel and stylus; zero glowing LCD backlights or glass reflections. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Bright natural afternoon sun (`4800K`) filtering through overhead leaves onto the table, proving the screen remains 100% readable and matte without mirror glare. **LOOK & GRADE:** Photorealistic modern productivity commercial, ARRI Alexa 35 aesthetic. Palette: matte paper-grey (`#DFDDD6`), graphite ink (`#222426`), brushed aluminum bezel (`#B2B6BA`), and warm dappled teak (`#7D5A38`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 65mm tabletop shot angled 30° down (`0–7s` stylus draws two clean architectural geometric curves across the glare-free matte E-Ink screen in direct dappled sunlight; `7–10s` hand sets stylus neatly onto the magnetic tablet edge). `END STATE`: Ultra-thin tablet + stylus resting in sunlit dappled shade.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Outdoor teak cafe table with dappled afternoon tree sunlight.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Ultra-thin brushed-aluminum and matte-cream E-Ink tablet with slender graphite stylus. Controls thin bezel, matte paper screen, and stylus shape only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Tablet centered on teak table; dappled leaf sunlight patterns falling gently across table and screen; blurred outdoor cafe greenery behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` ultra-thin bezel and stylus; zero glowing LCD backlights or glass reflections.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic modern productivity commercial, ARRI Alexa 35 aesthetic. Palette: matte paper-grey (`#DFDDD6`), graphite ink (`#222426`), brushed aluminum bezel (`#B2B6BA`), and warm dappled teak (`#7D5A38`). Camera/Optics: 65mm spherical lens at 30-degree elevation, shallow depth of field (`f/3.5`) keeping the stylus tip and matte E-Ink ink lines razor-sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Bright natural afternoon sun (`4800K`) filtering through overhead leaves onto the table, proving the screen remains 100% readable and matte without mirror glare.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 65mm tabletop shot angled 30° down (`0–7s` stylus draws two clean architectural geometric curves across the glare-free matte E-Ink screen in direct dappled sunlight; `7–10s` hand sets stylus neatly onto the magnetic tablet edge). `END STATE`: Ultra-thin tablet + stylus resting in sunlit dappled shade.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 65mm tabletop shot angled 30° down (`0–7s` stylus draws two clean architectural geometric curves across the glare-free matte E-Ink screen in direct dappled sunlight; `7–10s` hand sets stylus neatly onto the magnetic tablet edge). `END STATE`: Ultra-thin tablet + stylus resting in sunlit dappled shade.
+- **MOTION PROGRESSION:** - **Physics:** Matte screen shows zero specular glass glare; crisp dark graphite line appears cleanly directly beneath the moving stylus nib (`0` lag); dappled leaf shadows sway faintly across the table; stylus snaps cleanly onto the magnetic side edge at `8.0s`.
+- **0.00–7.00s — THE PAPER STROKE:** Hand glides the graphite stylus smoothly across the matte screen, sketching two clean geometric architectural lines in crisp black ink while dappled sunlight sways gently across the bezel. `END STATE`: Clean minimal sketch complete.
+- **7.00–10.00s — THE MAGNETIC DOCK:** Hand places the stylus neatly along the magnetic right edge of `@PRODUCT_REFERENCE` and exits cleanly through `10.00s`. `END STATE`: Sleek tablet + docked stylus hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` thin aluminum bezel and matte non-reflective screen (zero glossy iPad-like glare).
+2. Clean abstract architectural lines (zero gibberish AI handwriting).
+3. Natural 5-finger hand anatomy; zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: crisp, dry pencil-on-paper friction (`0.5–6.8s`), subtle crisp magnetic snap at `8.0s`, faint outdoor afternoon breeze. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

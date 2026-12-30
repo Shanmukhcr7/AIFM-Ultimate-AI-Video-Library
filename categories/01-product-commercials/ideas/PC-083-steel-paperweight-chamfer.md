@@ -42,11 +42,68 @@ At `0.00–2.50s`, a razor-thin specular highlight glides across the brushed ste
 - Single 8-second 100mm macro arc (`15°`)
 - Raw studio stillness only (quiet executive study room tone)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Stack of cream cotton stationery on a dark walnut executive desk.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Solid brushed stainless-steel geometric prism paperweight with mirror-polished 45° chamfers. Controls prism angles, brushed steel grain, and chamfer sheen only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Solid brushed stainless-steel geometric prism paperweight with mirror-polished 45° chamfers. Controls prism angles, brushed steel grain, and chamfer sheen only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic industrial-design commercial, ARRI Alexa 35 macro precision. Palette: brushed stainless steel (`#A8AEB4`), mirror chamfer (`#EFF3F6`), cream cotton paper (`#F2ECE1`), and dark walnut (`#362316`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Stack of cream cotton stationery on a dark walnut executive desk.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Steel prism centered on cream cotton paper stack on dark walnut; deep dark study shadow behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` geometric prism; zero extra desk clutter. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Controlled moving overhead `5000K` strip light sweeping left-to-right across the brushed steel faces and mirror-polished chamfers, paired with dark negative fill on both sides. **LOOK & GRADE:** Photorealistic industrial-design commercial, ARRI Alexa 35 macro precision. Palette: brushed stainless steel (`#A8AEB4`), mirror chamfer (`#EFF3F6`), cream cotton paper (`#F2ECE1`), and dark walnut (`#362316`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 100mm macro 15-degree arc (`0–8s`) as an overhead strip light sweeps smoothly across `@PRODUCT_REFERENCE`, making its mirror-polished chamfers gleam cleanly against brushed matte faces. `END STATE`: Sculptural steel prism centered on cream paper.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Stack of cream cotton stationery on a dark walnut executive desk.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Solid brushed stainless-steel geometric prism paperweight with mirror-polished 45° chamfers. Controls prism angles, brushed steel grain, and chamfer sheen only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Steel prism centered on cream cotton paper stack on dark walnut; deep dark study shadow behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` geometric prism; zero extra desk clutter.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic industrial-design commercial, ARRI Alexa 35 macro precision. Palette: brushed stainless steel (`#A8AEB4`), mirror chamfer (`#EFF3F6`), cream cotton paper (`#F2ECE1`), and dark walnut (`#362316`). Camera/Optics: 100mm true macro lens at prism elevation, shallow depth of field (`f/3.5`) keeping the front chamfer sharp, smooth 15-degree horizontal arc. Zero shake, zero digital zoom. Lighting: Controlled moving overhead `5000K` strip light sweeping left-to-right across the brushed steel faces and mirror-polished chamfers, paired with dark negative fill on both sides.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 100mm macro 15-degree arc (`0–8s`) as an overhead strip light sweeps smoothly across `@PRODUCT_REFERENCE`, making its mirror-polished chamfers gleam cleanly against brushed matte faces. `END STATE`: Sculptural steel prism centered on cream paper.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 100mm macro 15-degree arc (`0–8s`) as an overhead strip light sweeps smoothly across `@PRODUCT_REFERENCE`, making its mirror-polished chamfers gleam cleanly against brushed matte faces. `END STATE`: Sculptural steel prism centered on cream paper.
+- **MOTION PROGRESSION:** - **Physics:** Rigid machined steel prism sits heavy and immovable on cotton paper; anisotropic brushed metal grain and mirror chamfers reflect the sweeping strip light cleanly.
+- **0.00–4.00s — THE CHAMFER SWEEP:** Overhead strip light glides across the left brushed face onto the sharp 45° mirror chamfer. `END STATE`: Bright specular edge gleam.
+- **4.00–8.00s — THE PRISM SETTLE:** Camera completes the 15-degree arc to balanced 3/4 front alignment through `8.00s`. `END STATE`: Sculptural steel prism hero frame.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` geometric prism—zero melting edges or curved facets.
+2. Zero gibberish text on the cream stationery below.
+3. Zero disembodied hands and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw studio stillness only: serene dead-quiet executive study room tone. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

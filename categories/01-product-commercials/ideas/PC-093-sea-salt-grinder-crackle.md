@@ -42,11 +42,68 @@ At `0.00–2.50s`, bright morning sunlight backlights sparkling white sea salt c
 - Single 10-second 85mm macro-medium push-in (`8%`)
 - Raw production foley only (crisp ceramic-burr sea-salt crunch/grind at `1.5–6.5s`, quiet sunny breakfast stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit ceramic breakfast plate with avocado sourdough toast on warm oak.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Minimalist turned-ashwood salt mill with brushed-brass top cap. Controls wood cylinder silhouette, brass collar, and matte finish only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Minimalist turned-ashwood salt mill with brushed-brass top cap. Controls wood cylinder silhouette, brass collar, and matte finish only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic gourmet breakfast commercial, ARRI Alexa 35 120fps aesthetic. Palette: pale ashwood (`#D9CBB5`), brushed brass (`#C69D48`), vibrant avocado green (`#6F8E3D`), and crystal salt white (`#F5F7F8`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit ceramic breakfast plate with avocado sourdough toast on warm oak.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Ceramic plate with avocado sourdough centered lower-left on oak table; salt mill poised above right; sunlit kitchen blurred behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` wood-and-brass mill and single avocado toast plate; zero extra plates. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3600K` morning sunlight from back-left backlighting every falling sea-salt crystal so it sparkles brightly against the vibrant green avocado. **LOOK & GRADE:** Photorealistic gourmet breakfast commercial, ARRI Alexa 35 120fps aesthetic. Palette: pale ashwood (`#D9CBB5`), brushed brass (`#C69D48`), vibrant avocado green (`#6F8E3D`), and crystal salt white (`#F5F7F8`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm shot (`0–7s` `@PRODUCT_REFERENCE` twists cleanly in upper frame showering backlit sea-salt crystals onto emerald avocado toast; `7–10s` mill rests cleanly beside the breakfast plate). `END STATE`: Ashwood salt mill beside sparkling avocado toast.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit ceramic breakfast plate with avocado sourdough toast on warm oak.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Minimalist turned-ashwood salt mill with brushed-brass top cap. Controls wood cylinder silhouette, brass collar, and matte finish only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Ceramic plate with avocado sourdough centered lower-left on oak table; salt mill poised above right; sunlit kitchen blurred behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` wood-and-brass mill and single avocado toast plate; zero extra plates.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic gourmet breakfast commercial, ARRI Alexa 35 120fps aesthetic. Palette: pale ashwood (`#D9CBB5`), brushed brass (`#C69D48`), vibrant avocado green (`#6F8E3D`), and crystal salt white (`#F5F7F8`). Camera/Optics: 85mm macro-medium lens at plate elevation, shallow depth of field (`f/2.8`) keeping the falling sparkling salt crystals sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `3600K` morning sunlight from back-left backlighting every falling sea-salt crystal so it sparkles brightly against the vibrant green avocado.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm shot (`0–7s` `@PRODUCT_REFERENCE` twists cleanly in upper frame showering backlit sea-salt crystals onto emerald avocado toast; `7–10s` mill rests cleanly beside the breakfast plate). `END STATE`: Ashwood salt mill beside sparkling avocado toast.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm shot (`0–7s` `@PRODUCT_REFERENCE` twists cleanly in upper frame showering backlit sea-salt crystals onto emerald avocado toast; `7–10s` mill rests cleanly beside the breakfast plate). `END STATE`: Ashwood salt mill beside sparkling avocado toast.
+- **MOTION PROGRESSION:** - **Physics:** Crisp, dry white sea-salt flakes drop cleanly in 120fps slow motion from the base of the mill, landing lightly across the emerald avocado mash.
+- **0.00–7.00s — THE CRYSTAL SHOWER:** Hands twist the brass top smoothly (`1.5–6.5s`), showering sparkling backlit sea-salt crystals onto the avocado sourdough in 120fps slow motion. `END STATE`: Avocado sprinkled with glistening salt flakes.
+- **7.00–10.00s — THE BREAKFAST SETTLE:** Mill lowers cleanly beside the ceramic plate and hands exit frame through `10.00s`. `END STATE`: Salt mill + sparkling avocado toast hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` ashwood cylinder and brass cap.
+2. Natural 5-finger hand anatomy (`0–8s`).
+3. Crisp distinct salt crystals (never powdery flour clouds) and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw breakfast foley only: crisp, dry ceramic-burr sea-salt crunch/grind (`1.5–6.5s`), soft wood-on-oak set (`8.0s`), quiet morning stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

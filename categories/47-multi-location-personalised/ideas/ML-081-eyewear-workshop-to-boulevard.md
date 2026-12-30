@@ -42,12 +42,83 @@ At `0.0s`, warm workshop sun illuminates translucent amber-tortoiseshell acetate
 - 4 x 5-second clips stitched in craft-to-street progression.
 - Explicit user consent documented for `@PERSON_REFERENCE` and `@VOICE_REFERENCE`.
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — 4 plates (sunlit eyewear acetate workshop, wooden barrel-tumbling polishing room, minimalist optical showroom, golden-hour European-style tree-lined boulevard).)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Handcrafted tortoiseshell acetate sunglasses (held open or folded—never worn over eyes).); `@OUTFIT_REFERENCE` (Tailored crisp sand linen blazer over matte black crewneck tee.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0–5s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Tailored crisp sand linen blazer over matte black crewneck tee.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic luxury fashion commercial, warm amber acetate tones, minimalist white showroom, golden-hour boulevard depth.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 4 plates (sunlit eyewear acetate workshop, wooden barrel-tumbling polishing room, minimalist optical showroom, golden-hour European-style tree-lined boulevard).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Eyewear craft workshop; translucent tortoiseshell acetate sheets blurred 1.5m behind.
+- **Scene 2:** Quiet finishing studio; wooden polishing barrels blurred 1.5m behind.
+- **Scene 3:** Minimalist optical showroom; `@PRODUCT_REFERENCE` tortoiseshell sunglasses held cleanly at chest-right.
+- **Scene 4:** Golden-hour tree-lined city boulevard; blurred café awnings and warm sunlight 15m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scenes 1–3:** Crisp neutral studio daylight (`5000K`) highlighting translucent acetate warmth.
+- **Scene 4:** Golden-hour street sun (`3600K`) rimming sand blazer shoulders. **LOOK & GRADE:** Photorealistic luxury fashion commercial, warm amber acetate tones, minimalist white showroom, golden-hour boulevard depth. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–5s) — Acetate Workshop:** Stands beside translucent tortoiseshell acetate blocks blurred behind, speaks Line 1. `END STATE`: Confident nod, `65mm` chest-up.
 - **Scene 2 (5–10s) — Polishing Room:** Walks calmly past wooden tumbling barrels blurred 1.5m behind, speaks Line 2. `END STATE`: Smooth stride, relaxed smile.
 - **Scene 3 (10–15s) — Optical Showroom:** Holds `@PRODUCT_REFERENCE` sunglasses cleanly by temple edge at chest-right, speaks Line 3. `END STATE`: Frame steady, acetate glow crisp.
 - **Scene 4 (15–20s) — Golden-Hour Boulevard:** Walks calmly along sunlit tree-lined boulevard holding folded `@PRODUCT_REFERENCE` lightly below chest (eyes unobstructed), speaks Line 4 CTA. `END STATE`: Effortless warm smile, golden street bokeh behind.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–5s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Tailored crisp sand linen blazer over matte black crewneck tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 plates (sunlit eyewear acetate workshop, wooden barrel-tumbling polishing room, minimalist optical showroom, golden-hour European-style tree-lined boulevard).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Handcrafted tortoiseshell acetate sunglasses (held open or folded—never worn over eyes).).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Scene 1:** Eyewear craft workshop; translucent tortoiseshell acetate sheets blurred 1.5m behind.
+- **Scene 2:** Quiet finishing studio; wooden polishing barrels blurred 1.5m behind.
+- **Scene 3:** Minimalist optical showroom; `@PRODUCT_REFERENCE` tortoiseshell sunglasses held cleanly at chest-right.
+- **Scene 4:** Golden-hour tree-lined city boulevard; blurred café awnings and warm sunlight 15m behind.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury fashion commercial, warm amber acetate tones, minimalist white showroom, golden-hour boulevard depth. Camera/Optics: `65mm` spherical lens, `f/2.0`, chest-up framing locked across all four cuts, smooth `0.45 m/s` gimbal glide, creamy bokeh. Lighting: - **Scenes 1–3:** Crisp neutral studio daylight (`5000K`) highlighting translucent acetate warmth.
+- **Scene 4:** Golden-hour street sun (`3600K`) rimming sand blazer shoulders.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (— Acetate Workshop:** Stands beside translucent tortoiseshell acetate blocks blurred behind, speaks Line 1. `END STATE`: Confident nod, `65mm` chest-up. - **Scene 2 (5–10s) — Polishing Room:** Walks calmly past wooden tumbling barrels blurred 1.5m behind, speaks Line 2. `END STATE`: Smooth stride, relaxed smile. - **Scene 3 (10–15s) — Optical Showroom:** Holds `@PRODUCT_REFERENCE` sunglasses cleanly by temple edge at chest-right, speaks Line 3. `END STATE`: Frame steady, acetate glow crisp. - **Scene 4 (15–20s) — Golden-Hour Boulevard:** Walks calmly along sunlit tree-lined boulevard holding folded `@PRODUCT_REFERENCE` lightly below chest (eyes unobstructed), speaks Line 4 CTA. `END STATE`: Effortless warm smile, golden street bokeh behind.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–5s — SCENE 1 BEAT:** — Acetate Workshop:** Stands beside translucent tortoiseshell acetate blocks blurred behind, speaks Line 1. `END STATE`: Confident nod, `65mm` chest-up. - **Scene 2 (5–10s) — Polishing Room:** Walks calmly past wooden tumbling barrels blurred 1.5m behind, speaks Line 2. `END STATE`: Smooth stride, relaxed smile. - **Scene 3 (10–15s) — Optical Showroom:** Holds `@PRODUCT_REFERENCE` sunglasses cleanly by temple edge at chest-right, speaks Line 3. `END STATE`: Frame steady, acetate glow crisp. - **Scene 4 (15–20s) — Golden-Hour Boulevard:** Walks calmly along sunlit tree-lined boulevard holding folded `@PRODUCT_REFERENCE` lightly below chest (eyes unobstructed), speaks Line 4 CTA. `END STATE`: Effortless warm smile, golden street bokeh behind.
+- **MOTION PROGRESSION:** - `0.0–5.0s`: Speaks Line 1 calmly in eyewear workshop. `END STATE`: Poised posture, `65mm` chest-up.
+- **HARD CUT (5.0s)** to Scene 2: `5.0–10.0s`: Walks smoothly past polishing barrels speaking Line 2. `END STATE`: Confident stride, soft smile.
+- **HARD CUT (10.0s)** to Scene 3: `10.0–15.0s`: Presents `@PRODUCT_REFERENCE` sunglasses cleanly at chest-right, speaks Line 3. `END STATE`: Frame steady, hinges crisp.
+- **HARD CUT (15.0s)** to Scene 4: `15.0–20.0s`: Walks along golden-hour boulevard speaking Line 4 CTA. `END STATE`: Warm stylish smile, golden bokeh behind.
+- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+No identity drift, no grey studio backdrop bleed, no sunglasses covering eyes, no warped eyewear temples or asymmetric lenses on `@PRODUCT_REFERENCE`, no watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production audio only: `@VOICE_REFERENCE` smooth close-mic vocal, soft workshop air (`0–5s`), quiet footsteps (`6s`), crisp acetate hinge fold (`11s`), gentle golden-hour boulevard murmur (`15–20s`), no background music.
 
 ## Main Production Prompt
 

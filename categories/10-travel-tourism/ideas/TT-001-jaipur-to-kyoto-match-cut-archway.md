@@ -43,6 +43,33 @@ In the first 2 seconds (`0.00–2.00s`), the camera glides briskly behind `@PERS
 - 4 chained 5-second shots (or Seedance multi-shot pass) joined by hard editorial cuts on peak forward motion
 - Raw production footsteps/ambience + subtle wind/transition whoosh (no overpowering music required)
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel 16:9 character sheet of the solo traveler. Controls facial identity (for final turn), hair, and body proportions only.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Optional location anchors for Jaipur courtyard, Kyoto bamboo path, coastal arch, and lantern alley.)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Sand-colored linen overshirt, dark olive trousers, and tan canvas daypack. Controls wardrobe and backpack silhouette across all 4 locations.)
+- **Total Scenes Required:** 4 scene(s) (Scene 1: 0.00–5.00s, Scene 2: 5.00–10.00s, Scene 3: 10.00–15.00s, Scene 4: 15.00–20.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel 16:9 character sheet of the solo traveler. Controls facial identity (for final turn), hair, and body proportions only.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel 16:9 character sheet of the solo traveler. Controls facial identity (for final turn), hair, and body proportions only.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Sand-colored linen overshirt, dark olive trousers, and tan canvas daypack. Controls wardrobe and backpack silhouette across all 4 locations.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic vertical travel cinema, ARRI Alexa 35 aesthetic, 24fps with 180-degree shutter motion blur and subtle organic grain. Color grade transitions cleanly per location: Jaipur warm terracotta-gold (`#D98A6C` / `#E8B878`), Kyoto cool jade-emerald (`#3E6B52` / `#A7C4B5`), Coastal crisp azure (`#2B7A9B`), and Night Alley glowing amber tungsten (`#E09038` / `#1A1D24`).
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Optional location anchors for Jaipur courtyard, Kyoto bamboo path, coastal arch, and lantern alley.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Traveler always centered horizontally in the middle third of the 9:16 frame, walking away from camera along a straight central axis; architectural archways/corridors frame him symmetrically left and right.
+- **Prop Continuity:** Exact same sand linen overshirt, dark olive trousers, and tan canvas backpack on every frame. No backpack straps disappearing, no luggage swaps. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Shot 1: Warm golden-hour sun from camera-left casting long diagonal sandstone shadows. Shot 2: Soft diffused cool morning light filtering through tall bamboo canopy. Shot 3: Crisp coastal daylight with bright sea bounce. Shot 4: Warm `2700K` practical paper-lantern glow reflecting off damp cobblestones. **LOOK & GRADE:** Photorealistic vertical travel cinema, ARRI Alexa 35 aesthetic, 24fps with 180-degree shutter motion blur and subtle organic grain. Color grade transitions cleanly per location: Jaipur warm terracotta-gold (`#D98A6C` / `#E8B878`), Kyoto cool jade-emerald (`#3E6B52` / `#A7C4B5`), Coastal crisp azure (`#2B7A9B`), and Night Alley glowing amber tungsten (`#E09038` / `#1A1D24`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–5.00s`):
@@ -60,6 +87,167 @@ Description: Coastal Cliff — Hard match-cut exiting a weathered stone arch ove
 Scene 4 (`15.00–20.00s`):
 Duration: 5 seconds.
 Description: Night Lantern Alley — Hard match-cut gliding past warm amber lanterns over glistening wet cobblestones; `@PERSON_REFERENCE` pauses and turns 3/4 back toward camera. `END STATE`: Calm eye-level portrait hold with clean upper-frame space for destination title.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–5.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Sand-colored linen overshirt, dark olive trousers, and tan canvas daypack. Controls wardrobe and backpack silhouette across all 4 locations.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Optional location anchors for Jaipur courtyard, Kyoto bamboo path, coastal arch, and lantern alley.; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Traveler always centered horizontally in the middle third of the 9:16 frame, walking away from camera along a straight central axis; architectural archways/corridors frame him symmetrically left and right.
+- **Prop Continuity:** Exact same sand linen overshirt, dark olive trousers, and tan canvas backpack on every frame. No backpack straps disappearing, no luggage swaps.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic vertical travel cinema, ARRI Alexa 35 aesthetic, 24fps with 180-degree shutter motion blur and subtle organic grain. Color grade transitions cleanly per location: Jaipur warm terracotta-gold (`#D98A6C` / `#E8B878`), Kyoto cool jade-emerald (`#3E6B52` / `#A7C4B5`), Coastal crisp azure (`#2B7A9B`), and Night Alley glowing amber tungsten (`#E09038` / `#1A1D24`). Camera/Optics: 35mm wide-angle rectilinear spherical lens in vertical 9:16 framing, eye-level gimbal tracking shot following 1.5 meters behind `@PERSON_REFERENCE`. Hard editorial cuts at `5.00s`, `10.00s`, and `15.00s` on peak forward velocity; zero focal-length jumps, zero digital zoom, zero artificial whip-blur overlays. Lighting: Shot 1: Warm golden-hour sun from camera-left casting long diagonal sandstone shadows. Shot 2: Soft diffused cool morning light filtering through tall bamboo canopy. Shot 3: Crisp coastal daylight with bright sea bounce. Shot 4: Warm `2700K` practical paper-lantern glow reflecting off damp cobblestones.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Duration: 5 seconds. Description: Jaipur — Eye-level 35mm gimbal follow behind `@PERSON_REFERENCE` walking briskly toward a symmetrical scalloped pink sandstone archway at golden hour. `END STATE`: Traveler centered inside the archway threshold as camera accelerates into the doorway.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–5.00s — SCENE 1 BEAT:** Duration: 5 seconds. Description: Jaipur — Eye-level 35mm gimbal follow behind `@PERSON_REFERENCE` walking briskly toward a symmetrical scalloped pink sandstone archway at golden hour. `END STATE`: Traveler centered inside the archway threshold as camera accelerates into the doorway.
+- **MOTION PROGRESSION:** - **Physics:** Natural human walking gait with realistic shoulder sway, heel-to-toe weight transfer, linen shirt folds creasing across the back under the backpack straps, and gentle hair movement in breeze.
+- **0.00–5.00s — SHOT 1 (JAIPUR ARCH):** Gimbal tracks behind `@PERSON_REFERENCE` walking briskly toward a symmetrical carved pink sandstone archway; camera accelerates slightly in the last `1.0s` into the arch center. `END STATE`: Archway walls filling left/right edges, traveler centered. HARD CUT.
+- **5.00–10.00s — SHOT 2 (KYOTO BAMBOO):** Emerging at identical centered scale into a misty green bamboo stone path in cool morning light, matching walking stride seamlessly. `END STATE`: Traveler centered between tall bamboo stalks. HARD CUT.
+- **10.00–15.00s — SHOT 3 (COASTAL ARCH):** Exiting a weathered stone arch overlooking turquoise waves; traveler slows slightly at the coastal terrace. `END STATE`: Traveler centered against bright sea horizon. HARD CUT.
+- **15.00–20.00s — SHOT 4 (LANTERN ALLEY):** Gliding into a warm amber lantern-lit alley over wet cobblestones; at `17.0s` traveler pauses, turns 3/4 back toward camera with a calm, genuine smile, and holds through `20.00s`. `END STATE`: Clean 3/4 portrait with headroom for title overlay.
+- **END STATE:** Clean, stable composition at `5.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Exactly one traveler (`@PERSON_REFERENCE`) in identical `@OUTFIT_REFERENCE` and tan canvas backpack across all 20 seconds.
+2. Symmetrical centered framing in the middle third maintained across all 4 shots so match cuts align cleanly.
+3. Zero focal-length shifts, zero outfit color changes, and zero distorted background pedestrians.
+4. No studio grey backdrop bleed and no CGI morphing between cuts.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw environmental sound design: rhythmic footsteps morphing seamlessly from dry sandstone (`0–5s`) to damp gravel (`5–10s`) to stone terrace (`10–15s`) to wet cobblestones (`15–20s`), subtle bamboo wind rustle, distant coastal surf, and soft evening alley murmur. No narrator, no subtitles.
+
+### Scene 2 Prompt (`5.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Sand-colored linen overshirt, dark olive trousers, and tan canvas daypack. Controls wardrobe and backpack silhouette across all 4 locations.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Optional location anchors for Jaipur courtyard, Kyoto bamboo path, coastal arch, and lantern alley.; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Traveler always centered horizontally in the middle third of the 9:16 frame, walking away from camera along a straight central axis; architectural archways/corridors frame him symmetrically left and right.
+- **Prop Continuity:** Exact same sand linen overshirt, dark olive trousers, and tan canvas backpack on every frame. No backpack straps disappearing, no luggage swaps.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic vertical travel cinema, ARRI Alexa 35 aesthetic, 24fps with 180-degree shutter motion blur and subtle organic grain. Color grade transitions cleanly per location: Jaipur warm terracotta-gold (`#D98A6C` / `#E8B878`), Kyoto cool jade-emerald (`#3E6B52` / `#A7C4B5`), Coastal crisp azure (`#2B7A9B`), and Night Alley glowing amber tungsten (`#E09038` / `#1A1D24`). Camera/Optics: 35mm wide-angle rectilinear spherical lens in vertical 9:16 framing, eye-level gimbal tracking shot following 1.5 meters behind `@PERSON_REFERENCE`. Hard editorial cuts at `5.00s`, `10.00s`, and `15.00s` on peak forward velocity; zero focal-length jumps, zero digital zoom, zero artificial whip-blur overlays. Lighting: Shot 1: Warm golden-hour sun from camera-left casting long diagonal sandstone shadows. Shot 2: Soft diffused cool morning light filtering through tall bamboo canopy. Shot 3: Crisp coastal daylight with bright sea bounce. Shot 4: Warm `2700K` practical paper-lantern glow reflecting off damp cobblestones.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (Duration: 5 seconds. Description: Kyoto — Hard match-cut emerging at identical centered scale into a cool emerald bamboo corridor with damp stone pavers and morning mist. `END STATE`: Traveler centered in the middle third walking forward at matching stride.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **5.00–10.00s — SCENE 2 BEAT:** Duration: 5 seconds. Description: Kyoto — Hard match-cut emerging at identical centered scale into a cool emerald bamboo corridor with damp stone pavers and morning mist. `END STATE`: Traveler centered in the middle third walking forward at matching stride.
+- **MOTION PROGRESSION:** - **Physics:** Natural human walking gait with realistic shoulder sway, heel-to-toe weight transfer, linen shirt folds creasing across the back under the backpack straps, and gentle hair movement in breeze.
+- **0.00–5.00s — SHOT 1 (JAIPUR ARCH):** Gimbal tracks behind `@PERSON_REFERENCE` walking briskly toward a symmetrical carved pink sandstone archway; camera accelerates slightly in the last `1.0s` into the arch center. `END STATE`: Archway walls filling left/right edges, traveler centered. HARD CUT.
+- **5.00–10.00s — SHOT 2 (KYOTO BAMBOO):** Emerging at identical centered scale into a misty green bamboo stone path in cool morning light, matching walking stride seamlessly. `END STATE`: Traveler centered between tall bamboo stalks. HARD CUT.
+- **10.00–15.00s — SHOT 3 (COASTAL ARCH):** Exiting a weathered stone arch overlooking turquoise waves; traveler slows slightly at the coastal terrace. `END STATE`: Traveler centered against bright sea horizon. HARD CUT.
+- **15.00–20.00s — SHOT 4 (LANTERN ALLEY):** Gliding into a warm amber lantern-lit alley over wet cobblestones; at `17.0s` traveler pauses, turns 3/4 back toward camera with a calm, genuine smile, and holds through `20.00s`. `END STATE`: Clean 3/4 portrait with headroom for title overlay.
+- **END STATE:** Clean, stable composition at `10.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Exactly one traveler (`@PERSON_REFERENCE`) in identical `@OUTFIT_REFERENCE` and tan canvas backpack across all 20 seconds.
+2. Symmetrical centered framing in the middle third maintained across all 4 shots so match cuts align cleanly.
+3. Zero focal-length shifts, zero outfit color changes, and zero distorted background pedestrians.
+4. No studio grey backdrop bleed and no CGI morphing between cuts.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw environmental sound design: rhythmic footsteps morphing seamlessly from dry sandstone (`0–5s`) to damp gravel (`5–10s`) to stone terrace (`10–15s`) to wet cobblestones (`15–20s`), subtle bamboo wind rustle, distant coastal surf, and soft evening alley murmur. No narrator, no subtitles.
+
+### Scene 3 Prompt (`10.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 2 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Sand-colored linen overshirt, dark olive trousers, and tan canvas daypack. Controls wardrobe and backpack silhouette across all 4 locations.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Optional location anchors for Jaipur courtyard, Kyoto bamboo path, coastal arch, and lantern alley.; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Traveler always centered horizontally in the middle third of the 9:16 frame, walking away from camera along a straight central axis; architectural archways/corridors frame him symmetrically left and right.
+- **Prop Continuity:** Exact same sand linen overshirt, dark olive trousers, and tan canvas backpack on every frame. No backpack straps disappearing, no luggage swaps.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic vertical travel cinema, ARRI Alexa 35 aesthetic, 24fps with 180-degree shutter motion blur and subtle organic grain. Color grade transitions cleanly per location: Jaipur warm terracotta-gold (`#D98A6C` / `#E8B878`), Kyoto cool jade-emerald (`#3E6B52` / `#A7C4B5`), Coastal crisp azure (`#2B7A9B`), and Night Alley glowing amber tungsten (`#E09038` / `#1A1D24`). Camera/Optics: 35mm wide-angle rectilinear spherical lens in vertical 9:16 framing, eye-level gimbal tracking shot following 1.5 meters behind `@PERSON_REFERENCE`. Hard editorial cuts at `5.00s`, `10.00s`, and `15.00s` on peak forward velocity; zero focal-length jumps, zero digital zoom, zero artificial whip-blur overlays. Lighting: Shot 1: Warm golden-hour sun from camera-left casting long diagonal sandstone shadows. Shot 2: Soft diffused cool morning light filtering through tall bamboo canopy. Shot 3: Crisp coastal daylight with bright sea bounce. Shot 4: Warm `2700K` practical paper-lantern glow reflecting off damp cobblestones.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 3 (Duration: 5 seconds. Description: Coastal Cliff — Hard match-cut exiting a weathered stone arch overlooking turquoise sea waves. `END STATE`: Traveler centered near the cliff railing, raising a small ceramic cup slightly.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **10.00–15.00s — SCENE 3 BEAT:** Duration: 5 seconds. Description: Coastal Cliff — Hard match-cut exiting a weathered stone arch overlooking turquoise sea waves. `END STATE`: Traveler centered near the cliff railing, raising a small ceramic cup slightly.
+- **MOTION PROGRESSION:** - **Physics:** Natural human walking gait with realistic shoulder sway, heel-to-toe weight transfer, linen shirt folds creasing across the back under the backpack straps, and gentle hair movement in breeze.
+- **0.00–5.00s — SHOT 1 (JAIPUR ARCH):** Gimbal tracks behind `@PERSON_REFERENCE` walking briskly toward a symmetrical carved pink sandstone archway; camera accelerates slightly in the last `1.0s` into the arch center. `END STATE`: Archway walls filling left/right edges, traveler centered. HARD CUT.
+- **5.00–10.00s — SHOT 2 (KYOTO BAMBOO):** Emerging at identical centered scale into a misty green bamboo stone path in cool morning light, matching walking stride seamlessly. `END STATE`: Traveler centered between tall bamboo stalks. HARD CUT.
+- **10.00–15.00s — SHOT 3 (COASTAL ARCH):** Exiting a weathered stone arch overlooking turquoise waves; traveler slows slightly at the coastal terrace. `END STATE`: Traveler centered against bright sea horizon. HARD CUT.
+- **15.00–20.00s — SHOT 4 (LANTERN ALLEY):** Gliding into a warm amber lantern-lit alley over wet cobblestones; at `17.0s` traveler pauses, turns 3/4 back toward camera with a calm, genuine smile, and holds through `20.00s`. `END STATE`: Clean 3/4 portrait with headroom for title overlay.
+- **END STATE:** Clean, stable composition at `15.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Exactly one traveler (`@PERSON_REFERENCE`) in identical `@OUTFIT_REFERENCE` and tan canvas backpack across all 20 seconds.
+2. Symmetrical centered framing in the middle third maintained across all 4 shots so match cuts align cleanly.
+3. Zero focal-length shifts, zero outfit color changes, and zero distorted background pedestrians.
+4. No studio grey backdrop bleed and no CGI morphing between cuts.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw environmental sound design: rhythmic footsteps morphing seamlessly from dry sandstone (`0–5s`) to damp gravel (`5–10s`) to stone terrace (`10–15s`) to wet cobblestones (`15–20s`), subtle bamboo wind rustle, distant coastal surf, and soft evening alley murmur. No narrator, no subtitles.
+
+### Scene 4 Prompt (`15.00–20.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 3 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Sand-colored linen overshirt, dark olive trousers, and tan canvas daypack. Controls wardrobe and backpack silhouette across all 4 locations.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Optional location anchors for Jaipur courtyard, Kyoto bamboo path, coastal arch, and lantern alley.; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Traveler always centered horizontally in the middle third of the 9:16 frame, walking away from camera along a straight central axis; architectural archways/corridors frame him symmetrically left and right.
+- **Prop Continuity:** Exact same sand linen overshirt, dark olive trousers, and tan canvas backpack on every frame. No backpack straps disappearing, no luggage swaps.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic vertical travel cinema, ARRI Alexa 35 aesthetic, 24fps with 180-degree shutter motion blur and subtle organic grain. Color grade transitions cleanly per location: Jaipur warm terracotta-gold (`#D98A6C` / `#E8B878`), Kyoto cool jade-emerald (`#3E6B52` / `#A7C4B5`), Coastal crisp azure (`#2B7A9B`), and Night Alley glowing amber tungsten (`#E09038` / `#1A1D24`). Camera/Optics: 35mm wide-angle rectilinear spherical lens in vertical 9:16 framing, eye-level gimbal tracking shot following 1.5 meters behind `@PERSON_REFERENCE`. Hard editorial cuts at `5.00s`, `10.00s`, and `15.00s` on peak forward velocity; zero focal-length jumps, zero digital zoom, zero artificial whip-blur overlays. Lighting: Shot 1: Warm golden-hour sun from camera-left casting long diagonal sandstone shadows. Shot 2: Soft diffused cool morning light filtering through tall bamboo canopy. Shot 3: Crisp coastal daylight with bright sea bounce. Shot 4: Warm `2700K` practical paper-lantern glow reflecting off damp cobblestones.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 4 (Duration: 5 seconds. Description: Night Lantern Alley — Hard match-cut gliding past warm amber lanterns over glistening wet cobblestones; `@PERSON_REFERENCE` pauses and turns 3/4 back toward camera. `END STATE`: Calm eye-level portrait hold with clean upper-frame space for destination title.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **15.00–20.00s — SCENE 4 BEAT:** Duration: 5 seconds. Description: Night Lantern Alley — Hard match-cut gliding past warm amber lanterns over glistening wet cobblestones; `@PERSON_REFERENCE` pauses and turns 3/4 back toward camera. `END STATE`: Calm eye-level portrait hold with clean upper-frame space for destination title.
+- **MOTION PROGRESSION:** - **Physics:** Natural human walking gait with realistic shoulder sway, heel-to-toe weight transfer, linen shirt folds creasing across the back under the backpack straps, and gentle hair movement in breeze.
+- **0.00–5.00s — SHOT 1 (JAIPUR ARCH):** Gimbal tracks behind `@PERSON_REFERENCE` walking briskly toward a symmetrical carved pink sandstone archway; camera accelerates slightly in the last `1.0s` into the arch center. `END STATE`: Archway walls filling left/right edges, traveler centered. HARD CUT.
+- **5.00–10.00s — SHOT 2 (KYOTO BAMBOO):** Emerging at identical centered scale into a misty green bamboo stone path in cool morning light, matching walking stride seamlessly. `END STATE`: Traveler centered between tall bamboo stalks. HARD CUT.
+- **10.00–15.00s — SHOT 3 (COASTAL ARCH):** Exiting a weathered stone arch overlooking turquoise waves; traveler slows slightly at the coastal terrace. `END STATE`: Traveler centered against bright sea horizon. HARD CUT.
+- **15.00–20.00s — SHOT 4 (LANTERN ALLEY):** Gliding into a warm amber lantern-lit alley over wet cobblestones; at `17.0s` traveler pauses, turns 3/4 back toward camera with a calm, genuine smile, and holds through `20.00s`. `END STATE`: Clean 3/4 portrait with headroom for title overlay.
+- **END STATE:** Clean, stable composition at `20.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Exactly one traveler (`@PERSON_REFERENCE`) in identical `@OUTFIT_REFERENCE` and tan canvas backpack across all 20 seconds.
+2. Symmetrical centered framing in the middle third maintained across all 4 shots so match cuts align cleanly.
+3. Zero focal-length shifts, zero outfit color changes, and zero distorted background pedestrians.
+4. No studio grey backdrop bleed and no CGI morphing between cuts.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw environmental sound design: rhythmic footsteps morphing seamlessly from dry sandstone (`0–5s`) to damp gravel (`5–10s`) to stone terrace (`10–15s`) to wet cobblestones (`15–20s`), subtle bamboo wind rustle, distant coastal surf, and soft evening alley murmur. No narrator, no subtitles.
 
 ## Main Production Prompt
 

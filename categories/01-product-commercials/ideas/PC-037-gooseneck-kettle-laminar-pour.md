@@ -42,11 +42,68 @@ At `0.00–2.50s`, a glowing backlit ribbon of hot water arcs silently from the 
 - Single 10-second 85mm macro-medium push-in (`10%`)
 - Raw production foley only (delicate quiet laminar water pour, soft morning stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark slate coffee bar in warm morning sunbeam.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Matte-black electric gooseneck kettle with walnut handle and slender S-spout. Controls body cone, spout curve, and walnut handle only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Matte-black electric gooseneck kettle with walnut handle and slender S-spout. Controls body cone, spout curve, and walnut handle only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic specialty coffee hardware commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte obsidian (`#1A1B1D`), warm walnut (`#634329`), backlit water silver (`#EAEFF2`), and morning amber (`#D99B4E`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark slate coffee bar in warm morning sunbeam.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Kettle positioned upper-right; slender water arc descending into lower-left glass server; dark slate background softly blurred.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` kettle and slender S-spout; zero wobbling lid. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3200K` backlight illuminating the thin backlit water ribbon and delicate steam wisps, balanced by soft cool fill on the matte powder-coat body. **LOOK & GRADE:** Photorealistic specialty coffee hardware commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte obsidian (`#1A1B1D`), warm walnut (`#634329`), backlit water silver (`#EAEFF2`), and morning amber (`#D99B4E`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm shot (`0–7s` `@PRODUCT_REFERENCE` tilts smoothly as a thin laminar hot-water stream arcs cleanly downward with subtle rising steam; `7–10s` kettle returns upright cleanly beside gentle steam). `END STATE`: Upright matte-black kettle in morning rim light.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark slate coffee bar in warm morning sunbeam.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Matte-black electric gooseneck kettle with walnut handle and slender S-spout. Controls body cone, spout curve, and walnut handle only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Kettle positioned upper-right; slender water arc descending into lower-left glass server; dark slate background softly blurred.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` kettle and slender S-spout; zero wobbling lid.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic specialty coffee hardware commercial, ARRI Alexa 35 120fps aesthetic. Palette: matte obsidian (`#1A1B1D`), warm walnut (`#634329`), backlit water silver (`#EAEFF2`), and morning amber (`#D99B4E`). Camera/Optics: 85mm spherical lens at spout elevation, shallow depth of field (`f/2.8`), subtle 10% push-in. Zero shake, zero digital zoom. Lighting: Warm `3200K` backlight illuminating the thin backlit water ribbon and delicate steam wisps, balanced by soft cool fill on the matte powder-coat body.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm shot (`0–7s` `@PRODUCT_REFERENCE` tilts smoothly as a thin laminar hot-water stream arcs cleanly downward with subtle rising steam; `7–10s` kettle returns upright cleanly beside gentle steam). `END STATE`: Upright matte-black kettle in morning rim light.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm shot (`0–7s` `@PRODUCT_REFERENCE` tilts smoothly as a thin laminar hot-water stream arcs cleanly downward with subtle rising steam; `7–10s` kettle returns upright cleanly beside gentle steam). `END STATE`: Upright matte-black kettle in morning rim light.
+- **MOTION PROGRESSION:** - **Physics:** Smooth, splash-free laminar water arc descending cleanly under gravity with subtle steam curling off the spout tip.
+- **0.00–7.00s — THE LAMINAR ARC:** Kettle tilts smoothly as a pencil-thin stream of hot water pours effortlessly downward through warm backlight. `END STATE`: Smooth unbroken arc.
+- **7.00–10.00s — THE RETURN:** Kettle levels cleanly upright as the stream cuts off with zero messy drips, holding steady through `10.00s`. `END STATE`: Sculptural upright kettle.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` kettle cone and S-spout—zero bending spout.
+2. Unbroken laminar water stream (`0–7s`) with zero messy splatter.
+3. Zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: delicate quiet laminar water trickle (`0.5–7.0s`) and serene morning kitchen stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

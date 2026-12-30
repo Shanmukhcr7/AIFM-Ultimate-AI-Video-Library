@@ -42,6 +42,30 @@ At `0.00–2.50s`, warm `2900K` lamp light gleams across knurled silver aluminum
 - 2 chained shots (`6s` weight placement + `9s` 100mm macro needle drop & spin)
 - Raw production foley only (solid weighted aluminum spindle seat at `3.0s`, gentle cue-lever click, authentic warm vinyl groove crackle)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Walnut-plinth audiophile turntable with spinning black 180g vinyl LP in warm evening room.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Heavy knurled brushed-aluminum cylindrical vinyl record stabilizer weight. Controls knurled grip, chamfered top, and silver finish only.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0.00–6.00s, Scene 2: 6.00–15.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Heavy knurled brushed-aluminum cylindrical vinyl record stabilizer weight. Controls knurled grip, chamfered top, and silver finish only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury audiophile commercial, ARRI Alexa 35 aesthetic. Palette: brushed silver aluminum (`#C4C9CE`), glossy black vinyl (`#141517`), warm walnut plinth (`#593A22`), and `2900K` lamp amber (`#E09C48`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Walnut-plinth audiophile turntable with spinning black 180g vinyl LP in warm evening room.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Shot 1: Center spindle and spinning black LP on walnut turntable. Shot 2: Tonearm stylus on right foreground, spinning `@PRODUCT_REFERENCE` stabilizer centered-left in soft midground bokeh.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` knurled aluminum weight and spinning black LP across both shots. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `2900K` evening floor-lamp light from back-left creating a crisp radial specular reflection sweeping across the spinning vinyl grooves and catching the knurled aluminum ridges. **LOOK & GRADE:** Photorealistic luxury audiophile commercial, ARRI Alexa 35 aesthetic. Palette: brushed silver aluminum (`#C4C9CE`), glossy black vinyl (`#141517`), warm walnut plinth (`#593A22`), and `2900K` lamp amber (`#E09C48`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–6.00s`):
@@ -51,6 +75,71 @@ Description: 65mm shot (`0–4.5s` clean hand lowers knurled `@PRODUCT_REFERENCE
 Scene 2 (`6.00–15.00s`):
 Duration: 9 seconds.
 Description: 100mm macro shot angled across the spinning vinyl grooves toward `@PRODUCT_REFERENCE` in the midground; tonearm stylus lowers gently onto the outer vinyl track (`8.5s`) as warm `2900K` light gleams across spinning grooves and knurled aluminum. `END STATE`: Needle tracking cleanly, stabilizer spinning smoothly.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–6.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Walnut-plinth audiophile turntable with spinning black 180g vinyl LP in warm evening room.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Heavy knurled brushed-aluminum cylindrical vinyl record stabilizer weight. Controls knurled grip, chamfered top, and silver finish only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Shot 1: Center spindle and spinning black LP on walnut turntable. Shot 2: Tonearm stylus on right foreground, spinning `@PRODUCT_REFERENCE` stabilizer centered-left in soft midground bokeh.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` knurled aluminum weight and spinning black LP across both shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury audiophile commercial, ARRI Alexa 35 aesthetic. Palette: brushed silver aluminum (`#C4C9CE`), glossy black vinyl (`#141517`), warm walnut plinth (`#593A22`), and `2900K` lamp amber (`#E09C48`). Camera/Optics: Shot 1: 65mm eye-level turntable shot. Shot 2: 100mm macro at vinyl-surface elevation with gentle 8% push-in. Hard cut at `6.00s`. Lighting: Warm `2900K` evening floor-lamp light from back-left creating a crisp radial specular reflection sweeping across the spinning vinyl grooves and catching the knurled aluminum ridges.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 6 seconds. Description: 65mm shot (`0–4.5s` clean hand lowers knurled `@PRODUCT_REFERENCE` smoothly onto the center spindle of a spinning black vinyl LP and exits; `4.5–6.0s` stabilizer spins smoothly centered). `END STATE`: Stabilizer spinning dead-true on LP center. HARD CUT.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–6.00s — SCENE 1 BEAT:** Duration: 6 seconds. Description: 65mm shot (`0–4.5s` clean hand lowers knurled `@PRODUCT_REFERENCE` smoothly onto the center spindle of a spinning black vinyl LP and exits; `4.5–6.0s` stabilizer spins smoothly centered). `END STATE`: Stabilizer spinning dead-true on LP center. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Heavy machined aluminum weight seats solidly on center spindle and rotates at steady `33⅓ RPM` with zero wobble; tonearm lowers slowly with damped hydraulic cueing onto the outer groove (`8.5s`).
+- **0.00–6.00s — THE SPINDLE SEAT:** Clean hand lowers `@PRODUCT_REFERENCE` steadily onto the center spindle (`3.0s`) and exits cleanly as the knurled weight spins dead-true. `END STATE`: Stabilizer spinning smoothly. HARD CUT.
+- **6.00–15.00s — THE NEEDLE DROP:** 100mm macro across spinning grooves with `@PRODUCT_REFERENCE` rotating smoothly behind; tonearm stylus lowers gently onto the vinyl edge (`8.5s`) and tracks smoothly through `15.00s`. `END STATE`: Needle in groove + spinning stabilizer.
+- **END STATE:** Clean, stable composition at `6.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` knurled aluminum cylinder spinning dead-true (zero eccentric wobble).
+2. Natural 5-finger hand anatomy in Shot 1 (`0–4.5s`).
+3. Zero gibberish text on record center label (covered cleanly by the aluminum weight) and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw hi-fi foley only: soft solid aluminum-on-spindle seat (`3.0s`), delicate cue-lever click (`7.0s`), gentle authentic analog vinyl lead-in crackle (`8.5–15.0s`). No background music track, no narrator, no subtitles.
+
+### Scene 2 Prompt (`6.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Walnut-plinth audiophile turntable with spinning black 180g vinyl LP in warm evening room.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Heavy knurled brushed-aluminum cylindrical vinyl record stabilizer weight. Controls knurled grip, chamfered top, and silver finish only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Shot 1: Center spindle and spinning black LP on walnut turntable. Shot 2: Tonearm stylus on right foreground, spinning `@PRODUCT_REFERENCE` stabilizer centered-left in soft midground bokeh.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` knurled aluminum weight and spinning black LP across both shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury audiophile commercial, ARRI Alexa 35 aesthetic. Palette: brushed silver aluminum (`#C4C9CE`), glossy black vinyl (`#141517`), warm walnut plinth (`#593A22`), and `2900K` lamp amber (`#E09C48`). Camera/Optics: Shot 1: 65mm eye-level turntable shot. Shot 2: 100mm macro at vinyl-surface elevation with gentle 8% push-in. Hard cut at `6.00s`. Lighting: Warm `2900K` evening floor-lamp light from back-left creating a crisp radial specular reflection sweeping across the spinning vinyl grooves and catching the knurled aluminum ridges.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 2 (Duration: 9 seconds. Description: 100mm macro shot angled across the spinning vinyl grooves toward `@PRODUCT_REFERENCE` in the midground; tonearm stylus lowers gently onto the outer vinyl track (`8.5s`) as warm `2900K` light gleams across spinning grooves and knurled aluminum. `END STATE`: Needle tracking cleanly, stabilizer spinning smoothly.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **6.00–15.00s — SCENE 2 BEAT:** Duration: 9 seconds. Description: 100mm macro shot angled across the spinning vinyl grooves toward `@PRODUCT_REFERENCE` in the midground; tonearm stylus lowers gently onto the outer vinyl track (`8.5s`) as warm `2900K` light gleams across spinning grooves and knurled aluminum. `END STATE`: Needle tracking cleanly, stabilizer spinning smoothly.
+- **MOTION PROGRESSION:** - **Physics:** Heavy machined aluminum weight seats solidly on center spindle and rotates at steady `33⅓ RPM` with zero wobble; tonearm lowers slowly with damped hydraulic cueing onto the outer groove (`8.5s`).
+- **0.00–6.00s — THE SPINDLE SEAT:** Clean hand lowers `@PRODUCT_REFERENCE` steadily onto the center spindle (`3.0s`) and exits cleanly as the knurled weight spins dead-true. `END STATE`: Stabilizer spinning smoothly. HARD CUT.
+- **6.00–15.00s — THE NEEDLE DROP:** 100mm macro across spinning grooves with `@PRODUCT_REFERENCE` rotating smoothly behind; tonearm stylus lowers gently onto the vinyl edge (`8.5s`) and tracks smoothly through `15.00s`. `END STATE`: Needle in groove + spinning stabilizer.
+- **END STATE:** Clean, stable composition at `15.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` knurled aluminum cylinder spinning dead-true (zero eccentric wobble).
+2. Natural 5-finger hand anatomy in Shot 1 (`0–4.5s`).
+3. Zero gibberish text on record center label (covered cleanly by the aluminum weight) and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw hi-fi foley only: soft solid aluminum-on-spindle seat (`3.0s`), delicate cue-lever click (`7.0s`), gentle authentic analog vinyl lead-in crackle (`8.5–15.0s`). No background music track, no narrator, no subtitles.
 
 ## Main Production Prompt
 

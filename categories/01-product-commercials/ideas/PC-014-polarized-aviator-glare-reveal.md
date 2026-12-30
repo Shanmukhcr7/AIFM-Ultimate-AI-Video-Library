@@ -42,11 +42,69 @@ At `0.00–3.00s`, bright blinding sun reflections shimmer off wet coastal aspha
 - Single 10-second POV transition (or 2 chained 5s segments)
 - Raw coastal foley only (gentle coastal wind, crisp hinge unfold click)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit coastal highway overlook with sparkling ocean horizon.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Brushed-gold titanium aviator sunglasses with dark olive-green polarized lenses. Controls frame bridge, temple arms, and lens tint only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Brushed-gold titanium aviator sunglasses with dark olive-green polarized lenses. Controls frame bridge, temple arms, and lens tint only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic summer eyewear commercial, ARRI Alexa 35 optical clarity. Palette transitions from washed-out bright afternoon glare (`#F5F2E8`) to rich polarized olive-cobalt contrast (`#1D4E6B` ocean, `#2C3E2D` lens tint, `#C5A059` brushed gold frame). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit coastal highway overlook with sparkling ocean horizon.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Coastal highway guard-rail and sparkling ocean horizon centered in midground/background; `@PRODUCT_REFERENCE` rises cleanly from lower frame (`3.0s`) into foreground alignment (`6.0s`).
+- **Prop Continuity:** Exact same brushed-gold double-bridge aviator frame and dark olive-green lenses; zero frame warping. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Bright high-contrast afternoon coastal sun (`5400K`) reflecting off wet asphalt and ocean water (`0–3s`), transforming into rich, balanced, glare-free saturated color through the polarized lens (`6.5–10s`). **LOOK & GRADE:** Photorealistic summer eyewear commercial, ARRI Alexa 35 optical clarity. Palette transitions from washed-out bright afternoon glare (`#F5F2E8`) to rich polarized olive-cobalt contrast (`#1D4E6B` ocean, `#2C3E2D` lens tint, `#C5A059` brushed gold frame). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 35mm POV shot looking toward a bright sunlit coastal road (`0–3s` harsh sun glare); (`3–6.5s`) `@PRODUCT_REFERENCE` rises smoothly into foreground until one dark olive-green polarized lens aligns across the entire frame, cutting glare into rich deep contrast (`6.5–10s`). `END STATE`: Crisp glare-free ocean horizon framed through the subtle gold rim edge.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit coastal highway overlook with sparkling ocean horizon.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Brushed-gold titanium aviator sunglasses with dark olive-green polarized lenses. Controls frame bridge, temple arms, and lens tint only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Coastal highway guard-rail and sparkling ocean horizon centered in midground/background; `@PRODUCT_REFERENCE` rises cleanly from lower frame (`3.0s`) into foreground alignment (`6.0s`).
+- **Prop Continuity:** Exact same brushed-gold double-bridge aviator frame and dark olive-green lenses; zero frame warping.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic summer eyewear commercial, ARRI Alexa 35 optical clarity. Palette transitions from washed-out bright afternoon glare (`#F5F2E8`) to rich polarized olive-cobalt contrast (`#1D4E6B` ocean, `#2C3E2D` lens tint, `#C5A059` brushed gold frame). Camera/Optics: 35mm spherical lens at eye level, locked forward coastal view (`0–3s`), rack-focusing gently as `@PRODUCT_REFERENCE` enters foreground (`3–6s`) and settles with the right lens filling the frame cleanly (`6.5–10s`). Zero shake, zero digital zoom. Lighting: Bright high-contrast afternoon coastal sun (`5400K`) reflecting off wet asphalt and ocean water (`0–3s`), transforming into rich, balanced, glare-free saturated color through the polarized lens (`6.5–10s`).
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 35mm POV shot looking toward a bright sunlit coastal road (`0–3s` harsh sun glare); (`3–6.5s`) `@PRODUCT_REFERENCE` rises smoothly into foreground until one dark olive-green polarized lens aligns across the entire frame, cutting glare into rich deep contrast (`6.5–10s`). `END STATE`: Crisp glare-free ocean horizon framed through the subtle gold rim edge.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 35mm POV shot looking toward a bright sunlit coastal road (`0–3s` harsh sun glare); (`3–6.5s`) `@PRODUCT_REFERENCE` rises smoothly into foreground until one dark olive-green polarized lens aligns across the entire frame, cutting glare into rich deep contrast (`6.5–10s`). `END STATE`: Crisp glare-free ocean horizon framed through the subtle gold rim edge.
+- **MOTION PROGRESSION:** - **Physics:** Rigid titanium frame rises smoothly with steady vertical control; optical polarization cleanly eliminates harsh white specular glare on water and road the moment the lens covers the sensor.
+- **0.00–3.00s — THE GLARE HOOK:** Bright harsh afternoon sun glare shimmers off the coastal road and ocean water. `END STATE`: High-glare coastal view.
+- **3.00–6.50s — THE POLARIZED RISE:** `@PRODUCT_REFERENCE` rises smoothly into foreground; viewers see the stark contrast between bright glare outside the frame and crisp rich color inside the dark olive lens. `END STATE`: Right lens centered over camera.
+- **6.50–10.00s — THE CLARITY HOLD:** Sunglasses settle cleanly at eye level, framing deep cobalt ocean and crisp clouds with zero glare through `10.00s`. `END STATE`: Crisp polarized horizon framed by brushed-gold rim.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` double-bridge aviator frame—zero bending metal.
+2. Clear contrast difference: washed glare outside the lens vs. rich glare-free clarity through the lens.
+3. Zero disembodied fingers blocking the center lens; zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw coastal foley only: light ocean breeze (`0–10s`) with a subtle crisp titanium hinge unfold click at `2.8s`. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

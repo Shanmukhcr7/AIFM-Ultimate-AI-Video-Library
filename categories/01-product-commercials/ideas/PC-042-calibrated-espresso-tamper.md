@@ -42,11 +42,68 @@ At `0.00–2.50s`, loose dark espresso grounds compress smoothly beneath `@PRODU
 - Single 8-second 85mm macro shot
 - Raw production foley only (dense coffee-ground crunch, crisp spring click at `3.5s`, soft portafilter resonance)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark rubber tamping mat on a walnut espresso bar.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Turned walnut-handle espresso tamper with brushed stainless-steel self-leveling collar. Controls walnut handle, steel collar, and tamper base only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Turned walnut-handle espresso tamper with brushed stainless-steel self-leveling collar. Controls walnut handle, steel collar, and tamper base only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic specialty coffee commercial, ARRI Alexa 35 macro clarity. Palette: dark espresso grounds (`#2A170E`), turned walnut (`#5C3B22`), brushed stainless steel (`#B8BDC2`), and matte rubber mat (`#18191B`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark rubber tamping mat on a walnut espresso bar.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Portafilter basket centered on dark rubber tamping mat; tamper centered vertically above basket; warm cafe background softly out of focus.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` walnut-and-steel tamper and single portafilter; zero coffee grounds exploding wildly out of basket. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3400K` directional morning key from camera-left grazing the fine espresso powder texture and brushed steel collar, with soft bounce fill on camera-right. **LOOK & GRADE:** Photorealistic specialty coffee commercial, ARRI Alexa 35 macro clarity. Palette: dark espresso grounds (`#2A170E`), turned walnut (`#5C3B22`), brushed stainless steel (`#B8BDC2`), and matte rubber mat (`#18191B`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 85mm macro shot (`0–4.5s` clean hand presses `@PRODUCT_REFERENCE` straight down onto heaped espresso grounds until steel collar seats flush with a crisp click; `4.5–8.0s` hand lifts tamper cleanly aside revealing a mirror-flat polished coffee puck). `END STATE`: Mirror-flat coffee puck beside upright tamper.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark rubber tamping mat on a walnut espresso bar.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Turned walnut-handle espresso tamper with brushed stainless-steel self-leveling collar. Controls walnut handle, steel collar, and tamper base only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Portafilter basket centered on dark rubber tamping mat; tamper centered vertically above basket; warm cafe background softly out of focus.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` walnut-and-steel tamper and single portafilter; zero coffee grounds exploding wildly out of basket.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic specialty coffee commercial, ARRI Alexa 35 macro clarity. Palette: dark espresso grounds (`#2A170E`), turned walnut (`#5C3B22`), brushed stainless steel (`#B8BDC2`), and matte rubber mat (`#18191B`). Camera/Optics: 85mm macro lens at 25-degree elevation, shallow depth of field (`f/3.2`), locked tripod with subtle 5% push-in. Zero shake, zero digital zoom. Lighting: Warm `3400K` directional morning key from camera-left grazing the fine espresso powder texture and brushed steel collar, with soft bounce fill on camera-right.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 85mm macro shot (`0–4.5s` clean hand presses `@PRODUCT_REFERENCE` straight down onto heaped espresso grounds until steel collar seats flush with a crisp click; `4.5–8.0s` hand lifts tamper cleanly aside revealing a mirror-flat polished coffee puck). `END STATE`: Mirror-flat coffee puck beside upright tamper.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 85mm macro shot (`0–4.5s` clean hand presses `@PRODUCT_REFERENCE` straight down onto heaped espresso grounds until steel collar seats flush with a crisp click; `4.5–8.0s` hand lifts tamper cleanly aside revealing a mirror-flat polished coffee puck). `END STATE`: Mirror-flat coffee puck beside upright tamper.
+- **MOTION PROGRESSION:** - **Physics:** Loose, fluffy espresso grounds compress smoothly downward into a dense, compact, mirror-flat puck (`~8mm` compression); calibrated steel collar seats flush on basket rim with zero tilt.
+- **0.00–4.50s — THE CALIBRATED PRESS:** Hand presses `@PRODUCT_REFERENCE` straight down cleanly; steel collar seats flush against the portafilter rim (`3.5s`). `END STATE`: Tamper seated flush.
+- **4.50–8.00s — THE PUCK REVEAL:** Hand lifts tamper cleanly upward and rests it beside the portafilter (`6.5s`), revealing a mirror-flat, polished dark espresso puck inside the basket through `8.00s`. `END STATE`: Polished puck + resting tamper.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` walnut handle and brushed-steel collar.
+2. Natural 5-finger hand grip (`0–7s`).
+3. Zero messy coffee explosion and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: soft dense coffee-ground compression crunch (`1.5–3.2s`), crisp mechanical spring click at `3.5s`, quiet cafe morning stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

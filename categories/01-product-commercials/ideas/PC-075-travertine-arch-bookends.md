@@ -42,11 +42,69 @@ At `0.00–2.50s`, warm afternoon sunlight grazes porous cream travertine arches
 - Single 8-second 65mm architectural shelf shot
 - Raw production foley only (soft linen-book slide on oak, solid heavy stone slide thud at `4.5s`, quiet afternoon room)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Warm oak shelf with three neutral linen-clothbound art books in afternoon sunlight.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Pair of heavy carved cream-travertine half-arch bookends with natural porous stone texture. Controls stone arch geometry, thickness, and porous travertine texture only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Pair of heavy carved cream-travertine half-arch bookends with natural porous stone texture. Controls stone arch geometry, thickness, and porous travertine texture only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic architectural homeware commercial, ARRI Alexa 35 aesthetic. Palette: porous cream travertine (`#DDD3C3`), neutral linen bookcloth (`#B8AFA2` / `#585652`), warm oak (`#8F6944`), and afternoon sun (`#F2CA85`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Warm oak shelf with three neutral linen-clothbound art books in afternoon sunlight.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Books and travertine arches centered on warm oak shelf; soft sunlit plaster wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` pair of travertine arches and 4 blank/minimal clothbound books (zero gibberish spine text). Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3400K` late-afternoon sunbeams from camera-left grazing the porous travertine stone pits and textured linen bookcloth. **LOOK & GRADE:** Photorealistic architectural homeware commercial, ARRI Alexa 35 aesthetic. Palette: porous cream travertine (`#DDD3C3`), neutral linen bookcloth (`#B8AFA2` / `#585652`), warm oak (`#8F6944`), and afternoon sun (`#F2CA85`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 65mm eye-level shelf shot (`0–5.5s` clean hand slides a neutral linen hardcover between existing books and nudges the right travertine arch flush against it; `5.5–8s` hand exits cleanly). `END STATE`: Balanced travertine arch bookends framing 4 books in golden sunlight.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Warm oak shelf with three neutral linen-clothbound art books in afternoon sunlight.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Pair of heavy carved cream-travertine half-arch bookends with natural porous stone texture. Controls stone arch geometry, thickness, and porous travertine texture only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Books and travertine arches centered on warm oak shelf; soft sunlit plaster wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` pair of travertine arches and 4 blank/minimal clothbound books (zero gibberish spine text).
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic architectural homeware commercial, ARRI Alexa 35 aesthetic. Palette: porous cream travertine (`#DDD3C3`), neutral linen bookcloth (`#B8AFA2` / `#585652`), warm oak (`#8F6944`), and afternoon sun (`#F2CA85`). Camera/Optics: 65mm spherical lens at shelf height, straight verticals, shallow depth of field (`f/3.5`), subtle 5% push-in. Zero shake, zero digital zoom. Lighting: Warm `3400K` late-afternoon sunbeams from camera-left grazing the porous travertine stone pits and textured linen bookcloth.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 65mm eye-level shelf shot (`0–5.5s` clean hand slides a neutral linen hardcover between existing books and nudges the right travertine arch flush against it; `5.5–8s` hand exits cleanly). `END STATE`: Balanced travertine arch bookends framing 4 books in golden sunlight.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 65mm eye-level shelf shot (`0–5.5s` clean hand slides a neutral linen hardcover between existing books and nudges the right travertine arch flush against it; `5.5–8s` hand exits cleanly). `END STATE`: Balanced travertine arch bookends framing 4 books in golden sunlight.
+- **MOTION PROGRESSION:** - **Physics:** Heavy solid travertine arch moves only with deliberate hand pressure (`4.5s`) and plants solidly onto the oak shelf, holding the upright books firmly with zero wobble.
+- **0.00–2.50s — THE BOOK SLIDE:** Clean hand slides a linen-bound hardcover smoothly into the row beside the left travertine arch. `END STATE`: Book seated upright.
+- **2.50–5.50s — THE STONE LOCK:** Hand slides the heavy right travertine arch smoothly flush against the books (`4.5s`) and exits cleanly. `END STATE`: Arches locked flush, hand out of frame.
+- **5.50–8.00s — THE GOLDEN HOLD:** Balanced travertine bookends and linen books glow in warm afternoon light through `8.00s`. `END STATE`: Serene architectural bookshelf hero frame.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` carved travertine arches—zero bending stone.
+2. Blank/minimalist clothbound spines (zero gibberish AI book titles).
+3. Natural 5-finger hand anatomy (`0–5.5s`) and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw studio foley only: soft linen-on-oak book slide (`1.5–2.5s`), solid heavy stone-on-oak slide thud (`4.2s`), quiet afternoon stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

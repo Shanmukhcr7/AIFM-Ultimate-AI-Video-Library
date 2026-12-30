@@ -42,11 +42,68 @@ At `0.00–2.50s`, warm afternoon light catches cold condensation beads on a cry
 - Single 8-second 85mm macro-medium shot
 - Raw production foley only (solid crisp glass-on-stone clink at `2.5s`, quiet afternoon stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Warm oiled walnut dining table with chilled ice-filled crystal tumbler.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Sleek circular matte-charcoal architectural concrete coaster with beveled edge. Controls circular stone bevel, matte charcoal texture, and slim thickness only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Sleek circular matte-charcoal architectural concrete coaster with beveled edge. Controls circular stone bevel, matte charcoal texture, and slim thickness only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic minimalist homeware commercial, ARRI Alexa 35 clarity. Palette: matte charcoal concrete (`#2E3033`), crystal ice glass (`#E8F1F5`), and warm oiled walnut (`#5C3E26`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Warm oiled walnut dining table with chilled ice-filled crystal tumbler.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Coaster centered on warm walnut table; softly blurred sunlit dining room behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` concrete coaster and single chilled crystal glass; zero water rings on walnut. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3600K` afternoon sunlight from camera-left illuminating the cold condensation beads on the glass and grazing the matte concrete edge. **LOOK & GRADE:** Photorealistic minimalist homeware commercial, ARRI Alexa 35 clarity. Palette: matte charcoal concrete (`#2E3033`), crystal ice glass (`#E8F1F5`), and warm oiled walnut (`#5C3E26`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 85mm macro-medium shot (`0–5.5s` clean hand sets chilled sweating glass cleanly onto `@PRODUCT_REFERENCE` and releases; `5.5–8s` steady hero hold showing dry surrounding walnut). `END STATE`: Chilled glass resting securely on concrete coaster.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Warm oiled walnut dining table with chilled ice-filled crystal tumbler.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Sleek circular matte-charcoal architectural concrete coaster with beveled edge. Controls circular stone bevel, matte charcoal texture, and slim thickness only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Coaster centered on warm walnut table; softly blurred sunlit dining room behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` concrete coaster and single chilled crystal glass; zero water rings on walnut.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic minimalist homeware commercial, ARRI Alexa 35 clarity. Palette: matte charcoal concrete (`#2E3033`), crystal ice glass (`#E8F1F5`), and warm oiled walnut (`#5C3E26`). Camera/Optics: 85mm spherical lens at coaster elevation, shallow depth of field (`f/2.8`) keeping the concrete bevel and glass condensation sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `3600K` afternoon sunlight from camera-left illuminating the cold condensation beads on the glass and grazing the matte concrete edge.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 85mm macro-medium shot (`0–5.5s` clean hand sets chilled sweating glass cleanly onto `@PRODUCT_REFERENCE` and releases; `5.5–8s` steady hero hold showing dry surrounding walnut). `END STATE`: Chilled glass resting securely on concrete coaster.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 85mm macro-medium shot (`0–5.5s` clean hand sets chilled sweating glass cleanly onto `@PRODUCT_REFERENCE` and releases; `5.5–8s` steady hero hold showing dry surrounding walnut). `END STATE`: Chilled glass resting securely on concrete coaster.
+- **MOTION PROGRESSION:** - **Physics:** Heavy solid concrete coaster stays 100% planted on walnut; chilled glass lands solidly onto the flat stone with crisp contact weight; ice cubes shift subtly inside the glass before settling.
+- **0.00–3.00s — THE GLASS SET-DOWN:** Clean hand lowers the sweating ice-filled crystal tumbler smoothly onto the center of `@PRODUCT_REFERENCE` (`2.5s`). `END STATE`: Glass seated on coaster.
+- **3.00–8.00s — THE RING-FREE HOLD:** Hand releases and exits cleanly frame-right as camera pushes in `8%` on the chilled glass and bone-dry surrounding walnut through `8.00s`. `END STATE`: Chilled glass + concrete coaster hero frame.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` circular concrete coaster—zero oval warping.
+2. Natural 5-finger hand anatomy (`0–4.5s`).
+3. Surrounding walnut table stays 100% dry and ring-free; zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw tabletop foley only: crisp solid glass-on-concrete set-down clink (`2.5s`), faint ice-cube settle inside glass (`3.0s`), quiet afternoon stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

@@ -42,10 +42,105 @@ At 0.5 seconds, `@PERSON_REFERENCE` leans slightly forward over the bistro table
 - Stationary espresso cup on table (no sipping mid-dialogue)
 - Calm street background without walking crowds
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — High-resolution multi-angle character sheet of the AI travel host persona.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit cobblestone café terrace with a marble bistro table, stationary ceramic espresso cup at lower-right, and soft-focus pastel stucco buildings behind (no moving pedestrians).)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Soft olive-linen short-sleeve button-down with subtle gold necklace.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (High-resolution multi-angle character sheet of the AI travel host persona.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `High-resolution multi-angle character sheet of the AI travel host persona.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft olive-linen short-sleeve button-down with subtle gold necklace.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Warm, sun-drenched travel-editorial reel, 9:16 vertical framing, photorealistic linen fabric weave, marble bistro tabletop, and soft-focus pastel European street tones.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit cobblestone café terrace with a marble bistro table, stationary ceramic espresso cup at lower-right, and soft-focus pastel stucco buildings behind (no moving pedestrians).. **SPATIAL LAYOUT & SURFACES:** Sunlit café terrace (`@LOCATION_REFERENCE`) with a stationary white ceramic espresso cup on a saucer at lower-right foreground. Soft-focus sunlit stucco facade and wrought-iron balcony behind; zero moving pedestrians or vehicles. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm late-morning Mediterranean sunlight from camera-left (key light), soft architectural bounce fill from camera-right, natural eye catchlights and warm hair highlights. **LOOK & GRADE:** Warm, sun-drenched travel-editorial reel, 9:16 vertical framing, photorealistic linen fabric weave, marble bistro tabletop, and soft-focus pastel European street tones. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium chest-up seated shot at the bistro table (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` leans slightly forward with a warm smile and delivers the tourist-trap hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` gestures lightly open-palm over the table while delivering the neighborhood-viewpoint payoff.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft olive-linen short-sleeve button-down with subtle gold necklace.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit cobblestone café terrace with a marble bistro table, stationary ceramic espresso cup at lower-right, and soft-focus pastel stucco buildings behind (no moving pedestrians).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Sunlit café terrace (`@LOCATION_REFERENCE`) with a stationary white ceramic espresso cup on a saucer at lower-right foreground. Soft-focus sunlit stucco facade and wrought-iron balcony behind; zero moving pedestrians or vehicles.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Warm, sun-drenched travel-editorial reel, 9:16 vertical framing, photorealistic linen fabric weave, marble bistro tabletop, and soft-focus pastel European street tones. Camera/Optics: Eye-level 35mm equivalent lens on a steady tripod across the bistro table, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` crisp against dreamy background bokeh. Lighting: Warm late-morning Mediterranean sunlight from camera-left (key light), soft architectural bounce fill from camera-right, natural eye catchlights and warm hair highlights.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up seated shot at the bistro table (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` leans slightly forward with a warm smile and delivers the tourist-trap hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium chest-up seated shot at the bistro table (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` leans slightly forward with a warm smile and delivers the tourist-trap hook.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` leans forward 2 inches with an inviting smile while speaking the opening city-guide hook.
+- 2.5–10.0s: `@PERSON_REFERENCE` speaks directly to camera with natural head nods and one brief open-palm gesture over the table.
+- 10.0–15.0s: Warm, knowing smile and steady eye contact on the closing tip.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid facial identity drift, lifting the espresso cup to sip mid-sentence, pedestrians warping in the background street, necklace vanishing, distorted fingers, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Warm, cultured voice in `@VOICE_REFERENCE`: *"If you're visiting Lisbon this spring, skip the overpriced main-square cafés and walk two blocks uphill instead. Half the price, quiet tiled streets, and the best sunset view in town."* Quiet outdoor terrace ambience; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft olive-linen short-sleeve button-down with subtle gold necklace.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit cobblestone café terrace with a marble bistro table, stationary ceramic espresso cup at lower-right, and soft-focus pastel stucco buildings behind (no moving pedestrians).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Sunlit café terrace (`@LOCATION_REFERENCE`) with a stationary white ceramic espresso cup on a saucer at lower-right foreground. Soft-focus sunlit stucco facade and wrought-iron balcony behind; zero moving pedestrians or vehicles.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Warm, sun-drenched travel-editorial reel, 9:16 vertical framing, photorealistic linen fabric weave, marble bistro tabletop, and soft-focus pastel European street tones. Camera/Optics: Eye-level 35mm equivalent lens on a steady tripod across the bistro table, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` crisp against dreamy background bokeh. Lighting: Warm late-morning Mediterranean sunlight from camera-left (key light), soft architectural bounce fill from camera-right, natural eye catchlights and warm hair highlights.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` gestures lightly open-palm over the table while delivering the neighborhood-viewpoint payoff.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` gestures lightly open-palm over the table while delivering the neighborhood-viewpoint payoff.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` leans forward 2 inches with an inviting smile while speaking the opening city-guide hook.
+- 2.5–10.0s: `@PERSON_REFERENCE` speaks directly to camera with natural head nods and one brief open-palm gesture over the table.
+- 10.0–15.0s: Warm, knowing smile and steady eye contact on the closing tip.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid facial identity drift, lifting the espresso cup to sip mid-sentence, pedestrians warping in the background street, necklace vanishing, distorted fingers, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Warm, cultured voice in `@VOICE_REFERENCE`: *"If you're visiting Lisbon this spring, skip the overpriced main-square cafés and walk two blocks uphill instead. Half the price, quiet tiled streets, and the best sunset view in town."* Quiet outdoor terrace ambience; no music.
 
 ## Main Production Prompt
 

@@ -43,10 +43,107 @@ The creator taps the silver click-cap of `@PRODUCT_REFERENCE` gently with their 
 - Single continuous 15-second talking-head take or two 7.5-second cuts anchored by `@PREVIOUS_SCENE_LAST_FRAME`
 - Clean voiceover/lip-sync track with zero background music clutter
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Front-facing natural daylight portrait of the creator in casual loungewear.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Bright, clutter-free tiled bathroom counter with a ceramic tumbler and folded hand towel (no mirror behind the subject's head).)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (High-resolution studio photo of the slim whitening pen showing brand typography and brush tip cap.); `@OUTFIT_REFERENCE` (Soft heather-grey waffle-knit henley top.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–7s, Scene 2: 7–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Front-facing natural daylight portrait of the creator in casual loungewear.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Front-facing natural daylight portrait of the creator in casual loungewear.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft heather-grey waffle-knit henley top.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Natural smartphone UGC aesthetic, crisp 9:16 vertical framing, photorealistic skin texture with visible pores, clean neutral ceramic tones, soft morning window light.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Bright, clutter-free tiled bathroom counter with a ceramic tumbler and folded hand towel (no mirror behind the subject's head).. **SPATIAL LAYOUT & SURFACES:** Bright modern bathroom (`@LOCATION_REFERENCE`) with matte white subway tiles behind the subject (positioned to avoid any mirror directly behind the head). A marble-veined counter sits below waist level with a matte sage ceramic cup resting stationary at frame-left. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft diffused morning daylight entering from a frosted window at camera-left (key light), gentle bounce fill from the white tile wall at camera-right, subtle warm overhead vanity fill for natural catchlights in the eyes. **LOOK & GRADE:** Natural smartphone UGC aesthetic, crisp 9:16 vertical framing, photorealistic skin texture with visible pores, clean neutral ceramic tones, soft morning window light. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–7s):** Medium chest-up shot in a sunlit bathroom (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right, clicks the cap lightly once, and delivers the sensitivity hook.
 - **Scene 2 (7–15s):** Subtle 5% digital punch-in (or anchored via `@PREVIOUS_SCENE_LAST_FRAME`) as `@PERSON_REFERENCE` tilts `@PRODUCT_REFERENCE` slightly toward the lens so the label stays readable while delivering the zero-mess benefit and CTA.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–7s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft heather-grey waffle-knit henley top.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, clutter-free tiled bathroom counter with a ceramic tumbler and folded hand towel (no mirror behind the subject's head).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (High-resolution studio photo of the slim whitening pen showing brand typography and brush tip cap.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Bright modern bathroom (`@LOCATION_REFERENCE`) with matte white subway tiles behind the subject (positioned to avoid any mirror directly behind the head). A marble-veined counter sits below waist level with a matte sage ceramic cup resting stationary at frame-left.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Natural smartphone UGC aesthetic, crisp 9:16 vertical framing, photorealistic skin texture with visible pores, clean neutral ceramic tones, soft morning window light. Camera/Optics: Eye-level smartphone selfie angle on a stationary tripod, 28mm equivalent wide-normal lens, locked framing with natural upper-torso breathing micro-motion, deep enough depth of field (f/4 equivalent) so `@PRODUCT_REFERENCE` label remains sharp alongside the speaker's eyes. Lighting: Soft diffused morning daylight entering from a frosted window at camera-left (key light), gentle bounce fill from the white tile wall at camera-right, subtle warm overhead vanity fill for natural catchlights in the eyes.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in a sunlit bathroom (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right, clicks the cap lightly once, and delivers the sensitivity hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–7s — SCENE 1 BEAT:** Medium chest-up shot in a sunlit bathroom (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right, clicks the cap lightly once, and delivers the sensitivity hook.
+- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the top of `@PRODUCT_REFERENCE` once with the right thumb while smiling warmly and speaking the opening hook.
+- 2.0–9.0s: Steady conversational delivery with natural head nods and subtle chest-level wrist angle adjustments (under 10 degrees) so the pen stays legible.
+- 9.0–15.0s: Slight lean forward (3 inches) on the CTA, holding `@PRODUCT_REFERENCE` still at chest-right for a clean final-second product read.
+- **END STATE:** Clean, stable composition at `7s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid distorted fingers around the narrow pen barrel, morphing brand text on `@PRODUCT_REFERENCE`, mirror reflections behind the head, teeth morphing or unnatural glowing-white teeth artifacts, lip-sync drift, flickering window light, or unintended watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clean, close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If whitening strips make your teeth hurt just thinking about iced coffee, swap to this 30-second pen—zero sting, zero mess."* Natural room tone only; no background music.
+
+### Scene 2 Prompt (`7–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft heather-grey waffle-knit henley top.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, clutter-free tiled bathroom counter with a ceramic tumbler and folded hand towel (no mirror behind the subject's head).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (High-resolution studio photo of the slim whitening pen showing brand typography and brush tip cap.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Bright modern bathroom (`@LOCATION_REFERENCE`) with matte white subway tiles behind the subject (positioned to avoid any mirror directly behind the head). A marble-veined counter sits below waist level with a matte sage ceramic cup resting stationary at frame-left.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Natural smartphone UGC aesthetic, crisp 9:16 vertical framing, photorealistic skin texture with visible pores, clean neutral ceramic tones, soft morning window light. Camera/Optics: Eye-level smartphone selfie angle on a stationary tripod, 28mm equivalent wide-normal lens, locked framing with natural upper-torso breathing micro-motion, deep enough depth of field (f/4 equivalent) so `@PRODUCT_REFERENCE` label remains sharp alongside the speaker's eyes. Lighting: Soft diffused morning daylight entering from a frosted window at camera-left (key light), gentle bounce fill from the white tile wall at camera-right, subtle warm overhead vanity fill for natural catchlights in the eyes.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (Subtle 5% digital punch-in (or anchored via `@PREVIOUS_SCENE_LAST_FRAME`) as `@PERSON_REFERENCE` tilts `@PRODUCT_REFERENCE` slightly toward the lens so the label stays readable while delivering the zero-mess benefit and CTA.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **7–15s — SCENE 2 BEAT:** Subtle 5% digital punch-in (or anchored via `@PREVIOUS_SCENE_LAST_FRAME`) as `@PERSON_REFERENCE` tilts `@PRODUCT_REFERENCE` slightly toward the lens so the label stays readable while delivering the zero-mess benefit and CTA.
+- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the top of `@PRODUCT_REFERENCE` once with the right thumb while smiling warmly and speaking the opening hook.
+- 2.0–9.0s: Steady conversational delivery with natural head nods and subtle chest-level wrist angle adjustments (under 10 degrees) so the pen stays legible.
+- 9.0–15.0s: Slight lean forward (3 inches) on the CTA, holding `@PRODUCT_REFERENCE` still at chest-right for a clean final-second product read.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid distorted fingers around the narrow pen barrel, morphing brand text on `@PRODUCT_REFERENCE`, mirror reflections behind the head, teeth morphing or unnatural glowing-white teeth artifacts, lip-sync drift, flickering window light, or unintended watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clean, close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If whitening strips make your teeth hurt just thinking about iced coffee, swap to this 30-second pen—zero sting, zero mess."* Natural room tone only; no background music.
 
 ## Main Production Prompt
 

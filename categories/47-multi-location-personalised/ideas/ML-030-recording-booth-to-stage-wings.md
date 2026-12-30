@@ -41,12 +41,86 @@ At `0.0s`, the host leans slightly away from a broadcast condenser mic in a warm
 - 4 x 5-second clips stitched in escalating sequence.
 - Explicit user consent documented for `@PERSON_REFERENCE` and `@VOICE_REFERENCE`.
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — 4 plates (acoustic podcast booth, warm-lit green room, backstage concrete corridor, stage wings with warm spotlight spill).)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Fitted charcoal knit polo under tailored dark jacket.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0–5s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Fitted charcoal knit polo under tailored dark jacket.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic documentary cinema, rich contrast, moody backstage tungsten and cool corridor tones culminating in warm stage amber.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 4 plates (acoustic podcast booth, warm-lit green room, backstage concrete corridor, stage wings with warm spotlight spill).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Acoustic foam-panelled podcast booth; dark broadcast condenser mic on boom arm 25cm camera-left; warm LED desk strip behind.
+- **Scene 2:** Quiet artist green room; leather sofa edge and vanity mirror bulbs 2m behind; two white index cards in left hand.
+- **Scene 3:** Concrete backstage venue hallway; stacked road cases and coiled XLR cables 3m behind; overhead utility caged lights.
+- **Scene 4:** Heavy black stage-wing curtain camera-left; warm amber stage spotlight beam slicing diagonal haze 2m ahead. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Warm intimate amber studio rim (`3200K`) + soft key (`4500K`).
+- **Scene 2:** Warm tungsten vanity bulbs (`3000K`) providing soft facial wrap.
+- **Scene 3:** Cool overhead industrial corridor tubes (`5000K`) creating crisp shoulder highlights.
+- **Scene 4:** Dramatic warm amber stage spill (`3000K`) grazing one side of face against deep dark wings. **LOOK & GRADE:** Photorealistic documentary cinema, rich contrast, moody backstage tungsten and cool corridor tones culminating in warm stage amber. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–5s) — Acoustic Podcast Booth:** Leans back slightly from broadcast mic on boom arm, speaks Line 1. `END STATE`: Hand lowering from headphone ear-cup, `65mm` chest-up.
 - **Scene 2 (5–10s) — Green Room:** Checks two crisp index cue cards, looks to camera, speaks Line 2. `END STATE`: Cards tucked cleanly in left hand, turning right.
 - **Scene 3 (10–15s) — Backstage Corridor:** Walks steadily toward camera along dark corridor with coiled cables and flight cases blurred behind, speaks Line 3. `END STATE`: Confident forward stride, shoulders square.
 - **Scene 4 (15–20s) — Stage Wings:** Pauses beside black velvet stage curtain as warm amber stage beam cuts across cheek, speaks final Line 4 invitation. `END STATE`: Calm anticipatory smile, warm rim light.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–5s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Fitted charcoal knit polo under tailored dark jacket.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 plates (acoustic podcast booth, warm-lit green room, backstage concrete corridor, stage wings with warm spotlight spill).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Scene 1:** Acoustic foam-panelled podcast booth; dark broadcast condenser mic on boom arm 25cm camera-left; warm LED desk strip behind.
+- **Scene 2:** Quiet artist green room; leather sofa edge and vanity mirror bulbs 2m behind; two white index cards in left hand.
+- **Scene 3:** Concrete backstage venue hallway; stacked road cases and coiled XLR cables 3m behind; overhead utility caged lights.
+- **Scene 4:** Heavy black stage-wing curtain camera-left; warm amber stage spotlight beam slicing diagonal haze 2m ahead.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic documentary cinema, rich contrast, moody backstage tungsten and cool corridor tones culminating in warm stage amber. Camera/Optics: `65mm` spherical lens, `f/2.0`, chest-up framing consistent across all four cuts; static micro-drift in Scenes 1–2, smooth `0.7 m/s` backward gimbal track in Scene 3, subtle `5-degree` arc in Scene 4. Lighting: - **Scene 1:** Warm intimate amber studio rim (`3200K`) + soft key (`4500K`).
+- **Scene 2:** Warm tungsten vanity bulbs (`3000K`) providing soft facial wrap.
+- **Scene 3:** Cool overhead industrial corridor tubes (`5000K`) creating crisp shoulder highlights.
+- **Scene 4:** Dramatic warm amber stage spill (`3000K`) grazing one side of face against deep dark wings.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (— Acoustic Podcast Booth:** Leans back slightly from broadcast mic on boom arm, speaks Line 1. `END STATE`: Hand lowering from headphone ear-cup, `65mm` chest-up. - **Scene 2 (5–10s) — Green Room:** Checks two crisp index cue cards, looks to camera, speaks Line 2. `END STATE`: Cards tucked cleanly in left hand, turning right. - **Scene 3 (10–15s) — Backstage Corridor:** Walks steadily toward camera along dark corridor with coiled cables and flight cases blurred behind, speaks Line 3. `END STATE`: Confident forward stride, shoulders square. - **Scene 4 (15–20s) — Stage Wings:** Pauses beside black velvet stage curtain as warm amber stage beam cuts across cheek, speaks final Line 4 invitation. `END STATE`: Calm anticipatory smile, warm rim light.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–5s — SCENE 1 BEAT:** — Acoustic Podcast Booth:** Leans back slightly from broadcast mic on boom arm, speaks Line 1. `END STATE`: Hand lowering from headphone ear-cup, `65mm` chest-up. - **Scene 2 (5–10s) — Green Room:** Checks two crisp index cue cards, looks to camera, speaks Line 2. `END STATE`: Cards tucked cleanly in left hand, turning right. - **Scene 3 (10–15s) — Backstage Corridor:** Walks steadily toward camera along dark corridor with coiled cables and flight cases blurred behind, speaks Line 3. `END STATE`: Confident forward stride, shoulders square. - **Scene 4 (15–20s) — Stage Wings:** Pauses beside black velvet stage curtain as warm amber stage beam cuts across cheek, speaks final Line 4 invitation. `END STATE`: Calm anticipatory smile, warm rim light.
+- **MOTION PROGRESSION:** - `0.0–5.0s`: Speaks Line 1 beside broadcast mic, lowers right hand calmly. `END STATE`: Direct eye contact, `65mm` chest-up.
+- **HARD CUT (5.0s)** to Scene 2: `5.0–10.0s`: Glances briefly at index cards (`5.0–6.0s`), looks up and speaks Line 2. `END STATE`: Cards lowered, turning slightly.
+- **HARD CUT (10.0s)** to Scene 3: `10.0–15.0s`: Walks steadily down backstage corridor speaking Line 3. `END STATE`: Confident stride, jacket moving naturally.
+- **HARD CUT (15.0s)** to Scene 4: `15.0–20.0s`: Steps into stage wings, pauses beside curtain, speaks Line 4 CTA. `END STATE`: Warm amber rim light, calm smile.
+- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+No identity drift, no grey studio backdrop bleed, no mic boom clipping through face in Scene 1, no warped index cards, no flickering stage haze, no watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production audio only: `@VOICE_REFERENCE` broadcast-grade close vocal (`0–5s`) subtly opening into natural room acoustics (`5–20s`), faint footsteps on concrete, quiet distant crowd murmur in Scene 4—no background music.
 
 ## Main Production Prompt
 

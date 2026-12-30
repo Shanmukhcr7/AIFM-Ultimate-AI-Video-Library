@@ -42,11 +42,68 @@ At `0.00–2.50s`, warm morning sunlight illuminates smooth celadon-green glaze 
 - Single 8-second 85mm macro push-in (`8%`)
 - Raw production foley only (delicate soft bamboo-on-ceramic rest tap at `3.5s`, quiet morning stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Warm hinoki-wood tea tray in soft morning shoji light.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Sculptural celadon-green ceramic matcha whisk stand (kusenaoshi). Controls flared waist, glossy celadon glaze, and rim curve only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Sculptural celadon-green ceramic matcha whisk stand (kusenaoshi). Controls flared waist, glossy celadon glaze, and rim curve only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic Japanese tea-craft commercial, ARRI Alexa 35 macro clarity. Palette: celadon green glaze (`#8FA89B`), natural bamboo (`#D4B88A`), warm hinoki wood (`#D6BE9C`), and morning sun (`#F2D8A6`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Warm hinoki-wood tea tray in soft morning shoji light.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Whisk stand centered on hinoki tray; soft blurred shoji morning light behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` celadon stand and single bamboo whisk; zero extra tools. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft warm `4600K` morning sunlight from camera-left grazing the glossy celadon glaze and catching a single tiny water drop on the bamboo tines. **LOOK & GRADE:** Photorealistic Japanese tea-craft commercial, ARRI Alexa 35 macro clarity. Palette: celadon green glaze (`#8FA89B`), natural bamboo (`#D4B88A`), warm hinoki wood (`#D6BE9C`), and morning sun (`#F2D8A6`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 85mm macro shot (`0–4.5s` clean hand lowers bamboo chasen whisk gently onto `@PRODUCT_REFERENCE` and exits; `4.5–8s` steady hero hold in morning light). `END STATE`: Bamboo whisk resting cleanly on celadon stand.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Warm hinoki-wood tea tray in soft morning shoji light.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Sculptural celadon-green ceramic matcha whisk stand (kusenaoshi). Controls flared waist, glossy celadon glaze, and rim curve only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Whisk stand centered on hinoki tray; soft blurred shoji morning light behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` celadon stand and single bamboo whisk; zero extra tools.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic Japanese tea-craft commercial, ARRI Alexa 35 macro clarity. Palette: celadon green glaze (`#8FA89B`), natural bamboo (`#D4B88A`), warm hinoki wood (`#D6BE9C`), and morning sun (`#F2D8A6`). Camera/Optics: 85mm macro lens at stand elevation, shallow depth of field (`f/2.8`) keeping the celadon glaze and bamboo tines sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Soft warm `4600K` morning sunlight from camera-left grazing the glossy celadon glaze and catching a single tiny water drop on the bamboo tines.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 85mm macro shot (`0–4.5s` clean hand lowers bamboo chasen whisk gently onto `@PRODUCT_REFERENCE` and exits; `4.5–8s` steady hero hold in morning light). `END STATE`: Bamboo whisk resting cleanly on celadon stand.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 85mm macro shot (`0–4.5s` clean hand lowers bamboo chasen whisk gently onto `@PRODUCT_REFERENCE` and exits; `4.5–8s` steady hero hold in morning light). `END STATE`: Bamboo whisk resting cleanly on celadon stand.
+- **MOTION PROGRESSION:** - **Physics:** Lightweight bamboo whisk settles softly and evenly over the contoured celadon dome without tipping; stand stays 100% planted.
+- **0.00–4.50s — THE WHISK REST:** Clean hand lowers the bamboo chasen gently onto `@PRODUCT_REFERENCE` (`3.5s`) and exits cleanly frame-right. `END STATE`: Whisk seated cleanly on stand.
+- **4.50–8.00s — THE CELADON HOLD:** Morning light gleams across the glossy celadon glaze and bamboo tines through `8.00s`. `END STATE`: Serene tea-craft hero frame.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` celadon stand and intact bamboo tines.
+2. Natural 5-finger hand anatomy (`0–4.5s`).
+3. Zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw morning foley only: delicate soft bamboo-on-ceramic rest tap (`3.5s`) and serene morning stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

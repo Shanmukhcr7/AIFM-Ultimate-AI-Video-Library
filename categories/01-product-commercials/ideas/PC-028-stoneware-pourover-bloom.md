@@ -42,11 +42,68 @@ At `0.00–3.00s`, a thin, steady arc of steaming water spirals onto freshly gro
 - Single 15-second continuous 85mm macro-medium push-in
 - Raw production foley only (delicate hot water spiral pour, soft fizzy coffee bloom crackle, quiet morning room tone)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Warm oak kitchen counter in soft morning window light.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Hand-thrown speckled stoneware V-dripper resting on a clear glass carafe. Controls ceramic speckle glaze, ribbed cone, and carafe shape only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–15.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Hand-thrown speckled stoneware V-dripper resting on a clear glass carafe. Controls ceramic speckle glaze, ribbed cone, and carafe shape only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic slow-living culinary commercial, ARRI Alexa 35 aesthetic, organic grain. Palette: speckled cream stoneware (`#DDD6CA`), roasted coffee bloom (`#4E2C18`), warm oak (`#8A623C`), and sunlit morning amber (`#E0A85B`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Warm oak kitchen counter in soft morning window light.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Dripper + carafe centered on warm oak counter; gooseneck spout in upper-right (`0–8s`); sunlit linen curtain softly blurred in background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` speckled ceramic cone and clear carafe; zero disembodied hands gripping the carafe. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft warm morning sunlight (`4600K`) from camera-left-rear illuminating rising steam wisps and glowing amber through the glass carafe below. **LOOK & GRADE:** Photorealistic slow-living culinary commercial, ARRI Alexa 35 aesthetic, organic grain. Palette: speckled cream stoneware (`#DDD6CA`), roasted coffee bloom (`#4E2C18`), warm oak (`#8A623C`), and sunlit morning amber (`#E0A85B`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–15.00s`):
 Duration: 15 seconds.
 Description: 85mm macro shot angled 30° down (`0–8s` thin gooseneck water stream spirals slowly over fresh coffee grounds triggering a rising golden-brown bloom; `8–15s` kettle pulls cleanly back as rich dark coffee drips steadily into the clear glass carafe below). `END STATE`: Steaming ceramic dripper over glowing amber carafe.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Warm oak kitchen counter in soft morning window light.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Hand-thrown speckled stoneware V-dripper resting on a clear glass carafe. Controls ceramic speckle glaze, ribbed cone, and carafe shape only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Dripper + carafe centered on warm oak counter; gooseneck spout in upper-right (`0–8s`); sunlit linen curtain softly blurred in background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` speckled ceramic cone and clear carafe; zero disembodied hands gripping the carafe.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic slow-living culinary commercial, ARRI Alexa 35 aesthetic, organic grain. Palette: speckled cream stoneware (`#DDD6CA`), roasted coffee bloom (`#4E2C18`), warm oak (`#8A623C`), and sunlit morning amber (`#E0A85B`). Camera/Optics: 85mm macro lens at 30-degree elevation, shallow depth of field (`f/3.2`) keeping the rising coffee bloom and speckled ceramic rim razor-sharp, executing a gentle 10% push-in. Zero shake, zero digital zoom. Lighting: Soft warm morning sunlight (`4600K`) from camera-left-rear illuminating rising steam wisps and glowing amber through the glass carafe below.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 15 seconds. Description: 85mm macro shot angled 30° down (`0–8s` thin gooseneck water stream spirals slowly over fresh coffee grounds triggering a rising golden-brown bloom; `8–15s` kettle pulls cleanly back as rich dark coffee drips steadily into the clear glass carafe below). `END STATE`: Steaming ceramic dripper over glowing amber carafe.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–15.00s — SCENE 1 BEAT:** Duration: 15 seconds. Description: 85mm macro shot angled 30° down (`0–8s` thin gooseneck water stream spirals slowly over fresh coffee grounds triggering a rising golden-brown bloom; `8–15s` kettle pulls cleanly back as rich dark coffee drips steadily into the clear glass carafe below). `END STATE`: Steaming ceramic dripper over glowing amber carafe.
+- **MOTION PROGRESSION:** - **Physics:** Thin laminar water stream pours in a slow, controlled concentric spiral; fresh coffee grounds absorb water and swell upward into a domed, bubbling golden-brown bloom; rich dark coffee drips steadily into the glass server below.
+- **0.00–8.00s — THE SPIRAL BLOOM:** Thin hot water stream spirals gently over the coffee bed as grounds swell into a rich foaming dome and delicate steam rises through morning light. `END STATE`: Full domed bloom inside ceramic cone.
+- **8.00–15.00s — THE CARAFE DRIP:** Kettle spout lifts cleanly out of upper-right frame while dark amber coffee streams steadily into the clear glass server below through `15.00s`. `END STATE`: Steaming ceramic dripper atop glowing carafe.
+- **END STATE:** Clean, stable composition at `15.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` ceramic dripper and glass carafe—zero melting glass or shifting speckle glaze.
+2. Clean laminar water stream (never splashing over the rim).
+3. Zero disembodied fingers and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: delicate steady hot water pour (`0–8s`), soft fizzy CO2 coffee-bloom crackle (`3–10s`), gentle rhythmic drip into glass (`8–15s`), quiet morning stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

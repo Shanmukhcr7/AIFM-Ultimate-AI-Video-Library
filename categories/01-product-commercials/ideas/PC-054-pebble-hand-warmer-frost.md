@@ -42,11 +42,69 @@ At `0.00–2.50s`, crisp white frost crystals coat dark cedar wood around `@PROD
 - Single 10-second 85mm macro-medium push-in (`10%`)
 - Raw production foley only (quiet snowy winter air, subtle soft button click at `1.5s`)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Frost-dusted dark cedar outdoor railing overlooking snowy pine forest at blue hour.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Smooth ergonomic matte-terracotta pebble hand warmer with tiny recessed brass power button/LED. Controls pebble curve, matte texture, and button placement only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Smooth ergonomic matte-terracotta pebble hand warmer with tiny recessed brass power button/LED. Controls pebble curve, matte texture, and button placement only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic winter lifestyle tech commercial, ARRI Alexa 35 aesthetic. Palette: matte terracotta (`#B85E42`), crisp white frost (`#EBF3F7`), cool blue-hour pine (`#253746`), and warm amber LED (`#E89E3C`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Frost-dusted dark cedar outdoor railing overlooking snowy pine forest at blue hour.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Pebble centered on dark cedar railing; crisp frost crystals coating wood around it; blurred snowy pine forest with gentle falling snowflakes in background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` terracotta pebble and tiny recessed button; zero disembodied hands. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Cool `5800K` blue-hour winter twilight filling the snowy forest background, contrasted by a subtle warm `2700K` amber indicator glow and soft warm bounce around the terracotta pebble. **LOOK & GRADE:** Photorealistic winter lifestyle tech commercial, ARRI Alexa 35 aesthetic. Palette: matte terracotta (`#B85E42`), crisp white frost (`#EBF3F7`), cool blue-hour pine (`#253746`), and warm amber LED (`#E89E3C`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm macro shot (`0–2s` frosted pebble in cool blue hour; `2–8s` tiny amber LED glows warmly as frost crystals touching the pebble base melt away cleanly; `8–10s` warm pebble holds steady while light snowflakes drift behind). `END STATE`: Warm glowing terracotta pebble surrounded by a melted frost-free halo.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Frost-dusted dark cedar outdoor railing overlooking snowy pine forest at blue hour.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Smooth ergonomic matte-terracotta pebble hand warmer with tiny recessed brass power button/LED. Controls pebble curve, matte texture, and button placement only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Pebble centered on dark cedar railing; crisp frost crystals coating wood around it; blurred snowy pine forest with gentle falling snowflakes in background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` terracotta pebble and tiny recessed button; zero disembodied hands.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic winter lifestyle tech commercial, ARRI Alexa 35 aesthetic. Palette: matte terracotta (`#B85E42`), crisp white frost (`#EBF3F7`), cool blue-hour pine (`#253746`), and warm amber LED (`#E89E3C`). Camera/Optics: 85mm macro lens at 25-degree elevation, shallow depth of field (`f/2.8`) keeping the pebble and melting frost halo sharp, subtle 10% push-in. Zero shake, zero digital zoom. Lighting: Cool `5800K` blue-hour winter twilight filling the snowy forest background, contrasted by a subtle warm `2700K` amber indicator glow and soft warm bounce around the terracotta pebble.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm macro shot (`0–2s` frosted pebble in cool blue hour; `2–8s` tiny amber LED glows warmly as frost crystals touching the pebble base melt away cleanly; `8–10s` warm pebble holds steady while light snowflakes drift behind). `END STATE`: Warm glowing terracotta pebble surrounded by a melted frost-free halo.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm macro shot (`0–2s` frosted pebble in cool blue hour; `2–8s` tiny amber LED glows warmly as frost crystals touching the pebble base melt away cleanly; `8–10s` warm pebble holds steady while light snowflakes drift behind). `END STATE`: Warm glowing terracotta pebble surrounded by a melted frost-free halo.
+- **MOTION PROGRESSION:** - **Physics:** Fine frost crystals touching the warm pebble base melt smoothly into tiny clear water beads and recede into a clean `1cm` dry/warm ring around the device; light natural snowflakes drift gently out of focus behind.
+- **0.00–2.00s — THE FREEZE HOOK:** Smooth terracotta pebble sits on frosted cedar wood in cool blue-hour twilight; tiny indicator LED wakes softly (`1.5s`). `END STATE`: Warm amber LED lit.
+- **2.00–8.00s — THE FROST MELT:** Frost crystals immediately bordering `@PRODUCT_REFERENCE` melt cleanly away into a glistening halo while camera pushes in `10%` and gentle snow falls behind. `END STATE`: Clear melted ring around warm pebble.
+- **8.00–10.00s — THE COZY HOLD:** Pebble glows warmly against the snowy twilight forest through `10.00s`. `END STATE`: Warm winter tech hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` smooth pebble shape—zero melting plastic.
+2. Natural matte terracotta finish (never glowing neon orange like lava).
+3. Zero disembodied hands and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw winter foley only: delicate soft power-button click (`1.5s`), faint muffled snowy forest stillness, subtle gentle winter breeze. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

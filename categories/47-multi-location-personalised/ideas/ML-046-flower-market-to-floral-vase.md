@@ -42,12 +42,85 @@ At `0.0s`, misty dawn market light catches dew-kissed blush garden roses held be
 - 4 x 5-second clips stitched in calm morning progression.
 - Explicit user consent documented for `@PERSON_REFERENCE` and `@VOICE_REFERENCE`.
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — 4 plates (bustling dawn wholesale flower market stall, cool stone studio corridor, sunlit floral worktable sink, warm timber dining console).)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Sculptural ceramic vase filled with an arranged seasonal bouquet.); `@OUTFIT_REFERENCE` (Sage-linen utility apron over crisp white cotton shirt (sleeves rolled).)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0–5s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Sage-linen utility apron over crisp white cotton shirt (sleeves rolled).. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic botanical editorial, soft morning pastels, warm oak and terracotta tones, gentle filmic softness.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 4 plates (bustling dawn wholesale flower market stall, cool stone studio corridor, sunlit floral worktable sink, warm timber dining console).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Dawn outdoor/covered wholesale flower market; buckets of colorful blooms blurred 2m behind; soft morning mist.
+- **Scene 2:** Quiet stone-and-plaster studio corridor; natural daylight spilling from doorway ahead.
+- **Scene 3:** Sunlit floral studio worktable; galvanized buckets and foliage blurred 1.5m behind.
+- **Scene 4:** Warm oak residential console; `@PRODUCT_REFERENCE` ceramic bouquet centered in lower-right foreground; soft linen curtains behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Cool misty dawn skylight (`5400K`) with soft market bulb warmth (`3200K`) behind.
+- **Scene 2:** Soft architectural hallway bounce (`4800K`).
+- **Scenes 3–4:** Bright warm morning sun (`4400K`) wrapping petals and sage linen apron. **LOOK & GRADE:** Photorealistic botanical editorial, soft morning pastels, warm oak and terracotta tones, gentle filmic softness. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–5s) — Dawn Flower Market:** Cradles fresh wrapped stems lightly in left arm, looks to lens, speaks Line 1. `END STATE`: Stems lowered slightly, `65mm` chest-up.
 - **Scene 2 (5–10s) — Studio Corridor:** Walks smoothly down cool plaster hallway carrying kraft-wrapped blooms, speaks Line 2. `END STATE`: Calm forward stride, soft smile.
 - **Scene 3 (10–15s) — Sunlit Worktable:** Trims a single stem gently below frame at floral bench, looks up speaking Line 3. `END STATE`: Shears lowered cleanly, relaxed posture.
 - **Scene 4 (15–20s) — Dining Console:** Sets `@PRODUCT_REFERENCE` ceramic bouquet onto warm oak console, speaks Line 4 CTA. `END STATE`: Hand resting lightly beside vase, warm smile.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–5s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Sage-linen utility apron over crisp white cotton shirt (sleeves rolled).).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 plates (bustling dawn wholesale flower market stall, cool stone studio corridor, sunlit floral worktable sink, warm timber dining console).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Sculptural ceramic vase filled with an arranged seasonal bouquet.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Scene 1:** Dawn outdoor/covered wholesale flower market; buckets of colorful blooms blurred 2m behind; soft morning mist.
+- **Scene 2:** Quiet stone-and-plaster studio corridor; natural daylight spilling from doorway ahead.
+- **Scene 3:** Sunlit floral studio worktable; galvanized buckets and foliage blurred 1.5m behind.
+- **Scene 4:** Warm oak residential console; `@PRODUCT_REFERENCE` ceramic bouquet centered in lower-right foreground; soft linen curtains behind.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic botanical editorial, soft morning pastels, warm oak and terracotta tones, gentle filmic softness. Camera/Optics: `65mm` spherical lens, `f/2.0`, chest-up framing locked across all four cuts, smooth `0.35 m/s` gimbal drift, creamy bokeh. Lighting: - **Scene 1:** Cool misty dawn skylight (`5400K`) with soft market bulb warmth (`3200K`) behind.
+- **Scene 2:** Soft architectural hallway bounce (`4800K`).
+- **Scenes 3–4:** Bright warm morning sun (`4400K`) wrapping petals and sage linen apron.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (— Dawn Flower Market:** Cradles fresh wrapped stems lightly in left arm, looks to lens, speaks Line 1. `END STATE`: Stems lowered slightly, `65mm` chest-up. - **Scene 2 (5–10s) — Studio Corridor:** Walks smoothly down cool plaster hallway carrying kraft-wrapped blooms, speaks Line 2. `END STATE`: Calm forward stride, soft smile. - **Scene 3 (10–15s) — Sunlit Worktable:** Trims a single stem gently below frame at floral bench, looks up speaking Line 3. `END STATE`: Shears lowered cleanly, relaxed posture. - **Scene 4 (15–20s) — Dining Console:** Sets `@PRODUCT_REFERENCE` ceramic bouquet onto warm oak console, speaks Line 4 CTA. `END STATE`: Hand resting lightly beside vase, warm smile.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–5s — SCENE 1 BEAT:** — Dawn Flower Market:** Cradles fresh wrapped stems lightly in left arm, looks to lens, speaks Line 1. `END STATE`: Stems lowered slightly, `65mm` chest-up. - **Scene 2 (5–10s) — Studio Corridor:** Walks smoothly down cool plaster hallway carrying kraft-wrapped blooms, speaks Line 2. `END STATE`: Calm forward stride, soft smile. - **Scene 3 (10–15s) — Sunlit Worktable:** Trims a single stem gently below frame at floral bench, looks up speaking Line 3. `END STATE`: Shears lowered cleanly, relaxed posture. - **Scene 4 (15–20s) — Dining Console:** Sets `@PRODUCT_REFERENCE` ceramic bouquet onto warm oak console, speaks Line 4 CTA. `END STATE`: Hand resting lightly beside vase, warm smile.
+- **MOTION PROGRESSION:** - `0.0–5.0s`: Cradles wrapped stems calmly, turns to lens, speaks Line 1. `END STATE`: Relaxed posture, `65mm` chest-up.
+- **HARD CUT (5.0s)** to Scene 2: `5.0–10.0s`: Walks calmly through studio hallway speaking Line 2. `END STATE`: Gentle stride, soft nod.
+- **HARD CUT (10.0s)** to Scene 3: `10.0–15.0s`: Brief gentle stem-trim motion below frame, looks up speaking Line 3. `END STATE`: Hands relaxed below chest.
+- **HARD CUT (15.0s)** to Scene 4: `15.0–20.0s`: Sets `@PRODUCT_REFERENCE` bouquet onto oak console, speaks Line 4 CTA. `END STATE`: Warm smile, bouquet sharp in foreground.
+- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+No identity drift, no grey studio backdrop bleed, no melting petals on `@PRODUCT_REFERENCE`, no extra fingers, no watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production audio only: `@VOICE_REFERENCE` warm close-mic voice, soft paper wrap rustle (`0.5s`), quiet footsteps (`6s`), crisp floral shear snip (`11s`), gentle ceramic-on-wood set-down (`16s`), no background music.
 
 ## Main Production Prompt
 

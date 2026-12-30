@@ -39,11 +39,61 @@ Models:
 
 - <Aspect ratio, resolution target, 24fps/120fps feel, keyframe prep, raw production sound vs. external audio requirements>
 
+## Production Assets Summary
+
+- **Characters Required:** <Number & role(s), e.g., 1 (`@PERSON_REFERENCE`)>
+- **Locations Required:** <Number & set(s), e.g., 1 (`@LOCATION_REFERENCE`)>
+- **Props / Products Required:** <Key hero prop(s) or `@PRODUCT_REFERENCE`>
+- **Total Scenes Required:** <Number of scenes, e.g., 2 scenes>
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet before generating any video scenes.
+
+<Full 3-panel 16:9 Character Sheet prompt: Left half holds two full-length standing figures side-by-side (Front view with erased neutral oval face + Back view turned 180°); Right half holds one large tight head-and-shoulders portrait cropped at mid-chest. Exact height, build, facial structure, hairstyle, exact `@OUTFIT_REFERENCE` fabric/cut/footwear, neutral mid-grey seamless studio backdrop (`#8D8F91` / `#7A7C7E`), soft even 360-degree tent lighting, 50mm f/5.6, zero studio gear in frame.>
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` architectural/environment plate before generating any video scenes.
+
+<Full wide architectural/location still prompt: straight-on or three-quarter wide shot of the empty set captured before talent enters, exact room geometry, surface materials, stationary prop positions, 28mm–35mm rectilinear lens, exact lighting direction and Kelvin color temperature, HEX color palette, photorealistic commercial polish, zero crowds or unwanted text.>
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–X.XXs`):
 Duration: <X> seconds.
 Description: <Shot framing, lens focal length, action, camera movement, and `END STATE`.>
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–X.XXs`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, proportions, and wardrobe lock.
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and lighting lock (do not inherit reference framing).
+- `@PRODUCT_REFERENCE` / `@OUTFIT_REFERENCE`: Hero prop and outfit lock.
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+<Exact fixed character and prop positions (`LEFT`, `RIGHT`, `CENTER`, `NEAR SIDE`) that remain constant across cuts.>
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+<24fps, 180-degree shutter, exact lens focal length (`35mm` / `50mm` / `85mm`), key/fill/rim lighting, and color grade.>
+
+**ACTING TASK:**
+- **DIRECTION:** <Shared unspoken scene objective.>
+- **MOTIVE:** <Why the character cares in this beat.>
+- **GOAL:** <Concrete objective in this scene.>
+- **OBSTACLE:** <What resists them.>
+- **TACTIC:** <Specific physical/vocal behavior moment-to-moment + natural blink/gaze safety.>
+
+**ACTION TIMING & SHOT LIST:**
+<Second-by-second breakdown (`0.00–X.XXs`) with camera distance, exact action, dialogue timestamps, and `END STATE`.>
+
+**PHYSICS & CONTINUITY LOCK:**
+<Material weight, fabric/hair/liquid physics, exact character/prop counts, no extra hands, no identity drift.>
+
+**AUDIO — RAW PRODUCTION SOUND:**
+<Room tone, exact dialogue timestamps, foley/SFX, and explicit audio exclusions (e.g., "No music. No subtitles.").>
 
 ## Main Production Prompt
 

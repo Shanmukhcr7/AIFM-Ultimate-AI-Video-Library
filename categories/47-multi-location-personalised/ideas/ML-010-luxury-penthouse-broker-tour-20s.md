@@ -44,6 +44,33 @@ At `0.00s`, `@PERSON_REFERENCE` stands in a sunlit marble foyer speaking immedia
 - 4 shots (`5s + 5s + 5s + 5s = 20s`) at 50mm–65mm medium framing
 - Continuous `@VOICE_REFERENCE` track
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel 16:9 character sheet. Controls face, hair, and build only.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — 4 penthouse spaces (Foyer, Living Room, Marble Kitchen, Sunset Terrace).)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Tailored navy wool blazer over crisp white shirt.)
+- **Total Scenes Required:** 4 scene(s) (Scene 1: 0.00–5.00s, Scene 2: 5.00–10.00s, Scene 3: 10.00–15.00s, Scene 4: 15.00–20.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel 16:9 character sheet. Controls face, hair, and build only.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel 16:9 character sheet. Controls face, hair, and build only.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Tailored navy wool blazer over crisp white shirt.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic architectural luxury commercial, ARRI Alexa 35 aesthetic. Palette: navy blazer (`#1D293B`), cream travertine (`#E2D9CB`), and golden skyline (`#E8B064`).
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 4 penthouse spaces (Foyer, Living Room, Marble Kitchen, Sunset Terrace).. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** `@PERSON_REFERENCE` positioned slightly left-of-center (`Shots 1–3`) so architecture opens cleanly on the right; centered in Shot 4.
+- **Prop Continuity:** Identical navy blazer and white shirt across all 4 rooms. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Consistent architectural daylight (`5000K` indoor rooms -> `3400K` golden sunset terrace) with soft frontal fill on face. **LOOK & GRADE:** Photorealistic architectural luxury commercial, ARRI Alexa 35 aesthetic. Palette: navy blazer (`#1D293B`), cream travertine (`#E2D9CB`), and golden skyline (`#E8B064`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–5.00s`):
@@ -61,6 +88,159 @@ Description: Marble Chef's Kitchen — 50mm medium shot beside waterfall island.
 Scene 4 (`15.00–20.00s`):
 Duration: 5 seconds.
 Description: Sunset Sky Terrace — 65mm MCU in golden-hour skyline glow. `END STATE`: Warm confident smile through `20.00s`.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–5.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Tailored navy wool blazer over crisp white shirt.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 penthouse spaces (Foyer, Living Room, Marble Kitchen, Sunset Terrace).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` positioned slightly left-of-center (`Shots 1–3`) so architecture opens cleanly on the right; centered in Shot 4.
+- **Prop Continuity:** Identical navy blazer and white shirt across all 4 rooms.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic architectural luxury commercial, ARRI Alexa 35 aesthetic. Palette: navy blazer (`#1D293B`), cream travertine (`#E2D9CB`), and golden skyline (`#E8B064`). Camera/Optics: Shots 1–3: 50mm eye-level medium shot. Shot 4: 65mm eye-level MCU. Hard cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Consistent architectural daylight (`5000K` indoor rooms -> `3400K` golden sunset terrace) with soft frontal fill on face.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Duration: 5 seconds. Description: Marble Foyer — 50mm medium shot off-center left. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–5.00s — SCENE 1 BEAT:** Duration: 5 seconds. Description: Marble Foyer — 50mm medium shot off-center left. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Tailored navy blazer drapes crisply; slight coastal/rooftop breeze stirs hair gently in Shot 4.
+- **0.00–5.00s — FOYER:** *"Most penthouses sell views—this one sells space."* HARD CUT.
+- **5.00–10.00s — LIVING ROOM:** *"Twenty-foot ceilings over the skyline..."* HARD CUT.
+- **10.00–15.00s — KITCHEN:** *"...a full travertine chef's kitchen..."* HARD CUT.
+- **15.00–20.00s — TERRACE:** *"...and sunsets like this. DM 'TOUR' for a private showing."* `END STATE`: Confident smile through `20.00s`.
+- **END STATE:** Clean, stable composition at `5.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and navy blazer across all 4 spaces.
+2. Straight architectural verticals; zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.5s`) + subtle architectural room tone. No music, no subtitles.
+
+### Scene 2 Prompt (`5.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Tailored navy wool blazer over crisp white shirt.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 penthouse spaces (Foyer, Living Room, Marble Kitchen, Sunset Terrace).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` positioned slightly left-of-center (`Shots 1–3`) so architecture opens cleanly on the right; centered in Shot 4.
+- **Prop Continuity:** Identical navy blazer and white shirt across all 4 rooms.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic architectural luxury commercial, ARRI Alexa 35 aesthetic. Palette: navy blazer (`#1D293B`), cream travertine (`#E2D9CB`), and golden skyline (`#E8B064`). Camera/Optics: Shots 1–3: 50mm eye-level medium shot. Shot 4: 65mm eye-level MCU. Hard cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Consistent architectural daylight (`5000K` indoor rooms -> `3400K` golden sunset terrace) with soft frontal fill on face.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (Duration: 5 seconds. Description: Double-Height Living Room — 50mm medium shot with skyline windows behind. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **5.00–10.00s — SCENE 2 BEAT:** Duration: 5 seconds. Description: Double-Height Living Room — 50mm medium shot with skyline windows behind. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Tailored navy blazer drapes crisply; slight coastal/rooftop breeze stirs hair gently in Shot 4.
+- **0.00–5.00s — FOYER:** *"Most penthouses sell views—this one sells space."* HARD CUT.
+- **5.00–10.00s — LIVING ROOM:** *"Twenty-foot ceilings over the skyline..."* HARD CUT.
+- **10.00–15.00s — KITCHEN:** *"...a full travertine chef's kitchen..."* HARD CUT.
+- **15.00–20.00s — TERRACE:** *"...and sunsets like this. DM 'TOUR' for a private showing."* `END STATE`: Confident smile through `20.00s`.
+- **END STATE:** Clean, stable composition at `10.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and navy blazer across all 4 spaces.
+2. Straight architectural verticals; zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.5s`) + subtle architectural room tone. No music, no subtitles.
+
+### Scene 3 Prompt (`10.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 2 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Tailored navy wool blazer over crisp white shirt.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 penthouse spaces (Foyer, Living Room, Marble Kitchen, Sunset Terrace).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` positioned slightly left-of-center (`Shots 1–3`) so architecture opens cleanly on the right; centered in Shot 4.
+- **Prop Continuity:** Identical navy blazer and white shirt across all 4 rooms.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic architectural luxury commercial, ARRI Alexa 35 aesthetic. Palette: navy blazer (`#1D293B`), cream travertine (`#E2D9CB`), and golden skyline (`#E8B064`). Camera/Optics: Shots 1–3: 50mm eye-level medium shot. Shot 4: 65mm eye-level MCU. Hard cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Consistent architectural daylight (`5000K` indoor rooms -> `3400K` golden sunset terrace) with soft frontal fill on face.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 3 (Duration: 5 seconds. Description: Marble Chef's Kitchen — 50mm medium shot beside waterfall island. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **10.00–15.00s — SCENE 3 BEAT:** Duration: 5 seconds. Description: Marble Chef's Kitchen — 50mm medium shot beside waterfall island. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Tailored navy blazer drapes crisply; slight coastal/rooftop breeze stirs hair gently in Shot 4.
+- **0.00–5.00s — FOYER:** *"Most penthouses sell views—this one sells space."* HARD CUT.
+- **5.00–10.00s — LIVING ROOM:** *"Twenty-foot ceilings over the skyline..."* HARD CUT.
+- **10.00–15.00s — KITCHEN:** *"...a full travertine chef's kitchen..."* HARD CUT.
+- **15.00–20.00s — TERRACE:** *"...and sunsets like this. DM 'TOUR' for a private showing."* `END STATE`: Confident smile through `20.00s`.
+- **END STATE:** Clean, stable composition at `15.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and navy blazer across all 4 spaces.
+2. Straight architectural verticals; zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.5s`) + subtle architectural room tone. No music, no subtitles.
+
+### Scene 4 Prompt (`15.00–20.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 3 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Tailored navy wool blazer over crisp white shirt.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 penthouse spaces (Foyer, Living Room, Marble Kitchen, Sunset Terrace).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` positioned slightly left-of-center (`Shots 1–3`) so architecture opens cleanly on the right; centered in Shot 4.
+- **Prop Continuity:** Identical navy blazer and white shirt across all 4 rooms.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic architectural luxury commercial, ARRI Alexa 35 aesthetic. Palette: navy blazer (`#1D293B`), cream travertine (`#E2D9CB`), and golden skyline (`#E8B064`). Camera/Optics: Shots 1–3: 50mm eye-level medium shot. Shot 4: 65mm eye-level MCU. Hard cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Consistent architectural daylight (`5000K` indoor rooms -> `3400K` golden sunset terrace) with soft frontal fill on face.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 4 (Duration: 5 seconds. Description: Sunset Sky Terrace — 65mm MCU in golden-hour skyline glow. `END STATE`: Warm confident smile through `20.00s`.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **15.00–20.00s — SCENE 4 BEAT:** Duration: 5 seconds. Description: Sunset Sky Terrace — 65mm MCU in golden-hour skyline glow. `END STATE`: Warm confident smile through `20.00s`.
+- **MOTION PROGRESSION:** - **Physics:** Tailored navy blazer drapes crisply; slight coastal/rooftop breeze stirs hair gently in Shot 4.
+- **0.00–5.00s — FOYER:** *"Most penthouses sell views—this one sells space."* HARD CUT.
+- **5.00–10.00s — LIVING ROOM:** *"Twenty-foot ceilings over the skyline..."* HARD CUT.
+- **10.00–15.00s — KITCHEN:** *"...a full travertine chef's kitchen..."* HARD CUT.
+- **15.00–20.00s — TERRACE:** *"...and sunsets like this. DM 'TOUR' for a private showing."* `END STATE`: Confident smile through `20.00s`.
+- **END STATE:** Clean, stable composition at `20.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and navy blazer across all 4 spaces.
+2. Straight architectural verticals; zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.5s`) + subtle architectural room tone. No music, no subtitles.
 
 ## Main Production Prompt
 

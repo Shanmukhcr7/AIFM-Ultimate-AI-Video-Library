@@ -42,11 +42,68 @@ At `0.00s`, an ultra-sharp macro frame reveals glistening water droplets clingin
 - Single 8-second I2V macro clip
 - Raw mechanical foley only (faint crisp mechanical escapement ticking + subtle water surface stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Wet dark slate stone surface.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (High-resolution macro photo of the mechanical diver watch. Controls dial layout, bezel numerals, hands, and case brushing only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (High-resolution macro photo of the mechanical diver watch. Controls dial layout, bezel numerals, hands, and case brushing only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic Swiss horology commercial, ARRI Alexa 35 macro precision, zero CGI plastic sheen. Palette: deep navy dial (`#0F2238`), brushed titanium (`#A6ACB2`), dark wet slate (`#181B1E`), and crisp white lume (`#E8EEF2`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Wet dark slate stone surface.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Watch centered in frame on wet dark slate; soft out-of-focus wet stone texture behind; zero extra props.
+- **Prop Continuity:** Exact same watch dial, bezel markings, and crown position throughout all 8 seconds; one small clear water droplet resting on the upper-left sapphire edge and rolling slowly down-right. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft overhead diffused strip light sweeping a clean specular highlight across the brushed bezel, paired with cool slate fill from camera-left and dark negative fill on camera-right for deep contrast on the navy dial. **LOOK & GRADE:** Photorealistic Swiss horology commercial, ARRI Alexa 35 macro precision, zero CGI plastic sheen. Palette: deep navy dial (`#0F2238`), brushed titanium (`#A6ACB2`), dark wet slate (`#181B1E`), and crisp white lume (`#E8EEF2`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 100mm macro lens executing a slow 25-degree front-arc glide across the watch face as a small water droplet rolls slowly across the sapphire glass and the second hand sweeps smoothly. `END STATE`: Centered hero dial frame with clean rim speculars.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Wet dark slate stone surface.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (High-resolution macro photo of the mechanical diver watch. Controls dial layout, bezel numerals, hands, and case brushing only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Watch centered in frame on wet dark slate; soft out-of-focus wet stone texture behind; zero extra props.
+- **Prop Continuity:** Exact same watch dial, bezel markings, and crown position throughout all 8 seconds; one small clear water droplet resting on the upper-left sapphire edge and rolling slowly down-right.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic Swiss horology commercial, ARRI Alexa 35 macro precision, zero CGI plastic sheen. Palette: deep navy dial (`#0F2238`), brushed titanium (`#A6ACB2`), dark wet slate (`#181B1E`), and crisp white lume (`#E8EEF2`). Camera/Optics: 100mm true macro lens at 30-degree elevation, shallow depth of field (`f/4` aesthetic) keeping dial indices and water droplet razor-sharp. Slow, buttery 25-degree horizontal arc glide. No digital zoom, no shake. Lighting: Soft overhead diffused strip light sweeping a clean specular highlight across the brushed bezel, paired with cool slate fill from camera-left and dark negative fill on camera-right for deep contrast on the navy dial.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 100mm macro lens executing a slow 25-degree front-arc glide across the watch face as a small water droplet rolls slowly across the sapphire glass and the second hand sweeps smoothly. `END STATE`: Centered hero dial frame with clean rim speculars.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 100mm macro lens executing a slow 25-degree front-arc glide across the watch face as a small water droplet rolls slowly across the sapphire glass and the second hand sweeps smoothly. `END STATE`: Centered hero dial frame with clean rim speculars.
+- **MOTION PROGRESSION:** - **Physics:** Clear water droplet maintains realistic surface tension on hydrophobic sapphire crystal, refracting the dial indices slightly underneath as it slides slowly down-right; smooth sweeping second hand motion.
+- **0.00–4.00s — THE SWEEP:** Macro camera glides slowly 12 degrees right as the clear water droplet slides gently across the upper-left sapphire glass and the second hand ticks smoothly past 12. `END STATE`: Droplet near dial center, specular strip light crossing bezel.
+- **4.00–8.00s — THE HERO SETTLE:** Camera completes the 25-degree arc into centered front alignment; droplet rests near the lower-right crystal edge while the second hand continues sweeping cleanly through `8.00s`. `END STATE`: Centered crisp macro watch face.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Exact `@PRODUCT_REFERENCE` dial numerals, hands, and bezel geometry—zero warped numbers or melting indices.
+2. Watch remains 100% rigid on slate; only the second hand and water droplet move.
+3. Zero extra crowns, zero flickering reflections, and no white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw macro foley only: delicate, crisp mechanical watch escapement ticking (`4Hz` / `8Hz` subtle pulse) and quiet studio stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

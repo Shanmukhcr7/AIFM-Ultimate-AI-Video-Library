@@ -42,11 +42,68 @@ At `0.00–2.50s`, warm directional light glints off the beveled glass and solid
 - Single 8-second 100mm macro push-in (`8%`)
 - Raw production foley only (delicate quiet metallic jewel-bearing whisper, faint outdoor forest breeze)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Folded cream topographic contour map on weathered pine wood.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Open solid-brass expedition pocket compass with hinged lid and red-tipped magnetic needle. Controls brass case, bezel ring, and needle silhouette only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Open solid-brass expedition pocket compass with hinged lid and red-tipped magnetic needle. Controls brass case, bezel ring, and needle silhouette only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic heritage adventure commercial, ARRI Alexa 35 macro clarity. Palette: brushed solid brass (`#C49A45`), crimson needle tip (`#B82924`), cream topo map (`#E8DFCE`), and weathered pine (`#4E3A28`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Folded cream topographic contour map on weathered pine wood.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Compass centered on folded topographic contour lines; weathered pine table edges visible in blurred corners.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` brass case and hinged lid; zero extra props or hands. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3400K` late-afternoon sun from camera-left catching the beveled brass edges and glass crystal reflection cleanly without obscuring the needle. **LOOK & GRADE:** Photorealistic heritage adventure commercial, ARRI Alexa 35 macro clarity. Palette: brushed solid brass (`#C49A45`), crimson needle tip (`#B82924`), cream topo map (`#E8DFCE`), and weathered pine (`#4E3A28`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 100mm macro shot angled 40° down (`0–5s` red-tipped magnetic needle swings smoothly left-right with realistic magnetic damping; `5–8s` needle locks dead-steady onto North while camera pushes in `8%`). `END STATE`: Brass compass needle locked steady on North.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Folded cream topographic contour map on weathered pine wood.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Open solid-brass expedition pocket compass with hinged lid and red-tipped magnetic needle. Controls brass case, bezel ring, and needle silhouette only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Compass centered on folded topographic contour lines; weathered pine table edges visible in blurred corners.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` brass case and hinged lid; zero extra props or hands.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic heritage adventure commercial, ARRI Alexa 35 macro clarity. Palette: brushed solid brass (`#C49A45`), crimson needle tip (`#B82924`), cream topo map (`#E8DFCE`), and weathered pine (`#4E3A28`). Camera/Optics: 100mm true macro lens at 40-degree elevation, shallow depth of field (`f/3.5`) keeping the needle tip and brass bezel sharp, slow 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `3400K` late-afternoon sun from camera-left catching the beveled brass edges and glass crystal reflection cleanly without obscuring the needle.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 100mm macro shot angled 40° down (`0–5s` red-tipped magnetic needle swings smoothly left-right with realistic magnetic damping; `5–8s` needle locks dead-steady onto North while camera pushes in `8%`). `END STATE`: Brass compass needle locked steady on North.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 100mm macro shot angled 40° down (`0–5s` red-tipped magnetic needle swings smoothly left-right with realistic magnetic damping; `5–8s` needle locks dead-steady onto North while camera pushes in `8%`). `END STATE`: Brass compass needle locked steady on North.
+- **MOTION PROGRESSION:** - **Physics:** Smooth, damped magnetic oscillation—needle swings gently past North (`2.0s`), rebounds slightly (`3.8s`), and settles dead-steady on North (`5.0s`) with zero erratic jitter.
+- **0.00–5.00s — THE DAMPED SWING:** Red-tipped compass needle oscillates smoothly with realistic magnetic damping toward North as warm light gleams on the brass bezel. `END STATE`: Needle settling onto North.
+- **5.00–8.00s — THE NORTH LOCK:** Needle holds dead-steady on North while camera completes a subtle `8%` push-in through `8.00s`. `END STATE`: Locked expedition compass hero frame.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` circular brass case and hinged lid—zero oval warping.
+2. Clean damped needle motion (never spinning wildly like a propeller).
+3. Zero gibberish map text and zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: faint crisp outdoor mountain breeze and serene quiet stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

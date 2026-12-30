@@ -41,10 +41,76 @@ At `0.0s`, crisp white architectural linework unfurls across dark walnut as the 
 - 2 x 5-second clips joined by an upward-gesture match-cut at `5.0s`.
 - Explicit user consent documented for `@PERSON_REFERENCE` and `@VOICE_REFERENCE`.
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — 2 plates (architectural studio with drafting table and scale models, soaring sunlit modern glass-and-timber atrium).)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Minimalist black mock-neck sweater and tailored charcoal wool coat.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0–5s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Minimalist black mock-neck sweater and tailored charcoal wool coat.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic architectural editorial, clean geometric lines, natural daylight interplay, refined minimalist contrast.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 2 plates (architectural studio with drafting table and scale models, soaring sunlit modern glass-and-timber atrium).. **SPATIAL LAYOUT & SURFACES:** - **Scene 1:** Minimalist architecture studio; dark timber drafting table; rolled white blueprint paper; subtle architectural scale models blurred 2m behind.
+- **Scene 2:** Completed double-height glass-and-oak atrium; geometric sunlight patterns on travertine floor; lush indoor olive tree 4m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** - **Scene 1:** Soft overcast north-facing studio window light (`5400K`) with clean architectural shadow falloff.
+- **Scene 2:** Bright natural skylight shafts (`4800K`) creating crisp rim light on wool coat shoulders. **LOOK & GRADE:** Photorealistic architectural editorial, clean geometric lines, natural daylight interplay, refined minimalist contrast. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–5s) — Drafting Table:** Unrolls blueprint corner slightly, looks to camera speaking Line 1, begins raising right hand subtly upward toward camera-right. `END STATE`: Right hand at shoulder height, `65mm` chest-up.
 - **Scene 2 (5–10s) — Sunlit Glass Atrium:** Stands in soaring glass-and-timber atrium, completes subtle upward gesture toward sunlit skylight beams above, speaks Line 2. `END STATE`: Hand lowering calmly, serene confident expression.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–5s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Minimalist black mock-neck sweater and tailored charcoal wool coat.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (2 plates (architectural studio with drafting table and scale models, soaring sunlit modern glass-and-timber atrium).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Scene 1:** Minimalist architecture studio; dark timber drafting table; rolled white blueprint paper; subtle architectural scale models blurred 2m behind.
+- **Scene 2:** Completed double-height glass-and-oak atrium; geometric sunlight patterns on travertine floor; lush indoor olive tree 4m behind.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic architectural editorial, clean geometric lines, natural daylight interplay, refined minimalist contrast. Camera/Optics: `65mm` spherical lens, `f/2.0`, locked chest-up framing across both scenes, subtle `4-degree` upward tilt at `4.5–6.0s` to bridge the ceiling height shift. Lighting: - **Scene 1:** Soft overcast north-facing studio window light (`5400K`) with clean architectural shadow falloff.
+- **Scene 2:** Bright natural skylight shafts (`4800K`) creating crisp rim light on wool coat shoulders.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (— Drafting Table:** Unrolls blueprint corner slightly, looks to camera speaking Line 1, begins raising right hand subtly upward toward camera-right. `END STATE`: Right hand at shoulder height, `65mm` chest-up. - **Scene 2 (5–10s) — Sunlit Glass Atrium:** Stands in soaring glass-and-timber atrium, completes subtle upward gesture toward sunlit skylight beams above, speaks Line 2. `END STATE`: Hand lowering calmly, serene confident expression.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–5s — SCENE 1 BEAT:** — Drafting Table:** Unrolls blueprint corner slightly, looks to camera speaking Line 1, begins raising right hand subtly upward toward camera-right. `END STATE`: Right hand at shoulder height, `65mm` chest-up. - **Scene 2 (5–10s) — Sunlit Glass Atrium:** Stands in soaring glass-and-timber atrium, completes subtle upward gesture toward sunlit skylight beams above, speaks Line 2. `END STATE`: Hand lowering calmly, serene confident expression.
+- **MOTION PROGRESSION:** - `0.0–1.5s`: Smooths blueprint edge, looks up to lens.
+- `1.5–5.0s`: Speaks Line 1 while gently lifting open right hand to shoulder height. `END STATE`: Open palm at shoulder height, `65mm` chest-up.
+- **HARD CUT (5.0s)** to Scene 2: `5.0–7.0s`: Completes open-palm gesture toward sunlit glass atrium ceiling while speaking Line 2.
+- `7.0–10.0s`: Lowers hand smoothly, holds calm eye contact. `END STATE`: Poised architectural portrait, glass atrium glowing behind.
+- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+No identity drift, no grey backdrop bleed, no warped coat lapels, no extra fingers during open-palm gesture, no flickering glass reflections, no watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production audio only: `@VOICE_REFERENCE` calm measured vocal, crisp paper unroll rustle (`0.5s`), subtle shift from dry studio tone to airy atrium room resonance (`5.0–10.0s`), no background music.
 
 ## Main Production Prompt
 

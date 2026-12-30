@@ -42,11 +42,69 @@ At `0.00–2.50s`, the cool blue-hour room sits in quiet twilight until `@PRODUC
 - Single 10-second continuous 50mm arc (`15°`)
 - Raw production foley only (delicate metallic touch-dimmer click at `2.0s`, quiet evening room stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Travertine stone console table against warm walnut wall paneling at blue hour.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Sculptural spun-brass dome table lamp with cylindrical stem. Controls dome curve, brass finish, and base proportions only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Sculptural spun-brass dome table lamp with cylindrical stem. Controls dome curve, brass finish, and base proportions only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic architectural digest interior commercial, ARRI Alexa 35 aesthetic, subtle organic grain. Palette transitions from cool blue-hour slate (`#3D4E60`) to warm `2400K` spun-brass amber (`#E0A24C`) and cream travertine (`#DDD5C7`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Travertine stone console table against warm walnut wall paneling at blue hour.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Lamp centered on travertine console in midground; one small ceramic vessel resting stationary on far-left console edge; warm walnut vertical wall paneling behind; cool blue-hour window light from camera-left.
+- **Prop Continuity:** Exact same lamp silhouette and stationary ceramic vessel; zero extra decor popping in. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** `0.00–2.00s`: Cool `5800K` twilight window fill only, lamp unlit. `2.00–10.00s`: Lamp ignites smoothly with rich `2400K` downward warm glow reflecting off the inner brass dome onto the porous travertine stone and walnut wall, balancing beautifully against the cool twilight shadows. **LOOK & GRADE:** Photorealistic architectural digest interior commercial, ARRI Alexa 35 aesthetic, subtle organic grain. Palette transitions from cool blue-hour slate (`#3D4E60`) to warm `2400K` spun-brass amber (`#E0A24C`) and cream travertine (`#DDD5C7`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 50mm eye-level shot (`0–2.2s` cool twilight lamp unlit; `2.2–4.0s` smooth warm `2400K` light bloom spreading across brass dome interior and travertine stone; `4.0–10.0s` slow 15-degree arc settling into a serene warm-lit hero composition). `END STATE`: Sculptural glowing lamp centered on travertine.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Travertine stone console table against warm walnut wall paneling at blue hour.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Sculptural spun-brass dome table lamp with cylindrical stem. Controls dome curve, brass finish, and base proportions only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Lamp centered on travertine console in midground; one small ceramic vessel resting stationary on far-left console edge; warm walnut vertical wall paneling behind; cool blue-hour window light from camera-left.
+- **Prop Continuity:** Exact same lamp silhouette and stationary ceramic vessel; zero extra decor popping in.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic architectural digest interior commercial, ARRI Alexa 35 aesthetic, subtle organic grain. Palette transitions from cool blue-hour slate (`#3D4E60`) to warm `2400K` spun-brass amber (`#E0A24C`) and cream travertine (`#DDD5C7`). Camera/Optics: 50mm spherical lens at lamp-dome height, shallow depth of field (`f/2.8`), executing a slow, serene 15-degree horizontal arc from front-left to front-center. Zero shake, zero digital zoom. Lighting: `0.00–2.00s`: Cool `5800K` twilight window fill only, lamp unlit. `2.00–10.00s`: Lamp ignites smoothly with rich `2400K` downward warm glow reflecting off the inner brass dome onto the porous travertine stone and walnut wall, balancing beautifully against the cool twilight shadows.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 50mm eye-level shot (`0–2.2s` cool twilight lamp unlit; `2.2–4.0s` smooth warm `2400K` light bloom spreading across brass dome interior and travertine stone; `4.0–10.0s` slow 15-degree arc settling into a serene warm-lit hero composition). `END STATE`: Sculptural glowing lamp centered on travertine.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 50mm eye-level shot (`0–2.2s` cool twilight lamp unlit; `2.2–4.0s` smooth warm `2400K` light bloom spreading across brass dome interior and travertine stone; `4.0–10.0s` slow 15-degree arc settling into a serene warm-lit hero composition). `END STATE`: Sculptural glowing lamp centered on travertine.
+- **MOTION PROGRESSION:** - **Physics:** Smooth continuous dimmer ramp-up (`2.0–3.5s`) rather than a harsh strobe flash; physically accurate downward cone of warm light casting realistic soft shadow beneath the travertine edge and subtle warm speculars on the brushed brass stem.
+- **0.00–2.20s — THE TWILIGHT HOOK:** Unlit brushed-brass lamp sits quietly in cool `5800K` blue-hour light as camera begins a slow 15-degree arc. `END STATE`: Lamp still unlit, quiet tension.
+- **2.20–4.50s — THE WARM BLOOM:** Lamp illuminates smoothly via internal dimmer ramp, bathing the travertine console and walnut wall in a rich `2400K` golden pool. `END STATE`: Full warm illumination reached.
+- **4.50–10.00s — THE SERENE HERO:** Camera completes the slow arc to centered front alignment, holding steady on the glowing architectural centerpiece through `10.00s`. `END STATE`: Cozy, magazine-ready glowing lamp frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` brass dome and stem geometry—zero melting metal.
+2. Smooth dimmer ramp (zero harsh strobing or flickering light).
+3. Zero disembodied hands and zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: delicate crisp metallic tap/click at `2.0s`, subtle warm electrical hum fade-in, and serene evening room stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

@@ -43,10 +43,107 @@ At 0.5 seconds, `@PERSON_REFERENCE` taps the matte thumbstick/D-pad edge of `@PR
 - Steady warm-amber + soft daylight key lighting (no color-cycling RGB strobes)
 - Zero headset wires dangling across the hoodie
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Sharp, charismatic AI gaming-creator character sheet.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Modern matte-dark creator studio with soft-focus acoustic wall panels and a subtle steady warm-amber LED strip behind the desk (zero strobing RGB).)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Clean studio photo of the sleek matte-black wireless pro gaming controller.); `@OUTFIT_REFERENCE` (Clean charcoal-grey heavyweight hoodie (no dangling drawstrings).)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Sharp, charismatic AI gaming-creator character sheet.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Sharp, charismatic AI gaming-creator character sheet.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Clean charcoal-grey heavyweight hoodie (no dangling drawstrings).. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Clean, pro-streamer studio reel, 9:16 vertical framing, photorealistic skin texture, matte-black controller polymer, and warm charcoal-and-amber studio lighting.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Modern matte-dark creator studio with soft-focus acoustic wall panels and a subtle steady warm-amber LED strip behind the desk (zero strobing RGB).. **SPATIAL LAYOUT & SURFACES:** Modern creator studio (`@LOCATION_REFERENCE`) with soft-focus charcoal acoustic panels behind and a steady, subtle warm-amber bias glow along the distant desk edge. Zero flashing RGB lights, zero headset cords. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft diffused studio key light from camera-left (balanced neutral-white 5000K for accurate skin tones), steady warm-amber rim light from behind, crisp eye catchlights. **LOOK & GRADE:** Clean, pro-streamer studio reel, 9:16 vertical framing, photorealistic skin texture, matte-black controller polymer, and warm charcoal-and-amber studio lighting. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium chest-up shot seated in the studio chair (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` at chest-right, tapping the outer grip lightly once while delivering the RGB-vs-mic hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right and delivers the viewer-retention audio payoff.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Clean charcoal-grey heavyweight hoodie (no dangling drawstrings).).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Modern matte-dark creator studio with soft-focus acoustic wall panels and a subtle steady warm-amber LED strip behind the desk (zero strobing RGB).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the sleek matte-black wireless pro gaming controller.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Modern creator studio (`@LOCATION_REFERENCE`) with soft-focus charcoal acoustic panels behind and a steady, subtle warm-amber bias glow along the distant desk edge. Zero flashing RGB lights, zero headset cords.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Clean, pro-streamer studio reel, 9:16 vertical framing, photorealistic skin texture, matte-black controller polymer, and warm charcoal-and-amber studio lighting. Camera/Optics: Eye-level 35mm equivalent prime lens on a locked studio tripod, shallow depth of field (f/2.2 equivalent) keeping `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` crisp. Lighting: Soft diffused studio key light from camera-left (balanced neutral-white 5000K for accurate skin tones), steady warm-amber rim light from behind, crisp eye catchlights.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up shot seated in the studio chair (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` at chest-right, tapping the outer grip lightly once while delivering the RGB-vs-mic hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium chest-up shot seated in the studio chair (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` at chest-right, tapping the outer grip lightly once while delivering the RGB-vs-mic hook.
+- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the outer grip of `@PRODUCT_REFERENCE` lightly once with their right index finger while leaning slightly in with the opening hook.
+- 2.0–10.0s: Right hand lowers out of frame; left hand holds `@PRODUCT_REFERENCE` steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with energetic head nods.
+- 10.0–15.0s: Confident half-smile and steady eye contact on the closing creator tip.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid facial identity drift, color-cycling RGB lights tinting skin purple/green, controller buttons/thumbsticks multiplying, dangling headset cables, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Crisp, broadcast-quality voice in `@VOICE_REFERENCE`: *"If you're starting a gaming channel this month, skip the 300-dollar RGB lights and fix your microphone audio first. Viewers forgive 720p video, never bad audio."* Clean studio silence; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Clean charcoal-grey heavyweight hoodie (no dangling drawstrings).).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Modern matte-dark creator studio with soft-focus acoustic wall panels and a subtle steady warm-amber LED strip behind the desk (zero strobing RGB).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the sleek matte-black wireless pro gaming controller.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Modern creator studio (`@LOCATION_REFERENCE`) with soft-focus charcoal acoustic panels behind and a steady, subtle warm-amber bias glow along the distant desk edge. Zero flashing RGB lights, zero headset cords.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Clean, pro-streamer studio reel, 9:16 vertical framing, photorealistic skin texture, matte-black controller polymer, and warm charcoal-and-amber studio lighting. Camera/Optics: Eye-level 35mm equivalent prime lens on a locked studio tripod, shallow depth of field (f/2.2 equivalent) keeping `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` crisp. Lighting: Soft diffused studio key light from camera-left (balanced neutral-white 5000K for accurate skin tones), steady warm-amber rim light from behind, crisp eye catchlights.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right and delivers the viewer-retention audio payoff.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right and delivers the viewer-retention audio payoff.
+- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the outer grip of `@PRODUCT_REFERENCE` lightly once with their right index finger while leaning slightly in with the opening hook.
+- 2.0–10.0s: Right hand lowers out of frame; left hand holds `@PRODUCT_REFERENCE` steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with energetic head nods.
+- 10.0–15.0s: Confident half-smile and steady eye contact on the closing creator tip.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid facial identity drift, color-cycling RGB lights tinting skin purple/green, controller buttons/thumbsticks multiplying, dangling headset cables, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Crisp, broadcast-quality voice in `@VOICE_REFERENCE`: *"If you're starting a gaming channel this month, skip the 300-dollar RGB lights and fix your microphone audio first. Viewers forgive 720p video, never bad audio."* Clean studio silence; no music.
 
 ## Main Production Prompt
 

@@ -42,11 +42,69 @@ At `0.00–2.50s`, golden morning light illuminates fine flour dust as hands gen
 - Single 10-second tabletop macro push-in (`10%`)
 - Raw production foley only (unmistakable crisp shattering crust crackle, gentle steam hiss, quiet bakery morning)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Flour-dusted oak baker's table in warm morning sunlight.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Blistered golden-brown artisan sourdough boule with ear score and light flour dusting. Controls loaf shape, crust color, and flour-dusted ear only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Blistered golden-brown artisan sourdough boule with ear score and light flour dusting. Controls loaf shape, crust color, and flour-dusted ear only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic heritage bakery commercial, ARRI Alexa 35 macro clarity. Palette: caramelized crust (`#9E5824`), warm cream crumb (`#EDE1C8`), flour dust white (`#F5F2EB`), and oak table (`#6B4B2E`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Flour-dusted oak baker's table in warm morning sunlight.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Sourdough loaf centered on flour-dusted oak board; warm sunbeam slanting from back-left; softly blurred stone bakery wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` loaf parting into two steaming halves; zero extra loaves or knives popping in. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3400K` morning sunbeam from back-left illuminating rising steam wisps and airborne flour dust particles, balanced by soft warm bounce fill on the open bread crumb. **LOOK & GRADE:** Photorealistic heritage bakery commercial, ARRI Alexa 35 macro clarity. Palette: caramelized crust (`#9E5824`), warm cream crumb (`#EDE1C8`), flour dust white (`#F5F2EB`), and oak table (`#6B4B2E`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm macro shot (`0–3.5s` clean hands gently break open the hot scored sourdough loaf releasing crisp crust flakes; `3.5–8.0s` hands tilt open halves slightly toward camera revealing airy honeycomb crumb and rising backlit steam; `8.0–10.0s` rest open halves on board). `END STATE`: Steaming open sourdough crumb in golden sunbeam.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Flour-dusted oak baker's table in warm morning sunlight.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Blistered golden-brown artisan sourdough boule with ear score and light flour dusting. Controls loaf shape, crust color, and flour-dusted ear only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Sourdough loaf centered on flour-dusted oak board; warm sunbeam slanting from back-left; softly blurred stone bakery wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` loaf parting into two steaming halves; zero extra loaves or knives popping in.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic heritage bakery commercial, ARRI Alexa 35 macro clarity. Palette: caramelized crust (`#9E5824`), warm cream crumb (`#EDE1C8`), flour dust white (`#F5F2EB`), and oak table (`#6B4B2E`). Camera/Optics: 85mm macro lens at 20-degree elevation, shallow depth of field (`f/3.2`) keeping the open honeycomb crumb and rising steam razor-sharp, subtle 10% push-in. Zero shake, zero digital zoom. Lighting: Warm `3400K` morning sunbeam from back-left illuminating rising steam wisps and airborne flour dust particles, balanced by soft warm bounce fill on the open bread crumb.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm macro shot (`0–3.5s` clean hands gently break open the hot scored sourdough loaf releasing crisp crust flakes; `3.5–8.0s` hands tilt open halves slightly toward camera revealing airy honeycomb crumb and rising backlit steam; `8.0–10.0s` rest open halves on board). `END STATE`: Steaming open sourdough crumb in golden sunbeam.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm macro shot (`0–3.5s` clean hands gently break open the hot scored sourdough loaf releasing crisp crust flakes; `3.5–8.0s` hands tilt open halves slightly toward camera revealing airy honeycomb crumb and rising backlit steam; `8.0–10.0s` rest open halves on board). `END STATE`: Steaming open sourdough crumb in golden sunbeam.
+- **MOTION PROGRESSION:** - **Physics:** Crisp, thin caramelized crust flakes and shatters lightly as hands part the loaf; soft, elastic interior crumb stretches briefly before separating cleanly; warm buoyant steam curls upward through the sunbeam.
+- **0.00–3.50s — THE CRACK:** Clean hands gently squeeze and pull the hot sourdough loaf open along its scored ear (`2.0s`), shedding crisp crust flakes and fine flour dust. `END STATE`: Loaf parted into two halves.
+- **3.50–8.00s — THE STEAM BLOOM:** Hands tilt the steaming open honeycomb crumb gently toward camera (`10%` push-in) as fragrant steam billows softly through the `3400K` sunbeam. `END STATE`: Airy steaming crumb sharp in center.
+- **8.00–10.00s — THE HERO REST:** Hands set the two steaming halves gently onto the oak board and exit cleanly through `10.00s`. `END STATE`: Hero open sourdough loaf.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Authentic airy honeycomb crumb interior (never dense raw dough).
+2. Natural 5-finger hand anatomy holding outer crust edges.
+3. Delicate translucent steam (never thick opaque smoke) and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: unmistakable crisp, crackling caramelized bread crust (`1.5–3.5s`), soft airy crumb tear, faint warm steam sigh, quiet bakery stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

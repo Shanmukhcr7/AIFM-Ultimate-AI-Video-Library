@@ -42,11 +42,68 @@ At `0.00–2.50s`, golden morning sunlight backlights swirling jasmine tea pearl
 - Single 10-second 85mm macro-medium push-in (`8%`)
 - Raw production foley only (delicate quiet water swirl, serene morning stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit pale oak counter in soft morning window light.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Double-wall borosilicate glass infuser bottle with brushed-steel filter cap. Controls double-wall glass silhouette and steel cap only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Double-wall borosilicate glass infuser bottle with brushed-steel filter cap. Controls double-wall glass silhouette and steel cap only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic wellness drinkware commercial, ARRI Alexa 35 120fps aesthetic. Palette: pale jade-gold tea (`#C9D48C`), crystal borosilicate (`#EBF3F5`), brushed steel (`#B8BDC2`), and pale oak (`#D8C8B0`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit pale oak counter in soft morning window light.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Bottle centered on sunlit pale oak counter; soft sunlit linen curtain blurred behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` double-wall bottle and steel filter; tea leaves stay suspended cleanly inside water. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `4200K` morning sunlight from back-left shining directly through the double-wall glass to illuminate every unfolding emerald tea leaf and subtle swirling micro-bubble. **LOOK & GRADE:** Photorealistic wellness drinkware commercial, ARRI Alexa 35 120fps aesthetic. Palette: pale jade-gold tea (`#C9D48C`), crystal borosilicate (`#EBF3F5`), brushed steel (`#B8BDC2`), and pale oak (`#D8C8B0`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm macro shot (`0–8s` hand-rolled jasmine tea leaves unfurl gracefully inside clear double-wall water as pale jade-gold color blooms outward; `8–10s` steady hero hold). `END STATE`: Luminous steeped tea inside crystal infuser bottle.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit pale oak counter in soft morning window light.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Double-wall borosilicate glass infuser bottle with brushed-steel filter cap. Controls double-wall glass silhouette and steel cap only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Bottle centered on sunlit pale oak counter; soft sunlit linen curtain blurred behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` double-wall bottle and steel filter; tea leaves stay suspended cleanly inside water.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic wellness drinkware commercial, ARRI Alexa 35 120fps aesthetic. Palette: pale jade-gold tea (`#C9D48C`), crystal borosilicate (`#EBF3F5`), brushed steel (`#B8BDC2`), and pale oak (`#D8C8B0`). Camera/Optics: 85mm macro lens at mid-bottle elevation, shallow depth of field (`f/2.8`) keeping the unfurling tea leaves sharp, slow 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `4200K` morning sunlight from back-left shining directly through the double-wall glass to illuminate every unfolding emerald tea leaf and subtle swirling micro-bubble.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm macro shot (`0–8s` hand-rolled jasmine tea leaves unfurl gracefully inside clear double-wall water as pale jade-gold color blooms outward; `8–10s` steady hero hold). `END STATE`: Luminous steeped tea inside crystal infuser bottle.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm macro shot (`0–8s` hand-rolled jasmine tea leaves unfurl gracefully inside clear double-wall water as pale jade-gold color blooms outward; `8–10s` steady hero hold). `END STATE`: Luminous steeped tea inside crystal infuser bottle.
+- **MOTION PROGRESSION:** - **Physics:** Tightly rolled jasmine pearls drift gently in slow thermal convection currents, unfurling smoothly into whole tender green leaves while pale jade-gold infusion plumes spread organically through clear water.
+- **0.00–8.00s — THE BOTANICAL BLOOM:** Tea pearls swirl gently and unfurl into graceful whole green leaves in 120fps slow motion as golden-jade color diffuses through the sunlit glass. `END STATE`: Unfurled leaves suspended in luminous jade-gold tea.
+- **8.00–10.00s — THE HERO HOLD:** Steeped glass infuser bottle glows serenely in morning sunlight through `10.00s`. `END STATE`: Glowing tea infuser hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` double-wall glass cylinder and steel cap.
+2. Whole natural green tea leaves (never muddy brown sludge).
+3. Zero disembodied hands and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw morning stillness only: ultra-subtle soft glass thermal settle and quiet serene room tone. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

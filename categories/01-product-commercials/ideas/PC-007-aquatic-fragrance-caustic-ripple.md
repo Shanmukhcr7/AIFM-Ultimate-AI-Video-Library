@@ -42,6 +42,30 @@ At `0.00–2.50s`, a crystal-clear water droplet strikes the foreground mirror p
 - Pre-generated 1080p starting keyframe of `@PRODUCT_REFERENCE` standing in shallow water
 - Raw production foley only (single resonant water drop, gentle ripple lap, quiet studio air)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Shallow dark-mirror water tray in front of a soft ocean-slate gradient backdrop.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Heavy-base rectangular crystal perfume bottle with metallic cap and front label. Controls glass silhouette, cap geometry, and label typography only.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0.00–6.00s, Scene 2: 6.00–15.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Heavy-base rectangular crystal perfume bottle with metallic cap and front label. Controls glass silhouette, cap geometry, and label typography only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury fragrance cinematography, ARRI Alexa 35 aesthetic, subtle organic film grain, zero CGI glitter. Palette: glacial aqua (`#89B8C4`), deep ocean slate (`#13222B`), crystal clear (`#EBF4F6`), and brushed silver cap (`#C5CCD1`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Shallow dark-mirror water tray in front of a soft ocean-slate gradient backdrop.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Perfume flacon centered in midground; shallow reflective water pool filling the lower foreground; soft ocean-slate seamless backdrop behind catching projected water caustics.
+- **Prop Continuity:** Exactly one perfume flacon with attached metallic cap; zero floating caps, zero extra bottles. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Dark-field edge lighting: two narrow vertical softbox strips positioned behind the bottle left and right to create glowing luminous outlines along the crystal bevels, while black negative-fill cards in front sculpt sleek dark gradients down the glass face. A hard 45-degree Fresnel spot bounces off the submerged water to project crawling organic caustics onto the slate backdrop. **LOOK & GRADE:** Photorealistic luxury fragrance cinematography, ARRI Alexa 35 aesthetic, subtle organic film grain, zero CGI glitter. Palette: glacial aqua (`#89B8C4`), deep ocean slate (`#13222B`), crystal clear (`#EBF4F6`), and brushed silver cap (`#C5CCD1`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–6.00s`):
@@ -51,6 +75,73 @@ Description: 100mm macro low-angle shot focused on the foreground water surface 
 Scene 2 (`6.00–15.00s`):
 Duration: 9 seconds.
 Description: Smooth macro rack focus from water ripples onto the front label paired with a slow 12-degree micro-dolly push-in; dark-field edge highlights glow along the beveled crystal edges while caustics shimmer softly behind. `END STATE`: Razor-sharp centered hero flacon held steady from `12.50s` to `15.00s`.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–6.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Shallow dark-mirror water tray in front of a soft ocean-slate gradient backdrop.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Heavy-base rectangular crystal perfume bottle with metallic cap and front label. Controls glass silhouette, cap geometry, and label typography only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Perfume flacon centered in midground; shallow reflective water pool filling the lower foreground; soft ocean-slate seamless backdrop behind catching projected water caustics.
+- **Prop Continuity:** Exactly one perfume flacon with attached metallic cap; zero floating caps, zero extra bottles.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury fragrance cinematography, ARRI Alexa 35 aesthetic, subtle organic film grain, zero CGI glitter. Palette: glacial aqua (`#89B8C4`), deep ocean slate (`#13222B`), crystal clear (`#EBF4F6`), and brushed silver cap (`#C5CCD1`). Camera/Optics: 100mm true macro spherical lens at water-surface elevation (`3cm` above tray), controlled rack focus from foreground water ripple (`0–6s`) to crisp front label (`6–10s`), paired with a slow 10% micro-dolly push-in. Zero shake, zero digital zoom. Lighting: Dark-field edge lighting: two narrow vertical softbox strips positioned behind the bottle left and right to create glowing luminous outlines along the crystal bevels, while black negative-fill cards in front sculpt sleek dark gradients down the glass face. A hard 45-degree Fresnel spot bounces off the submerged water to project crawling organic caustics onto the slate backdrop.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 6 seconds. Description: 100mm macro low-angle shot focused on the foreground water surface as a single droplet impacts, sending concentric rings and crawling caustics across the bottle base. `END STATE`: Concentric rings reaching the glass base.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–6.00s — SCENE 1 BEAT:** Duration: 6 seconds. Description: 100mm macro low-angle shot focused on the foreground water surface as a single droplet impacts, sending concentric rings and crawling caustics across the bottle base. `END STATE`: Concentric rings reaching the glass base.
+- **MOTION PROGRESSION:** - **Physics:** Real concentric circular water waves propagating smoothly across shallow water; authentic optical caustic light bands refracting through the perfume liquid inside the bottle; condensation beads remain stationary on the glass shoulders.
+- **0.00–6.00s — THE CAUSTIC DROP:** Focus locked on foreground water as a single clear droplet hits (`1.2s`), sending smooth concentric ripples outward toward the bottle base while luminous caustics awaken across the backdrop. `END STATE`: Ripples touching the glass base.
+- **6.00–12.00s — THE RACK & PUSH:** Rack focus glides smoothly onto `@PRODUCT_REFERENCE`'s front label as the 100mm macro camera executes a gentle 10% push-in; internal perfume liquid shimmers with refracted caustics. `END STATE`: Crisp hero bottle centered.
+- **12.00–15.00s — THE HERO HOLD:** Camera settles rock-steady on the glowing edge-lit flacon while subtle background caustics continue drifting softly through `15.00s`. `END STATE`: Clean hero packshot.
+- **END STATE:** Clean, stable composition at `6.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` crystal bottle and legible front label typography—zero melting glass or gibberish text.
+2. Attached metallic cap stays locked in place.
+3. Zero chaotic splashing water, zero artificial CGI lens flares, and zero white cutout borders.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: single resonant slow-motion water droplet chime at `1.2s`, delicate gentle water lap, and quiet luxury studio stillness. No music, no narrator, no subtitles.
+
+### Scene 2 Prompt (`6.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Shallow dark-mirror water tray in front of a soft ocean-slate gradient backdrop.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Heavy-base rectangular crystal perfume bottle with metallic cap and front label. Controls glass silhouette, cap geometry, and label typography only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Perfume flacon centered in midground; shallow reflective water pool filling the lower foreground; soft ocean-slate seamless backdrop behind catching projected water caustics.
+- **Prop Continuity:** Exactly one perfume flacon with attached metallic cap; zero floating caps, zero extra bottles.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury fragrance cinematography, ARRI Alexa 35 aesthetic, subtle organic film grain, zero CGI glitter. Palette: glacial aqua (`#89B8C4`), deep ocean slate (`#13222B`), crystal clear (`#EBF4F6`), and brushed silver cap (`#C5CCD1`). Camera/Optics: 100mm true macro spherical lens at water-surface elevation (`3cm` above tray), controlled rack focus from foreground water ripple (`0–6s`) to crisp front label (`6–10s`), paired with a slow 10% micro-dolly push-in. Zero shake, zero digital zoom. Lighting: Dark-field edge lighting: two narrow vertical softbox strips positioned behind the bottle left and right to create glowing luminous outlines along the crystal bevels, while black negative-fill cards in front sculpt sleek dark gradients down the glass face. A hard 45-degree Fresnel spot bounces off the submerged water to project crawling organic caustics onto the slate backdrop.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 2 (Duration: 9 seconds. Description: Smooth macro rack focus from water ripples onto the front label paired with a slow 12-degree micro-dolly push-in; dark-field edge highlights glow along the beveled crystal edges while caustics shimmer softly behind. `END STATE`: Razor-sharp centered hero flacon held steady from `12.50s` to `15.00s`.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **6.00–15.00s — SCENE 2 BEAT:** Duration: 9 seconds. Description: Smooth macro rack focus from water ripples onto the front label paired with a slow 12-degree micro-dolly push-in; dark-field edge highlights glow along the beveled crystal edges while caustics shimmer softly behind. `END STATE`: Razor-sharp centered hero flacon held steady from `12.50s` to `15.00s`.
+- **MOTION PROGRESSION:** - **Physics:** Real concentric circular water waves propagating smoothly across shallow water; authentic optical caustic light bands refracting through the perfume liquid inside the bottle; condensation beads remain stationary on the glass shoulders.
+- **0.00–6.00s — THE CAUSTIC DROP:** Focus locked on foreground water as a single clear droplet hits (`1.2s`), sending smooth concentric ripples outward toward the bottle base while luminous caustics awaken across the backdrop. `END STATE`: Ripples touching the glass base.
+- **6.00–12.00s — THE RACK & PUSH:** Rack focus glides smoothly onto `@PRODUCT_REFERENCE`'s front label as the 100mm macro camera executes a gentle 10% push-in; internal perfume liquid shimmers with refracted caustics. `END STATE`: Crisp hero bottle centered.
+- **12.00–15.00s — THE HERO HOLD:** Camera settles rock-steady on the glowing edge-lit flacon while subtle background caustics continue drifting softly through `15.00s`. `END STATE`: Clean hero packshot.
+- **END STATE:** Clean, stable composition at `15.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` crystal bottle and legible front label typography—zero melting glass or gibberish text.
+2. Attached metallic cap stays locked in place.
+3. Zero chaotic splashing water, zero artificial CGI lens flares, and zero white cutout borders.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: single resonant slow-motion water droplet chime at `1.2s`, delicate gentle water lap, and quiet luxury studio stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

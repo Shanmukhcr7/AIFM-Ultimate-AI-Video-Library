@@ -42,11 +42,70 @@ At `0.00s`, dark espresso pours directly over the matte-ivory exterior of `@PROD
 - Single 10-second continuous close-up clip
 - Raw production foley only (espresso splash, crisp linen wipe, subtle morning kitchen room tone)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit bright white Carrara marble kitchen counter.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Matte-ivory ceramic travel mug with brushed steel lid. Controls silhouette, matte texture, and front emblem only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Matte-ivory ceramic travel mug with brushed steel lid. Controls silhouette, matte texture, and front emblem only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic bright commercial lifestyle aesthetic, ARRI Alexa 35 clarity, natural morning highlights. Palette: matte ivory (`#F4F1EA`), dark espresso (`#23140D`), Carrara marble (`#E6E7E9`), and natural beige linen (`#CBBBA0`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit bright white Carrara marble kitchen counter.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Mug centered on a sunlit marble kitchen counter; shallow espresso droplets pooling neatly around the mug base on the stone; soft out-of-focus kitchen plants in the far background.
+- **Prop Continuity:** Exactly one travel mug, one dry folded linen cloth, and one espresso pour from upper-left (`0–3s` only). Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Bright morning window daylight (`5200K`) from camera-left casting soft natural shadows to the right, with clean soft bounce fill keeping the matte ivory bright without blown-out whites. **LOOK & GRADE:** Photorealistic bright commercial lifestyle aesthetic, ARRI Alexa 35 clarity, natural morning highlights. Palette: matte ivory (`#F4F1EA`), dark espresso (`#23140D`), Carrara marble (`#E6E7E9`), and natural beige linen (`#CBBBA0`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 50mm tabletop medium close-up (`0.00–3.50s` espresso splash across mug exterior; `3.50–7.50s` single hand with dry linen cloth wiping the mug spotless in one smooth stroke; `7.50–10.00s` clean hero hold). `END STATE`: Spotless matte-ivory mug centered on marble counter.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit bright white Carrara marble kitchen counter.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Matte-ivory ceramic travel mug with brushed steel lid. Controls silhouette, matte texture, and front emblem only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Mug centered on a sunlit marble kitchen counter; shallow espresso droplets pooling neatly around the mug base on the stone; soft out-of-focus kitchen plants in the far background.
+- **Prop Continuity:** Exactly one travel mug, one dry folded linen cloth, and one espresso pour from upper-left (`0–3s` only).
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic bright commercial lifestyle aesthetic, ARRI Alexa 35 clarity, natural morning highlights. Palette: matte ivory (`#F4F1EA`), dark espresso (`#23140D`), Carrara marble (`#E6E7E9`), and natural beige linen (`#CBBBA0`). Camera/Optics: 50mm spherical lens at 15-degree tabletop elevation, locked tripod with zero pan or zoom, crisp focus locked on the mug's front surface. Lighting: Bright morning window daylight (`5200K`) from camera-left casting soft natural shadows to the right, with clean soft bounce fill keeping the matte ivory bright without blown-out whites.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 50mm tabletop medium close-up (`0.00–3.50s` espresso splash across mug exterior; `3.50–7.50s` single hand with dry linen cloth wiping the mug spotless in one smooth stroke; `7.50–10.00s` clean hero hold). `END STATE`: Spotless matte-ivory mug centered on marble counter.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 50mm tabletop medium close-up (`0.00–3.50s` espresso splash across mug exterior; `3.50–7.50s` single hand with dry linen cloth wiping the mug spotless in one smooth stroke; `7.50–10.00s` clean hero hold). `END STATE`: Spotless matte-ivory mug centered on marble counter.
+- **MOTION PROGRESSION:** - **Physics:** Liquid beads up cleanly on the hydrophobic matte ceramic surface rather than soaking in; linen cloth compresses slightly under natural finger pressure as it wipes cleanly.
+- **0.00–3.50s — THE SPILL HOOK:** Dark espresso pours from upper-left over the mug side, beading into glossy droplets on the ivory surface. `END STATE`: Mug coated in beaded espresso droplets.
+- **3.50–7.50s — THE WIPE PROOF:** Hand enters smoothly from camera-right with dry beige linen cloth and wipes vertically down the mug in one effortless stroke, leaving the ivory surface 100% spotless. `END STATE`: Hand exits right, mug completely clean.
+- **7.50–10.00s — THE HERO HOLD:** Spotless mug holds rock-steady in morning light through `10.00s`. `END STATE`: Clean hero packshot with upper space for product CTA text.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Exactly one travel mug (`@PRODUCT_REFERENCE`) with consistent front emblem.
+2. Natural 5-finger hand anatomy holding the cloth (no extra or fused fingers).
+3. Zero lingering brown stain smudges after the wipe passes.
+4. No camera drift, no CGI gloss, and no studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: crisp liquid splash (`0.5–2.5s`), soft dry cloth swipe (`4.0–6.5s`), quiet morning room tone. No music, no voiceover, no subtitles.
 
 ## Main Production Prompt
 

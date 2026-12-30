@@ -42,11 +42,68 @@ At `0.00–2.50s`, warm `3400K` morning sunlight pierces a thick, glowing golden
 - Single 10-second 85mm macro push-in (`8%`)
 - Raw production foley only (delicate quiet viscous honey fold, serene morning kitchen stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Warm oak breakfast table with cream linen napkin and small ceramic plate.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Open hexagonal glass honey jar with minimalist cream front label and brass lid resting beside it. Controls jar silhouette, golden honey tone, and label typography only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Open hexagonal glass honey jar with minimalist cream front label and brass lid resting beside it. Controls jar silhouette, golden honey tone, and label typography only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic gourmet culinary commercial, ARRI Alexa 35 120fps aesthetic. Palette: luminous golden honey (`#DF9B28`), warm olivewood (`#9C7244`), cream ceramic (`#EFEAE0`), and oak (`#6E4E30`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Warm oak breakfast table with cream linen napkin and small ceramic plate.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Open honey jar positioned left midground; small cream ceramic dish centered-right foreground; wooden dipper poised `8cm` above dish; sunlit linen background softly blurred.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` hexagonal jar and legible front label; zero extra jars or messy spills. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3400K` morning sunlight from back-right (3/4 backlight) shining directly through the hanging honey ribbon and glass jar so the honey glows like molten gold, balanced by soft cream bounce fill. **LOOK & GRADE:** Photorealistic gourmet culinary commercial, ARRI Alexa 35 120fps aesthetic. Palette: luminous golden honey (`#DF9B28`), warm olivewood (`#9C7244`), cream ceramic (`#EFEAE0`), and oak (`#6E4E30`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm macro shot (`0–8s` wooden honey dipper hovers steadily above a small ceramic dish beside `@PRODUCT_REFERENCE` as a thick golden honey ribbon coils gracefully downward in 120fps slow motion; `8–10s` ribbon tapers cleanly). `END STATE`: Glowing honey ribbon beside crisp jar label.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Warm oak breakfast table with cream linen napkin and small ceramic plate.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Open hexagonal glass honey jar with minimalist cream front label and brass lid resting beside it. Controls jar silhouette, golden honey tone, and label typography only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Open honey jar positioned left midground; small cream ceramic dish centered-right foreground; wooden dipper poised `8cm` above dish; sunlit linen background softly blurred.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` hexagonal jar and legible front label; zero extra jars or messy spills.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic gourmet culinary commercial, ARRI Alexa 35 120fps aesthetic. Palette: luminous golden honey (`#DF9B28`), warm olivewood (`#9C7244`), cream ceramic (`#EFEAE0`), and oak (`#6E4E30`). Camera/Optics: 85mm macro lens at dish elevation, shallow depth of field (`f/2.8`) keeping the glowing golden honey ribbon and front jar label sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `3400K` morning sunlight from back-right (3/4 backlight) shining directly through the hanging honey ribbon and glass jar so the honey glows like molten gold, balanced by soft cream bounce fill.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm macro shot (`0–8s` wooden honey dipper hovers steadily above a small ceramic dish beside `@PRODUCT_REFERENCE` as a thick golden honey ribbon coils gracefully downward in 120fps slow motion; `8–10s` ribbon tapers cleanly). `END STATE`: Glowing honey ribbon beside crisp jar label.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm macro shot (`0–8s` wooden honey dipper hovers steadily above a small ceramic dish beside `@PRODUCT_REFERENCE` as a thick golden honey ribbon coils gracefully downward in 120fps slow motion; `8–10s` ribbon tapers cleanly). `END STATE`: Glowing honey ribbon beside crisp jar label.
+- **MOTION PROGRESSION:** - **Physics:** Heavy, ultra-viscous raw honey stretches in a smooth continuous golden filament that folds and coils back onto itself on the ceramic plate in classic "ribbon stage" slow motion before slowly leveling out.
+- **0.00–7.50s — THE GOLDEN COIL:** Thick sunlit honey ribbon flows steadily off the turned wooden dipper, coiling gracefully onto the ceramic plate in 120fps slow motion beside `@PRODUCT_REFERENCE`. `END STATE`: Lush coiled honey mound.
+- **7.50–10.00s — THE GLOW HOLD:** Dipper rotates slightly to taper the thread cleanly as warm sunlight gleams through the honey jar through `10.00s`. `END STATE`: Glowing honey jar + coiled drizzle.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` hexagonal jar and legible front label typography.
+2. Thick viscous honey ribbon (never thin watery drips).
+3. Zero disembodied hands and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw culinary stillness only: ultra-subtle soft viscous honey fold and serene quiet morning kitchen room tone. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

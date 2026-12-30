@@ -42,6 +42,30 @@ At `0.00–2.50s`, golden forest sunbeams strike a crisp anodized carabiner as c
 - 2 chained shots (`6s` carabiner clip-in + `9s` wide sunlit forest hammock sway)
 - Raw production foley only (crisp aluminum carabiner gate snap at `3.0s`, taut nylon tension creak, gentle forest breeze & distant birdsong)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit mossy redwood forest with golden light shafts.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Burnt-orange ultralight ripstop nylon hammock with anodized aluminum carabiner and woven tree strap. Controls ripstop grid weave, carabiner shape, and orange hue only.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0.00–6.00s, Scene 2: 6.00–15.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Burnt-orange ultralight ripstop nylon hammock with anodized aluminum carabiner and woven tree strap. Controls ripstop grid weave, carabiner shape, and orange hue only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic outdoor adventure commercial, ARRI Alexa 35 aesthetic. Palette: burnt-orange ripstop (`#C85A28`), mossy redwood bark (`#3B4032`), emerald fern (`#2E5233`), and golden forest sunbeams (`#E8C170`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit mossy redwood forest with golden light shafts.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Shot 1: Mossy tree trunk left, taut strap and carabiner centered. Shot 2: Hammock stretched diagonally between two towering mossy trunks in sunlit redwood clearing.
+- **Prop Continuity:** Exact same burnt-orange ripstop fabric and anodized carabiner across both shots. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3600K` morning sunbeams slanting diagonally through the tall forest canopy, backlighting the translucent burnt-orange ripstop weave in Shot 2. **LOOK & GRADE:** Photorealistic outdoor adventure commercial, ARRI Alexa 35 aesthetic. Palette: burnt-orange ripstop (`#C85A28`), mossy redwood bark (`#3B4032`), emerald fern (`#2E5233`), and golden forest sunbeams (`#E8C170`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–6.00s`):
@@ -51,6 +75,71 @@ Description: 85mm close-up of a clean hand clipping `@PRODUCT_REFERENCE`'s anodi
 Scene 2 (`6.00–15.00s`):
 Duration: 9 seconds.
 Description: 35mm wide-angle forest shot panning gently upward-right to reveal the burnt-orange ripstop hammock suspended gracefully between two mossy trunks in golden sunbeams. `END STATE`: Serene empty hammock swaying gently in sunlit forest.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–6.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit mossy redwood forest with golden light shafts.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Burnt-orange ultralight ripstop nylon hammock with anodized aluminum carabiner and woven tree strap. Controls ripstop grid weave, carabiner shape, and orange hue only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Shot 1: Mossy tree trunk left, taut strap and carabiner centered. Shot 2: Hammock stretched diagonally between two towering mossy trunks in sunlit redwood clearing.
+- **Prop Continuity:** Exact same burnt-orange ripstop fabric and anodized carabiner across both shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic outdoor adventure commercial, ARRI Alexa 35 aesthetic. Palette: burnt-orange ripstop (`#C85A28`), mossy redwood bark (`#3B4032`), emerald fern (`#2E5233`), and golden forest sunbeams (`#E8C170`). Camera/Optics: Shot 1: 85mm macro-medium close-up on carabiner. Shot 2: 35mm wide forest shot executing a slow, serene 10% lateral glide. Hard cut at `6.00s`. Lighting: Warm `3600K` morning sunbeams slanting diagonally through the tall forest canopy, backlighting the translucent burnt-orange ripstop weave in Shot 2.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 6 seconds. Description: 85mm close-up of a clean hand clipping `@PRODUCT_REFERENCE`'s anodized carabiner cleanly into a tree-hugger strap loop and pulling taut. `END STATE`: Carabiner locked tautly under tension. HARD CUT.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–6.00s — SCENE 1 BEAT:** Duration: 6 seconds. Description: 85mm close-up of a clean hand clipping `@PRODUCT_REFERENCE`'s anodized carabiner cleanly into a tree-hugger strap loop and pulling taut. `END STATE`: Carabiner locked tautly under tension. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Aluminum carabiner gate snaps shut cleanly with crisp spring tension; nylon strap pulls taut without slipping on bark; lightweight ripstop hammock sways gently in morning forest breeze.
+- **0.00–6.00s — THE CARABINER LOCK:** Clean hand clips the anodized carabiner smoothly through the tree-strap loop (`3.0s`), pulls taut, and releases cleanly. `END STATE`: Carabiner locked taut. HARD CUT.
+- **6.00–15.00s — THE CANOPY SWAY:** 35mm wide shot reveals `@PRODUCT_REFERENCE` suspended gracefully between mossy trunks, swaying gently in golden sunbeams through `15.00s`. `END STATE`: Serene sunlit forest hammock.
+- **END STATE:** Clean, stable composition at `6.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid anodized carabiner and exact burnt-orange ripstop color across both shots.
+2. Natural 5-finger hand anatomy in Shot 1 (`0–5s`).
+3. Zero sagging detached straps and zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw forest foley only: crisp aluminum carabiner gate snap (`3.0s`), taut nylon strap tension (`4.5s`), gentle canopy breeze and distant woodland birdsong (`6–15s`). No music, no narrator, no subtitles.
+
+### Scene 2 Prompt (`6.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit mossy redwood forest with golden light shafts.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Burnt-orange ultralight ripstop nylon hammock with anodized aluminum carabiner and woven tree strap. Controls ripstop grid weave, carabiner shape, and orange hue only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Shot 1: Mossy tree trunk left, taut strap and carabiner centered. Shot 2: Hammock stretched diagonally between two towering mossy trunks in sunlit redwood clearing.
+- **Prop Continuity:** Exact same burnt-orange ripstop fabric and anodized carabiner across both shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic outdoor adventure commercial, ARRI Alexa 35 aesthetic. Palette: burnt-orange ripstop (`#C85A28`), mossy redwood bark (`#3B4032`), emerald fern (`#2E5233`), and golden forest sunbeams (`#E8C170`). Camera/Optics: Shot 1: 85mm macro-medium close-up on carabiner. Shot 2: 35mm wide forest shot executing a slow, serene 10% lateral glide. Hard cut at `6.00s`. Lighting: Warm `3600K` morning sunbeams slanting diagonally through the tall forest canopy, backlighting the translucent burnt-orange ripstop weave in Shot 2.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 2 (Duration: 9 seconds. Description: 35mm wide-angle forest shot panning gently upward-right to reveal the burnt-orange ripstop hammock suspended gracefully between two mossy trunks in golden sunbeams. `END STATE`: Serene empty hammock swaying gently in sunlit forest.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **6.00–15.00s — SCENE 2 BEAT:** Duration: 9 seconds. Description: 35mm wide-angle forest shot panning gently upward-right to reveal the burnt-orange ripstop hammock suspended gracefully between two mossy trunks in golden sunbeams. `END STATE`: Serene empty hammock swaying gently in sunlit forest.
+- **MOTION PROGRESSION:** - **Physics:** Aluminum carabiner gate snaps shut cleanly with crisp spring tension; nylon strap pulls taut without slipping on bark; lightweight ripstop hammock sways gently in morning forest breeze.
+- **0.00–6.00s — THE CARABINER LOCK:** Clean hand clips the anodized carabiner smoothly through the tree-strap loop (`3.0s`), pulls taut, and releases cleanly. `END STATE`: Carabiner locked taut. HARD CUT.
+- **6.00–15.00s — THE CANOPY SWAY:** 35mm wide shot reveals `@PRODUCT_REFERENCE` suspended gracefully between mossy trunks, swaying gently in golden sunbeams through `15.00s`. `END STATE`: Serene sunlit forest hammock.
+- **END STATE:** Clean, stable composition at `15.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid anodized carabiner and exact burnt-orange ripstop color across both shots.
+2. Natural 5-finger hand anatomy in Shot 1 (`0–5s`).
+3. Zero sagging detached straps and zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw forest foley only: crisp aluminum carabiner gate snap (`3.0s`), taut nylon strap tension (`4.5s`), gentle canopy breeze and distant woodland birdsong (`6–15s`). No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

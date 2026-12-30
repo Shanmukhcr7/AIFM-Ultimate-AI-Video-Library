@@ -42,6 +42,30 @@ At `0.00–2.50s`, golden alpine sunrise catches woven carbon-fiber shafts as a 
 - 2 chained shots (`5s` flick-lock snap + `5s` ground-level carbide tip plant on rock)
 - Raw production foley only (crisp anodized flick-lock snap at `3.0s`, solid tungsten-tip rock clink at `7.0s`, mountain wind)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Rocky alpine mountain ridge trail at golden sunrise.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Matte-carbon trekking pole with natural cork grip, anodized-orange aluminum flick-lock lever, and tungsten-carbide tip. Controls carbon weave, flick-lock lever, and cork grip only.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0.00–5.00s, Scene 2: 5.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Matte-carbon trekking pole with natural cork grip, anodized-orange aluminum flick-lock lever, and tungsten-carbide tip. Controls carbon weave, flick-lock lever, and cork grip only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic alpine adventure commercial, ARRI Alexa 35 clarity. Palette: woven carbon (`#202326`), anodized orange flick-lock (`#D95D28`), natural cork (`#B89262`), and alpine granite (`#464B50`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Rocky alpine mountain ridge trail at golden sunrise.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Shot 1: Carbon shaft vertical center, blurred golden alpine ridge behind. Shot 2: Flat granite trail rock in lower foreground, misty golden valley behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` carbon shaft and anodized-orange flick-lock; zero bending poles. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3400K` low alpine sunrise sun from camera-left rim-lighting the carbon weave, orange flick-lock, and trail granite. **LOOK & GRADE:** Photorealistic alpine adventure commercial, ARRI Alexa 35 clarity. Palette: woven carbon (`#202326`), anodized orange flick-lock (`#D95D28`), natural cork (`#B89262`), and alpine granite (`#464B50`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–5.00s`):
@@ -51,6 +75,71 @@ Description: 85mm close-up on `@PRODUCT_REFERENCE`'s anodized-orange flick-lock 
 Scene 2 (`5.00–10.00s`):
 Duration: 5 seconds.
 Description: 85mm ground-level (`5cm` high) shot on alpine granite trail; `@PRODUCT_REFERENCE`'s carbide tip plants firmly onto stone (`7.0s`) with zero flex or slip against golden mountain bokeh. `END STATE`: Pole planted solidly on trail.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–5.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Rocky alpine mountain ridge trail at golden sunrise.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Matte-carbon trekking pole with natural cork grip, anodized-orange aluminum flick-lock lever, and tungsten-carbide tip. Controls carbon weave, flick-lock lever, and cork grip only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Shot 1: Carbon shaft vertical center, blurred golden alpine ridge behind. Shot 2: Flat granite trail rock in lower foreground, misty golden valley behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` carbon shaft and anodized-orange flick-lock; zero bending poles.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic alpine adventure commercial, ARRI Alexa 35 clarity. Palette: woven carbon (`#202326`), anodized orange flick-lock (`#D95D28`), natural cork (`#B89262`), and alpine granite (`#464B50`). Camera/Optics: Shot 1: 85mm macro-medium close-up on flick-lock. Shot 2: 85mm ground-level (`5cm` high) static shot. Hard cut at `5.00s`. Lighting: Warm `3400K` low alpine sunrise sun from camera-left rim-lighting the carbon weave, orange flick-lock, and trail granite.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 5 seconds. Description: 85mm close-up on `@PRODUCT_REFERENCE`'s anodized-orange flick-lock lever; gloved/clean thumb snaps the lever crisply shut (`3.0s`) locking the extended carbon shaft. `END STATE`: Flick-lock lever seated flush. HARD CUT.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–5.00s — SCENE 1 BEAT:** Duration: 5 seconds. Description: 85mm close-up on `@PRODUCT_REFERENCE`'s anodized-orange flick-lock lever; gloved/clean thumb snaps the lever crisply shut (`3.0s`) locking the extended carbon shaft. `END STATE`: Flick-lock lever seated flush. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Rigid carbon-fiber tube stays 100% straight; anodized lever snaps flush with firm spring detent (`3.0s`); carbide tip plants solidly onto stone without sliding (`7.0s`).
+- **0.00–5.00s — THE FLICK-LOCK:** Clean thumb presses the anodized-orange lever crisply shut against the carbon shaft (`3.0s`) and holds steady. `END STATE`: Lever locked flush. HARD CUT.
+- **5.00–10.00s — THE TRAIL PLANT:** Ground-level shot: carbide pole tip descends cleanly and plants solidly onto rough granite (`7.0s`) with zero slip or flex through `10.00s`. `END STATE`: Pole planted rock-steady.
+- **END STATE:** Clean, stable composition at `5.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid straight `@PRODUCT_REFERENCE` carbon shaft—zero rubbery bending.
+2. Natural 5-finger hand anatomy in Shot 1 (`0–5s`).
+3. Zero sliding tip on rock and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw alpine foley only: crisp metallic flick-lock snap (`3.0s`), sharp solid carbide-on-granite clink (`7.0s`), subtle morning mountain breeze. No music, no narrator, no subtitles.
+
+### Scene 2 Prompt (`5.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Rocky alpine mountain ridge trail at golden sunrise.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Matte-carbon trekking pole with natural cork grip, anodized-orange aluminum flick-lock lever, and tungsten-carbide tip. Controls carbon weave, flick-lock lever, and cork grip only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Shot 1: Carbon shaft vertical center, blurred golden alpine ridge behind. Shot 2: Flat granite trail rock in lower foreground, misty golden valley behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` carbon shaft and anodized-orange flick-lock; zero bending poles.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic alpine adventure commercial, ARRI Alexa 35 clarity. Palette: woven carbon (`#202326`), anodized orange flick-lock (`#D95D28`), natural cork (`#B89262`), and alpine granite (`#464B50`). Camera/Optics: Shot 1: 85mm macro-medium close-up on flick-lock. Shot 2: 85mm ground-level (`5cm` high) static shot. Hard cut at `5.00s`. Lighting: Warm `3400K` low alpine sunrise sun from camera-left rim-lighting the carbon weave, orange flick-lock, and trail granite.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 2 (Duration: 5 seconds. Description: 85mm ground-level (`5cm` high) shot on alpine granite trail; `@PRODUCT_REFERENCE`'s carbide tip plants firmly onto stone (`7.0s`) with zero flex or slip against golden mountain bokeh. `END STATE`: Pole planted solidly on trail.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **5.00–10.00s — SCENE 2 BEAT:** Duration: 5 seconds. Description: 85mm ground-level (`5cm` high) shot on alpine granite trail; `@PRODUCT_REFERENCE`'s carbide tip plants firmly onto stone (`7.0s`) with zero flex or slip against golden mountain bokeh. `END STATE`: Pole planted solidly on trail.
+- **MOTION PROGRESSION:** - **Physics:** Rigid carbon-fiber tube stays 100% straight; anodized lever snaps flush with firm spring detent (`3.0s`); carbide tip plants solidly onto stone without sliding (`7.0s`).
+- **0.00–5.00s — THE FLICK-LOCK:** Clean thumb presses the anodized-orange lever crisply shut against the carbon shaft (`3.0s`) and holds steady. `END STATE`: Lever locked flush. HARD CUT.
+- **5.00–10.00s — THE TRAIL PLANT:** Ground-level shot: carbide pole tip descends cleanly and plants solidly onto rough granite (`7.0s`) with zero slip or flex through `10.00s`. `END STATE`: Pole planted rock-steady.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid straight `@PRODUCT_REFERENCE` carbon shaft—zero rubbery bending.
+2. Natural 5-finger hand anatomy in Shot 1 (`0–5s`).
+3. Zero sliding tip on rock and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw alpine foley only: crisp metallic flick-lock snap (`3.0s`), sharp solid carbide-on-granite clink (`7.0s`), subtle morning mountain breeze. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

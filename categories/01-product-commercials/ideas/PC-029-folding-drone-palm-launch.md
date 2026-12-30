@@ -42,6 +42,30 @@ At `0.00–3.00s`, warm sunrise light catches `@PRODUCT_REFERENCE` resting calml
 - 2 chained shots (`8s` palm spin-up & vertical lift + `7s` aerial chase behind banking drone)
 - Raw production foley only (crisp quiet micro-rotor hum ramping smoothly, morning mountain wind)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Misty alpine pine ridge overlook at golden sunrise.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Palm-sized matte-carbon quadcopter drone with front gimbal camera and folding arms. Controls body shell, gimbal lens, and 4 rotor arms only.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0.00–8.00s, Scene 2: 8.00–15.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Palm-sized matte-carbon quadcopter drone with front gimbal camera and folding arms. Controls body shell, gimbal lens, and 4 rotor arms only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic outdoor tech commercial, ARRI Alexa 35 aesthetic. Palette: matte carbon (`#1D2024`), misty pine emerald (`#2A4236`), and warm golden sunrise (`#E8B064`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Misty alpine pine ridge overlook at golden sunrise.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Shot 1: Outstretched palm in lower-center foreground, vast misty pine valley blurred behind. Shot 2: Drone centered-midground banking forward over deep sunlit pine ridges.
+- **Prop Continuity:** Exact same 4-arm quadcopter silhouette and front gimbal lens across both shots; zero extra rotors or morphing arms. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3400K` low sunrise sun from camera-right-rear rim-lighting the matte-carbon shell, spinning rotor discs, and golden mountain mist. **LOOK & GRADE:** Photorealistic outdoor tech commercial, ARRI Alexa 35 aesthetic. Palette: matte carbon (`#1D2024`), misty pine emerald (`#2A4236`), and warm golden sunrise (`#E8B064`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
@@ -51,6 +75,73 @@ Description: 50mm eye-level MCU over an outstretched open hand; `@PRODUCT_REFERE
 Scene 2 (`8.00–15.00s`):
 Duration: 7 seconds.
 Description: 35mm dynamic chase shot gliding smoothly behind `@PRODUCT_REFERENCE` as it banks gracefully forward over misty sunlit pine ridges. `END STATE`: Compact drone soaring cleanly into golden valley horizon.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Misty alpine pine ridge overlook at golden sunrise.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Palm-sized matte-carbon quadcopter drone with front gimbal camera and folding arms. Controls body shell, gimbal lens, and 4 rotor arms only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Shot 1: Outstretched palm in lower-center foreground, vast misty pine valley blurred behind. Shot 2: Drone centered-midground banking forward over deep sunlit pine ridges.
+- **Prop Continuity:** Exact same 4-arm quadcopter silhouette and front gimbal lens across both shots; zero extra rotors or morphing arms.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic outdoor tech commercial, ARRI Alexa 35 aesthetic. Palette: matte carbon (`#1D2024`), misty pine emerald (`#2A4236`), and warm golden sunrise (`#E8B064`). Camera/Optics: Shot 1: 50mm eye-level MCU with subtle upward tilt following vertical liftoff. Shot 2: 35mm smooth aerial chase behind/beside the drone. Hard cut at `8.00s`. Lighting: Warm `3400K` low sunrise sun from camera-right-rear rim-lighting the matte-carbon shell, spinning rotor discs, and golden mountain mist.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 50mm eye-level MCU over an outstretched open hand; `@PRODUCT_REFERENCE`'s 4 rotors spin up into clean motion-blurred discs and lift vertically `40cm` off the palm with rock-steady hover. `END STATE`: Drone hovering cleanly in center frame. HARD CUT.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 50mm eye-level MCU over an outstretched open hand; `@PRODUCT_REFERENCE`'s 4 rotors spin up into clean motion-blurred discs and lift vertically `40cm` off the palm with rock-steady hover. `END STATE`: Drone hovering cleanly in center frame. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Four rotors spin rapidly into crisp translucent motion-blurred discs; subtle air downwash stirs sleeve cuff slightly during liftoff; smooth aerodynamic pitch forward in Shot 2.
+- **0.00–4.00s — THE SPIN-UP:** Drone rests calmly on steady open palm; rotors spin up smoothly (`2.0s`) into clean translucent discs. `END STATE`: Rotors at full hover speed.
+- **4.00–8.00s — THE PALM LIFTOFF:** Drone rises vertically `40cm` off the palm with rock-steady hover while hand lowers cleanly out of frame. `END STATE`: Drone hovering steadily in sunrise rim light. HARD CUT.
+- **8.00–15.00s — THE RIDGE FLIGHT:** 35mm chase follows behind `@PRODUCT_REFERENCE` as it pitches forward smoothly and glides out over the misty sunlit pine valley through `15.00s`. `END STATE`: Drone soaring into golden horizon.
+- **END STATE:** Clean, stable composition at `8.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` 4-arm quadcopter geometry—zero extra arms or bent rotors.
+2. Natural 5-finger open palm in Shot 1 (`0–5s`).
+3. Zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: quiet, refined high-tech micro-rotor hum spinning up (`2.0–8.0s`), shifting into smooth wind-swept flight hum (`8–15s`) over faint mountain breeze. No music, no narrator, no subtitles.
+
+### Scene 2 Prompt (`8.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Misty alpine pine ridge overlook at golden sunrise.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Palm-sized matte-carbon quadcopter drone with front gimbal camera and folding arms. Controls body shell, gimbal lens, and 4 rotor arms only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Shot 1: Outstretched palm in lower-center foreground, vast misty pine valley blurred behind. Shot 2: Drone centered-midground banking forward over deep sunlit pine ridges.
+- **Prop Continuity:** Exact same 4-arm quadcopter silhouette and front gimbal lens across both shots; zero extra rotors or morphing arms.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic outdoor tech commercial, ARRI Alexa 35 aesthetic. Palette: matte carbon (`#1D2024`), misty pine emerald (`#2A4236`), and warm golden sunrise (`#E8B064`). Camera/Optics: Shot 1: 50mm eye-level MCU with subtle upward tilt following vertical liftoff. Shot 2: 35mm smooth aerial chase behind/beside the drone. Hard cut at `8.00s`. Lighting: Warm `3400K` low sunrise sun from camera-right-rear rim-lighting the matte-carbon shell, spinning rotor discs, and golden mountain mist.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 2 (Duration: 7 seconds. Description: 35mm dynamic chase shot gliding smoothly behind `@PRODUCT_REFERENCE` as it banks gracefully forward over misty sunlit pine ridges. `END STATE`: Compact drone soaring cleanly into golden valley horizon.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **8.00–15.00s — SCENE 2 BEAT:** Duration: 7 seconds. Description: 35mm dynamic chase shot gliding smoothly behind `@PRODUCT_REFERENCE` as it banks gracefully forward over misty sunlit pine ridges. `END STATE`: Compact drone soaring cleanly into golden valley horizon.
+- **MOTION PROGRESSION:** - **Physics:** Four rotors spin rapidly into crisp translucent motion-blurred discs; subtle air downwash stirs sleeve cuff slightly during liftoff; smooth aerodynamic pitch forward in Shot 2.
+- **0.00–4.00s — THE SPIN-UP:** Drone rests calmly on steady open palm; rotors spin up smoothly (`2.0s`) into clean translucent discs. `END STATE`: Rotors at full hover speed.
+- **4.00–8.00s — THE PALM LIFTOFF:** Drone rises vertically `40cm` off the palm with rock-steady hover while hand lowers cleanly out of frame. `END STATE`: Drone hovering steadily in sunrise rim light. HARD CUT.
+- **8.00–15.00s — THE RIDGE FLIGHT:** 35mm chase follows behind `@PRODUCT_REFERENCE` as it pitches forward smoothly and glides out over the misty sunlit pine valley through `15.00s`. `END STATE`: Drone soaring into golden horizon.
+- **END STATE:** Clean, stable composition at `15.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` 4-arm quadcopter geometry—zero extra arms or bent rotors.
+2. Natural 5-finger open palm in Shot 1 (`0–5s`).
+3. Zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: quiet, refined high-tech micro-rotor hum spinning up (`2.0–8.0s`), shifting into smooth wind-swept flight hum (`8–15s`) over faint mountain breeze. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

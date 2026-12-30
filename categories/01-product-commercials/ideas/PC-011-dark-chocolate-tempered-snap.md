@@ -42,11 +42,69 @@ At `0.00–2.50s`, two clean thumbs press against a thick scored dark chocolate 
 - Single 10-second macro close-up clip
 - Raw production foley only (crisp dry tempered chocolate snap at `2.0s`, delicate shard clink on slate)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark slate tabletop dusted lightly with raw cocoa powder.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Thick scored 75% dark chocolate bar with subtle embossed geometric pattern. Controls bar thickness, satin sheen, and geometric score lines only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Thick scored 75% dark chocolate bar with subtle embossed geometric pattern. Controls bar thickness, satin sheen, and geometric score lines only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury confectionery commercial, ARRI Alexa 35 120fps aesthetic, rich warm-dark tones. Palette: deep 75% cacao (`#23140E`), warm dusted cocoa (`#593424`), dark slate (`#17191B`), and warm golden rim light (`#D9A15B`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark slate tabletop dusted lightly with raw cocoa powder.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Chocolate bar centered `10cm` above a dark slate tabletop lightly dusted with cocoa; dark moody kitchen background out of focus.
+- **Prop Continuity:** One intact bar (`0–2s`) splitting cleanly into exactly two crisp halves (`2–10s`) with tiny natural crumbs falling onto the slate below. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3300K` directional backlight from camera-right-rear to illuminate the airborne cocoa dust burst and crisp fracture texture, balanced by soft cool fill on the satin chocolate face and dark negative fill below. **LOOK & GRADE:** Photorealistic luxury confectionery commercial, ARRI Alexa 35 120fps aesthetic, rich warm-dark tones. Palette: deep 75% cacao (`#23140E`), warm dusted cocoa (`#593424`), dark slate (`#17191B`), and warm golden rim light (`#D9A15B`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 90mm macro close-up (`0.00–2.50s` thumbs apply gentle pressure and snap bar cleanly in half; `2.50–7.00s` two halves part slowly revealing crisp matte interior fracture while fine cocoa dust floats through warm backlight; `7.00–10.00s` hands lower halves gently onto slate). `END STATE`: Two snapped chocolate halves resting on cocoa-dusted slate.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark slate tabletop dusted lightly with raw cocoa powder.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Thick scored 75% dark chocolate bar with subtle embossed geometric pattern. Controls bar thickness, satin sheen, and geometric score lines only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Chocolate bar centered `10cm` above a dark slate tabletop lightly dusted with cocoa; dark moody kitchen background out of focus.
+- **Prop Continuity:** One intact bar (`0–2s`) splitting cleanly into exactly two crisp halves (`2–10s`) with tiny natural crumbs falling onto the slate below.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury confectionery commercial, ARRI Alexa 35 120fps aesthetic, rich warm-dark tones. Palette: deep 75% cacao (`#23140E`), warm dusted cocoa (`#593424`), dark slate (`#17191B`), and warm golden rim light (`#D9A15B`). Camera/Optics: 90mm macro lens at 15-degree angle, shallow depth of field (`f/3.5`) keeping the fracture line and floating cocoa dust razor-sharp. Subtle 8% push-in during the snap. Zero shake, zero digital zoom. Lighting: Warm `3300K` directional backlight from camera-right-rear to illuminate the airborne cocoa dust burst and crisp fracture texture, balanced by soft cool fill on the satin chocolate face and dark negative fill below.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 90mm macro close-up (`0.00–2.50s` thumbs apply gentle pressure and snap bar cleanly in half; `2.50–7.00s` two halves part slowly revealing crisp matte interior fracture while fine cocoa dust floats through warm backlight; `7.00–10.00s` hands lower halves gently onto slate). `END STATE`: Two snapped chocolate halves resting on cocoa-dusted slate.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 90mm macro close-up (`0.00–2.50s` thumbs apply gentle pressure and snap bar cleanly in half; `2.50–7.00s` two halves part slowly revealing crisp matte interior fracture while fine cocoa dust floats through warm backlight; `7.00–10.00s` hands lower halves gently onto slate). `END STATE`: Two snapped chocolate halves resting on cocoa-dusted slate.
+- **MOTION PROGRESSION:** - **Physics:** Rigid, brittle tempered chocolate snaps cleanly along a sharp crystalline fracture line (never bending like soft rubber); fine dry cocoa powder particles disperse gently in air currents; tiny shards fall under gravity onto slate.
+- **0.00–2.50s — THE SNAP:** Thumbs apply subtle pressure and snap `@PRODUCT_REFERENCE` cleanly at `2.00s` in 120fps slow motion, releasing a delicate backlit puff of cocoa dust and tiny shards. `END STATE`: Two halves just parted (`2cm` gap).
+- **2.50–7.00s — THE FRACTURE REVEAL:** Hands slowly tilt the two fractured edges slightly toward camera (`8%` push-in) showing crisp crystalline cocoa texture as fine dust floats in warm backlight. `END STATE`: Sharp fracture detail centered.
+- **7.00–10.00s — THE SETTLE:** Hands rest the two snapped halves gently onto the cocoa-dusted slate and exit frame cleanly through `10.00s`. `END STATE`: Two crisp halves on dark slate.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid brittle chocolate physics—zero rubbery bending before breaking.
+2. Natural 5-finger hand anatomy holding only the outer edges (no extra fingers).
+3. Zero melting drips or plastic gloss; zero white studio background bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: crisp, dry, resonant tempered chocolate snap at `2.00s`, faint delicate shard tap on slate at `3.5s`, quiet studio room tone. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

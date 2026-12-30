@@ -42,11 +42,68 @@ At `0.00–3.00s`, a clean hand guides a slim matte-black phone inches from `@PR
 - Single 8-second continuous 65mm side-3/4 shot
 - Raw production foley only (crisp satisfying magnetic snap at `3.0s`, quiet studio room tone)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Warm-grey architectural concrete desk in soft studio light.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Weighted brushed-aluminum magnetic desk stand with circular matte-black magnetic pad. Controls stand angle, weighted base, and magnetic puck only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Weighted brushed-aluminum magnetic desk stand with circular matte-black magnetic pad. Controls stand angle, weighted base, and magnetic puck only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic minimalist tech commercial, ARRI Alexa 35 clarity. Palette: brushed aluminum (`#B8BDC2`), matte black (`#1D1E20`), warm architectural concrete (`#9E9B95`), and soft studio daylight (`#EBF0F5`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Warm-grey architectural concrete desk in soft studio light.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Stand centered on warm-grey concrete desk; softly blurred architectural studio wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` weighted base and magnetic puck; one slim matte-black smartphone only. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft diffused `5000K` studio window key from camera-left grazing the brushed-aluminum chamfer, with gentle fill on camera-right. **LOOK & GRADE:** Photorealistic minimalist tech commercial, ARRI Alexa 35 clarity. Palette: brushed aluminum (`#B8BDC2`), matte black (`#1D1E20`), warm architectural concrete (`#9E9B95`), and soft studio daylight (`#EBF0F5`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 65mm side-3/4 shot (`0–3.5s` hand brings matte-black phone smoothly onto `@PRODUCT_REFERENCE` where it snaps crisply into vertical alignment without stand wobble; `3.5–8.0s` hand exits cleanly as stand holds rock-steady). `END STATE`: Smartphone mounted cleanly on brushed-aluminum stand.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Warm-grey architectural concrete desk in soft studio light.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Weighted brushed-aluminum magnetic desk stand with circular matte-black magnetic pad. Controls stand angle, weighted base, and magnetic puck only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Stand centered on warm-grey concrete desk; softly blurred architectural studio wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` weighted base and magnetic puck; one slim matte-black smartphone only.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic minimalist tech commercial, ARRI Alexa 35 clarity. Palette: brushed aluminum (`#B8BDC2`), matte black (`#1D1E20`), warm architectural concrete (`#9E9B95`), and soft studio daylight (`#EBF0F5`). Camera/Optics: 65mm spherical lens at stand height, shallow depth of field (`f/3.2`), subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Soft diffused `5000K` studio window key from camera-left grazing the brushed-aluminum chamfer, with gentle fill on camera-right.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 65mm side-3/4 shot (`0–3.5s` hand brings matte-black phone smoothly onto `@PRODUCT_REFERENCE` where it snaps crisply into vertical alignment without stand wobble; `3.5–8.0s` hand exits cleanly as stand holds rock-steady). `END STATE`: Smartphone mounted cleanly on brushed-aluminum stand.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 65mm side-3/4 shot (`0–3.5s` hand brings matte-black phone smoothly onto `@PRODUCT_REFERENCE` where it snaps crisply into vertical alignment without stand wobble; `3.5–8.0s` hand exits cleanly as stand holds rock-steady). `END STATE`: Smartphone mounted cleanly on brushed-aluminum stand.
+- **MOTION PROGRESSION:** - **Physics:** Heavy weighted aluminum base remains 100% planted on the concrete desk (zero tip or slide) as the phone snaps crisply onto the circular magnetic pad with zero rebound wobble.
+- **0.00–3.20s — THE MAGNETIC SNAP:** Hand guides the matte-black phone smoothly toward the circular pad; at `3.0s`, phone snaps crisply onto `@PRODUCT_REFERENCE` in clean vertical alignment. `END STATE`: Phone locked flush on pad.
+- **3.20–8.00s — THE STEADY HOLD:** Hand releases cleanly and exits frame-right while the stand holds rock-steady in soft studio light through `8.00s`. `END STATE`: Sleek mounted desk stand hero frame.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` weighted base—zero sliding or tipping on desk.
+2. Natural 5-finger hand grip (`0–4.5s`).
+3. Keep phone screen dark/minimalist (zero gibberish notification text) and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: crisp, solid magnetic snap click at `3.00s`, soft hand release, quiet minimalist studio room tone. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

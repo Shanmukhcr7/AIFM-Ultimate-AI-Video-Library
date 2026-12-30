@@ -41,11 +41,73 @@ At `0.0s`, the speaker leans slightly forward at a clean standing desk and opens
 - 3 x 5-second clips stitched with subtle focal-length punch-ins (`50mm -> 65mm -> 50mm`).
 - Explicit user consent documented for `@PERSON_REFERENCE` and `@VOICE_REFERENCE`.
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Clean modern sunlit home-office studio with warm oak shelves and soft acoustic wall behind.)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Crisp matte-black crew neck tee or fitted knit polo.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0–5s, 50mm)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Crisp matte-black crew neck tee or fitted knit polo.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic crisp creator studio, bright clean daylight, subtle warm oak accents, sharp editorial contrast.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Clean modern sunlit home-office studio with warm oak shelves and soft acoustic wall behind.. **SPATIAL LAYOUT & SURFACES:** - **Modern Office Studio:** Clean minimalist home-office wall; warm oak shelving and soft indoor plant blurred 2m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Bright soft key window light (`5000K`) from camera-left, clean warm practical accent (`3200K`) on oak shelf behind. **LOOK & GRADE:** Photorealistic crisp creator studio, bright clean daylight, subtle warm oak accents, sharp editorial contrast. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–5s, 50mm) — Myth #1:** Upright energetic stance at standing desk, delivers Myth #1 + quick correction. `END STATE`: Engaged eye contact, `50mm` chest-up.
 - **Scene 2 (5–10s, 65mm) — Myth #2 Punch-In:** Tighter `65mm` punch-in for visual rhythm, delivers Myth #2 + correction with crisp nod. `END STATE`: Confident expression.
 - **Scene 3 (10–15s, 50mm) — Myth #3 & CTA:** Returns to `50mm` chest-up, delivers Myth #3 + clear follow/save CTA. `END STATE`: Warm confident smile.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–5s, 50mm`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Crisp matte-black crew neck tee or fitted knit polo.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Clean modern sunlit home-office studio with warm oak shelves and soft acoustic wall behind.; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Modern Office Studio:** Clean minimalist home-office wall; warm oak shelving and soft indoor plant blurred 2m behind.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic crisp creator studio, bright clean daylight, subtle warm oak accents, sharp editorial contrast. Camera/Optics: - **Scenes 1 & 3:** `50mm` spherical lens, `f/2.2`, chest-up framing, static tripod.
+- **Scene 2:** `65mm` spherical lens, `f/2.0`, tighter shoulders-up punch-in, static tripod. Lighting: Bright soft key window light (`5000K`) from camera-left, clean warm practical accent (`3200K`) on oak shelf behind.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (— Myth #1:** Upright energetic stance at standing desk, delivers Myth #1 + quick correction. `END STATE`: Engaged eye contact, `50mm` chest-up. - **Scene 2 (5–10s, 65mm) — Myth #2 Punch-In:** Tighter `65mm` punch-in for visual rhythm, delivers Myth #2 + correction with crisp nod. `END STATE`: Confident expression. - **Scene 3 (10–15s, 50mm) — Myth #3 & CTA:** Returns to `50mm` chest-up, delivers Myth #3 + clear follow/save CTA. `END STATE`: Warm confident smile.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–5s, 50mm — SCENE 1 BEAT:** — Myth #1:** Upright energetic stance at standing desk, delivers Myth #1 + quick correction. `END STATE`: Engaged eye contact, `50mm` chest-up. - **Scene 2 (5–10s, 65mm) — Myth #2 Punch-In:** Tighter `65mm` punch-in for visual rhythm, delivers Myth #2 + correction with crisp nod. `END STATE`: Confident expression. - **Scene 3 (10–15s, 50mm) — Myth #3 & CTA:** Returns to `50mm` chest-up, delivers Myth #3 + clear follow/save CTA. `END STATE`: Warm confident smile.
+- **MOTION PROGRESSION:** - `0.0–5.0s`: Crisp upright posture, delivers Myth #1 cleanly. `END STATE`: Engaged eye contact.
+- **HARD CUT (5.0s)** to Scene 2 (`65mm` punch-in): `5.0–10.0s`: Delivers Myth #2 with subtle decisive head nod. `END STATE`: Sharp focus.
+- **HARD CUT (10.0s)** to Scene 3 (`50mm`): `10.0–15.0s`: Delivers Myth #3 and CTA with confident smile. `END STATE`: Warm approachable portrait.
+- **END STATE:** Clean, stable composition at `5s, 50mm` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+No identity drift, no grey studio backdrop bleed, no erratic flailing hands, no background shelf text clutter, no watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production audio only: `@VOICE_REFERENCE` crisp, energetic studio-mic vocal, clean quiet room tone, no background music.
 
 ## Main Production Prompt
 

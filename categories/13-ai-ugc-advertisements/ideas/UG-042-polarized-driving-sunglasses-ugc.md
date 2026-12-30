@@ -43,10 +43,107 @@ At 0.5 seconds, `@PERSON_REFERENCE` tilts `@PRODUCT_REFERENCE` slightly 15 degre
 - Keep `@PRODUCT_REFERENCE` held steadily at chest-right (do not put sunglasses onto face or fold hinges mid-clip)
 - Static parked exterior outside windshield
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Friendly commuter portrait with clear, expressive eyes.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Clean parked car interior with matte charcoal dashboard and static tree-lined curb outside the windshield.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Clean studio photo of the matte-tortoise polarized sunglasses open cleanly, showing subtle amber-green lens tint.); `@OUTFIT_REFERENCE` (Soft slate-blue casual overshirt over a white tee.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Friendly commuter portrait with clear, expressive eyes.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Friendly commuter portrait with clear, expressive eyes.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft slate-blue casual overshirt over a white tee.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Candid parked-car UGC, 9:16 vertical smartphone framing, photorealistic matte-tortoise acetate texture and subtle polarized lens sheen, warm late-afternoon daylight.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Clean parked car interior with matte charcoal dashboard and static tree-lined curb outside the windshield.. **SPATIAL LAYOUT & SURFACES:** Clean parked car interior (`@LOCATION_REFERENCE`) with matte-black dashboard softly blurred below. Stationary quiet residential trees outside the windshield. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm late-afternoon daylight entering from the front windshield and side window, creating clean catchlights in `@PERSON_REFERENCE`'s eyes and a subtle sky reflection across the lenses of `@PRODUCT_REFERENCE`. **LOOK & GRADE:** Candid parked-car UGC, 9:16 vertical smartphone framing, photorealistic matte-tortoise acetate texture and subtle polarized lens sheen, warm late-afternoon daylight. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium chest-up shot inside the parked car (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` open by one lower rim at chest-right, tilting it gently 15 degrees once so the lens sheen catches the light while delivering the squinting hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with confident eye contact and delivers the glare-cut and zero-nose-pinch payoff.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft slate-blue casual overshirt over a white tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Clean parked car interior with matte charcoal dashboard and static tree-lined curb outside the windshield.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the matte-tortoise polarized sunglasses open cleanly, showing subtle amber-green lens tint.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Clean parked car interior (`@LOCATION_REFERENCE`) with matte-black dashboard softly blurred below. Stationary quiet residential trees outside the windshield.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Candid parked-car UGC, 9:16 vertical smartphone framing, photorealistic matte-tortoise acetate texture and subtle polarized lens sheen, warm late-afternoon daylight. Camera/Optics: Stationary interior dash-level smartphone framing, 28mm equivalent lens, locked shot keeping `@PERSON_REFERENCE`'s eyes and `@PRODUCT_REFERENCE` crisp. Lighting: Warm late-afternoon daylight entering from the front windshield and side window, creating clean catchlights in `@PERSON_REFERENCE`'s eyes and a subtle sky reflection across the lenses of `@PRODUCT_REFERENCE`.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up shot inside the parked car (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` open by one lower rim at chest-right, tilting it gently 15 degrees once so the lens sheen catches the light while delivering the squinting hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium chest-up shot inside the parked car (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` open by one lower rim at chest-right, tilting it gently 15 degrees once so the lens sheen catches the light while delivering the squinting hook.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` tilts `@PRODUCT_REFERENCE` gently 15 degrees toward the side window and back once so the polarized lens sheen flashes softly while speaking the opening hook.
+- 2.5–10.0s: Right hand holds `@PRODUCT_REFERENCE` steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural brow emphasis.
+- 10.0–15.0s: Subtle confident nod and warm smile on the closing line, keeping `@PRODUCT_REFERENCE` crisp and legible.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid putting sunglasses onto the face mid-sentence, temple arms folding or warping unevenly, distorted fingers gripping the rim, moving traffic outside the windshield, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clean close-cabin voice in `@VOICE_REFERENCE`: *"If sunset glare off the hood still makes you squint through dark sunglasses, you're wearing tinted plastic—not polarized. Zero glare, featherlight, and no nose marks."* Quiet parked-cabin tone; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft slate-blue casual overshirt over a white tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Clean parked car interior with matte charcoal dashboard and static tree-lined curb outside the windshield.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the matte-tortoise polarized sunglasses open cleanly, showing subtle amber-green lens tint.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Clean parked car interior (`@LOCATION_REFERENCE`) with matte-black dashboard softly blurred below. Stationary quiet residential trees outside the windshield.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Candid parked-car UGC, 9:16 vertical smartphone framing, photorealistic matte-tortoise acetate texture and subtle polarized lens sheen, warm late-afternoon daylight. Camera/Optics: Stationary interior dash-level smartphone framing, 28mm equivalent lens, locked shot keeping `@PERSON_REFERENCE`'s eyes and `@PRODUCT_REFERENCE` crisp. Lighting: Warm late-afternoon daylight entering from the front windshield and side window, creating clean catchlights in `@PERSON_REFERENCE`'s eyes and a subtle sky reflection across the lenses of `@PRODUCT_REFERENCE`.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with confident eye contact and delivers the glare-cut and zero-nose-pinch payoff.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with confident eye contact and delivers the glare-cut and zero-nose-pinch payoff.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` tilts `@PRODUCT_REFERENCE` gently 15 degrees toward the side window and back once so the polarized lens sheen flashes softly while speaking the opening hook.
+- 2.5–10.0s: Right hand holds `@PRODUCT_REFERENCE` steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural brow emphasis.
+- 10.0–15.0s: Subtle confident nod and warm smile on the closing line, keeping `@PRODUCT_REFERENCE` crisp and legible.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid putting sunglasses onto the face mid-sentence, temple arms folding or warping unevenly, distorted fingers gripping the rim, moving traffic outside the windshield, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clean close-cabin voice in `@VOICE_REFERENCE`: *"If sunset glare off the hood still makes you squint through dark sunglasses, you're wearing tinted plastic—not polarized. Zero glare, featherlight, and no nose marks."* Quiet parked-cabin tone; no music.
 
 ## Main Production Prompt
 

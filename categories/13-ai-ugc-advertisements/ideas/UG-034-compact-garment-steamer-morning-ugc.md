@@ -43,10 +43,107 @@ At 0.5 seconds, `@PERSON_REFERENCE` tilts `@PRODUCT_REFERENCE` slightly forward 
 - Steamer held idle at chest-right (no active steam plumes or dangling power cord across torso)
 - Clean, crisp wardrobe aesthetic
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Sharp, put-together morning portrait in crisp casual workwear.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Bright minimalist bedroom dressing corner with a clean wooden hanger holding a navy blazer softly out of focus in the background (zero steam clouds, no mirror behind head).)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Studio image of the compact matte-sage/charcoal handheld garment steamer with brushed steel nozzle plate.); `@OUTFIT_REFERENCE` (Crisp white relaxed-fit Oxford shirt (clean, unwrinkled).)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Sharp, put-together morning portrait in crisp casual workwear.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Sharp, put-together morning portrait in crisp casual workwear.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Crisp white relaxed-fit Oxford shirt (clean, unwrinkled).. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Crisp, aspirational morning-routine UGC, 9:16 vertical smartphone framing, photorealistic matte plastic and brushed steel nozzle textures, bright linen-and-oak palette.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Bright minimalist bedroom dressing corner with a clean wooden hanger holding a navy blazer softly out of focus in the background (zero steam clouds, no mirror behind head).. **SPATIAL LAYOUT & SURFACES:** Minimalist bedroom dressing corner (`@LOCATION_REFERENCE`) with a soft-focus matte plaster wall and a single navy blazer hanging neatly on a wooden hanger at frame-left background. Zero dangling cords, zero mirrors behind the head, zero active steam. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Bright morning daylight from a bedroom window at camera-left (key light), crisp specular highlight along the brushed-steel plate of `@PRODUCT_REFERENCE`, soft wall bounce fill at camera-right. **LOOK & GRADE:** Crisp, aspirational morning-routine UGC, 9:16 vertical smartphone framing, photorealistic matte plastic and brushed steel nozzle textures, bright linen-and-oak palette. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` by the ergonomic handle at chest-right, tilting the nozzle slightly toward the light once while delivering the ironing-board hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with a confident smile and delivers the suitcase-friendly heat-up payoff.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Crisp white relaxed-fit Oxford shirt (clean, unwrinkled).).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright minimalist bedroom dressing corner with a clean wooden hanger holding a navy blazer softly out of focus in the background (zero steam clouds, no mirror behind head).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Studio image of the compact matte-sage/charcoal handheld garment steamer with brushed steel nozzle plate.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Minimalist bedroom dressing corner (`@LOCATION_REFERENCE`) with a soft-focus matte plaster wall and a single navy blazer hanging neatly on a wooden hanger at frame-left background. Zero dangling cords, zero mirrors behind the head, zero active steam.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Crisp, aspirational morning-routine UGC, 9:16 vertical smartphone framing, photorealistic matte plastic and brushed steel nozzle textures, bright linen-and-oak palette. Camera/Optics: Eye-level smartphone tripod framing, 28mm equivalent lens, locked shot with gentle natural breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a bedroom window at camera-left (key light), crisp specular highlight along the brushed-steel plate of `@PRODUCT_REFERENCE`, soft wall bounce fill at camera-right.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` by the ergonomic handle at chest-right, tilting the nozzle slightly toward the light once while delivering the ironing-board hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` by the ergonomic handle at chest-right, tilting the nozzle slightly toward the light once while delivering the ironing-board hook.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` turns their wrist 15 degrees to angle the steel plate of `@PRODUCT_REFERENCE` toward the window light and back while delivering the opening hook.
+- 2.5–10.0s: Wrist holds steady at chest-right; `@PERSON_REFERENCE` speaks directly to camera with natural eyebrow emphasis and subtle nods.
+- 10.0–15.0s: Slight 2-inch lean forward with a warm smile on the closing line, keeping `@PRODUCT_REFERENCE` sharp and clear.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid white steam plumes erupting from the nozzle, dangling power cords wrapping around the arm, distorted fingers on the handle, mirror reflections behind the head, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If you're still dragging out an ironing board at 7:45 AM, stop—this heats up in 20 seconds, fits in a carry-on, and smooths linen in one pass."* Quiet bedroom ambience; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Crisp white relaxed-fit Oxford shirt (clean, unwrinkled).).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright minimalist bedroom dressing corner with a clean wooden hanger holding a navy blazer softly out of focus in the background (zero steam clouds, no mirror behind head).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Studio image of the compact matte-sage/charcoal handheld garment steamer with brushed steel nozzle plate.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Minimalist bedroom dressing corner (`@LOCATION_REFERENCE`) with a soft-focus matte plaster wall and a single navy blazer hanging neatly on a wooden hanger at frame-left background. Zero dangling cords, zero mirrors behind the head, zero active steam.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Crisp, aspirational morning-routine UGC, 9:16 vertical smartphone framing, photorealistic matte plastic and brushed steel nozzle textures, bright linen-and-oak palette. Camera/Optics: Eye-level smartphone tripod framing, 28mm equivalent lens, locked shot with gentle natural breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a bedroom window at camera-left (key light), crisp specular highlight along the brushed-steel plate of `@PRODUCT_REFERENCE`, soft wall bounce fill at camera-right.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with a confident smile and delivers the suitcase-friendly heat-up payoff.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with a confident smile and delivers the suitcase-friendly heat-up payoff.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` turns their wrist 15 degrees to angle the steel plate of `@PRODUCT_REFERENCE` toward the window light and back while delivering the opening hook.
+- 2.5–10.0s: Wrist holds steady at chest-right; `@PERSON_REFERENCE` speaks directly to camera with natural eyebrow emphasis and subtle nods.
+- 10.0–15.0s: Slight 2-inch lean forward with a warm smile on the closing line, keeping `@PRODUCT_REFERENCE` sharp and clear.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid white steam plumes erupting from the nozzle, dangling power cords wrapping around the arm, distorted fingers on the handle, mirror reflections behind the head, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If you're still dragging out an ironing board at 7:45 AM, stop—this heats up in 20 seconds, fits in a carry-on, and smooths linen in one pass."* Quiet bedroom ambience; no music.
 
 ## Main Production Prompt
 

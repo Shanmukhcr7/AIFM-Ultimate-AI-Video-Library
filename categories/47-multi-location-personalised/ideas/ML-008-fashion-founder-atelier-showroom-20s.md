@@ -44,6 +44,33 @@ At `0.00s`, `@PERSON_REFERENCE` stands beside hanging linen bolts in a bright at
 - 4 shots (`5s + 5s + 5s + 5s = 20s`) at 65mm portrait framing
 - Continuous `@VOICE_REFERENCE` track
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel 16:9 character sheet. Controls face, hair, and build only.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — 4 fashion spaces (Atelier, Cutting Table, City Street, Showroom).)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Tailored sand linen blazer over crisp white tee.)
+- **Total Scenes Required:** 4 scene(s) (Scene 1: 0.00–5.00s, Scene 2: 5.00–10.00s, Scene 3: 10.00–15.00s, Scene 4: 15.00–20.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel 16:9 character sheet. Controls face, hair, and build only.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel 16:9 character sheet. Controls face, hair, and build only.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Tailored sand linen blazer over crisp white tee.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic editorial fashion documentary, ARRI Alexa 35 aesthetic. Palette: sand linen (`#D8CBB8`), warm atelier oak (`#8E6A44`), and gallery concrete (`#B8B9BC`).
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 4 fashion spaces (Atelier, Cutting Table, City Street, Showroom).. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 spaces.
+- **Prop Continuity:** Identical sand linen blazer and white tee across all 4 shots. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Consistent soft frontal key exposure across all 4 locations (`5000K` atelier -> `4800K` table -> `3500K` golden street -> `5000K` showroom). **LOOK & GRADE:** Photorealistic editorial fashion documentary, ARRI Alexa 35 aesthetic. Palette: sand linen (`#D8CBB8`), warm atelier oak (`#8E6A44`), and gallery concrete (`#B8B9BC`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–5.00s`):
@@ -61,6 +88,159 @@ Description: Golden-Hour City Street — 65mm gimbal follow walking calmly. HARD
 Scene 4 (`15.00–20.00s`):
 Duration: 5 seconds.
 Description: Minimalist Concrete Showroom — 65mm MCU beside sleek garment rack. `END STATE`: Confident founder smile through `20.00s`.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–5.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Tailored sand linen blazer over crisp white tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 fashion spaces (Atelier, Cutting Table, City Street, Showroom).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 spaces.
+- **Prop Continuity:** Identical sand linen blazer and white tee across all 4 shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic editorial fashion documentary, ARRI Alexa 35 aesthetic. Palette: sand linen (`#D8CBB8`), warm atelier oak (`#8E6A44`), and gallery concrete (`#B8B9BC`). Camera/Optics: 65mm spherical portrait lens across all 4 locations. Hard editorial cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Consistent soft frontal key exposure across all 4 locations (`5000K` atelier -> `4800K` table -> `3500K` golden street -> `5000K` showroom).
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Duration: 5 seconds. Description: Sunlit Fabric Atelier — 65mm MCU beside draped linen bolts. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–5.00s — SCENE 1 BEAT:** Duration: 5 seconds. Description: Sunlit Fabric Atelier — 65mm MCU beside draped linen bolts. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Sand linen blazer drapes naturally with crisp shoulder lines; fabric moves lightly during Shot 3 street walk.
+- **0.00–5.00s — ATELIER:** *"Every piece starts with raw Belgian flax..."* HARD CUT.
+- **5.00–10.00s — CUTTING TABLE:** *"...hand-cut for movement, never stiff..."* HARD CUT.
+- **10.00–15.00s — CITY STREET:** *"...tested on real streets from morning to dusk..."* HARD CUT.
+- **15.00–20.00s — SHOWROOM:** *"...before it ever reaches our rack. Collection drops Friday."* `END STATE`: Confident smile through `20.00s`.
+- **END STATE:** Clean, stable composition at `5.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and sand linen blazer across all 4 locations.
+2. Zero studio grey backdrop bleed and zero distorted background garments.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.4s`) + subtle location room tone. No music, no subtitles.
+
+### Scene 2 Prompt (`5.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Tailored sand linen blazer over crisp white tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 fashion spaces (Atelier, Cutting Table, City Street, Showroom).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 spaces.
+- **Prop Continuity:** Identical sand linen blazer and white tee across all 4 shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic editorial fashion documentary, ARRI Alexa 35 aesthetic. Palette: sand linen (`#D8CBB8`), warm atelier oak (`#8E6A44`), and gallery concrete (`#B8B9BC`). Camera/Optics: 65mm spherical portrait lens across all 4 locations. Hard editorial cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Consistent soft frontal key exposure across all 4 locations (`5000K` atelier -> `4800K` table -> `3500K` golden street -> `5000K` showroom).
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (Duration: 5 seconds. Description: Pattern Cutting Table — 65mm MCU beside tailor shears and kraft paper. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **5.00–10.00s — SCENE 2 BEAT:** Duration: 5 seconds. Description: Pattern Cutting Table — 65mm MCU beside tailor shears and kraft paper. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Sand linen blazer drapes naturally with crisp shoulder lines; fabric moves lightly during Shot 3 street walk.
+- **0.00–5.00s — ATELIER:** *"Every piece starts with raw Belgian flax..."* HARD CUT.
+- **5.00–10.00s — CUTTING TABLE:** *"...hand-cut for movement, never stiff..."* HARD CUT.
+- **10.00–15.00s — CITY STREET:** *"...tested on real streets from morning to dusk..."* HARD CUT.
+- **15.00–20.00s — SHOWROOM:** *"...before it ever reaches our rack. Collection drops Friday."* `END STATE`: Confident smile through `20.00s`.
+- **END STATE:** Clean, stable composition at `10.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and sand linen blazer across all 4 locations.
+2. Zero studio grey backdrop bleed and zero distorted background garments.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.4s`) + subtle location room tone. No music, no subtitles.
+
+### Scene 3 Prompt (`10.00–15.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 2 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Tailored sand linen blazer over crisp white tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 fashion spaces (Atelier, Cutting Table, City Street, Showroom).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 spaces.
+- **Prop Continuity:** Identical sand linen blazer and white tee across all 4 shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic editorial fashion documentary, ARRI Alexa 35 aesthetic. Palette: sand linen (`#D8CBB8`), warm atelier oak (`#8E6A44`), and gallery concrete (`#B8B9BC`). Camera/Optics: 65mm spherical portrait lens across all 4 locations. Hard editorial cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Consistent soft frontal key exposure across all 4 locations (`5000K` atelier -> `4800K` table -> `3500K` golden street -> `5000K` showroom).
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 3 (Duration: 5 seconds. Description: Golden-Hour City Street — 65mm gimbal follow walking calmly. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **10.00–15.00s — SCENE 3 BEAT:** Duration: 5 seconds. Description: Golden-Hour City Street — 65mm gimbal follow walking calmly. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Sand linen blazer drapes naturally with crisp shoulder lines; fabric moves lightly during Shot 3 street walk.
+- **0.00–5.00s — ATELIER:** *"Every piece starts with raw Belgian flax..."* HARD CUT.
+- **5.00–10.00s — CUTTING TABLE:** *"...hand-cut for movement, never stiff..."* HARD CUT.
+- **10.00–15.00s — CITY STREET:** *"...tested on real streets from morning to dusk..."* HARD CUT.
+- **15.00–20.00s — SHOWROOM:** *"...before it ever reaches our rack. Collection drops Friday."* `END STATE`: Confident smile through `20.00s`.
+- **END STATE:** Clean, stable composition at `15.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and sand linen blazer across all 4 locations.
+2. Zero studio grey backdrop bleed and zero distorted background garments.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.4s`) + subtle location room tone. No music, no subtitles.
+
+### Scene 4 Prompt (`15.00–20.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 3 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Tailored sand linen blazer over crisp white tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 fashion spaces (Atelier, Cutting Table, City Street, Showroom).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 spaces.
+- **Prop Continuity:** Identical sand linen blazer and white tee across all 4 shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic editorial fashion documentary, ARRI Alexa 35 aesthetic. Palette: sand linen (`#D8CBB8`), warm atelier oak (`#8E6A44`), and gallery concrete (`#B8B9BC`). Camera/Optics: 65mm spherical portrait lens across all 4 locations. Hard editorial cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Consistent soft frontal key exposure across all 4 locations (`5000K` atelier -> `4800K` table -> `3500K` golden street -> `5000K` showroom).
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 4 (Duration: 5 seconds. Description: Minimalist Concrete Showroom — 65mm MCU beside sleek garment rack. `END STATE`: Confident founder smile through `20.00s`.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **15.00–20.00s — SCENE 4 BEAT:** Duration: 5 seconds. Description: Minimalist Concrete Showroom — 65mm MCU beside sleek garment rack. `END STATE`: Confident founder smile through `20.00s`.
+- **MOTION PROGRESSION:** - **Physics:** Sand linen blazer drapes naturally with crisp shoulder lines; fabric moves lightly during Shot 3 street walk.
+- **0.00–5.00s — ATELIER:** *"Every piece starts with raw Belgian flax..."* HARD CUT.
+- **5.00–10.00s — CUTTING TABLE:** *"...hand-cut for movement, never stiff..."* HARD CUT.
+- **10.00–15.00s — CITY STREET:** *"...tested on real streets from morning to dusk..."* HARD CUT.
+- **15.00–20.00s — SHOWROOM:** *"...before it ever reaches our rack. Collection drops Friday."* `END STATE`: Confident smile through `20.00s`.
+- **END STATE:** Clean, stable composition at `20.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and sand linen blazer across all 4 locations.
+2. Zero studio grey backdrop bleed and zero distorted background garments.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.4s`) + subtle location room tone. No music, no subtitles.
 
 ## Main Production Prompt
 

@@ -42,11 +42,69 @@ At `0.00–2.50s`, warm `3200K` LED light wakes inside `@PRODUCT_REFERENCE`'s vi
 - Single 10-second 65mm macro-medium push-in (`8%`)
 - Raw production foley only (quiet refined electric motor hum, soft crisp cork pop-free at `6.5s`, evening stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark honed marble bar counter with uncorked wine bottle neck in warm evening light.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Sleek matte-black cylindrical electric wine opener with illuminated lower viewing window. Controls cylinder silhouette, matte finish, and viewing window only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Sleek matte-black cylindrical electric wine opener with illuminated lower viewing window. Controls cylinder silhouette, matte finish, and viewing window only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic evening entertaining commercial, ARRI Alexa 35 aesthetic. Palette: matte black (`#1A1B1D`), natural cork (`#B88D5E`), dark bottle glass (`#142419`), and warm window LED (`#E6A85C`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark honed marble bar counter with uncorked wine bottle neck in warm evening light.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Bottle + opener centered on dark marble bar; warm blurred dining candles in far background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` matte-black cylinder and viewing window; one natural cork rising inside window. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3000K` evening dining room rim light from back-left, paired with the opener's internal warm `3200K` viewing-window LED illuminating the rising natural cork cleanly. **LOOK & GRADE:** Photorealistic evening entertaining commercial, ARRI Alexa 35 aesthetic. Palette: matte black (`#1A1B1D`), natural cork (`#B88D5E`), dark bottle glass (`#142419`), and warm window LED (`#E6A85C`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 65mm shot (`0–2s` hand rests lightly on opener; `2–7.5s` warm window LED illuminates as natural cork rises smoothly inside the clear window and opener lifts cleanly off the bottle; `7.5–10s` uncorked bottle neck holds steady beside opener). `END STATE`: Cleanly uncorked bottle beside sleek opener.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark honed marble bar counter with uncorked wine bottle neck in warm evening light.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Sleek matte-black cylindrical electric wine opener with illuminated lower viewing window. Controls cylinder silhouette, matte finish, and viewing window only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Bottle + opener centered on dark marble bar; warm blurred dining candles in far background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` matte-black cylinder and viewing window; one natural cork rising inside window.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic evening entertaining commercial, ARRI Alexa 35 aesthetic. Palette: matte black (`#1A1B1D`), natural cork (`#B88D5E`), dark bottle glass (`#142419`), and warm window LED (`#E6A85C`). Camera/Optics: 65mm spherical lens at viewing-window elevation, shallow depth of field (`f/2.8`) keeping the rising cork and matte opener sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `3000K` evening dining room rim light from back-left, paired with the opener's internal warm `3200K` viewing-window LED illuminating the rising natural cork cleanly.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 65mm shot (`0–2s` hand rests lightly on opener; `2–7.5s` warm window LED illuminates as natural cork rises smoothly inside the clear window and opener lifts cleanly off the bottle; `7.5–10s` uncorked bottle neck holds steady beside opener). `END STATE`: Cleanly uncorked bottle beside sleek opener.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 65mm shot (`0–2s` hand rests lightly on opener; `2–7.5s` warm window LED illuminates as natural cork rises smoothly inside the clear window and opener lifts cleanly off the bottle; `7.5–10s` uncorked bottle neck holds steady beside opener). `END STATE`: Cleanly uncorked bottle beside sleek opener.
+- **MOTION PROGRESSION:** - **Physics:** Smooth, vibration-free vertical cork extraction inside the illuminated window (`2–6.5s`); opener lifts straight up cleanly off the bottle neck (`6.5–8s`) with zero wine splash.
+- **0.00–2.00s — THE ENGAGE:** Clean hand rests steadily on `@PRODUCT_REFERENCE` seated atop the bottle; window LED wakes warmly (`1.5s`). `END STATE`: Window lit, cork engaged.
+- **2.00–7.50s — THE EXTRACTION:** Natural cork rises smoothly inside the illuminated window (`2–6.5s`), then hand lifts opener cleanly off the uncorked bottle (`6.5–7.5s`). `END STATE`: Bottle uncorked cleanly.
+- **7.50–10.00s — THE HERO SETTLE:** Hand sets opener gently beside the uncorked bottle and exits cleanly through `10.00s`. `END STATE`: Sleek opener + uncorked bottle.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` cylinder and clear viewing window.
+2. Natural 5-finger hand anatomy (`0–8s`).
+3. Zero crumbling broken cork and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: quiet refined electric motor hum (`2.0–6.2s`), soft clean cork release pop at `6.4s`, quiet evening dining stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

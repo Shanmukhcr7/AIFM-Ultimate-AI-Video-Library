@@ -42,11 +42,69 @@ At `0.00–2.50s`, warm `3200K` desk light gleams off solid brass as a slim matt
 - Single 8-second 85mm macro-medium push-in (`8%`)
 - Raw production foley only (whisper-quiet pneumatic air-cushion hiss `2.5–4.5s`, soft solid brass seat)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark walnut executive desk in warm study light.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Heavy CNC-machined solid-brass desk pen base with slim matte-black pen. Controls brass pedestal geometry, bored socket, and pen profile only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Heavy CNC-machined solid-brass desk pen base with slim matte-black pen. Controls brass pedestal geometry, bored socket, and pen profile only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic executive stationery commercial, ARRI Alexa 35 macro clarity. Palette: brushed solid brass (`#C69D48`), matte black (`#1A1B1E`), and dark walnut (`#3D281A`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark walnut executive desk in warm study light.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Brass base centered on dark walnut desk; softly blurred leather blotter edge behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` brass base and single matte-black pen; zero extra pens. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3200K` desk lamp from camera-left grazing the brushed brass bevels and matte-black pen barrel. **LOOK & GRADE:** Photorealistic executive stationery commercial, ARRI Alexa 35 macro clarity. Palette: brushed solid brass (`#C69D48`), matte black (`#1A1B1E`), and dark walnut (`#3D281A`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 85mm shot (`0–5s` fingertips guide pen tip into brass socket and release as pen sinks slowly on a damped air cushion into final seated angle; `5–8s` steady hero hold). `END STATE`: Angled matte-black pen seated cleanly in solid brass base.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark walnut executive desk in warm study light.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Heavy CNC-machined solid-brass desk pen base with slim matte-black pen. Controls brass pedestal geometry, bored socket, and pen profile only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Brass base centered on dark walnut desk; softly blurred leather blotter edge behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` brass base and single matte-black pen; zero extra pens.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic executive stationery commercial, ARRI Alexa 35 macro clarity. Palette: brushed solid brass (`#C69D48`), matte black (`#1A1B1E`), and dark walnut (`#3D281A`). Camera/Optics: 85mm macro lens at socket elevation, shallow depth of field (`f/3.5`) keeping the brass chamfer and sinking pen barrel sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `3200K` desk lamp from camera-left grazing the brushed brass bevels and matte-black pen barrel.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 85mm shot (`0–5s` fingertips guide pen tip into brass socket and release as pen sinks slowly on a damped air cushion into final seated angle; `5–8s` steady hero hold). `END STATE`: Angled matte-black pen seated cleanly in solid brass base.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 85mm shot (`0–5s` fingertips guide pen tip into brass socket and release as pen sinks slowly on a damped air cushion into final seated angle; `5–8s` steady hero hold). `END STATE`: Angled matte-black pen seated cleanly in solid brass base.
+- **MOTION PROGRESSION:** - **Physics:** Tightly machined socket creates a smooth, damped pneumatic descent—pen sinks slowly and silently under its own weight (`2.5–4.5s`) to a rock-solid rest with zero rattle.
+- **0.00–2.50s — THE SOCKET ALIGN:** Fingertips guide the matte-black pen tip into the brass socket and release cleanly (`2.2s`). `END STATE`: Pen poised in socket entrance.
+- **2.50–5.00s — THE AIR-CUSHION SINK:** Pen glides smoothly downward under damped pneumatic resistance (`2.5–4.5s`) and seats flush. `END STATE`: Pen seated cleanly.
+- **5.00–8.00s — THE HERO HOLD:** Heavy brass base and seated pen gleam warmly in `3200K` light through `8.00s`. `END STATE`: Executive desk hero frame.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` brass base and straight matte-black pen—zero bending barrel.
+2. Natural 5-finger hand anatomy (`0–2.5s`).
+3. Zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw studio foley only: whisper-quiet damped air-cushion hiss (`2.5–4.5s`), faint crisp metallic seat (`4.6s`), quiet study stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

@@ -42,11 +42,69 @@ At `0.00–2.50s`, the sneaker heel strikes a shallow rain puddle on dark wet ba
 - Single 10-second low-angle tracking shot
 - Raw production foley only (heavy wet rubber thud on rock, pressurized water spray hiss, gritty gravel crunch)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Wet dark volcanic trail rock with shallow rainwater film.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Technical trail-running sneaker (sculpted foam midsole, lugged rubber outsole, ripstop mesh upper). Controls exact shoe silhouette, colorway, and tread design only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Technical trail-running sneaker (sculpted foam midsole, lugged rubber outsole, ripstop mesh upper). Controls exact shoe silhouette, colorway, and tread design only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic athletic footwear commercial, ARRI Alexa 35 120fps aesthetic, gritty outdoor realism. Palette: wet charcoal basalt (`#1C1F22`), muted burnt-orange midsole accent (`#D45D27`), slate trail mist (`#4C5861`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Wet dark volcanic trail rock with shallow rainwater film.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Sneaker strikes a flat wet basalt rock slab in the center-foreground; shallow rainwater film covers the stone; blurred misty pine trail in the background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` shoe colorway, lace knot, and lugged sole throughout all 10 seconds. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Overcast cool daylight (`5600K`) from above paired with a crisp low-angle warm rim light (`3800K`) from behind the shoe to backlight every airborne water droplet and highlight ripstop mesh weave. **LOOK & GRADE:** Photorealistic athletic footwear commercial, ARRI Alexa 35 120fps aesthetic, gritty outdoor realism. Palette: wet charcoal basalt (`#1C1F22`), muted burnt-orange midsole accent (`#D45D27`), slate trail mist (`#4C5861`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: Ground-level (`3cm` high) 85mm tracking shot following `@PRODUCT_REFERENCE` from heel-strike splash (`0–3.5s`) through full midfoot compression and lug grip (`3.5–7.0s`) into toe-off launch (`7.0–10.00s`). `END STATE`: Crisp 3/4 side profile of the shoe mid-launch over wet rock.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Wet dark volcanic trail rock with shallow rainwater film.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Technical trail-running sneaker (sculpted foam midsole, lugged rubber outsole, ripstop mesh upper). Controls exact shoe silhouette, colorway, and tread design only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Sneaker strikes a flat wet basalt rock slab in the center-foreground; shallow rainwater film covers the stone; blurred misty pine trail in the background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` shoe colorway, lace knot, and lugged sole throughout all 10 seconds.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic athletic footwear commercial, ARRI Alexa 35 120fps aesthetic, gritty outdoor realism. Palette: wet charcoal basalt (`#1C1F22`), muted burnt-orange midsole accent (`#D45D27`), slate trail mist (`#4C5861`). Camera/Optics: 85mm spherical lens positioned 3 centimeters above the wet rock surface, tracking laterally right-to-left alongside the shoe at matching speed, shallow depth of field keeping the rubber lugs and water droplets razor-sharp. Lighting: Overcast cool daylight (`5600K`) from above paired with a crisp low-angle warm rim light (`3800K`) from behind the shoe to backlight every airborne water droplet and highlight ripstop mesh weave.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: Ground-level (`3cm` high) 85mm tracking shot following `@PRODUCT_REFERENCE` from heel-strike splash (`0–3.5s`) through full midfoot compression and lug grip (`3.5–7.0s`) into toe-off launch (`7.0–10.00s`). `END STATE`: Crisp 3/4 side profile of the shoe mid-launch over wet rock.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: Ground-level (`3cm` high) 85mm tracking shot following `@PRODUCT_REFERENCE` from heel-strike splash (`0–3.5s`) through full midfoot compression and lug grip (`3.5–7.0s`) into toe-off launch (`7.0–10.00s`). `END STATE`: Crisp 3/4 side profile of the shoe mid-launch over wet rock.
+- **MOTION PROGRESSION:** - **Physics:** Authentic EVA/PEBA midsole foam visibly compresses `4–5mm` under body weight on impact; flexible rubber lugs bite cleanly into wet rock without sliding; pressurized water droplets spray radially outward in crisp 120fps arcs; water beads roll off hydrophobic ripstop upper.
+- **0.00–3.50s — THE STRIKE:** Heel of `@PRODUCT_REFERENCE` slams onto the wet basalt slab in 120fps slow motion, exploding a symmetrical fan of backlit water droplets outward. `END STATE`: Heel compressed firmly on rock.
+- **3.50–7.00s — THE GRIP:** Weight rolls smoothly forward onto the forefoot; midsole foam rebounds visibly while rubber lugs grip slick stone without slipping. `END STATE`: Full flat-foot traction lock.
+- **7.00–10.00s — THE LAUNCH:** Heel lifts powerfully into toe-off propulsion, kicking fine mist droplets behind as camera tracks smoothly into a clean 3/4 profile hero frame through `10.00s`. `END STATE`: Dynamic mid-launch silhouette.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Exact `@PRODUCT_REFERENCE` shoe silhouette, lace pattern, and sole geometry—zero morphing logos or melting laces.
+2. Realistic ankle/shin anatomy inside dark sock (no twisted ankle).
+3. Zero sliding/ice-skating sole physics—lugs must grip solidly on rock.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: deep resonant wet rubber impact thud (`1.0s`), crisp high-speed water spray hiss (`1.5–4.0s`), gritty wet stone traction grip (`5.5s`), and clean elastic launch. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

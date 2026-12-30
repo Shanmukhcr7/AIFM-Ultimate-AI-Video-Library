@@ -41,10 +41,70 @@ At `0.0s`, crisp morning sun warms stone steps and green park trees behind as th
 - 2 x 5-second clips stitched seamlessly in morning park light.
 - Explicit user consent documented for `@PERSON_REFERENCE` and `@VOICE_REFERENCE`.
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit stone park steps with lush green trees blurred 3m behind.)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Clean matte forest-green or charcoal athletic crewneck tee.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0–5s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`).`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Clean matte forest-green or charcoal athletic crewneck tee.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic fresh morning lifestyle, warm stone steps, lush park greens, crisp 8 AM sunlight, shallow `f/2.0` depth.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit stone park steps with lush green trees blurred 3m behind.. **SPATIAL LAYOUT & SURFACES:** - **Sunlit Stone Steps:** Quiet morning park stone steps; lush green park trees blurred 3m behind. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Crisp 8 AM golden morning sun (`4400K`) from camera-left with soft stone step bounce fill. **LOOK & GRADE:** Photorealistic fresh morning lifestyle, warm stone steps, lush park greens, crisp 8 AM sunlight, shallow `f/2.0` depth. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–5s) — The Breakthrough Hook:** Seated relaxed on sunlit stone steps, speaks Line 1 post-run breakthrough hook. `END STATE`: Refreshed bright eye contact, `65mm` chest-up.
 - **Scene 2 (5–10s) — Move-Your-Body CTA:** Warm encouraging nod and smile, delivers Line 2 takeaway. `END STATE`: Fresh morning athletic portrait.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–5s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Clean matte forest-green or charcoal athletic crewneck tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit stone park steps with lush green trees blurred 3m behind.; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Sunlit Stone Steps:** Quiet morning park stone steps; lush green park trees blurred 3m behind.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic fresh morning lifestyle, warm stone steps, lush park greens, crisp 8 AM sunlight, shallow `f/2.0` depth. Camera/Optics: `65mm` spherical lens, `f/2.0`, rock-steady chest-up framing, static tripod. Lighting: Crisp 8 AM golden morning sun (`4400K`) from camera-left with soft stone step bounce fill.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (— The Breakthrough Hook:** Seated relaxed on sunlit stone steps, speaks Line 1 post-run breakthrough hook. `END STATE`: Refreshed bright eye contact, `65mm` chest-up. - **Scene 2 (5–10s) — Move-Your-Body CTA:** Warm encouraging nod and smile, delivers Line 2 takeaway. `END STATE`: Fresh morning athletic portrait.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–5s — SCENE 1 BEAT:** — The Breakthrough Hook:** Seated relaxed on sunlit stone steps, speaks Line 1 post-run breakthrough hook. `END STATE`: Refreshed bright eye contact, `65mm` chest-up. - **Scene 2 (5–10s) — Move-Your-Body CTA:** Warm encouraging nod and smile, delivers Line 2 takeaway. `END STATE`: Fresh morning athletic portrait.
+- **MOTION PROGRESSION:** - `0.0–5.0s`: Relaxed refreshed posture, speaks Line 1 breakthrough hook brightly. `END STATE`: Bright eye contact, `65mm` chest-up.
+- `5.0–10.0s`: Warm encouraging nod and smile delivering Line 2 takeaway. `END STATE`: Fresh morning portrait.
+- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+No identity drift, no grey studio backdrop bleed, no messy sweat blotches, no watermarks.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production audio only: `@VOICE_REFERENCE` fresh, upbeat close-mic vocal, gentle morning park birdsong (`-32 LUFS`), no background music.
 
 ## Main Production Prompt
 

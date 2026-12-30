@@ -44,6 +44,33 @@ At `0.00s`, `@PERSON_REFERENCE` sits at a desk in fading evening light speaking 
 - 3 shots (`3.5s + 3.5s + 3.0s = 10s`) at locked 65mm MCU
 - Continuous soft `@VOICE_REFERENCE` track
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel 16:9 character sheet. Controls face, hair, and build only.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — 3 evening home spaces (Desk, Lamp-Lit Sofa, Night Balcony).)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Soft oatmeal knit cardigan over cream tee.)
+- **Total Scenes Required:** 3 scene(s) (Scene 1: 0.00–3.50s, Scene 2: 3.50–7.00s, Scene 3: 7.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel 16:9 character sheet. Controls face, hair, and build only.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel 16:9 character sheet. Controls face, hair, and build only.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft oatmeal knit cardigan over cream tee.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic slow-living cinema, ARRI Alexa 35 aesthetic. Palette: oatmeal knit (`#E3DCD0`), warm `2800K` lamp amber (`#E09C48`), and deep evening slate (`#1D242B`).
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: 3 evening home spaces (Desk, Lamp-Lit Sofa, Night Balcony).. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 3 rooms.
+- **Prop Continuity:** Exact same oatmeal knit cardigan and cream tee across all 3 shots. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Fading `4800K` desk dusk -> cozy `2900K` sofa lamp -> warm `2700K` balcony string-light bokeh. **LOOK & GRADE:** Photorealistic slow-living cinema, ARRI Alexa 35 aesthetic. Palette: oatmeal knit (`#E3DCD0`), warm `2800K` lamp amber (`#E09C48`), and deep evening slate (`#1D242B`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–3.50s`):
@@ -57,6 +84,118 @@ Description: Lamp-Lit Sofa — 65mm MCU in warm `2900K` living room glow. HARD C
 Scene 3 (`7.00–10.00s`):
 Duration: 3 seconds.
 Description: Quiet Night Balcony — 65mm MCU with warm string lights behind, calm exhale. `END STATE`: Peaceful smile through `10.00s`.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–3.50s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft oatmeal knit cardigan over cream tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (3 evening home spaces (Desk, Lamp-Lit Sofa, Night Balcony).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 3 rooms.
+- **Prop Continuity:** Exact same oatmeal knit cardigan and cream tee across all 3 shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic slow-living cinema, ARRI Alexa 35 aesthetic. Palette: oatmeal knit (`#E3DCD0`), warm `2800K` lamp amber (`#E09C48`), and deep evening slate (`#1D242B`). Camera/Optics: 65mm portrait lens at eye level across all 3 spaces. Hard cuts at `3.50s` and `7.00s`. Lighting: Fading `4800K` desk dusk -> cozy `2900K` sofa lamp -> warm `2700K` balcony string-light bokeh.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Duration: 3.5 seconds. Description: Evening Desk — 65mm MCU in fading dusk light. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–3.50s — SCENE 1 BEAT:** Duration: 3.5 seconds. Description: Evening Desk — 65mm MCU in fading dusk light. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Soft oatmeal knit cardigan drapes comfortably; gentle evening breeze stirs hair slightly on the balcony.
+- **0.00–3.50s — DESK:** *"Closing the laptop at seven..."* HARD CUT.
+- **3.50–7.00s — SOFA:** *"...trading screens for quiet lamp light..."* HARD CUT.
+- **7.00–10.00s — BALCONY:** *"...changed my sleep completely. Goodnight."* `END STATE`: Peaceful smile through `10.00s`.
+- **END STATE:** Clean, stable composition at `3.50s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and oatmeal cardigan across all 3 spaces.
+2. Zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Soft, intimate `@VOICE_REFERENCE` dialogue (`0.3–9.5s`) + quiet evening room stillness. No music, no subtitles.
+
+### Scene 2 Prompt (`3.50–7.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft oatmeal knit cardigan over cream tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (3 evening home spaces (Desk, Lamp-Lit Sofa, Night Balcony).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 3 rooms.
+- **Prop Continuity:** Exact same oatmeal knit cardigan and cream tee across all 3 shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic slow-living cinema, ARRI Alexa 35 aesthetic. Palette: oatmeal knit (`#E3DCD0`), warm `2800K` lamp amber (`#E09C48`), and deep evening slate (`#1D242B`). Camera/Optics: 65mm portrait lens at eye level across all 3 spaces. Hard cuts at `3.50s` and `7.00s`. Lighting: Fading `4800K` desk dusk -> cozy `2900K` sofa lamp -> warm `2700K` balcony string-light bokeh.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (Duration: 3.5 seconds. Description: Lamp-Lit Sofa — 65mm MCU in warm `2900K` living room glow. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **3.50–7.00s — SCENE 2 BEAT:** Duration: 3.5 seconds. Description: Lamp-Lit Sofa — 65mm MCU in warm `2900K` living room glow. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Soft oatmeal knit cardigan drapes comfortably; gentle evening breeze stirs hair slightly on the balcony.
+- **0.00–3.50s — DESK:** *"Closing the laptop at seven..."* HARD CUT.
+- **3.50–7.00s — SOFA:** *"...trading screens for quiet lamp light..."* HARD CUT.
+- **7.00–10.00s — BALCONY:** *"...changed my sleep completely. Goodnight."* `END STATE`: Peaceful smile through `10.00s`.
+- **END STATE:** Clean, stable composition at `7.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and oatmeal cardigan across all 3 spaces.
+2. Zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Soft, intimate `@VOICE_REFERENCE` dialogue (`0.3–9.5s`) + quiet evening room stillness. No music, no subtitles.
+
+### Scene 3 Prompt (`7.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 2 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft oatmeal knit cardigan over cream tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (3 evening home spaces (Desk, Lamp-Lit Sofa, Night Balcony).; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 3 rooms.
+- **Prop Continuity:** Exact same oatmeal knit cardigan and cream tee across all 3 shots.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic slow-living cinema, ARRI Alexa 35 aesthetic. Palette: oatmeal knit (`#E3DCD0`), warm `2800K` lamp amber (`#E09C48`), and deep evening slate (`#1D242B`). Camera/Optics: 65mm portrait lens at eye level across all 3 spaces. Hard cuts at `3.50s` and `7.00s`. Lighting: Fading `4800K` desk dusk -> cozy `2900K` sofa lamp -> warm `2700K` balcony string-light bokeh.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 3 (Duration: 3 seconds. Description: Quiet Night Balcony — 65mm MCU with warm string lights behind, calm exhale. `END STATE`: Peaceful smile through `10.00s`.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **7.00–10.00s — SCENE 3 BEAT:** Duration: 3 seconds. Description: Quiet Night Balcony — 65mm MCU with warm string lights behind, calm exhale. `END STATE`: Peaceful smile through `10.00s`.
+- **MOTION PROGRESSION:** - **Physics:** Soft oatmeal knit cardigan drapes comfortably; gentle evening breeze stirs hair slightly on the balcony.
+- **0.00–3.50s — DESK:** *"Closing the laptop at seven..."* HARD CUT.
+- **3.50–7.00s — SOFA:** *"...trading screens for quiet lamp light..."* HARD CUT.
+- **7.00–10.00s — BALCONY:** *"...changed my sleep completely. Goodnight."* `END STATE`: Peaceful smile through `10.00s`.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and oatmeal cardigan across all 3 spaces.
+2. Zero studio grey backdrop bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Soft, intimate `@VOICE_REFERENCE` dialogue (`0.3–9.5s`) + quiet evening room stillness. No music, no subtitles.
 
 ## Main Production Prompt
 

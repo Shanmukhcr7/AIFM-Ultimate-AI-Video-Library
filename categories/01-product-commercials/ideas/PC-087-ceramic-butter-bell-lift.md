@@ -42,11 +42,69 @@ At `0.00–2.50s`, bright morning sunlight glints off glazed stoneware as finger
 - Single 10-second 85mm macro-medium shot
 - Raw production foley only (delicate clean water-seal suction release at `2.5s`, soft ceramic lift, quiet morning kitchen)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit white marble kitchen counter.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (French ceramic butter bell crock (lower cylindrical water base + inverted bell lid with knob). Controls speckled glaze, terracotta rim, and bell silhouette only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (French ceramic butter bell crock (lower cylindrical water base + inverted bell lid with knob). Controls speckled glaze, terracotta rim, and bell silhouette only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic artisanal kitchenware commercial, ARRI Alexa 35 clarity. Palette: speckled cream glaze (`#EFEAE0`), terracotta clay base (`#B86B4B`), rich golden butter (`#F2CB63`), and marble (`#E4E6E8`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit white marble kitchen counter.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Butter bell centered on white marble counter; warm sunlit sourdough slice softly blurred in far-left background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` lower water base and upper bell lid filled with golden butter; zero messy splashing water. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Bright morning window daylight (`5000K`) from camera-left illuminating the glossy speckled ceramic glaze and soft golden butter sheen. **LOOK & GRADE:** Photorealistic artisanal kitchenware commercial, ARRI Alexa 35 clarity. Palette: speckled cream glaze (`#EFEAE0`), terracotta clay base (`#B86B4B`), rich golden butter (`#F2CB63`), and marble (`#E4E6E8`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm shot (`0–6s` clean hand lifts the inverted bell lid smoothly upward and flips/holds it cleanly beside the base showing soft golden butter; `6–10s` steady hero hold in morning sunlight). `END STATE`: Open ceramic butter bell showing soft golden butter beside water base.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit white marble kitchen counter.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (French ceramic butter bell crock (lower cylindrical water base + inverted bell lid with knob). Controls speckled glaze, terracotta rim, and bell silhouette only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Butter bell centered on white marble counter; warm sunlit sourdough slice softly blurred in far-left background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` lower water base and upper bell lid filled with golden butter; zero messy splashing water.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic artisanal kitchenware commercial, ARRI Alexa 35 clarity. Palette: speckled cream glaze (`#EFEAE0`), terracotta clay base (`#B86B4B`), rich golden butter (`#F2CB63`), and marble (`#E4E6E8`). Camera/Optics: 85mm spherical lens at crock elevation, shallow depth of field (`f/3.2`) keeping the lifted golden butter and speckled glaze sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Bright morning window daylight (`5000K`) from camera-left illuminating the glossy speckled ceramic glaze and soft golden butter sheen.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm shot (`0–6s` clean hand lifts the inverted bell lid smoothly upward and flips/holds it cleanly beside the base showing soft golden butter; `6–10s` steady hero hold in morning sunlight). `END STATE`: Open ceramic butter bell showing soft golden butter beside water base.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm shot (`0–6s` clean hand lifts the inverted bell lid smoothly upward and flips/holds it cleanly beside the base showing soft golden butter; `6–10s` steady hero hold in morning sunlight). `END STATE`: Open ceramic butter bell showing soft golden butter beside water base.
+- **MOTION PROGRESSION:** - **Physics:** Smooth vertical lift releases a delicate water-seal film with tiny glistening droplets falling neatly back into the ceramic base; soft golden butter holds cleanly inside the inverted bell cup.
+- **0.00–2.50s — THE SEAL RELEASE:** Clean fingertips grip the bell knob and lift the upper crock smoothly upward out of the water base (`2.5s`). `END STATE`: Lid lifted cleanly above base.
+- **2.50–7.00s — THE GOLDEN REVEAL:** Hand tilts/rests the bell lid cleanly beside the base (`6.0s`) revealing rich, soft golden cultured butter glistening with tiny fresh water beads. `END STATE`: Butter visible, hand exiting.
+- **7.00–10.00s — THE MORNING HOLD:** Hand exits cleanly as the open ceramic butter bell gleams in morning sunlight through `10.00s`. `END STATE`: Artisanal butter bell hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` ceramic base and bell lid—zero melting clay.
+2. Natural 5-finger hand anatomy (`0–7s`).
+3. Zero splashing water mess and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw kitchen foley only: delicate clean water-seal release (`2.5s`), soft ceramic-on-marble rest (`6.0s`), quiet morning kitchen stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

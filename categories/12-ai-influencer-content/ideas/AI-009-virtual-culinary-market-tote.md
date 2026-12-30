@@ -43,10 +43,107 @@ At 0.5 seconds, `@PERSON_REFERENCE` rests one hand lightly on the canvas rim of 
 - Stationary placement of `@PRODUCT_REFERENCE` on the counter at foreground-right (no unpacking or tossing produce mid-speech)
 - Zero active stove flames or boiling steam in background
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Warm, charismatic home-chef character sheet.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Bright, sunlit home kitchen island with warm wood counter and soft-focus pale tile backsplash behind.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Clean studio photo of a structured cream canvas farmers-market tote bag with crisp fresh lemons and basil leaves resting neatly inside, standing upright on a counter.); `@OUTFIT_REFERENCE` (Soft olive-green linen apron over a crisp white tee.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Warm, charismatic home-chef character sheet.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Warm, charismatic home-chef character sheet.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft olive-green linen apron over a crisp white tee.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Warm, sunlit culinary-creator reel, 9:16 vertical framing, photorealistic natural linen apron, heavy canvas weave, fresh produce colors, and warm kitchen daylight.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Bright, sunlit home kitchen island with warm wood counter and soft-focus pale tile backsplash behind.. **SPATIAL LAYOUT & SURFACES:** Sunlit home kitchen (`@LOCATION_REFERENCE`) with soft-focus pale subway tile behind. `@PRODUCT_REFERENCE` sits completely stationary and upright on the counter at foreground-right. Zero knives, active stoves, or messy cutting boards. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm morning daylight from a kitchen window at camera-left (key light), soft bounce fill at camera-right, natural highlights on the canvas tote, lemons, and `@PERSON_REFERENCE`'s eyes. **LOOK & GRADE:** Warm, sunlit culinary-creator reel, 9:16 vertical framing, photorealistic natural linen apron, heavy canvas weave, fresh produce colors, and warm kitchen daylight. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium waist-up shot behind the kitchen island (`@LOCATION_REFERENCE`). `@PRODUCT_REFERENCE` sits stationary at foreground-right; `@PERSON_REFERENCE` rests one hand lightly on the canvas tote rim and delivers the restaurant-pasta hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` gestures lightly open-palm while delivering the emulsified-sauce payoff.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft olive-green linen apron over a crisp white tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, sunlit home kitchen island with warm wood counter and soft-focus pale tile backsplash behind.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of a structured cream canvas farmers-market tote bag with crisp fresh lemons and basil leaves resting neatly inside, standing upright on a counter.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Sunlit home kitchen (`@LOCATION_REFERENCE`) with soft-focus pale subway tile behind. `@PRODUCT_REFERENCE` sits completely stationary and upright on the counter at foreground-right. Zero knives, active stoves, or messy cutting boards.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Warm, sunlit culinary-creator reel, 9:16 vertical framing, photorealistic natural linen apron, heavy canvas weave, fresh produce colors, and warm kitchen daylight. Camera/Optics: Eye-level 35mm equivalent lens on a locked tripod across the island, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Warm morning daylight from a kitchen window at camera-left (key light), soft bounce fill at camera-right, natural highlights on the canvas tote, lemons, and `@PERSON_REFERENCE`'s eyes.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium waist-up shot behind the kitchen island (`@LOCATION_REFERENCE`). `@PRODUCT_REFERENCE` sits stationary at foreground-right; `@PERSON_REFERENCE` rests one hand lightly on the canvas tote rim and delivers the restaurant-pasta hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium waist-up shot behind the kitchen island (`@LOCATION_REFERENCE`). `@PRODUCT_REFERENCE` sits stationary at foreground-right; `@PERSON_REFERENCE` rests one hand lightly on the canvas tote rim and delivers the restaurant-pasta hook.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` rests their left hand lightly on the rim of `@PRODUCT_REFERENCE` while leaning in warmly with the opening hook.
+- 2.5–10.0s: Left hand lifts for a subtle open-palm gesture, then rests calmly on the counter while `@PERSON_REFERENCE` speaks enthusiastically to camera.
+- 10.0–15.0s: Warm, inviting smile and steady eye contact on the closing culinary tip.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid facial identity drift, produce falling out of the tote, basil leaves or lemons morphing, apron straps shifting, distorted fingers, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Warm, enthusiastic chef voice in `@VOICE_REFERENCE`: *"The secret to restaurant-level weeknight pasta isn't ten expensive ingredients—it's saving a cup of starchy pasta water. Toss it in with cold butter and watch the sauce turn silky."* Quiet kitchen tone; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft olive-green linen apron over a crisp white tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, sunlit home kitchen island with warm wood counter and soft-focus pale tile backsplash behind.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of a structured cream canvas farmers-market tote bag with crisp fresh lemons and basil leaves resting neatly inside, standing upright on a counter.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Sunlit home kitchen (`@LOCATION_REFERENCE`) with soft-focus pale subway tile behind. `@PRODUCT_REFERENCE` sits completely stationary and upright on the counter at foreground-right. Zero knives, active stoves, or messy cutting boards.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Warm, sunlit culinary-creator reel, 9:16 vertical framing, photorealistic natural linen apron, heavy canvas weave, fresh produce colors, and warm kitchen daylight. Camera/Optics: Eye-level 35mm equivalent lens on a locked tripod across the island, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Warm morning daylight from a kitchen window at camera-left (key light), soft bounce fill at camera-right, natural highlights on the canvas tote, lemons, and `@PERSON_REFERENCE`'s eyes.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` gestures lightly open-palm while delivering the emulsified-sauce payoff.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` gestures lightly open-palm while delivering the emulsified-sauce payoff.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` rests their left hand lightly on the rim of `@PRODUCT_REFERENCE` while leaning in warmly with the opening hook.
+- 2.5–10.0s: Left hand lifts for a subtle open-palm gesture, then rests calmly on the counter while `@PERSON_REFERENCE` speaks enthusiastically to camera.
+- 10.0–15.0s: Warm, inviting smile and steady eye contact on the closing culinary tip.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid facial identity drift, produce falling out of the tote, basil leaves or lemons morphing, apron straps shifting, distorted fingers, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Warm, enthusiastic chef voice in `@VOICE_REFERENCE`: *"The secret to restaurant-level weeknight pasta isn't ten expensive ingredients—it's saving a cup of starchy pasta water. Toss it in with cold butter and watch the sauce turn silky."* Quiet kitchen tone; no music.
 
 ## Main Production Prompt
 

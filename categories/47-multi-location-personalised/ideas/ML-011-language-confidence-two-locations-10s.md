@@ -44,6 +44,33 @@ At `0.00s`, `@PERSON_REFERENCE` leans forward at a desk speaking immediately in 
 - 2 shots (`5s + 5s = 10s`) at locked 65mm MCU framing
 - Continuous `@VOICE_REFERENCE` track
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — 3-panel 16:9 character sheet. Controls face, hair, and build only.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Home Study Desk + London Brick Street.)
+- **Props / Products Required:** `@OUTFIT_REFERENCE` (Olive trench coat over black turtleneck.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0.00–5.00s, Scene 2: 5.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (3-panel 16:9 character sheet. Controls face, hair, and build only.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `3-panel 16:9 character sheet. Controls face, hair, and build only.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Olive trench coat over black turtleneck.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Photorealistic modern education cinema, ARRI Alexa 35 aesthetic. Palette: warm study amber (`#C89248`), olive trench (`#4B533E`), and cool London brick/sky (`#5B646D`).
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Home Study Desk + London Brick Street.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** `@PERSON_REFERENCE` centered at identical 65mm chest-up height in both shots.
+- **Prop Continuity:** Exact same olive trench and black turtleneck across both locations. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Shot 1: Warm `3200K` study lamp key. Shot 2: Soft `5600K` overcast London daylight. **LOOK & GRADE:** Photorealistic modern education cinema, ARRI Alexa 35 aesthetic. Palette: warm study amber (`#C89248`), olive trench (`#4B533E`), and cool London brick/sky (`#5B646D`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–5.00s`):
@@ -53,6 +80,79 @@ Description: Home Study Desk — 65mm eye-level MCU in warm desk light. HARD CUT
 Scene 2 (`5.00–10.00s`):
 Duration: 5 seconds.
 Description: London Brick Street — Identical 65mm MCU walking calmly in crisp overcast daylight. `END STATE`: Confident smile through `10.00s`.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–5.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Olive trench coat over black turtleneck.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Home Study Desk + London Brick Street.; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered at identical 65mm chest-up height in both shots.
+- **Prop Continuity:** Exact same olive trench and black turtleneck across both locations.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic modern education cinema, ARRI Alexa 35 aesthetic. Palette: warm study amber (`#C89248`), olive trench (`#4B533E`), and cool London brick/sky (`#5B646D`). Camera/Optics: 65mm portrait lens at eye level (`Shot 1` locked; `Shot 2` smooth gimbal follow). Hard cut at `5.00s`. Lighting: Shot 1: Warm `3200K` study lamp key. Shot 2: Soft `5600K` overcast London daylight.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Duration: 5 seconds. Description: Home Study Desk — 65mm eye-level MCU in warm desk light. HARD CUT.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–5.00s — SCENE 1 BEAT:** Duration: 5 seconds. Description: Home Study Desk — 65mm eye-level MCU in warm desk light. HARD CUT.
+- **MOTION PROGRESSION:** - **Physics:** Trench collar sits naturally; slight street breeze stirs hair gently in Shot 2.
+- **0.00–5.00s — STUDY DESK:** *"Practicing alone in your room feels safe..."* HARD CUT.
+- **5.00–10.00s — LONDON STREET:** *"...but real fluency happens out here. Join our speaking cohort."* `END STATE`: Warm confident smile through `10.00s`.
+- **END STATE:** Clean, stable composition at `5.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and olive trench across both shots.
+2. Zero studio grey backdrop bleed and zero distorted background pedestrians.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–9.6s`) + quiet study tone cutting to subtle city street air (`5–10s`). No music, no subtitles.
+
+### Scene 2 Prompt (`5.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Olive trench coat over black turtleneck.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Home Study Desk + London Brick Street.; camera framing comes from this prompt).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** `@PERSON_REFERENCE` centered at identical 65mm chest-up height in both shots.
+- **Prop Continuity:** Exact same olive trench and black turtleneck across both locations.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic modern education cinema, ARRI Alexa 35 aesthetic. Palette: warm study amber (`#C89248`), olive trench (`#4B533E`), and cool London brick/sky (`#5B646D`). Camera/Optics: 65mm portrait lens at eye level (`Shot 1` locked; `Shot 2` smooth gimbal follow). Hard cut at `5.00s`. Lighting: Shot 1: Warm `3200K` study lamp key. Shot 2: Soft `5600K` overcast London daylight.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (Duration: 5 seconds. Description: London Brick Street — Identical 65mm MCU walking calmly in crisp overcast daylight. `END STATE`: Confident smile through `10.00s`.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **5.00–10.00s — SCENE 2 BEAT:** Duration: 5 seconds. Description: London Brick Street — Identical 65mm MCU walking calmly in crisp overcast daylight. `END STATE`: Confident smile through `10.00s`.
+- **MOTION PROGRESSION:** - **Physics:** Trench collar sits naturally; slight street breeze stirs hair gently in Shot 2.
+- **0.00–5.00s — STUDY DESK:** *"Practicing alone in your room feels safe..."* HARD CUT.
+- **5.00–10.00s — LONDON STREET:** *"...but real fluency happens out here. Join our speaking cohort."* `END STATE`: Warm confident smile through `10.00s`.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Identical `@PERSON_REFERENCE` face and olive trench across both shots.
+2. Zero studio grey backdrop bleed and zero distorted background pedestrians.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–9.6s`) + quiet study tone cutting to subtle city street air (`5–10s`). No music, no subtitles.
 
 ## Main Production Prompt
 

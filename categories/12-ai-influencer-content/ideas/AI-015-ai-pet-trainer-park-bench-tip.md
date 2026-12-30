@@ -43,10 +43,107 @@ At 0.5 seconds, `@PERSON_REFERENCE` taps the magnetic clasp of `@PRODUCT_REFEREN
 - Zero live dogs or walking pedestrians in the talking-head shot
 - Closed `@PRODUCT_REFERENCE` held steadily at chest-right
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Warm, approachable character sheet of the AI pet-training coach.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Quiet, sunlit wooden park bench with soft-focus green trees behind (calm air, zero pedestrians or dogs in background).)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Clean studio photo of the compact matte-olive silicone clip-on dog treat pouch (closed).); `@OUTFIT_REFERENCE` (Soft heather-oatmeal outdoor quarter-zip pullover.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Warm, approachable character sheet of the AI pet-training coach.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Warm, approachable character sheet of the AI pet-training coach.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft heather-oatmeal outdoor quarter-zip pullover.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Warm, natural outdoor-park UGC/influencer reel, 9:16 vertical framing, photorealistic weathered bench wood, matte silicone pouch, and soft-focus sunlit park greenery.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Quiet, sunlit wooden park bench with soft-focus green trees behind (calm air, zero pedestrians or dogs in background).. **SPATIAL LAYOUT & SURFACES:** Quiet sunlit neighborhood park (`@LOCATION_REFERENCE`) with soft-focus green lawn and still trees behind. Zero dogs, bicycles, or joggers passing in the background. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft open-shade morning daylight from camera-left (key light), warm green/grass bounce fill, clean catchlights in the eyes. **LOOK & GRADE:** Warm, natural outdoor-park UGC/influencer reel, 9:16 vertical framing, photorealistic weathered bench wood, matte silicone pouch, and soft-focus sunlit park greenery. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium chest-up shot seated on the park bench (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steadily at chest-right, tapping the closed magnetic opening lightly once while delivering the leash-pulling hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` lowers `@PRODUCT_REFERENCE` slightly to waist-right and delivers the eye-contact reward payoff.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft heather-oatmeal outdoor quarter-zip pullover.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Quiet, sunlit wooden park bench with soft-focus green trees behind (calm air, zero pedestrians or dogs in background).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the compact matte-olive silicone clip-on dog treat pouch (closed).).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Quiet sunlit neighborhood park (`@LOCATION_REFERENCE`) with soft-focus green lawn and still trees behind. Zero dogs, bicycles, or joggers passing in the background.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Warm, natural outdoor-park UGC/influencer reel, 9:16 vertical framing, photorealistic weathered bench wood, matte silicone pouch, and soft-focus sunlit park greenery. Camera/Optics: Eye-level 35mm equivalent lens on a locked tripod, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` crisp against calm park bokeh. Lighting: Soft open-shade morning daylight from camera-left (key light), warm green/grass bounce fill, clean catchlights in the eyes.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up shot seated on the park bench (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steadily at chest-right, tapping the closed magnetic opening lightly once while delivering the leash-pulling hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium chest-up shot seated on the park bench (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steadily at chest-right, tapping the closed magnetic opening lightly once while delivering the leash-pulling hook.
+- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the closed top rim of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
+- 2.0–10.0s: Right hand lowers to rest on their knee; left hand holds `@PRODUCT_REFERENCE` steady at chest-right while `@PERSON_REFERENCE` speaks calmly to camera with natural head nods.
+- 10.0–15.0s: Warm, encouraging trainer smile and steady eye contact on the closing tip.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid facial identity drift, stray dogs or people spawning in the background, tree branches whipping in wind, treat pouch opening or spilling kibble, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Calm, reassuring voice in `@VOICE_REFERENCE`: *"If your dog pulls like a sled dog the second you step outside, stop yanking the leash—reward every eye-contact check-in. Three days of patience changes every walk."* Quiet outdoor park ambience; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft heather-oatmeal outdoor quarter-zip pullover.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Quiet, sunlit wooden park bench with soft-focus green trees behind (calm air, zero pedestrians or dogs in background).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the compact matte-olive silicone clip-on dog treat pouch (closed).).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Quiet sunlit neighborhood park (`@LOCATION_REFERENCE`) with soft-focus green lawn and still trees behind. Zero dogs, bicycles, or joggers passing in the background.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Warm, natural outdoor-park UGC/influencer reel, 9:16 vertical framing, photorealistic weathered bench wood, matte silicone pouch, and soft-focus sunlit park greenery. Camera/Optics: Eye-level 35mm equivalent lens on a locked tripod, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` crisp against calm park bokeh. Lighting: Soft open-shade morning daylight from camera-left (key light), warm green/grass bounce fill, clean catchlights in the eyes.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` lowers `@PRODUCT_REFERENCE` slightly to waist-right and delivers the eye-contact reward payoff.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` lowers `@PRODUCT_REFERENCE` slightly to waist-right and delivers the eye-contact reward payoff.
+- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the closed top rim of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
+- 2.0–10.0s: Right hand lowers to rest on their knee; left hand holds `@PRODUCT_REFERENCE` steady at chest-right while `@PERSON_REFERENCE` speaks calmly to camera with natural head nods.
+- 10.0–15.0s: Warm, encouraging trainer smile and steady eye contact on the closing tip.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid facial identity drift, stray dogs or people spawning in the background, tree branches whipping in wind, treat pouch opening or spilling kibble, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Calm, reassuring voice in `@VOICE_REFERENCE`: *"If your dog pulls like a sled dog the second you step outside, stop yanking the leash—reward every eye-contact check-in. Three days of patience changes every walk."* Quiet outdoor park ambience; no music.
 
 ## Main Production Prompt
 

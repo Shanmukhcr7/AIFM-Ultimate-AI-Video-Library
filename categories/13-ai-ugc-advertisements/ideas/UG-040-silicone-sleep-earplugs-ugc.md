@@ -43,10 +43,107 @@ At 0.5 seconds, `@PERSON_REFERENCE` tilts the open carry case of `@PRODUCT_REFER
 - Keep `@PRODUCT_REFERENCE` seated inside its open pocket case (do not pinch a tiny loose earplug between two fingers or insert into ear mid-clip)
 - Soft morning bedroom light
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Rested, friendly morning portrait in soft loungewear.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Calm minimalist bedroom with crisp white bedding and sheer window curtains (zero bedside clutter or dangling phone cords).)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (High-res macro/studio photo of the open pocket-size matte carry case with both ringed silicone earplugs seated neatly inside.); `@OUTFIT_REFERENCE` (Soft heather-grey knit lounge top.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Rested, friendly morning portrait in soft loungewear.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Rested, friendly morning portrait in soft loungewear.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft heather-grey knit lounge top.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Calm, inviting morning-bedroom UGC, 9:16 vertical smartphone framing, photorealistic matte silicone and soft-touch pocket case textures, airy neutral palette.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Calm minimalist bedroom with crisp white bedding and sheer window curtains (zero bedside clutter or dangling phone cords).. **SPATIAL LAYOUT & SURFACES:** Minimalist sunlit bedroom (`@LOCATION_REFERENCE`) with soft-focus upholstered headboard and sheer curtains at camera-left. Zero loose bedside cords or cluttered mugs. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft diffused morning daylight through sheer curtains at camera-left (key light), gentle linen bounce fill from below, clean highlights on the smooth silicone rings inside the case. **LOOK & GRADE:** Calm, inviting morning-bedroom UGC, 9:16 vertical smartphone framing, photorealistic matte silicone and soft-touch pocket case textures, airy neutral palette. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds the open case of `@PRODUCT_REFERENCE` steadily in their palm at chest-right, tilting it slightly toward the camera while delivering the side-sleeper hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with a relaxed smile and delivers the soft-silicone quiet-night payoff.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft heather-grey knit lounge top.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Calm minimalist bedroom with crisp white bedding and sheer window curtains (zero bedside clutter or dangling phone cords).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (High-res macro/studio photo of the open pocket-size matte carry case with both ringed silicone earplugs seated neatly inside.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Minimalist sunlit bedroom (`@LOCATION_REFERENCE`) with soft-focus upholstered headboard and sheer curtains at camera-left. Zero loose bedside cords or cluttered mugs.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Calm, inviting morning-bedroom UGC, 9:16 vertical smartphone framing, photorealistic matte silicone and soft-touch pocket case textures, airy neutral palette. Camera/Optics: Eye-level smartphone tripod framing, 35mm equivalent lens, locked shot keeping `@PERSON_REFERENCE` and the open case of `@PRODUCT_REFERENCE` sharp. Lighting: Soft diffused morning daylight through sheer curtains at camera-left (key light), gentle linen bounce fill from below, clean highlights on the smooth silicone rings inside the case.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds the open case of `@PRODUCT_REFERENCE` steadily in their palm at chest-right, tilting it slightly toward the camera while delivering the side-sleeper hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds the open case of `@PRODUCT_REFERENCE` steadily in their palm at chest-right, tilting it slightly toward the camera while delivering the side-sleeper hook.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` tilts their right palm gently 15 degrees toward the lens so the open case and seated earplugs of `@PRODUCT_REFERENCE` catch the light while speaking the opening hook.
+- 2.5–10.0s: Right hand holds `@PRODUCT_REFERENCE` rock-steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural head nods.
+- 10.0–15.0s: Subtle 2-inch lean forward with a rested smile on the closing line, keeping `@PRODUCT_REFERENCE` crisp and unobstructed.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid earplugs jumping out of the case, case lid snapping shut mid-sentence, extra or deformed fingers under the palm, morphed silicone rings, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Calm, clear smartphone dialogue in `@VOICE_REFERENCE`: *"If foam earplugs make your ears ache every time you roll onto your side, look at how flat these sit. Soft silicone, 26-decibel drop, and zero morning soreness."* Quiet bedroom tone; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft heather-grey knit lounge top.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Calm minimalist bedroom with crisp white bedding and sheer window curtains (zero bedside clutter or dangling phone cords).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (High-res macro/studio photo of the open pocket-size matte carry case with both ringed silicone earplugs seated neatly inside.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Minimalist sunlit bedroom (`@LOCATION_REFERENCE`) with soft-focus upholstered headboard and sheer curtains at camera-left. Zero loose bedside cords or cluttered mugs.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Calm, inviting morning-bedroom UGC, 9:16 vertical smartphone framing, photorealistic matte silicone and soft-touch pocket case textures, airy neutral palette. Camera/Optics: Eye-level smartphone tripod framing, 35mm equivalent lens, locked shot keeping `@PERSON_REFERENCE` and the open case of `@PRODUCT_REFERENCE` sharp. Lighting: Soft diffused morning daylight through sheer curtains at camera-left (key light), gentle linen bounce fill from below, clean highlights on the smooth silicone rings inside the case.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with a relaxed smile and delivers the soft-silicone quiet-night payoff.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with a relaxed smile and delivers the soft-silicone quiet-night payoff.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` tilts their right palm gently 15 degrees toward the lens so the open case and seated earplugs of `@PRODUCT_REFERENCE` catch the light while speaking the opening hook.
+- 2.5–10.0s: Right hand holds `@PRODUCT_REFERENCE` rock-steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural head nods.
+- 10.0–15.0s: Subtle 2-inch lean forward with a rested smile on the closing line, keeping `@PRODUCT_REFERENCE` crisp and unobstructed.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid earplugs jumping out of the case, case lid snapping shut mid-sentence, extra or deformed fingers under the palm, morphed silicone rings, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Calm, clear smartphone dialogue in `@VOICE_REFERENCE`: *"If foam earplugs make your ears ache every time you roll onto your side, look at how flat these sit. Soft silicone, 26-decibel drop, and zero morning soreness."* Quiet bedroom tone; no music.
 
 ## Main Production Prompt
 

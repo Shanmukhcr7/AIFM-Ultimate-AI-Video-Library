@@ -43,10 +43,107 @@ The creator gently squeezes the side contour of `@PRODUCT_REFERENCE` once with o
 - Stationary background (avoid busy walking crowds behind the creator)
 - Clear view of `@PRODUCT_REFERENCE` contours at chest-right
 
+## Production Assets Summary
+
+- **Characters Required:** 1 primary on-camera character (`@PERSON_REFERENCE` — Natural portrait of the creator in comfortable travel layers.)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Clean, calm airport lounge seating area with soft-focus floor-to-ceiling windows and daylight (no crowded moving passengers behind the subject).)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Clean product photo of the sculpted charcoal/navy travel neck pillow with front clasp.); `@OUTFIT_REFERENCE` (Soft oatmeal zip-up travel hoodie over a dark tee.)
+- **Total Scenes Required:** 2 scene(s) (Scene 1: 0–8s, Scene 2: 8–15s)
+
+## Character Sheet Prompt
+
+> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Natural portrait of the creator in comfortable travel layers.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
+- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
+  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
+  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
+- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
+  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Natural portrait of the creator in comfortable travel layers.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
+- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft oatmeal zip-up travel hoodie over a dark tee.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
+- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Authentic travel-creator UGC, 9:16 vertical framing, photorealistic fabric weave and matte memory-foam rebound, bright airy daylight palette.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Clean, calm airport lounge seating area with soft-focus floor-to-ceiling windows and daylight (no crowded moving passengers behind the subject).. **SPATIAL LAYOUT & SURFACES:** Quiet airport departure lounge (`@LOCATION_REFERENCE`) with soft-focus architectural window mullions and calm parked tarmac light outside. Zero walking pedestrians crossing behind the creator's head. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Bright, diffused natural daylight from the large lounge windows at camera-right/front (key light), soft interior bounce fill from camera-left, clean catchlights in the eyes. **LOOK & GRADE:** Authentic travel-creator UGC, 9:16 vertical framing, photorealistic fabric weave and matte memory-foam rebound, bright airy daylight palette. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 - **Scene 1 (0–8s):** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` at chest-right, gives the side foam a quick gentle press to show rebound, and delivers the bobblehead hook.
 - **Scene 2 (8–15s):** `@PERSON_REFERENCE` points briefly to the front clasp/chin contour of `@PRODUCT_REFERENCE` without obscuring it and delivers the red-eye sleep payoff.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0–8s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft oatmeal zip-up travel hoodie over a dark tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Clean, calm airport lounge seating area with soft-focus floor-to-ceiling windows and daylight (no crowded moving passengers behind the subject).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean product photo of the sculpted charcoal/navy travel neck pillow with front clasp.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Quiet airport departure lounge (`@LOCATION_REFERENCE`) with soft-focus architectural window mullions and calm parked tarmac light outside. Zero walking pedestrians crossing behind the creator's head.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Authentic travel-creator UGC, 9:16 vertical framing, photorealistic fabric weave and matte memory-foam rebound, bright airy daylight palette. Camera/Optics: Eye-level smartphone selfie-tripod framing, 28mm equivalent lens, crisp focus on both `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` with soft natural background bokeh. Lighting: Bright, diffused natural daylight from the large lounge windows at camera-right/front (key light), soft interior bounce fill from camera-left, clean catchlights in the eyes.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` at chest-right, gives the side foam a quick gentle press to show rebound, and delivers the bobblehead hook.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` at chest-right, gives the side foam a quick gentle press to show rebound, and delivers the bobblehead hook.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` presses the side contour of `@PRODUCT_REFERENCE` gently with their left fingers; the foam compresses slightly and rebounds smoothly while speaking the opening hook.
+- 2.5–8.5s: Left hand lowers; `@PERSON_REFERENCE` speaks directly to camera with natural head nods while holding `@PRODUCT_REFERENCE` steady at chest-right.
+- 8.5–15.0s: Left index finger points lightly near the front support clasp (without touching/blocking it) while delivering the closing line.
+- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid pillow geometry collapsing or inflating unnaturally, distorted fingers during the foam press, moving background crowds warping behind the head, hoodie zipper shifting, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clear smartphone dialogue in `@VOICE_REFERENCE`: *"If your head still snaps forward on flights, you're buying the wrong neck pillow. This front support locks your chin gently so you actually wake up rested."* Subtle quiet lounge room tone; no music.
+
+### Scene 2 Prompt (`8–15s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
+- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
+- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft oatmeal zip-up travel hoodie over a dark tee.).
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Clean, calm airport lounge seating area with soft-focus floor-to-ceiling windows and daylight (no crowded moving passengers behind the subject).; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean product photo of the sculpted charcoal/navy travel neck pillow with front clasp.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+Quiet airport departure lounge (`@LOCATION_REFERENCE`) with soft-focus architectural window mullions and calm parked tarmac light outside. Zero walking pedestrians crossing behind the creator's head.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Authentic travel-creator UGC, 9:16 vertical framing, photorealistic fabric weave and matte memory-foam rebound, bright airy daylight palette. Camera/Optics: Eye-level smartphone selfie-tripod framing, 28mm equivalent lens, crisp focus on both `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` with soft natural background bokeh. Lighting: Bright, diffused natural daylight from the large lounge windows at camera-right/front (key light), soft interior bounce fill from camera-left, clean catchlights in the eyes.
+
+**ACTING TASK:**
+- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` points briefly to the front clasp/chin contour of `@PRODUCT_REFERENCE` without obscuring it and delivers the red-eye sleep payoff.) naturally with zero awareness of a camera crew.
+- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
+- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
+- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
+- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+
+**ACTION TIMING & SHOT LIST:**
+- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` points briefly to the front clasp/chin contour of `@PRODUCT_REFERENCE` without obscuring it and delivers the red-eye sleep payoff.
+- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` presses the side contour of `@PRODUCT_REFERENCE` gently with their left fingers; the foam compresses slightly and rebounds smoothly while speaking the opening hook.
+- 2.5–8.5s: Left hand lowers; `@PERSON_REFERENCE` speaks directly to camera with natural head nods while holding `@PRODUCT_REFERENCE` steady at chest-right.
+- 8.5–15.0s: Left index finger points lightly near the front support clasp (without touching/blocking it) while delivering the closing line.
+- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+Avoid pillow geometry collapsing or inflating unnaturally, distorted fingers during the foam press, moving background crowds warping behind the head, hoodie zipper shifting, or lip-sync drift.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Clear smartphone dialogue in `@VOICE_REFERENCE`: *"If your head still snaps forward on flights, you're buying the wrong neck pillow. This front support locks your chin gently so you actually wake up rested."* Subtle quiet lounge room tone; no music.
 
 ## Main Production Prompt
 

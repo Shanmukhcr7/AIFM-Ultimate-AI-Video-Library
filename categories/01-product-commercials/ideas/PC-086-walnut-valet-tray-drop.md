@@ -42,11 +42,69 @@ At `0.00–2.50s`, warm `2900K` bedside lamp light rakes across sculpted walnut 
 - Single 8-second 65mm tabletop macro-medium shot
 - Raw production foley only (soft muffled leather-cushion thud for watch at `2.2s` and keys at `4.5s`, quiet evening stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Minimalist oak bedroom dresser in warm `2900K` evening lamp light.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Sculpted solid walnut rectangular valet tray with inset slate-grey pebble leather liner. Controls walnut rim, mitered corners, and inset leather pad only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Sculpted solid walnut rectangular valet tray with inset slate-grey pebble leather liner. Controls walnut rim, mitered corners, and inset leather pad only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury menswear/home commercial, ARRI Alexa 35 aesthetic. Palette: American walnut (`#4E311D`), slate pebble leather (`#3D4247`), brushed steel (`#B8BDC2`), and `2900K` lamp amber (`#E09E4C`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Minimalist oak bedroom dresser in warm `2900K` evening lamp light.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Valet tray centered on dresser; warm bedside lamp bokeh softly out of focus in upper-left background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` walnut tray, single steel watch, and single brass key fob; zero extra clutter. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `2900K` bedside lamp from camera-left grazing the sculpted walnut rim and catching soft speculars on the steel watch and leather pebble texture. **LOOK & GRADE:** Photorealistic luxury menswear/home commercial, ARRI Alexa 35 aesthetic. Palette: American walnut (`#4E311D`), slate pebble leather (`#3D4247`), brushed steel (`#B8BDC2`), and `2900K` lamp amber (`#E09E4C`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 65mm shot angled 30° down (`0–5.5s` clean hand places steel wristwatch gently onto left leather section and brass key fob onto right section, then exits; `5.5–8s` steady hero hold). `END STATE`: Organized walnut valet tray holding watch & key fob.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Minimalist oak bedroom dresser in warm `2900K` evening lamp light.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Sculpted solid walnut rectangular valet tray with inset slate-grey pebble leather liner. Controls walnut rim, mitered corners, and inset leather pad only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Valet tray centered on dresser; warm bedside lamp bokeh softly out of focus in upper-left background.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` walnut tray, single steel watch, and single brass key fob; zero extra clutter.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury menswear/home commercial, ARRI Alexa 35 aesthetic. Palette: American walnut (`#4E311D`), slate pebble leather (`#3D4247`), brushed steel (`#B8BDC2`), and `2900K` lamp amber (`#E09E4C`). Camera/Optics: 65mm spherical lens angled 30° down, shallow depth of field (`f/3.2`) keeping the walnut rim and inset leather grain sharp, subtle 5% push-in. Zero shake, zero digital zoom. Lighting: Warm `2900K` bedside lamp from camera-left grazing the sculpted walnut rim and catching soft speculars on the steel watch and leather pebble texture.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 65mm shot angled 30° down (`0–5.5s` clean hand places steel wristwatch gently onto left leather section and brass key fob onto right section, then exits; `5.5–8s` steady hero hold). `END STATE`: Organized walnut valet tray holding watch & key fob.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 65mm shot angled 30° down (`0–5.5s` clean hand places steel wristwatch gently onto left leather section and brass key fob onto right section, then exits; `5.5–8s` steady hero hold). `END STATE`: Organized walnut valet tray holding watch & key fob.
+- **MOTION PROGRESSION:** - **Physics:** Soft cushioned leather liner absorbs the watch and key placement quietly with zero harsh clatter; tray stays 100% planted on dresser.
+- **0.00–3.00s — THE WATCH DROP:** Clean hand places the brushed-steel watch gently onto the left leather cushion (`2.2s`). `END STATE`: Watch resting cleanly on left.
+- **3.00–5.50s — THE KEY SET:** Hand sets the brass key fob softly onto the right leather side (`4.5s`) and exits cleanly frame-right. `END STATE`: Tray organized, hand out of frame.
+- **5.50–8.00s — THE EVENING HOLD:** Organized walnut tray glows warmly in `2900K` bedside light through `8.00s`. `END STATE`: Calm evening valet hero frame.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` walnut tray and slate leather liner.
+2. Natural 5-finger hand anatomy (`0–5.5s`).
+3. Strictly 1 watch + 1 key fob (no multiplying objects) and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw evening foley only: soft muffled leather-cushion watch settle (`2.2s`), gentle muted brass fob tap on leather (`4.5s`), quiet bedroom stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

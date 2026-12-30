@@ -42,11 +42,68 @@ At `0.00–2.50s`, warm `2700K` candlelight beneath `@PRODUCT_REFERENCE` illumin
 - Single 10-second 85mm macro-medium push-in (`8%`)
 - Raw production foley only (quiet serene evening room stillness, faint gentle wax warmth)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Cream travertine console in warm evening room light.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Sculptural fluted solid-brass wax warmer with upper concave dish and lower tealight chamber. Controls brass dish silhouette and fluted base only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Sculptural fluted solid-brass wax warmer with upper concave dish and lower tealight chamber. Controls brass dish silhouette and fluted base only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury wellness commercial, ARRI Alexa 35 aesthetic. Palette: fluted solid brass (`#C49A45`), melting cream-gold wax (`#E8D5A7`), dried lavender (`#7D6B8E`), and travertine (`#D8CFC2`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Cream travertine console in warm evening room light.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Wax warmer centered on travertine console; softly blurred evening living room shadow behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` fluted brass warmer; zero overflowing wax. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `2700K` practical tealight glow radiating from the lower chamber onto the travertine, paired with soft `3200K` side rim light gleaming off the melting golden wax pool. **LOOK & GRADE:** Photorealistic luxury wellness commercial, ARRI Alexa 35 aesthetic. Palette: fluted solid brass (`#C49A45`), melting cream-gold wax (`#E8D5A7`), dried lavender (`#7D6B8E`), and travertine (`#D8CFC2`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm shot angled 30° down (`0–10s`) showing the cream wax cube inside `@PRODUCT_REFERENCE`'s brass dish melting smoothly into a glossy golden pool with tiny floating botanical petals while camera pushes gently `8%` closer. `END STATE`: Shimmering golden wax pool in brass dish.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Cream travertine console in warm evening room light.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Sculptural fluted solid-brass wax warmer with upper concave dish and lower tealight chamber. Controls brass dish silhouette and fluted base only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Wax warmer centered on travertine console; softly blurred evening living room shadow behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` fluted brass warmer; zero overflowing wax.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury wellness commercial, ARRI Alexa 35 aesthetic. Palette: fluted solid brass (`#C49A45`), melting cream-gold wax (`#E8D5A7`), dried lavender (`#7D6B8E`), and travertine (`#D8CFC2`). Camera/Optics: 85mm macro lens angled 30° down into the upper brass dish, shallow depth of field (`f/3.2`) keeping the melting wax cube and brass rim sharp, slow serene 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `2700K` practical tealight glow radiating from the lower chamber onto the travertine, paired with soft `3200K` side rim light gleaming off the melting golden wax pool.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm shot angled 30° down (`0–10s`) showing the cream wax cube inside `@PRODUCT_REFERENCE`'s brass dish melting smoothly into a glossy golden pool with tiny floating botanical petals while camera pushes gently `8%` closer. `END STATE`: Shimmering golden wax pool in brass dish.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm shot angled 30° down (`0–10s`) showing the cream wax cube inside `@PRODUCT_REFERENCE`'s brass dish melting smoothly into a glossy golden pool with tiny floating botanical petals while camera pushes gently `8%` closer. `END STATE`: Shimmering golden wax pool in brass dish.
+- **MOTION PROGRESSION:** - **Physics:** Solid cream soy-wax cube softens smoothly from the bottom up in gentle time-lapse, pooling into a calm, mirror-glossy golden liquid inside the brass dish while tiny lavender buds float gently on the surface.
+- **0.00–3.00s — THE SOFTEN:** Wax cube edges glisten and soften smoothly against the warm brass dish. `END STATE`: Half-melted base pool.
+- **3.00–10.00s — THE GOLDEN POOL:** Cube melts completely into a shimmering golden-cream aromatic pool cradling tiny floating lavender buds as camera pushes gently `8%` closer through `10.00s`. `END STATE`: Glowing golden wax pool hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` fluted brass warmer—zero melting metal.
+2. Wax stays strictly inside the upper brass dish (zero messy drips).
+3. Zero disembodied hands and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw evening stillness only: serene, dead-quiet cozy evening room tone. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

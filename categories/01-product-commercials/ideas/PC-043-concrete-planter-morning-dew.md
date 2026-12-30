@@ -42,11 +42,68 @@ At `0.00–2.50s`, golden morning sunbeams graze sharp concrete flutes and cryst
 - Single 10-second 85mm macro arc (`15°`)
 - Raw production foley only (quiet serene morning room tone, faint distant birdsong)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Sunlit warm oak windowsill with soft blurred morning curtains.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Fluted cylindrical matte-grey concrete planter with subtle drainage tray, holding an echeveria succulent. Controls concrete flute geometry, matte stone pores, and plant silhouette only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Fluted cylindrical matte-grey concrete planter with subtle drainage tray, holding an echeveria succulent. Controls concrete flute geometry, matte stone pores, and plant silhouette only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic architectural interior commercial, ARRI Alexa 35 aesthetic. Palette: raw concrete grey (`#8D9092`), velvety jade-sage (`#5D7A64`), warm oak (`#8F6944`), and golden morning sun (`#F2CA85`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Sunlit warm oak windowsill with soft blurred morning curtains.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Planter centered on oak windowsill; soft sheer morning curtain drifting subtly in far-left background; bright sunlit exterior bokeh behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` fluted concrete ribs and succulent rosette; zero extra pots or hands. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3600K` raking morning sunbeam from camera-left grazing the vertical concrete flutes to cast crisp rhythmic shadows, balanced by soft daylight bounce on the jade leaves. **LOOK & GRADE:** Photorealistic architectural interior commercial, ARRI Alexa 35 aesthetic. Palette: raw concrete grey (`#8D9092`), velvety jade-sage (`#5D7A64`), warm oak (`#8F6944`), and golden morning sun (`#F2CA85`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm macro shot (`0–10s`) executing a slow 15-degree arc around `@PRODUCT_REFERENCE` as warm morning sunlight glides subtly across the fluted concrete ribs and glistening dew beads on the jade succulent. `END STATE`: Sculptural concrete planter bathed in morning sun.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit warm oak windowsill with soft blurred morning curtains.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Fluted cylindrical matte-grey concrete planter with subtle drainage tray, holding an echeveria succulent. Controls concrete flute geometry, matte stone pores, and plant silhouette only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Planter centered on oak windowsill; soft sheer morning curtain drifting subtly in far-left background; bright sunlit exterior bokeh behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` fluted concrete ribs and succulent rosette; zero extra pots or hands.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic architectural interior commercial, ARRI Alexa 35 aesthetic. Palette: raw concrete grey (`#8D9092`), velvety jade-sage (`#5D7A64`), warm oak (`#8F6944`), and golden morning sun (`#F2CA85`). Camera/Optics: 85mm macro lens at succulent-rim elevation, shallow depth of field (`f/3.2`) keeping the concrete flutes and dew beads sharp, slow smooth 15-degree horizontal arc glide. Zero shake, zero digital zoom. Lighting: Warm `3600K` raking morning sunbeam from camera-left grazing the vertical concrete flutes to cast crisp rhythmic shadows, balanced by soft daylight bounce on the jade leaves.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm macro shot (`0–10s`) executing a slow 15-degree arc around `@PRODUCT_REFERENCE` as warm morning sunlight glides subtly across the fluted concrete ribs and glistening dew beads on the jade succulent. `END STATE`: Sculptural concrete planter bathed in morning sun.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm macro shot (`0–10s`) executing a slow 15-degree arc around `@PRODUCT_REFERENCE` as warm morning sunlight glides subtly across the fluted concrete ribs and glistening dew beads on the jade succulent. `END STATE`: Sculptural concrete planter bathed in morning sun.
+- **MOTION PROGRESSION:** - **Physics:** Rigid concrete planter stays 100% planted on oak; morning dew beads glisten steadily on velvety succulent leaves; sheer curtain in far background sways almost imperceptibly.
+- **0.00–5.00s — THE FLUTE GRAZE:** Camera arcs slowly across the fluted concrete wall as raking morning sunlight highlights fine stone pores and sharp vertical ribs. `END STATE`: Fluted concrete texture sharp.
+- **5.00–10.00s — THE DEW SETTLE:** Arc glides gently upward-right to frame the dew-speckled jade rosette glowing in warm sunbeams through `10.00s`. `END STATE`: Serene architectural planter hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` concrete flutes—zero melting ribs or shifting stone pattern.
+2. Natural symmetrical succulent leaves (no cartoon plastic sheen).
+3. Zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: quiet peaceful morning room tone and ultra-faint distant outdoor birdsong. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

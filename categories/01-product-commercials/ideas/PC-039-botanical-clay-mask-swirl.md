@@ -42,11 +42,68 @@ At `0.00–2.50s`, a clean beechwood spatula glides smoothly into the whipped sa
 - Single 10-second 100mm macro push-in (`10%`)
 - Raw production foley only (soft velvety cream scoop, quiet spa morning stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Cream travertine vanity surface in soft morning bathroom daylight.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Frosted-glass skincare jar open showing whipped sage-green clay, with minimalist cream front label. Controls jar silhouette, label, and sage clay tone only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Frosted-glass skincare jar open showing whipped sage-green clay, with minimalist cream front label. Controls jar silhouette, label, and sage clay tone only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic clean-beauty macro commercial, ARRI Alexa 35 aesthetic. Palette: whipped sage clay (`#8FA88B`), frosted glass (`#E6EAE5`), warm beechwood (`#C9A982`), and cream travertine (`#E5DDD0`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Cream travertine vanity surface in soft morning bathroom daylight.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Open jar centered on travertine; matte-sage lid resting stationary in back-left out-of-focus depth; soft sunlit bathroom wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` jar and legible front label; one beechwood spatula only. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft diffused `5000K` morning window light from camera-left sculpting every glossy ridge of the whipped clay swirl, with soft bounce fill on the right. **LOOK & GRADE:** Photorealistic clean-beauty macro commercial, ARRI Alexa 35 aesthetic. Palette: whipped sage clay (`#8FA88B`), frosted glass (`#E6EAE5`), warm beechwood (`#C9A982`), and cream travertine (`#E5DDD0`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 100mm macro shot angled 30° down (`0–5.5s` beechwood spatula glides smoothly through whipped sage clay; `5.5–10.0s` spatula lifts gently showing a lush velvety peak beside the crisp jar label). `END STATE`: Velvety clay peak poised over open jar.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Cream travertine vanity surface in soft morning bathroom daylight.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Frosted-glass skincare jar open showing whipped sage-green clay, with minimalist cream front label. Controls jar silhouette, label, and sage clay tone only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Open jar centered on travertine; matte-sage lid resting stationary in back-left out-of-focus depth; soft sunlit bathroom wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` jar and legible front label; one beechwood spatula only.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic clean-beauty macro commercial, ARRI Alexa 35 aesthetic. Palette: whipped sage clay (`#8FA88B`), frosted glass (`#E6EAE5`), warm beechwood (`#C9A982`), and cream travertine (`#E5DDD0`). Camera/Optics: 100mm macro lens at 30-degree elevation, shallow depth of field (`f/3.2`) keeping the velvety clay peak and front label sharp, subtle 10% push-in. Zero shake, zero digital zoom. Lighting: Soft diffused `5000K` morning window light from camera-left sculpting every glossy ridge of the whipped clay swirl, with soft bounce fill on the right.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 100mm macro shot angled 30° down (`0–5.5s` beechwood spatula glides smoothly through whipped sage clay; `5.5–10.0s` spatula lifts gently showing a lush velvety peak beside the crisp jar label). `END STATE`: Velvety clay peak poised over open jar.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 100mm macro shot angled 30° down (`0–5.5s` beechwood spatula glides smoothly through whipped sage clay; `5.5–10.0s` spatula lifts gently showing a lush velvety peak beside the crisp jar label). `END STATE`: Velvety clay peak poised over open jar.
+- **MOTION PROGRESSION:** - **Physics:** Thick, airy whipped clay parts smoothly under the wooden spatula, leaving crisp sculpted ridges and holding a soft, non-dripping velvety peak on the spatula tip.
+- **0.00–5.50s — THE VELVET SCOOP:** Beechwood spatula glides smoothly in a curved arc through the whipped sage clay inside `@PRODUCT_REFERENCE`. `END STATE`: Spatula loaded with creamy clay.
+- **5.50–10.00s — THE PEAK LIFT:** Spatula lifts gently `3cm` above the jar rim, showcasing a lush, smooth velvety clay peak while holding steady through `10.00s`. `END STATE`: Hero jar + lifted clay peak.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` jar and legible front label typography.
+2. Smooth creamy whipped clay texture (never watery soup or dry cracked mud).
+3. Natural fingertip grip on spatula and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: soft, subtle velvety cream scoop whisper (`1.0–5.5s`) and serene morning spa stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

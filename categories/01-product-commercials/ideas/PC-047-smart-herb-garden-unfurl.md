@@ -42,11 +42,69 @@ At `0.00–2.50s`, the minimalist overhead LED canopy ignites warmly above tende
 - Single 10-second continuous 65mm macro-medium push-in (`10%`)
 - Raw production foley only (subtle soft electronic light fade-in hum, delicate organic leaf rustle, quiet kitchen stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Quiet evening kitchen stone counter.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Sleek matte-white and bamboo countertop smart herb garden with overhead cantilevered LED bar. Controls base tray, bamboo pillars, and LED bar only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Sleek matte-white and bamboo countertop smart herb garden with overhead cantilevered LED bar. Controls base tray, bamboo pillars, and LED bar only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic smart-home lifestyle commercial, ARRI Alexa 35 aesthetic. Palette: matte ceramic white (`#F2F0EC`), warm bamboo (`#C9A97E`), vibrant emerald basil (`#3B7A3E`), and warm full-spectrum glow (`#FFF2DC`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Quiet evening kitchen stone counter.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Herb garden centered on dark honed kitchen stone; softly blurred evening kitchen backdrop behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` matte-white basin, bamboo pillars, and cantilevered LED bar; zero hands entering frame. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Cool `5600K` evening kitchen ambient (`0–1.5s`), smoothly enriched at `1.5s` as `@PRODUCT_REFERENCE`'s overhead full-spectrum LED canopy illuminates downward in warm `4200K` natural-sunlight tones, making the translucent basil leaves glow vibrantly. **LOOK & GRADE:** Photorealistic smart-home lifestyle commercial, ARRI Alexa 35 aesthetic. Palette: matte ceramic white (`#F2F0EC`), warm bamboo (`#C9A97E`), vibrant emerald basil (`#3B7A3E`), and warm full-spectrum glow (`#FFF2DC`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 65mm shot (`0–2s` cool twilight kitchen, LED bar wakes smoothly; `2–8.5s` crisp botanical time-lapse as emerald basil leaves unfurl and plump upward beneath the warm full-spectrum glow; `8.5–10.0s` steady hero hold). `END STATE`: Lush glowing countertop herb garden.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Quiet evening kitchen stone counter.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Sleek matte-white and bamboo countertop smart herb garden with overhead cantilevered LED bar. Controls base tray, bamboo pillars, and LED bar only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Herb garden centered on dark honed kitchen stone; softly blurred evening kitchen backdrop behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` matte-white basin, bamboo pillars, and cantilevered LED bar; zero hands entering frame.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic smart-home lifestyle commercial, ARRI Alexa 35 aesthetic. Palette: matte ceramic white (`#F2F0EC`), warm bamboo (`#C9A97E`), vibrant emerald basil (`#3B7A3E`), and warm full-spectrum glow (`#FFF2DC`). Camera/Optics: 65mm spherical lens at herb-canopy elevation, shallow depth of field (`f/3.2`) keeping the glistening emerald basil leaves and bamboo pillars sharp, slow 10% push-in. Zero shake, zero digital zoom. Lighting: Cool `5600K` evening kitchen ambient (`0–1.5s`), smoothly enriched at `1.5s` as `@PRODUCT_REFERENCE`'s overhead full-spectrum LED canopy illuminates downward in warm `4200K` natural-sunlight tones, making the translucent basil leaves glow vibrantly.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 65mm shot (`0–2s` cool twilight kitchen, LED bar wakes smoothly; `2–8.5s` crisp botanical time-lapse as emerald basil leaves unfurl and plump upward beneath the warm full-spectrum glow; `8.5–10.0s` steady hero hold). `END STATE`: Lush glowing countertop herb garden.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 65mm shot (`0–2s` cool twilight kitchen, LED bar wakes smoothly; `2–8.5s` crisp botanical time-lapse as emerald basil leaves unfurl and plump upward beneath the warm full-spectrum glow; `8.5–10.0s` steady hero hold). `END STATE`: Lush glowing countertop herb garden.
+- **MOTION PROGRESSION:** - **Physics:** Smooth, organic botanical time-lapse—tender folded basil leaves lift and open gracefully upward toward the overhead light without jerky jumps; hardware frame stays 100% rigid and stationary.
+- **0.00–2.00s — THE CANOPY WAKE:** LED bar fades smoothly on (`1.5s`), bathing young emerald basil sprouts in warm full-spectrum light. `END STATE`: Canopy lit, sprouts poised.
+- **2.00–8.50s — THE LEAF UNFURL:** Smooth time-lapse growth as lush emerald basil leaves open, plump, and stretch upward beneath the glowing bar while camera pushes in `10%`. `END STATE`: Full lush basil canopy.
+- **8.50–10.00s — THE HERO HOLD:** Vibrant illuminated herb garden holds rock-steady through `10.00s`. `END STATE`: Lush smart-home centerpiece.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` matte-white basin, bamboo pillars, and LED bar.
+2. Organic natural basil leaves (never plastic or neon-green CGI).
+3. Zero disembodied hands and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw production foley only: ultra-subtle warm light fade-in hum (`1.5s`), delicate organic botanical rustle (`2–8s`), quiet evening kitchen stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

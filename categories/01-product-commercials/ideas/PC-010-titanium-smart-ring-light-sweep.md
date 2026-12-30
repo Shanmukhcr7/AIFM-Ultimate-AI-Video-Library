@@ -42,11 +42,68 @@ At `0.00s`, the ring emerges from near-total silhouette as a crisp overhead ligh
 - Single 8-second continuous macro orbit (`20°`)
 - Raw minimalist foley only (subtle low-frequency magnetic hum, crisp metallic resonance)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Matte obsidian basalt pedestal.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Matte-titanium smart ring showing subtle inner biometric sensor bumps. Controls ring thickness, chamfered edges, and inner sensor placement only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Matte-titanium smart ring showing subtle inner biometric sensor bumps. Controls ring thickness, chamfered edges, and inner sensor placement only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic minimalist hardware commercial, ARRI Alexa 35 macro precision, zero CGI plastic glow. Palette: brushed dark titanium (`#6F757C`), obsidian stone (`#101214`), crisp cool-white highlight (`#E6EEF5`), and subtle emerald-cyan sensor glint (`#38B2A6`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Matte obsidian basalt pedestal.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Ring centered in midground on a smooth matte obsidian slab; deep velvety dark studio background behind; zero extra props.
+- **Prop Continuity:** Exact same ring thickness, chamfered edges, and 3 tiny interior sensor bumps; zero floating rings or morphing shapes. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Controlled moving overhead strip light sweeping smoothly from camera-left to camera-right (`0–6s`), paired with dark negative fill on both sides and a faint `38B2A6` internal sensor glint catching the inner curve at `4.5s`. **LOOK & GRADE:** Photorealistic minimalist hardware commercial, ARRI Alexa 35 macro precision, zero CGI plastic glow. Palette: brushed dark titanium (`#6F757C`), obsidian stone (`#101214`), crisp cool-white highlight (`#E6EEF5`), and subtle emerald-cyan sensor glint (`#38B2A6`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 100mm macro 20-degree front-arc glide as a sweeping soft strip light glides from left to right across `@PRODUCT_REFERENCE`, briefly catching the tiny inner optical sensor domes before settling into a clean hero rim-lit frame. `END STATE`: Sculptural hero ring held steady at `8.00s`.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Matte obsidian basalt pedestal.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Matte-titanium smart ring showing subtle inner biometric sensor bumps. Controls ring thickness, chamfered edges, and inner sensor placement only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Ring centered in midground on a smooth matte obsidian slab; deep velvety dark studio background behind; zero extra props.
+- **Prop Continuity:** Exact same ring thickness, chamfered edges, and 3 tiny interior sensor bumps; zero floating rings or morphing shapes.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic minimalist hardware commercial, ARRI Alexa 35 macro precision, zero CGI plastic glow. Palette: brushed dark titanium (`#6F757C`), obsidian stone (`#101214`), crisp cool-white highlight (`#E6EEF5`), and subtle emerald-cyan sensor glint (`#38B2A6`). Camera/Optics: 100mm true macro lens at ring-center height, shallow depth of field (`f/4`) keeping the front chamfer and inner sensor domes razor-sharp. Smooth 20-degree horizontal arc glide. Zero shake, zero digital zoom. Lighting: Controlled moving overhead strip light sweeping smoothly from camera-left to camera-right (`0–6s`), paired with dark negative fill on both sides and a faint `38B2A6` internal sensor glint catching the inner curve at `4.5s`.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 100mm macro 20-degree front-arc glide as a sweeping soft strip light glides from left to right across `@PRODUCT_REFERENCE`, briefly catching the tiny inner optical sensor domes before settling into a clean hero rim-lit frame. `END STATE`: Sculptural hero ring held steady at `8.00s`.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 100mm macro 20-degree front-arc glide as a sweeping soft strip light glides from left to right across `@PRODUCT_REFERENCE`, briefly catching the tiny inner optical sensor domes before settling into a clean hero rim-lit frame. `END STATE`: Sculptural hero ring held steady at `8.00s`.
+- **MOTION PROGRESSION:** - **Physics:** Rigid brushed titanium reflects light with fine anisotropic metallic micro-grain; zero wobbling on the obsidian stone; crisp contact shadow beneath the ring base.
+- **0.00–4.00s — THE RIM SWEEP:** Ring emerges from dark silhouette as the overhead light blade sweeps across the brushed titanium chamfer, revealing fine metallic grain. `END STATE`: Light blade centered over top arc.
+- **4.00–8.00s — THE SENSOR GLINT:** Camera completes the 20-degree arc slightly right, revealing the subtle inner biometric sensor domes catching a brief cool glint before settling into a balanced hero frame through `8.00s`. `END STATE`: Sculptural rim-lit hero ring.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Ring stays 100% circular and rigid on the obsidian base—zero oval warping.
+2. Zero floating/levitating artifacts unless scripted.
+3. No neon sci-fi holograms, no glowing text overlays, and no white cutout borders.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw minimalist hardware sound design: subtle, refined low-frequency metallic shimmer (`0–6s`) and quiet studio stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

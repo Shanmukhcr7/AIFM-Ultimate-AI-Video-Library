@@ -42,11 +42,67 @@ At `0.00–2.50s`, warm rim light pierces translucent smoked resin, illuminating
 - Single 8-second continuous 100mm macro arc (`20°`)
 - Raw acoustic foley only (quiet warm analog tape hiss fade-in, subtle studio stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Dark brushed slate studio surface.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Translucent smoked-resin in-ear monitors with braided copper cable and gold-plated connectors. Controls shell curve, internal driver visibility, and cable braid only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–8.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Translucent smoked-resin in-ear monitors with braided copper cable and gold-plated connectors. Controls shell curve, internal driver visibility, and cable braid only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic audiophile luxury commercial, ARRI Alexa 35 macro precision. Palette: smoked translucent resin (`#2B2F34`), braided copper (`#B86F42`), gold connector (`#D4AF37`), and dark slate (`#121416`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Dark brushed slate studio surface.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Left and right earpieces resting cleanly in midground; coiled braided copper cable curving gracefully into lower-right foreground; deep dark studio background out of focus.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` two earpieces and continuous braided cable; zero tangled extra wires. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3200K` directional backlight sweeping gently behind the earpieces to illuminate the internal drivers through the smoked resin, balanced by soft cool fill across the braided copper weave. **LOOK & GRADE:** Photorealistic audiophile luxury commercial, ARRI Alexa 35 macro precision. Palette: smoked translucent resin (`#2B2F34`), braided copper (`#B86F42`), gold connector (`#D4AF37`), and dark slate (`#121416`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–8.00s`):
 Duration: 8 seconds.
 Description: 100mm macro 20-degree front-arc glide (`0–8s`) as warm `3200K` backlight sweeps gently across `@PRODUCT_REFERENCE`, revealing internal drivers through translucent resin and catching specular glints on the braided copper cable. `END STATE`: Crisp sculptural audiophile hero frame.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–8.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Dark brushed slate studio surface.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Translucent smoked-resin in-ear monitors with braided copper cable and gold-plated connectors. Controls shell curve, internal driver visibility, and cable braid only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Left and right earpieces resting cleanly in midground; coiled braided copper cable curving gracefully into lower-right foreground; deep dark studio background out of focus.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` two earpieces and continuous braided cable; zero tangled extra wires.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic audiophile luxury commercial, ARRI Alexa 35 macro precision. Palette: smoked translucent resin (`#2B2F34`), braided copper (`#B86F42`), gold connector (`#D4AF37`), and dark slate (`#121416`). Camera/Optics: 100mm true macro lens at 25-degree elevation, shallow depth of field (`f/3.5`) keeping the translucent shell and internal acoustic drivers razor-sharp, smooth 20-degree horizontal arc glide. Zero shake, zero digital zoom. Lighting: Warm `3200K` directional backlight sweeping gently behind the earpieces to illuminate the internal drivers through the smoked resin, balanced by soft cool fill across the braided copper weave.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 8 seconds. Description: 100mm macro 20-degree front-arc glide (`0–8s`) as warm `3200K` backlight sweeps gently across `@PRODUCT_REFERENCE`, revealing internal drivers through translucent resin and catching specular glints on the braided copper cable. `END STATE`: Crisp sculptural audiophile hero frame.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–8.00s — SCENE 1 BEAT:** Duration: 8 seconds. Description: 100mm macro 20-degree front-arc glide (`0–8s`) as warm `3200K` backlight sweeps gently across `@PRODUCT_REFERENCE`, revealing internal drivers through translucent resin and catching specular glints on the braided copper cable. `END STATE`: Crisp sculptural audiophile hero frame.
+- **MOTION PROGRESSION:** - **Physics:** Rigid sculpted resin earpieces stay 100% planted on dark slate; optical internal refraction shifts naturally as the 20-degree camera arc glides smoothly across the shells.
+- **0.00–4.00s — THE INTERNAL REVEAL:** Camera glides smoothly across the smoked-resin shell as `3200K` backlight illuminates tiny internal copper coils and acoustic drivers. `END STATE`: Internal drivers gleaming sharply.
+- **4.00–8.00s — THE BRAID SWEEP:** Arc completes smoothly, catching rich metallic speculars along the hand-braided copper cable and gold-plated connector through `8.00s`. `END STATE`: Sculptural audiophile hero frame.
+- **END STATE:** Clean, stable composition at `8.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` pair (strictly 2 earpieces) and clean braided copper cable.
+2. Zero tangled/melting wires and zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw studio foley only: ultra-subtle warm analog studio room tone and faint crisp acoustic stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

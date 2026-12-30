@@ -42,11 +42,68 @@ At `0.00–2.50s`, delicate backlit bath steam curls past warm flickering candle
 - Single 10-second continuous 65mm lateral glide (`10%`)
 - Raw production foley only (gentle warm bath water lap, serene quiet spa room tone)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Deep matte-white soaking tub filled with steaming water in a warm candlelit spa bathroom.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Natural oiled bamboo extendable bathtub caddy tray with carved cup recess and book/tablet slot. Controls bamboo grain, beveled edges, and recessed slots only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Natural oiled bamboo extendable bathtub caddy tray with carved cup recess and book/tablet slot. Controls bamboo grain, beveled edges, and recessed slots only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury wellness commercial, ARRI Alexa 35 aesthetic. Palette: oiled natural bamboo (`#C49E68`), warm candlelight (`#E8A248`), matte tub white (`#EAE7E0`), and soft steam slate (`#4A5056`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Deep matte-white soaking tub filled with steaming water in a warm candlelit spa bathroom.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Bamboo caddy spanning horizontally across midground; steaming bathwater filling lower foreground; softly blurred warm stone bathroom wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` bamboo tray, single ceramic cup, and single votive candle; zero people in tub. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `2700K` practical candlelight and soft recessed bathroom sconce glow illuminating rising bath steam wisps against cool-warm evening shadows. **LOOK & GRADE:** Photorealistic luxury wellness commercial, ARRI Alexa 35 aesthetic. Palette: oiled natural bamboo (`#C49E68`), warm candlelight (`#E8A248`), matte tub white (`#EAE7E0`), and soft steam slate (`#4A5056`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 65mm shot (`0–10s`) gliding smoothly 10% across `@PRODUCT_REFERENCE` spanning the steaming tub as warm candlelight flickers softly across bamboo grain, delicate steam rises from bath and ceramic cup, and water ripples gently below. `END STATE`: Serene candlelit bamboo spa caddy.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Deep matte-white soaking tub filled with steaming water in a warm candlelit spa bathroom.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Natural oiled bamboo extendable bathtub caddy tray with carved cup recess and book/tablet slot. Controls bamboo grain, beveled edges, and recessed slots only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Bamboo caddy spanning horizontally across midground; steaming bathwater filling lower foreground; softly blurred warm stone bathroom wall behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` bamboo tray, single ceramic cup, and single votive candle; zero people in tub.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury wellness commercial, ARRI Alexa 35 aesthetic. Palette: oiled natural bamboo (`#C49E68`), warm candlelight (`#E8A248`), matte tub white (`#EAE7E0`), and soft steam slate (`#4A5056`). Camera/Optics: 65mm spherical lens at caddy elevation, shallow depth of field (`f/2.8`) keeping the bamboo grain and glowing candle sharp, slow serene 10% lateral glide. Zero shake, zero digital zoom. Lighting: Warm `2700K` practical candlelight and soft recessed bathroom sconce glow illuminating rising bath steam wisps against cool-warm evening shadows.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 65mm shot (`0–10s`) gliding smoothly 10% across `@PRODUCT_REFERENCE` spanning the steaming tub as warm candlelight flickers softly across bamboo grain, delicate steam rises from bath and ceramic cup, and water ripples gently below. `END STATE`: Serene candlelit bamboo spa caddy.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 65mm shot (`0–10s`) gliding smoothly 10% across `@PRODUCT_REFERENCE` spanning the steaming tub as warm candlelight flickers softly across bamboo grain, delicate steam rises from bath and ceramic cup, and water ripples gently below. `END STATE`: Serene candlelit bamboo spa caddy.
+- **MOTION PROGRESSION:** - **Physics:** Buoyant translucent steam wisps curl gently upward from the warm bathwater and tea cup; tiny candle flame flickers softly; bathwater ripples almost imperceptibly below the bamboo tray.
+- **0.00–5.00s — THE STEAM DRIFT:** Camera glides smoothly past the glowing votive candle as delicate bath steam rises past the oiled bamboo edge. `END STATE`: Candle + bamboo grain sharp.
+- **5.00–10.00s — THE SPA SETTLE:** Glide completes smoothly framing the full bamboo caddy, steaming ceramic cup, and tranquil water through `10.00s`. `END STATE`: Serene home-spa hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` bamboo tray—zero sagging or warping wood.
+2. Zero people/limbs in the tub.
+3. Delicate translucent steam (never thick opaque fog) and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw spa foley only: ultra-gentle warm water lap against ceramic tub walls (`0–10s`) and serene quiet bathroom stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

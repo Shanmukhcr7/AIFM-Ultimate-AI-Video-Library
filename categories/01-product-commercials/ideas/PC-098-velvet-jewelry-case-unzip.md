@@ -42,11 +42,69 @@ At `0.00–2.50s`, morning sunlight glints off brushed brass zipper teeth as cle
 - Single 10-second 85mm macro-medium shot
 - Raw production foley only (smooth silky brass zipper zip `1.5–3.5s`, soft velvet lid open, quiet morning stillness)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Cream travertine vanity in soft morning sunlight.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Compact square emerald-velvet travel jewelry case with brushed-brass zipper and interior velvet ring slots. Controls velvet texture, brass zipper, and square case proportions only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Compact square emerald-velvet travel jewelry case with brushed-brass zipper and interior velvet ring slots. Controls velvet texture, brass zipper, and square case proportions only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic luxury gifting commercial, ARRI Alexa 35 aesthetic. Palette: emerald velvet (`#1E4D3B`), brushed brass (`#C69D48`), 18k gold (`#DFB456`), and cream travertine (`#E2D9CB`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Cream travertine vanity in soft morning sunlight.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Jewelry case centered on cream travertine vanity; softly blurred sunlit bedroom mirror behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` emerald velvet case, brass zipper, and single delicate gold ring inside; zero multiplying jewelry. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3800K` morning window sunlight from camera-left grazing the plush emerald velvet nap and catching crisp specular glints on the brass zipper and gold ring. **LOOK & GRADE:** Photorealistic luxury gifting commercial, ARRI Alexa 35 aesthetic. Palette: emerald velvet (`#1E4D3B`), brushed brass (`#C69D48`), 18k gold (`#DFB456`), and cream travertine (`#E2D9CB`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm shot angled 30° down (`0–6.5s` clean hand unzips `@PRODUCT_REFERENCE`, opens the hinged velvet lid revealing plush interior slots with a delicate gold ring, and exits; `6.5–10s` steady hero hold). `END STATE`: Open emerald-velvet case displaying gold ring.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Cream travertine vanity in soft morning sunlight.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Compact square emerald-velvet travel jewelry case with brushed-brass zipper and interior velvet ring slots. Controls velvet texture, brass zipper, and square case proportions only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Jewelry case centered on cream travertine vanity; softly blurred sunlit bedroom mirror behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` emerald velvet case, brass zipper, and single delicate gold ring inside; zero multiplying jewelry.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic luxury gifting commercial, ARRI Alexa 35 aesthetic. Palette: emerald velvet (`#1E4D3B`), brushed brass (`#C69D48`), 18k gold (`#DFB456`), and cream travertine (`#E2D9CB`). Camera/Optics: 85mm macro-medium lens angled 30° down, shallow depth of field (`f/2.8`) keeping the velvet nap and gold ring sharp, subtle 8% push-in. Zero shake, zero digital zoom. Lighting: Warm `3800K` morning window sunlight from camera-left grazing the plush emerald velvet nap and catching crisp specular glints on the brass zipper and gold ring.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm shot angled 30° down (`0–6.5s` clean hand unzips `@PRODUCT_REFERENCE`, opens the hinged velvet lid revealing plush interior slots with a delicate gold ring, and exits; `6.5–10s` steady hero hold). `END STATE`: Open emerald-velvet case displaying gold ring.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm shot angled 30° down (`0–6.5s` clean hand unzips `@PRODUCT_REFERENCE`, opens the hinged velvet lid revealing plush interior slots with a delicate gold ring, and exits; `6.5–10s` steady hero hold). `END STATE`: Open emerald-velvet case displaying gold ring.
+- **MOTION PROGRESSION:** - **Physics:** Smooth brass zipper pull glides cleanly around the rounded corner; plush hinged velvet lid opens softly to `100°` without flopping backward.
+- **0.00–3.50s — THE BRASS UNZIP:** Clean fingertips pull the brushed-brass zipper smoothly around the emerald velvet corner. `END STATE`: Zipper fully open.
+- **3.50–6.50s — THE VELVET REVEAL:** Fingertips lift the plush velvet lid gently open, revealing custom emerald ring slots cradling a single gleaming gold band, then exit cleanly. `END STATE`: Case open, hand out of frame.
+- **6.50–10.00s — THE GOLD HOLD:** Sunlight gleams softly on the gold ring and rich emerald velvet through `10.00s`. `END STATE`: Luxury open jewelry case hero frame.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` square emerald velvet case and brass zipper.
+2. Natural 5-finger hand anatomy (`0–6.5s`).
+3. Strictly 1 gold ring inside (no multiplying rings) and zero white cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw morning foley only: smooth refined brass zipper slide (`1.5–3.5s`), soft velvet lid lift (`4.5s`), serene morning stillness. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 

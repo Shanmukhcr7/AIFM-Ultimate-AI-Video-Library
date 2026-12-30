@@ -42,11 +42,67 @@ At `0.00–2.50s`, warm `3000K` rim light catches the gold-sputtered internal ca
 - Single 10-second continuous 85mm macro arc (`20°`)
 - Raw production sound only (deep dead-quiet acoustic studio room tone, ultra-faint breath test warmth)
 
+## Production Assets Summary
+
+- **Characters Required:** 0 human characters (product/environment-focused visual storytelling)
+- **Locations Required:** 1 primary location (`@LOCATION_REFERENCE` — Moody dark acoustic-foam studio backdrop with warm practical rim light.)
+- **Props / Products Required:** `@PRODUCT_REFERENCE` (Large-diaphragm matte-black studio condenser microphone in elastic spider shock-mount. Controls mic grille, internal capsule glint, and shock-mount rings only.)
+- **Total Scenes Required:** 1 scene(s) (Scene 1: 0.00–10.00s)
+
+## Character Sheet Prompt
+
+> **Purpose:** This concept is product/environment-driven without a human lead. Generate a clean 3-panel 16:9 **Hero Object / Product Turnaround Sheet** (`@PRODUCT_REFERENCE`) before generating any video scenes.
+
+ONE WIDE 16:9 PRODUCT TURNAROUND SHEET containing THREE views of the exact same hero subject (Large-diaphragm matte-black studio condenser microphone in elastic spider shock-mount. Controls mic grille, internal capsule glint, and shock-mount rings only.) arranged across a single continuous seamless mid-grey studio backdrop (`#8D8F91` wall blending smoothly into `#7A7C7E` floor), with NO panel borders, NO dividing lines, and NO studio equipment anywhere in frame:
+- **LEFT THIRD:** Straight-on front hero view at eye level, showing exact silhouette, surface finish, and typography/proportions.
+- **CENTER THIRD:** 45-degree three-quarter side profile at identical scale and ground line, revealing depth, edges, and hardware.
+- **RIGHT THIRD:** Rear/detail close-up crop highlighting material grain, seams, and physical craftsmanship.
+- **MATERIAL & STYLE LOCK:** Photorealistic pro-audio commercial, ARRI Alexa 35 aesthetic. Palette: matte obsidian mic (`#1A1B1E`), gold-sputtered capsule (`#D4A84F`), dark acoustic slate (`#111214`), and warm `3000K` rim light (`#E09848`). Soft 360-degree tent lighting with neutral white balance, 85mm rectilinear macro-normal lens at f/8, razor-sharp focus across all three views.
+
+## Location Sheet Prompt
+
+> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Moody dark acoustic-foam studio backdrop with warm practical rim light.. **SPATIAL LAYOUT & SURFACES:** - **Physical Geography:** Microphone centered in midground; subtle out-of-focus dark acoustic wall panels and warm practical studio bulb bokeh behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` grille, shock-mount cords, and XLR boom base; zero extra mics or hands. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Warm `3000K` directional rim light from back-left illuminating the gold capsule through the fine matte-black mesh grille, balanced by soft cool `5000K` fill on the shock-mount frame. **LOOK & GRADE:** Photorealistic pro-audio commercial, ARRI Alexa 35 aesthetic. Palette: matte obsidian mic (`#1A1B1E`), gold-sputtered capsule (`#D4A84F`), dark acoustic slate (`#111214`), and warm `3000K` rim light (`#E09848`). HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+
 ## Scene Breakdown
 
 Scene 1 (`0.00–10.00s`):
 Duration: 10 seconds.
 Description: 85mm macro 20-degree arc (`0–10s`) gliding smoothly past the elastic shock-mount cords and perforated matte-black grille as warm `3000K` backlight reveals the gold internal capsule. `END STATE`: Sculptural suspended studio microphone hero frame.
+
+## Scene-by-Scene Production Prompts
+
+### Scene 1 Prompt (`0.00–10.00s`)
+
+**ACTIVE REFERENCES & PRIORITY:**
+- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Moody dark acoustic-foam studio backdrop with warm practical rim light.; camera framing comes from this prompt).
+- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Large-diaphragm matte-black studio condenser microphone in elastic spider shock-mount. Controls mic grille, internal capsule glint, and shock-mount rings only.).
+
+**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
+- **Physical Geography:** Microphone centered in midground; subtle out-of-focus dark acoustic wall panels and warm practical studio bulb bokeh behind.
+- **Prop Continuity:** Exact same `@PRODUCT_REFERENCE` grille, shock-mount cords, and XLR boom base; zero extra mics or hands.
+
+**VISUAL STYLE, OPTICS & LIGHTING:**
+Photorealistic pro-audio commercial, ARRI Alexa 35 aesthetic. Palette: matte obsidian mic (`#1A1B1E`), gold-sputtered capsule (`#D4A84F`), dark acoustic slate (`#111214`), and warm `3000K` rim light (`#E09848`). Camera/Optics: 85mm spherical lens at capsule elevation, shallow depth of field (`f/2.8`) keeping the fine perforated steel mesh and internal gold capsule glint sharp, slow smooth 20-degree horizontal arc. Zero shake, zero digital zoom. Lighting: Warm `3000K` directional rim light from back-left illuminating the gold capsule through the fine matte-black mesh grille, balanced by soft cool `5000K` fill on the shock-mount frame.
+
+**SUBJECT & MOTION TASK:**
+- **PRIMARY ACTION:** Execute Scene 1 (Duration: 10 seconds. Description: 85mm macro 20-degree arc (`0–10s`) gliding smoothly past the elastic shock-mount cords and perforated matte-black grille as warm `3000K` backlight reveals the gold internal capsule. `END STATE`: Sculptural suspended studio microphone hero frame.) with realistic physical weight, inertia, and micro-detail.
+
+**ACTION TIMING & SHOT LIST:**
+- **0.00–10.00s — SCENE 1 BEAT:** Duration: 10 seconds. Description: 85mm macro 20-degree arc (`0–10s`) gliding smoothly past the elastic shock-mount cords and perforated matte-black grille as warm `3000K` backlight reveals the gold internal capsule. `END STATE`: Sculptural suspended studio microphone hero frame.
+- **MOTION PROGRESSION:** - **Physics:** Rigid microphone body and taut elastic shock-mount bands stay 100% stable; internal gold capsule reflection shifts smoothly with the 20-degree camera arc.
+- **0.00–5.00s — THE CAPSULE GLINT:** Camera glides smoothly across the shock-mount frame as warm `3000K` backlight reveals the internal gold diaphragm behind fine steel mesh. `END STATE`: Capsule centered and gleaming.
+- **5.00–10.00s — THE HERO ARC:** Arc completes smoothly into balanced 3/4 front alignment, holding steady through `10.00s`. `END STATE`: Iconic suspended studio microphone.
+- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+
+**PHYSICS & CONTINUITY LOCK:**
+1. Rigid `@PRODUCT_REFERENCE` microphone body and intact elastic shock-mount cords.
+2. Zero tangled extra cables and zero white studio cutout bleed.
+
+**AUDIO — RAW PRODUCTION SOUND:**
+Raw studio acoustics only: ultra-quiet, deadened acoustic booth room tone (`-60dB` stillness) with zero echo or background noise. No music, no narrator, no subtitles.
 
 ## Main Production Prompt
 
