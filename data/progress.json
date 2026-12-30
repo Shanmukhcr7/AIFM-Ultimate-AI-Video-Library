@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 455,
-  "prompts_completed": 265,
+  "ideas_completed": 475,
+  "prompts_completed": 285,
   "prompts_tested": 0,
   "categories": [
     {
@@ -110,7 +110,7 @@
       "slug": "12-ai-influencer-content",
       "name": "AI Influencer Content",
       "target": 100,
-      "completed": 51,
+      "completed": 71,
       "tested": 0
     },
     {
