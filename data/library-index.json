@@ -1,0 +1,71 @@
+{
+  "version": "0.1.0",
+  "total_concepts": 5,
+  "concepts": [
+    {
+      "id": "PC-001",
+      "title": "Botanical Serum Miniature Monolith Reveal",
+      "category_id": "01",
+      "category_slug": "01-product-commercials",
+      "subcategory": "Skincare & Luxury Tabletop",
+      "duration": "15 seconds",
+      "difficulty": "Intermediate",
+      "format": "Image-to-Video",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/01-product-commercials/ideas/PC-001-obsidian-serum-miniature-monolith.md"
+    },
+    {
+      "id": "FB-001",
+      "title": "South Indian Filter Coffee Brass Davara Slow-Motion Pour",
+      "category_id": "07",
+      "category_slug": "07-food-beverage",
+      "subcategory": "Beverage Tabletop & Cultural Culinary",
+      "duration": "8 seconds",
+      "difficulty": "Beginner",
+      "format": "Image-to-Video",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/07-food-beverage/ideas/FB-001-filter-coffee-brass-dabara-slow-pour.md"
+    },
+    {
+      "id": "TT-001",
+      "title": "Jaipur Pink Archway to Kyoto Bamboo Match-Cut Journey",
+      "category_id": "10",
+      "category_slug": "10-travel-tourism",
+      "subcategory": "Match-Cut Destination Transitions",
+      "duration": "20 seconds",
+      "difficulty": "Advanced",
+      "format": "Multi-Shot",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/10-travel-tourism/ideas/TT-001-jaipur-to-kyoto-match-cut-archway.md"
+    },
+    {
+      "id": "CS-001",
+      "title": "Monsoon Platform \u2014 The Last Train Reunion",
+      "category_id": "21",
+      "category_slug": "21-cinematic-storytelling",
+      "subcategory": "Atmospheric Drama & Character Vignette",
+      "duration": "30 seconds",
+      "difficulty": "Intermediate",
+      "format": "Multi-Shot",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/21-cinematic-storytelling/ideas/CS-001-monsoon-platform-last-train.md"
+    },
+    {
+      "id": "BA-001",
+      "title": "Dusty Concrete Room to Warm Terracotta Studio Makeover",
+      "category_id": "34",
+      "category_slug": "34-before-after-transformations",
+      "subcategory": "Interior Design & Architectural Timelapse",
+      "duration": "10 seconds",
+      "difficulty": "Beginner",
+      "format": "First-Last-Frame",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/34-before-after-transformations/ideas/BA-001-terracotta-courtyard-studio-makeover.md"
+    }
+  ]
+}

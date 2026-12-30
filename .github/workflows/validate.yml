@@ -1,0 +1,31 @@
+name: Validate AIFM Video Library
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run library structure validation
+        run: python scripts/validate_library.py
+
+      - name: Run metadata validation
+        run: python scripts/validate_metadata.py
+
+      - name: Check for duplicate ideas
+        run: python scripts/check_duplicate_ideas.py
+
+      - name: Verify index generation
+        run: python scripts/generate_index.py --check

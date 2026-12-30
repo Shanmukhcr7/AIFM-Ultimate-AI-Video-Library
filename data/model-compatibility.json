@@ -1,0 +1,52 @@
+{
+  "version": "1.0.0",
+  "last_verified": "2026-12-30",
+  "status_labels": [
+    "Tested",
+    "Optimised but untested",
+    "Partially supported",
+    "Unsupported",
+    "Version dependent"
+  ],
+  "models": {
+    "happy_wan": {
+      "display_name": "Happy Wan",
+      "family": "Wan 2.1 / Wan 2.2 (Open-Weights & Hosted Workflows)",
+      "capabilities": {
+        "text_to_video": "Supported",
+        "image_to_video": "Supported (14B 480p/720p/1080p via Wan-VAE)",
+        "moe_detail_refinement": "Version dependent (Wan 2.2 MoE splits macro motion & micro texture)",
+        "on_screen_text_rendering": "Supported (English & Chinese)",
+        "character_motion_transfer": "Version dependent (Wan2.2-Animate)",
+        "native_audio_generation": "Unsupported in base T2V/I2V (pair with external audio)",
+        "multi_shot_single_pass": "Partially supported (best via scene-by-scene I2V chaining)",
+        "negative_prompts": "Supported (CFG / ComfyUI workflows)"
+      }
+    },
+    "seedance": {
+      "display_name": "Seedance",
+      "family": "ByteDance Seedance (1.0 / 2.0 / 2.5+)",
+      "capabilities": {
+        "text_to_video": "Supported",
+        "image_to_video": "Supported",
+        "multi_shot_single_pass": "Version dependent (Supported in Seedance 2.0+ with cross-cut consistency)",
+        "native_audio_generation": "Version dependent (Simultaneous dialogue, SFX & music sync in 2.5+)",
+        "multimodal_at_references": "Version dependent (Text, image, video, audio via @ references)",
+        "high_res_output": "Version dependent (Up to 4K / 10-bit color in newer tiers)"
+      }
+    },
+    "kling": {
+      "display_name": "Kling",
+      "family": "Kling AI (1.6 / 2.x)",
+      "capabilities": {
+        "text_to_video": "Supported",
+        "image_to_video": "Supported",
+        "motion_control_video_driver": "Supported (Static character + motion reference video)",
+        "bind_face_subject": "Supported (Locks facial identity during motion)",
+        "omni_reference_multi_asset": "Version dependent (Characters, products, elements)",
+        "start_end_keyframes": "Supported (Explicit opening and closing frame interpolation)",
+        "native_audio_generation": "Version dependent (Check active Kling tier)"
+      }
+    }
+  }
+}

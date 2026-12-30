@@ -1,0 +1,459 @@
+{
+  "version": "0.1.0",
+  "target_total": 5000,
+  "ideas_completed": 5,
+  "prompts_completed": 5,
+  "prompts_tested": 0,
+  "categories": [
+    {
+      "id": "01",
+      "code": "PC",
+      "slug": "01-product-commercials",
+      "name": "AI Product Commercials",
+      "target": 100,
+      "completed": 1,
+      "tested": 0
+    },
+    {
+      "id": "02",
+      "code": "SE",
+      "slug": "02-smartphone-electronics",
+      "name": "Smartphone and Electronics Advertisements",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "03",
+      "code": "AV",
+      "slug": "03-automobile-commercials",
+      "name": "Automobile and Vehicle Commercials",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "04",
+      "code": "FC",
+      "slug": "04-fashion-clothing",
+      "name": "Fashion and Clothing Advertisements",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "05",
+      "code": "LB",
+      "slug": "05-luxury-brands",
+      "name": "Luxury Brand Commercials",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "06",
+      "code": "BS",
+      "slug": "06-beauty-skincare",
+      "name": "Beauty and Skincare Advertisements",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "07",
+      "code": "FB",
+      "slug": "07-food-beverage",
+      "name": "Food and Beverage Commercials",
+      "target": 100,
+      "completed": 1,
+      "tested": 0
+    },
+    {
+      "id": "08",
+      "code": "RH",
+      "slug": "08-restaurant-hotel",
+      "name": "Restaurant and Hotel Promotions",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "09",
+      "code": "RE",
+      "slug": "09-real-estate-architecture",
+      "name": "Real Estate and Architecture Videos",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "10",
+      "code": "TT",
+      "slug": "10-travel-tourism",
+      "name": "Travel and Tourism Cinematics",
+      "target": 100,
+      "completed": 1,
+      "tested": 0
+    },
+    {
+      "id": "11",
+      "code": "PB",
+      "slug": "11-personal-branding",
+      "name": "Personal Branding Videos",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "12",
+      "code": "AI",
+      "slug": "12-ai-influencer-content",
+      "name": "AI Influencer Content",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "13",
+      "code": "UG",
+      "slug": "13-ai-ugc-advertisements",
+      "name": "AI UGC Advertisements",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "14",
+      "code": "FG",
+      "slug": "14-fitness-gym",
+      "name": "Fitness and Gym Promotions",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "15",
+      "code": "SP",
+      "slug": "15-sports-commercials",
+      "name": "Sports Commercials",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "16",
+      "code": "JW",
+      "slug": "16-jewellery-advertisements",
+      "name": "Jewellery Advertisements",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "17",
+      "code": "EC",
+      "slug": "17-ecommerce-product-videos",
+      "name": "E-commerce Product Videos",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "18",
+      "code": "CB",
+      "slug": "18-corporate-business",
+      "name": "Corporate and Business Promotions",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "19",
+      "code": "SS",
+      "slug": "19-startup-saas",
+      "name": "Startup and SaaS Commercials",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "20",
+      "code": "EP",
+      "slug": "20-educational-promotional",
+      "name": "Educational Promotional Videos",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "21",
+      "code": "CS",
+      "slug": "21-cinematic-storytelling",
+      "name": "Cinematic Storytelling",
+      "target": 100,
+      "completed": 1,
+      "tested": 0
+    },
+    {
+      "id": "22",
+      "code": "EH",
+      "slug": "22-emotional-heart-touching",
+      "name": "Emotional and Heart-Touching Stories",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "23",
+      "code": "CE",
+      "slug": "23-comedy-entertainment",
+      "name": "Comedy and Entertainment",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "24",
+      "code": "AA",
+      "slug": "24-action-adventure",
+      "name": "Action and Adventure",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "25",
+      "code": "FS",
+      "slug": "25-fantasy-sci-fi",
+      "name": "Fantasy and Science Fiction",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "26",
+      "code": "MH",
+      "slug": "26-mythology-historical",
+      "name": "Mythology and Historical Cinematics",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "27",
+      "code": "HT",
+      "slug": "27-horror-thriller",
+      "name": "Horror and Thriller",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "28",
+      "code": "RS",
+      "slug": "28-romantic-storytelling",
+      "name": "Romantic Storytelling",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "29",
+      "code": "MV",
+      "slug": "29-motivational-videos",
+      "name": "Motivational Videos",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "30",
+      "code": "DR",
+      "slug": "30-documentary-real-world",
+      "name": "Documentary and Real-World Stories",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "31",
+      "code": "AC",
+      "slug": "31-ai-animation-cartoon",
+      "name": "AI Animation and Cartoon Videos",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "32",
+      "code": "CG",
+      "slug": "32-3d-animation-cgi",
+      "name": "3D Animation and CGI",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "33",
+      "code": "VX",
+      "slug": "33-ai-vfx-special-effects",
+      "name": "AI VFX and Special Effects",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "34",
+      "code": "BA",
+      "slug": "34-before-after-transformations",
+      "name": "Before-and-After Transformations",
+      "target": 100,
+      "completed": 1,
+      "tested": 0
+    },
+    {
+      "id": "35",
+      "code": "IS",
+      "slug": "35-impossible-surreal",
+      "name": "Impossible and Surreal Concepts",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "36",
+      "code": "FT",
+      "slug": "36-futuristic-technology",
+      "name": "Futuristic Technology Videos",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "37",
+      "code": "NW",
+      "slug": "37-nature-wildlife",
+      "name": "Nature and Wildlife Cinematics",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "38",
+      "code": "ES",
+      "slug": "38-environment-sustainability",
+      "name": "Environment and Sustainability",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "39",
+      "code": "FL",
+      "slug": "39-festival-cultural",
+      "name": "Festival and Cultural Celebrations",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "40",
+      "code": "WE",
+      "slug": "40-wedding-event",
+      "name": "Wedding and Event Promotions",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "41",
+      "code": "MA",
+      "slug": "41-music-artist",
+      "name": "Music and Artist Promotions",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "42",
+      "code": "PI",
+      "slug": "42-podcast-interview",
+      "name": "Podcast and Interview Videos",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "43",
+      "code": "NP",
+      "slug": "43-news-presenter",
+      "name": "News and Presenter Videos",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "44",
+      "code": "EE",
+      "slug": "44-explainer-educational",
+      "name": "Explainer and Educational Animations",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "45",
+      "code": "PL",
+      "slug": "45-professional-lifestyle",
+      "name": "Professional Lifestyle Videos",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "46",
+      "code": "RI",
+      "slug": "46-realistic-human-identity",
+      "name": "Realistic AI Human Identity Videos",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "47",
+      "code": "ML",
+      "slug": "47-multi-location-personalised",
+      "name": "Multi-Location Personalised Videos",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "48",
+      "code": "VC",
+      "slug": "48-social-viral-challenges",
+      "name": "Social Media Viral Challenges",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "49",
+      "code": "SO",
+      "slug": "49-seasonal-occasion-campaigns",
+      "name": "Seasonal and Occasion-Based Campaigns",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    },
+    {
+      "id": "50",
+      "code": "NG",
+      "slug": "50-next-generation-filmmaking",
+      "name": "Experimental and Next-Generation AI Filmmaking",
+      "target": 100,
+      "completed": 0,
+      "tested": 0
+    }
+  ]
+}

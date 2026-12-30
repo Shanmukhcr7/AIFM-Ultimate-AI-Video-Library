@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use the AIFM – Ultimate AI Video Library in your research, education, or production workflows, please cite it as below."
+title: "AIFM – Ultimate AI Video Library"
+authors:
+  - name: "AI Film Makers (AIFM)"
+type: software
+license: MIT
+repository-code: "https://github.com/aifm/aifm-ultimate-ai-video-library"
+keywords:
+  - ai-video
+  - prompt-engineering
+  - ai-filmmaking
+  - wan
+  - seedance
+  - kling
+  - agent-skills
+version: 0.1.0
+date-released: 2026-12-30
