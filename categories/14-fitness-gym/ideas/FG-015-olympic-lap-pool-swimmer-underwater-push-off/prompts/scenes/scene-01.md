@@ -1,0 +1,27 @@
+# Scene 1 Universal Production Prompt (`0–4s`) — FG-015: The 50-Meter Olympic Lap Pool Crisp Freestyle Streamline
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. 0–4s: Smooth 28mm water-level glide framing crisp lane rope of `@PRODUCT_REFERENCE`.
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (Lap swimmer (`@PERSON_REFERENCE`) wearing sleek black jammers, cap, and tinted goggles) — Preserve exact likeness, wardrobe, hands, and natural motion throughout.
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Crystal-clear 50m tiled indoor lap lane (`@PRODUCT_REFERENCE`) lined with crisp turquoise-and-white anti-wave lane ropes) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Sunlit architectural indoor natatorium (`@LOCATION_REFERENCE`) with shimmering underwater sunbeams) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Sunlit architectural indoor natatorium (`@LOCATION_REFERENCE`) with shimmering underwater sunbeams. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: 28mm wide water-level glide tracking smoothly parallel to freestyle stroke, 24fps.. Lighting: Bright 5200K clerestory daylight refracting shimmering caustics across tiled lane..
+
+ACTION TIMING & SHOT LIST:
+0–4s — 0–4s: Smooth 28mm water-level glide framing crisp lane rope of `@PRODUCT_REFERENCE`.
+END STATE: Clean, stable frame at 4s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Crisp muffled underwater bubble whoosh and rhythmic surface arm entry splash. No music. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid murky green algae water, splashing chaotic cannonballs, extra arms, or distorted anatomy.
