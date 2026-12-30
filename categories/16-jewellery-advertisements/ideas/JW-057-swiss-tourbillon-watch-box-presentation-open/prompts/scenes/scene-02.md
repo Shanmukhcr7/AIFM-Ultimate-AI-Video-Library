@@ -1,0 +1,28 @@
+# Scene 2 Universal Production Prompt (`4–8s`) — JW-057: The Lacquered Rosewood Watch Box Brass Key Reveal
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. 4–8s: Anchored to `@PREVIOUS_SCENE_LAST_FRAME`, lid opens smoothly revealing `@PRODUCT_REFERENCE` beating steadily on cream suede.
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (Collector's gloved hand (`@PERSON_REFERENCE`) gently lifting the lid of a mirror-lacquered rosewood watch box) — Preserve exact likeness, wardrobe, hands, and natural motion throughout.
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Hand-finished platinum dress tourbillon wristwatch (`@PRODUCT_REFERENCE`) resting smoothly on cream suede watch pillow) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Warm walnut collector library desk (`@LOCATION_REFERENCE`)) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+@PREVIOUS_SCENE_LAST_FRAME = CONTINUITY ANCHOR — Must seamlessly match lighting, subject position, and exact scene state from Scene 1 end.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Warm walnut collector library desk (`@LOCATION_REFERENCE`). Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: 85mm macro prime at box height pushing gently forward as lid opens, 24fps.. Lighting: Warm 3800K library desk light glinting off mirror rosewood and platinum bezel..
+
+ACTION TIMING & SHOT LIST:
+4–8s — 4–8s: Anchored to `@PREVIOUS_SCENE_LAST_FRAME`, lid opens smoothly revealing `@PRODUCT_REFERENCE` beating steadily on cream suede.
+END STATE: Clean, stable hero ending frame at 8s with balanced composition and crisp focus.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Soft precision brass box hinge whisper and crisp mechanical watch tick. No music. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid cheap cardboard box, garbled gibberish dial text, extra fingers, or distorted hands.

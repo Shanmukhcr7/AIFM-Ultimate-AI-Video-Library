@@ -1,0 +1,27 @@
+# Scene 1 Universal Production Prompt (`0–4s`) — JW-069: The Minimalist Freshwater Pearl Bridal Hairpins Set
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. 0–4s: Smooth 85mm close-up of sleek low bridal chignon (`@LOCATION_REFERENCE`).
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (Stylist's hands (`@PERSON_REFERENCE`) gently tucking delicate pearl-cluster gold hairpins into a sleek low chignon) — Preserve exact likeness, wardrobe, hands, and natural motion throughout.
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Trio of fine 18K gold hairpins (`@PRODUCT_REFERENCE`) tipped with graduated luminous white freshwater pearls) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Soft sunlit bridal dressing salon (`@LOCATION_REFERENCE`)) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Soft sunlit bridal dressing salon (`@LOCATION_REFERENCE`). Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: 85mm shallow-DOF prime at back-of-head height, 24fps.. Lighting: Soft diffused 4800K morning window light glowing off smooth hair and luminous pearls..
+
+ACTION TIMING & SHOT LIST:
+0–4s — 0–4s: Smooth 85mm close-up of sleek low bridal chignon (`@LOCATION_REFERENCE`).
+END STATE: Clean, stable frame at 4s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Soft delicate silk-and-hair whisper in quiet morning suite. No music. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid tangled messy frizzy stray hairs, cheap plastic beads, extra fingers, or distorted hands.
