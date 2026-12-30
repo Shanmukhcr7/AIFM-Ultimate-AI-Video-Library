@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 1103,
-  "prompts_completed": 913,
+  "ideas_completed": 1203,
+  "prompts_completed": 1013,
   "prompts_tested": 0,
   "categories": [
     {
@@ -74,7 +74,7 @@
       "slug": "08-restaurant-hotel",
       "name": "Restaurant and Hotel Promotions",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {

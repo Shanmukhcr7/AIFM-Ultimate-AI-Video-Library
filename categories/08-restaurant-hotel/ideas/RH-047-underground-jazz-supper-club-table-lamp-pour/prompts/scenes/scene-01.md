@@ -1,0 +1,27 @@
+# Scene 1 Universal Production Prompt (`0–4s`) — RH-047: The Supper Club Brass Table Lamp & Sparkling Spritz Pour
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. 0–4s: Tight 85mm close-up of crystal coupe (`@PRODUCT_REFERENCE`) glowing warmly beside pleated brass lamp.
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (Server's hand (`@PERSON_REFERENCE`) pouring sparkling champagne from a chilled bottle) — Preserve exact likeness, wardrobe, hands, and natural motion throughout.
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Coupe crystal glass (`@PRODUCT_REFERENCE`) glowing under a warm pleated brass table lamp) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Intimate crimson-velvet supper club table (`@LOCATION_REFERENCE`) with warm blurred stage bokeh behind) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Intimate crimson-velvet supper club table (`@LOCATION_REFERENCE`) with warm blurred stage bokeh behind. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: 85mm shallow-DOF prime at table height, 24fps.. Lighting: Warm 3000K pleated lamp light illuminating sparkling golden bubbles against dark velvet..
+
+ACTION TIMING & SHOT LIST:
+0–4s — 0–4s: Tight 85mm close-up of crystal coupe (`@PRODUCT_REFERENCE`) glowing warmly beside pleated brass lamp.
+END STATE: Clean, stable frame at 4s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Crisp sparkling effervescence and soft intimate supper-club murmur. No music. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid harsh white flashlights, plastic cups, messy spilled foam, or distorted fingers.
