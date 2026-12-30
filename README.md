@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **195** | 5,000 |
-| **Prompts Completed** | **195** | 5,000 |
-| **Prompts Reviewed** | **195** | 5,000 |
+| **Ideas Completed** | **215** | 5,000 |
+| **Prompts Completed** | **215** | 5,000 |
+| **Prompts Reviewed** | **215** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -70,7 +70,7 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 08 | `RH` | [Restaurant and Hotel Promotions](categories/08-restaurant-hotel/README.md) | 0 / 100 | 0 |
 | 09 | `RE` | [Real Estate and Architecture Videos](categories/09-real-estate-architecture/README.md) | 0 / 100 | 0 |
 | 10 | `TT` | [Travel and Tourism Cinematics](categories/10-travel-tourism/README.md) | 1 / 100 | 0 |
-| 11 | `PB` | [Personal Branding Videos](categories/11-personal-branding/README.md) | 3 / 100 | 0 |
+| 11 | `PB` | [Personal Branding Videos](categories/11-personal-branding/README.md) | 8 / 100 | 0 |
 | 12 | `AI` | [AI Influencer Content](categories/12-ai-influencer-content/README.md) | 0 / 100 | 0 |
 | 13 | `UG` | [AI UGC Advertisements](categories/13-ai-ugc-advertisements/README.md) | 3 / 100 | 0 |
 | 14 | `FG` | [Fitness and Gym Promotions](categories/14-fitness-gym/README.md) | 0 / 100 | 0 |
@@ -106,7 +106,7 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 44 | `EE` | [Explainer and Educational Animations](categories/44-explainer-educational/README.md) | 0 / 100 | 0 |
 | 45 | `PL` | [Professional Lifestyle Videos](categories/45-professional-lifestyle/README.md) | 0 / 100 | 0 |
 | 46 | `RI` | [Realistic AI Human Identity Videos](categories/46-realistic-human-identity/README.md) | 0 / 100 | 0 |
-| 47 | `ML` | [Multi-Location Personalised Videos](categories/47-multi-location-personalised/README.md) | 85 / 100 | 0 |
+| 47 | `ML` | [Multi-Location Personalised Videos](categories/47-multi-location-personalised/README.md) | 100 / 100 | 0 |
 | 48 | `VC` | [Social Media Viral Challenges](categories/48-social-viral-challenges/README.md) | 0 / 100 | 0 |
 | 49 | `SO` | [Seasonal and Occasion-Based Campaigns](categories/49-seasonal-occasion-campaigns/README.md) | 0 / 100 | 0 |
 | 50 | `NG` | [Experimental and Next-Generation AI Filmmaking](categories/50-next-generation-filmmaking/README.md) | 0 / 100 | 0 |
