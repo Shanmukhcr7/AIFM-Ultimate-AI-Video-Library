@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **91** | 5,000 |
-| **Prompts Completed** | **91** | 5,000 |
-| **Prompts Reviewed** | **91** | 5,000 |
+| **Ideas Completed** | **115** | 5,000 |
+| **Prompts Completed** | **115** | 5,000 |
+| **Prompts Reviewed** | **115** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -60,7 +60,7 @@ We never display fabricated stats or fake test badges. Every count below is auto
 
 | # | Code | Category | Completed | Tested |
 | :---: | :---: | :--- | :---: | :---: |
-| 01 | `PC` | [AI Product Commercials](categories/01-product-commercials/README.md) | 76 / 100 | 0 |
+| 01 | `PC` | [AI Product Commercials](categories/01-product-commercials/README.md) | 100 / 100 | 0 |
 | 02 | `SE` | [Smartphone and Electronics Advertisements](categories/02-smartphone-electronics/README.md) | 0 / 100 | 0 |
 | 03 | `AV` | [Automobile and Vehicle Commercials](categories/03-automobile-commercials/README.md) | 0 / 100 | 0 |
 | 04 | `FC` | [Fashion and Clothing Advertisements](categories/04-fashion-clothing/README.md) | 0 / 100 | 0 |

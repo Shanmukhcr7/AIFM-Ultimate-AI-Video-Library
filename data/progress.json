@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 91,
-  "prompts_completed": 91,
+  "ideas_completed": 115,
+  "prompts_completed": 115,
   "prompts_tested": 0,
   "categories": [
     {
@@ -11,7 +11,7 @@
       "slug": "01-product-commercials",
       "name": "AI Product Commercials",
       "target": 100,
-      "completed": 76,
+      "completed": 100,
       "tested": 0
     },
     {
