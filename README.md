@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **635** | 5,000 |
-| **Prompts Completed** | **635** | 5,000 |
-| **Prompts Reviewed** | **635** | 5,000 |
+| **Ideas Completed** | **655** | 5,000 |
+| **Prompts Completed** | **655** | 5,000 |
+| **Prompts Reviewed** | **655** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -62,7 +62,7 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | :---: | :---: | :--- | :---: | :---: |
 | 01 | `PC` | [AI Product Commercials](categories/01-product-commercials/README.md) | 100 / 100 | 0 |
 | 02 | `SE` | [Smartphone and Electronics Advertisements](categories/02-smartphone-electronics/README.md) | 100 / 100 | 0 |
-| 03 | `AV` | [Automobile and Vehicle Commercials](categories/03-automobile-commercials/README.md) | 31 / 100 | 0 |
+| 03 | `AV` | [Automobile and Vehicle Commercials](categories/03-automobile-commercials/README.md) | 51 / 100 | 0 |
 | 04 | `FC` | [Fashion and Clothing Advertisements](categories/04-fashion-clothing/README.md) | 0 / 100 | 0 |
 | 05 | `LB` | [Luxury Brand Commercials](categories/05-luxury-brands/README.md) | 0 / 100 | 0 |
 | 06 | `BS` | [Beauty and Skincare Advertisements](categories/06-beauty-skincare/README.md) | 0 / 100 | 0 |
