@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **2701** | 5,000 |
-| **Prompts Completed** | **2701** | 5,000 |
-| **Prompts Reviewed** | **2701** | 5,000 |
+| **Ideas Completed** | **2801** | 5,000 |
+| **Prompts Completed** | **2801** | 5,000 |
+| **Prompts Reviewed** | **2801** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -86,7 +86,7 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 24 | `AA` | [Action and Adventure](categories/24-action-adventure/README.md) | 100 / 100 | 0 |
 | 25 | `FS` | [Fantasy and Science Fiction](categories/25-fantasy-sci-fi/README.md) | 100 / 100 | 0 |
 | 26 | `MH` | [Mythology and Historical Cinematics](categories/26-mythology-historical/README.md) | 100 / 100 | 0 |
-| 27 | `HT` | [Horror and Thriller](categories/27-horror-thriller/README.md) | 0 / 100 | 0 |
+| 27 | `HT` | [Horror and Thriller](categories/27-horror-thriller/README.md) | 100 / 100 | 0 |
 | 28 | `RS` | [Romantic Storytelling](categories/28-romantic-storytelling/README.md) | 0 / 100 | 0 |
 | 29 | `MV` | [Motivational Videos](categories/29-motivational-videos/README.md) | 0 / 100 | 0 |
 | 30 | `DR` | [Documentary and Real-World Stories](categories/30-documentary-real-world/README.md) | 0 / 100 | 0 |
