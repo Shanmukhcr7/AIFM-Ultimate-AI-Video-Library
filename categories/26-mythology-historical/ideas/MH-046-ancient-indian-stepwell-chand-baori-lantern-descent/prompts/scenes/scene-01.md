@@ -1,0 +1,27 @@
+# Scene 1 Universal Production Prompt (`0–7s`) — MH-046: Ancient Sandstone Stepwell Geometric Shadow Descent
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. Camera looks steep downward across mesmerizing symmetrical crisscross of ancient sandstone steps.
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (A solitary figure in flowing white cotton descending geometrically crisscrossing sandstone steps carrying brass pitcher.) — Preserve exact likeness, wardrobe, hands, and natural motion throughout.
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Hypnotic Escher-like triangular crisscrossed sandstone stepwell walls.) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Colossal 9th-century Chand Baori-style sunken sandstone stepwell at golden hour.) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Colossal 9th-century Chand Baori-style sunken sandstone stepwell at golden hour.. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: Slow 24mm crane tilt descending smoothly down hypnotic crisscrossed sandstone walls.. Lighting: Warm late-afternoon sun slicing sharp geometric shadow triangles across honey sandstone..
+
+ACTION TIMING & SHOT LIST:
+0–7s — Camera looks steep downward across mesmerizing symmetrical crisscross of ancient sandstone steps.
+END STATE: Clean, stable frame at 7s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Echoing quiet footsteps down stone walls, cool subterranean water lap, peaceful breeze. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+modern railing clutter, distorted asymmetric steps, extra limbs, watermark

@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 2501,
-  "prompts_completed": 2311,
+  "ideas_completed": 2701,
+  "prompts_completed": 2511,
   "prompts_tested": 0,
   "categories": [
     {
@@ -227,7 +227,7 @@
       "slug": "25-fantasy-sci-fi",
       "name": "Fantasy and Science Fiction",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
@@ -236,7 +236,7 @@
       "slug": "26-mythology-historical",
       "name": "Mythology and Historical Cinematics",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
