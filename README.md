@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **2301** | 5,000 |
-| **Prompts Completed** | **2301** | 5,000 |
-| **Prompts Reviewed** | **2301** | 5,000 |
+| **Ideas Completed** | **2501** | 5,000 |
+| **Prompts Completed** | **2501** | 5,000 |
+| **Prompts Reviewed** | **2501** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -82,8 +82,8 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 20 | `EP` | [Educational Promotional Videos](categories/20-educational-promotional/README.md) | 100 / 100 | 0 |
 | 21 | `CS` | [Cinematic Storytelling](categories/21-cinematic-storytelling/README.md) | 100 / 100 | 0 |
 | 22 | `EH` | [Emotional and Heart-Touching Stories](categories/22-emotional-heart-touching/README.md) | 100 / 100 | 0 |
-| 23 | `CE` | [Comedy and Entertainment](categories/23-comedy-entertainment/README.md) | 0 / 100 | 0 |
-| 24 | `AA` | [Action and Adventure](categories/24-action-adventure/README.md) | 0 / 100 | 0 |
+| 23 | `CE` | [Comedy and Entertainment](categories/23-comedy-entertainment/README.md) | 100 / 100 | 0 |
+| 24 | `AA` | [Action and Adventure](categories/24-action-adventure/README.md) | 100 / 100 | 0 |
 | 25 | `FS` | [Fantasy and Science Fiction](categories/25-fantasy-sci-fi/README.md) | 0 / 100 | 0 |
 | 26 | `MH` | [Mythology and Historical Cinematics](categories/26-mythology-historical/README.md) | 0 / 100 | 0 |
 | 27 | `HT` | [Horror and Thriller](categories/27-horror-thriller/README.md) | 0 / 100 | 0 |

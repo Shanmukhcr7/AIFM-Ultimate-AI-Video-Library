@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 2301,
-  "prompts_completed": 2111,
+  "ideas_completed": 2501,
+  "prompts_completed": 2311,
   "prompts_tested": 0,
   "categories": [
     {
@@ -209,7 +209,7 @@
       "slug": "23-comedy-entertainment",
       "name": "Comedy and Entertainment",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
@@ -218,7 +218,7 @@
       "slug": "24-action-adventure",
       "name": "Action and Adventure",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {

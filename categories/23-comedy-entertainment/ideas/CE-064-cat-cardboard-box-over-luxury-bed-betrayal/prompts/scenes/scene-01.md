@@ -1,0 +1,27 @@
+# Scene 1 Universal Production Prompt (`0–5s`) — CE-064: Ignoring \$100 Plush Pet Bed for Empty Amazon Box
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. Plush velvet pet bed sits completely empty and pristine on sunlit living room rug.
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (Owner's defeated hand pointing slowly between a plush luxury velvet pet bed and a crinkly empty cardboard shipping box.) — Preserve exact likeness, wardrobe, hands, and natural motion throughout.
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Plush luxury velvet pet cushion beside small torn brown cardboard box.) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Sunny modern living room rug.) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Sunny modern living room rug.. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: Smooth 50mm pan from untouched luxury velvet cushion to smug curled cat inside tiny box.. Lighting: Bright cheerful afternoon living room window light..
+
+ACTION TIMING & SHOT LIST:
+0–5s — Plush velvet pet bed sits completely empty and pristine on sunlit living room rug.
+END STATE: Clean, stable frame at 5s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Soft defeated owner sigh, cozy satisfied cat purr. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+distorted squished cat, garbled giant brand logos, extra legs, watermark
