@@ -1,0 +1,141 @@
+# UG-039: The Microfiber Car-Interior Detailing Brush Dust-Free UGC
+
+Category: AI UGC Advertisements
+Subcategory: Auto Care & Detailing
+Concept ID: UG-039
+Target Audience: Car owners, commuters, and clean-interior enthusiasts aged 21–55
+Recommended Platform: TikTok / Instagram Reels / YouTube Shorts (9:16)
+Duration: 15 seconds
+Difficulty: Beginner
+Format: Reference-to-Video / Image-to-Video
+Models:
+- Happy Wan
+- Seedance
+- Kling
+
+## Creative Idea
+
+Seated in the front seat of a clean parked car, a creator holds an ultra-soft curved microfiber car-detailing brush (`@PRODUCT_REFERENCE`) at chest-right, explaining why paper towels scratch glossy dashboard screens and leave lint in air vents.
+
+## Creative Objective
+
+Sell the scratch-free bristle density and ergonomic grip of `@PRODUCT_REFERENCE` to everyday drivers who hate dusty cupholders and screens.
+
+## Why This Concept Works
+
+Every driver notices dust on their center console in direct sunlight. Holding `@PRODUCT_REFERENCE` steady at chest-right inside a spotless parked car interior avoids windshield motion blur while proving how clean the cabin stays.
+
+## Visual Hook
+
+At 0.5 seconds, `@PERSON_REFERENCE` lightly brushes the soft bristles of `@PRODUCT_REFERENCE` once across their open palm at chest-right while saying: *"If you're still wiping your car screen with a dry tissue, you're micro-scratching it."*
+
+## Required References
+
+- `@PERSON_REFERENCE`: Friendly portrait in casual weekend attire.
+- `@VOICE_REFERENCE`: Practical, relatable auto-care creator voice sample.
+- `@PRODUCT_REFERENCE`: Clean studio photo of the angled charcoal/black ultra-soft synthetic detailing brush with ergonomic matte handle.
+- `@OUTFIT_REFERENCE`: Heather-charcoal short-sleeve Henley tee.
+- `@LOCATION_REFERENCE`: Clean parked car interior with matte-black dashboard, soft overcast daylight through windshield, static residential curb outside.
+
+## Expected Production Requirements
+
+- 9:16 vertical frame (1080x1920)
+- Parked vehicle interior (no moving road scenery outside windows)
+- Controlled single palm-sweep gesture (avoid rapid bristle-fluffing motion)
+
+## Scene Breakdown
+
+- **Scene 1 (0–8s):** Medium chest-up shot inside the parked car (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` at chest-right, brushing the soft bristles once gently across their open left palm while delivering the micro-scratch hook.
+- **Scene 2 (8–15s):** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady upright at chest-right so the angled brush head is clearly visible and delivers the air-vent and screen-safe payoff.
+
+## Main Production Prompt
+
+### A. Video Objective
+Convince car owners to replace paper towels and rough cloths with `@PRODUCT_REFERENCE` for lint-free, scratch-free interior cleaning.
+
+### B. Visual Style
+Authentic parked-car UGC, 9:16 vertical smartphone framing, photorealistic dense soft bristles and matte dashboard grain, soft overcast daylight.
+
+### C. Subject Description & Acting Task
+`@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, seated comfortably in the front seat of a parked car, angled slightly toward the lens. Engaging, helpful facial expression. Right hand holds the matte handle of `@PRODUCT_REFERENCE` at chest-right; left palm accepts one gentle bristle sweep in the first 2 seconds before lowering out of frame.
+
+### D. Environment, Physical Geography & Prop Continuity
+Clean parked car interior (`@LOCATION_REFERENCE`) with matte-black dashboard and infotainment edge softly blurred at lower-left. Stationary quiet suburban street outside the windshield.
+
+### E. Cinematography
+Stationary interior dash-level smartphone framing, 26mm wide-normal lens, locked shot keeping `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` crisp.
+
+### F. Lighting
+Even, diffused overcast daylight entering through the front windshield and side window, creating clean highlights along the dense bristle tips of `@PRODUCT_REFERENCE` and natural facial modeling.
+
+### G. Motion, Physics & Action Timing
+- 0.0–2.5s: `@PERSON_REFERENCE` sweeps the soft bristles of `@PRODUCT_REFERENCE` once smoothly across their left palm to show ultra-soft density while speaking the opening hook.
+- 2.5–10.0s: Left hand lowers; right hand holds `@PRODUCT_REFERENCE` steady upright at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural head nods.
+- 10.0–15.0s: Slight confident nod and warm smile on the closing line, keeping `@PRODUCT_REFERENCE` crisp and stationary.
+
+### H. Audio
+Clean close-cabin voice in `@VOICE_REFERENCE`: *"If you're still wiping your car screen with a dry tissue, you're micro-scratching it. Ultra-soft bristles, zero lint, and it reaches every vent."* Quiet parked-cabin tone; no music.
+
+### I. Ending
+Final frame holds `@PERSON_REFERENCE` smiling confidently with `@PRODUCT_REFERENCE` upright and unobstructed at chest-right.
+
+### J. Negative Instructions & Continuity Lock
+Avoid bristles exploding or detaching into loose hairs, brush handle bending, moving traffic outside the windshield, distorted fingers, or lip-sync drift.
+
+## Happy Wan Prompt
+
+[Subject & References]: `@PERSON_REFERENCE` in `@OUTFIT_REFERENCE`, seated inside a clean parked car (`@LOCATION_REFERENCE`) holding `@PRODUCT_REFERENCE` at chest-right.
+[Action & Timing]: Static 9:16 interior smartphone shot. In the first 2.5 seconds, the creator sweeps the soft bristles of `@PRODUCT_REFERENCE` once gently across their open left palm, then lowers their left hand and holds the brush steady at chest-right while speaking to camera.
+[Environment & Lighting]: Stationary suburban street outside the windshield, even overcast daylight illuminating the dense bristles and interior cleanly.
+[Audio & Style]: Photorealistic car-interior UGC, clear dialogue in `@VOICE_REFERENCE`, no music.
+[Constraints]: Keep brush bristles compact and dense without stray flying hairs, static exterior background, clean five-finger anatomy.
+
+## Seedance Prompt
+
+9:16 vertical auto-care UGC of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in a parked car (`@LOCATION_REFERENCE`), holding `@PRODUCT_REFERENCE` at chest-right.
+Shot 1 (0–8s): Stationary dash-level camera, overcast windshield daylight. `@PERSON_REFERENCE` brushes the soft bristles of `@PRODUCT_REFERENCE` once across their open palm and delivers the hook in `@VOICE_REFERENCE`: "If you're still wiping your car screen with a dry tissue, you're micro-scratching it."
+Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady upright at chest-right and finishes: "Ultra-soft bristles, zero lint, and it reaches every vent." Dense bristle texture, static parked exterior, accurate lip-sync.
+
+## Kling Prompt
+
+Photorealistic 9:16 smartphone UGC video inside a clean parked car (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` sits in the front seat holding `@PRODUCT_REFERENCE` at chest-right, sweeping the dense bristles gently once across their left palm at the start before holding the brush steady while speaking smoothly to the lens. Soft overcast windshield daylight, static suburban background outside, accurate lip-sync, compact bristle geometry, and clean hand anatomy.
+
+## How to Generate
+
+1. Prepare `@PERSON_REFERENCE`, `@PRODUCT_REFERENCE`, `@OUTFIT_REFERENCE`, `@LOCATION_REFERENCE` (parked car), and `@VOICE_REFERENCE`.
+2. Demonstrate softness with a single gentle palm sweep rather than dusting air vents mid-dialogue—vent-sweeping requires looking down and breaks eye contact.
+3. Keep the exterior windshield view completely parked and static.
+4. Generate as a 15s clip or two 7.5s clips via `@PREVIOUS_SCENE_LAST_FRAME`.
+
+## Prompt Engineering Breakdown
+
+- **Formula:** `[CREATOR IN PARKED CAR] + [CHEST-RIGHT BRUSH HOLD] + [STATIC WINDSHIELD BG] + [26MM DASH-LEVEL] + [OVERCAST DAYLIGHT] + [SINGLE PALM SWEEP + STEADY HOLD] + [VOICE_REFERENCE] + [COMPACT-BRISTLE LOCK]`
+- **Why palm sweep?** It visually proves "ultra-soft, scratch-free" in 1.5 seconds while keeping the creator's face centered and engaged.
+
+## Recommended Settings
+
+- **Aspect Ratio:** 9:16
+- **Duration:** 15s
+- **Camera Motion:** Locked interior tripod
+- **Testing Status:** Optimised but untested across Happy Wan, Seedance, and Kling.
+
+## Common Mistakes
+
+- Prompting a moving car background outside the windows.
+- Dusting the dashboard while trying to deliver lip-synced dialogue.
+- Generating loose floating dust particles that look like video noise.
+
+## Improvement Tips
+
+- If the bristles look spiky, specify "dense flat-topped synthetic makeup-style detailing bristles."
+- Splice a 2-second vent-dusting B-roll clip in post-production for a 20s cut.
+
+## Research References
+
+- Observed Format: Viral car-detailing TikTok Shop brush demos (Researched 2026-12-30; original concept adapted for `@PRODUCT_REFERENCE`).
+
+## Quality Status
+
+Research status: Completed (trend pattern verified)
+Prompt status: Completed
+Model testing status: Optimised but untested
