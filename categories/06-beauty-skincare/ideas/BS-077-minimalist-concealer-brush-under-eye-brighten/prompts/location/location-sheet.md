@@ -1,0 +1,14 @@
+# Location Sheet Prompt — BS-077: The Paw-Shaped Concealer Brush Under-Eye Tap
+
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Bright sunlit studio vanity mirror (`@LOCATION_REFERENCE`), captured moments before action begins.
+
+SPATIAL LAYOUT, ARCHITECTURE & PROPS:
+Bright sunlit studio vanity mirror (`@LOCATION_REFERENCE`). Every stone vanity, mirror surface, ceramic fixture, and practical prop sits in its fixed physical position with clean spatial separation. There are NO human figures, NO moving pets, NO stray cables, and NO readable accidental signage, logos, or watermarks anywhere in frame.
+
+OPTICS & PERSPECTIVE:
+Photographed on a 28mm–35mm full-frame-equivalent refined rectilinear lens with straight vertical lines, natural perspective, and crisp deep focus from foreground to background. Distortion is off, with no anamorphic stretching, no artificial lens flare streaks, and no hazy bloom.
+
+LIGHTING & COLOR FOUNDATION:
+Bright crisp morning daylight (5200K) preserving realistic under-eye skin texture.. Maintain a grounded, natural photographic tonal foundation with controlled highlights, clean shadow detail, and realistic surface reflectance.
+
+HEX VALUES: `["#FAF8F6", "#DFC2B0", "#E8D2BE", "#8C786E", "#26201E"]`.

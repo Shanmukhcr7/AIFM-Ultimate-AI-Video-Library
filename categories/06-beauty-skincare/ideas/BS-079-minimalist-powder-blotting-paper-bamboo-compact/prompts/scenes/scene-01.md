@@ -1,0 +1,27 @@
+# Scene 1 Universal Production Prompt (`0–4s`) — BS-079: The Unbleached Bamboo Oil-Blotting Paper Press
+
+A photorealistic live-action sequence, 9:16, 24fps natural motion with 180-degree shutter blur. 0–4s: Tight 85mm close-up as `@PERSON_REFERENCE` presses the slender unbleached sheet of `@PRODUCT_REFERENCE` gently onto her forehead and nose bridge.
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (Woman (`@PERSON_REFERENCE`) wearing a clean navy blazer in soft afternoon café light) — Preserve exact facial features, natural skin pores, hair, and wardrobe throughout.
+@PRODUCT_REFERENCE = HERO BEAUTY LOCK (Slim matte-sand refillable bamboo-paper blotting compact (`@PRODUCT_REFERENCE`) pressed lightly onto a luminous nose bridge without disturbing makeup) — Preserve exact packaging geometry, formula texture, and proportions throughout.
+@LOCATION_REFERENCE = SET LOCK (Sunlit outdoor café marble table (`@LOCATION_REFERENCE`) in crisp afternoon light) — Defines architecture, surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Sunlit outdoor café marble table (`@LOCATION_REFERENCE`) in crisp afternoon light. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps clean-beauty aesthetic with natural skin pores, realistic liquid/cream viscosity, and restrained color grading. Cinematography: 85mm portrait close-up at nose-and-cheek height, 24fps.. Lighting: Bright crisp afternoon café daylight (5000K) clearly showing shine reduction..
+
+ACTION TIMING & SHOT LIST:
+0–4s — 0–4s: Tight 85mm close-up as `@PERSON_REFERENCE` presses the slender unbleached sheet of `@PRODUCT_REFERENCE` gently onto her forehead and nose bridge.
+END STATE: Clean, stable frame at 4s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical liquid viscosity, cream spread inertia, gravity, accurate glass refraction, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Crisp delicate rice/bamboo paper rustle and quiet afternoon café ambiance. No music. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid messy torn toilet paper, smudged foundation streaks, extra hands, or distorted nose.
