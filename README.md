@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **3201** | 5,000 |
-| **Prompts Completed** | **3201** | 5,000 |
-| **Prompts Reviewed** | **3201** | 5,000 |
+| **Ideas Completed** | **3401** | 5,000 |
+| **Prompts Completed** | **3401** | 5,000 |
+| **Prompts Reviewed** | **3401** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -91,8 +91,8 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 29 | `MV` | [Motivational Videos](categories/29-motivational-videos/README.md) | 100 / 100 | 0 |
 | 30 | `DR` | [Documentary and Real-World Stories](categories/30-documentary-real-world/README.md) | 100 / 100 | 0 |
 | 31 | `AC` | [AI Animation and Cartoon Videos](categories/31-ai-animation-cartoon/README.md) | 100 / 100 | 0 |
-| 32 | `CG` | [3D Animation and CGI](categories/32-3d-animation-cgi/README.md) | 0 / 100 | 0 |
-| 33 | `VX` | [AI VFX and Special Effects](categories/33-ai-vfx-special-effects/README.md) | 0 / 100 | 0 |
+| 32 | `CG` | [3D Animation and CGI](categories/32-3d-animation-cgi/README.md) | 100 / 100 | 0 |
+| 33 | `VX` | [AI VFX and Special Effects](categories/33-ai-vfx-special-effects/README.md) | 100 / 100 | 0 |
 | 34 | `BA` | [Before-and-After Transformations](categories/34-before-after-transformations/README.md) | 1 / 100 | 0 |
 | 35 | `IS` | [Impossible and Surreal Concepts](categories/35-impossible-surreal/README.md) | 0 / 100 | 0 |
 | 36 | `FT` | [Futuristic Technology Videos](categories/36-futuristic-technology/README.md) | 0 / 100 | 0 |

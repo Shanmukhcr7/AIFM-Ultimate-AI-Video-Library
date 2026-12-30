@@ -1,0 +1,27 @@
+# Scene 1 Universal Production Prompt (`0–5s`) — VX-058: Payday Bills Fluttering Off Like Moths
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. Leather wallet snaps open neatly revealing crisp stack of paper bills.
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (Deadpan shopper (@PERSON_REFERENCE) opening leather wallet calmly at checkout counter.) — Preserve exact likeness, wardrobe, hands, and natural motion throughout.
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Folded green/pastel paper banknotes sprouting tiny wings and fluttering briskly away.) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Bright sunlit cafe counter.) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Bright sunlit cafe counter.. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: 50mm over-wallet close-up tilting up at deadpan empty stare.. Lighting: Bright natural morning cafe daylight..
+
+ACTION TIMING & SHOT LIST:
+0–5s — Leather wallet snaps open neatly revealing crisp stack of paper bills.
+END STATE: Clean, stable frame at 5s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Crisp leather wallet snap, fluttering paper wing *FLAP-FLAP*, deadpan defeated sigh. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+real scary bugs/cockroaches crawling out, garbled giant currency text, extra fingers, watermark
