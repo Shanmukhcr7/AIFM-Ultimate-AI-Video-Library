@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 675,
-  "prompts_completed": 485,
+  "ideas_completed": 704,
+  "prompts_completed": 514,
   "prompts_tested": 0,
   "categories": [
     {
@@ -29,7 +29,7 @@
       "slug": "03-automobile-commercials",
       "name": "Automobile and Vehicle Commercials",
       "target": 100,
-      "completed": 71,
+      "completed": 100,
       "tested": 0
     },
     {
