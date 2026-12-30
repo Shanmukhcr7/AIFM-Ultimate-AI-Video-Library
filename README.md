@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **1502** | 5,000 |
-| **Prompts Completed** | **1502** | 5,000 |
-| **Prompts Reviewed** | **1502** | 5,000 |
+| **Ideas Completed** | **1602** | 5,000 |
+| **Prompts Completed** | **1602** | 5,000 |
+| **Prompts Reviewed** | **1602** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -74,7 +74,7 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 12 | `AI` | [AI Influencer Content](categories/12-ai-influencer-content/README.md) | 100 / 100 | 0 |
 | 13 | `UG` | [AI UGC Advertisements](categories/13-ai-ugc-advertisements/README.md) | 100 / 100 | 0 |
 | 14 | `FG` | [Fitness and Gym Promotions](categories/14-fitness-gym/README.md) | 100 / 100 | 0 |
-| 15 | `SP` | [Sports Commercials](categories/15-sports-commercials/README.md) | 0 / 100 | 0 |
+| 15 | `SP` | [Sports Commercials](categories/15-sports-commercials/README.md) | 100 / 100 | 0 |
 | 16 | `JW` | [Jewellery Advertisements](categories/16-jewellery-advertisements/README.md) | 0 / 100 | 0 |
 | 17 | `EC` | [E-commerce Product Videos](categories/17-ecommerce-product-videos/README.md) | 0 / 100 | 0 |
 | 18 | `CB` | [Corporate and Business Promotions](categories/18-corporate-business/README.md) | 0 / 100 | 0 |
