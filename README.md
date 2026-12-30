@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **115** | 5,000 |
-| **Prompts Completed** | **115** | 5,000 |
-| **Prompts Reviewed** | **115** | 5,000 |
+| **Ideas Completed** | **135** | 5,000 |
+| **Prompts Completed** | **135** | 5,000 |
+| **Prompts Reviewed** | **135** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -106,7 +106,7 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 44 | `EE` | [Explainer and Educational Animations](categories/44-explainer-educational/README.md) | 0 / 100 | 0 |
 | 45 | `PL` | [Professional Lifestyle Videos](categories/45-professional-lifestyle/README.md) | 0 / 100 | 0 |
 | 46 | `RI` | [Realistic AI Human Identity Videos](categories/46-realistic-human-identity/README.md) | 0 / 100 | 0 |
-| 47 | `ML` | [Multi-Location Personalised Videos](categories/47-multi-location-personalised/README.md) | 5 / 100 | 0 |
+| 47 | `ML` | [Multi-Location Personalised Videos](categories/47-multi-location-personalised/README.md) | 25 / 100 | 0 |
 | 48 | `VC` | [Social Media Viral Challenges](categories/48-social-viral-challenges/README.md) | 0 / 100 | 0 |
 | 49 | `SO` | [Seasonal and Occasion-Based Campaigns](categories/49-seasonal-occasion-campaigns/README.md) | 0 / 100 | 0 |
 | 50 | `NG` | [Experimental and Next-Generation AI Filmmaking](categories/50-next-generation-filmmaking/README.md) | 0 / 100 | 0 |
