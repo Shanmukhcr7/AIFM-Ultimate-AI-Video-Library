@@ -1,0 +1,140 @@
+# AI-018: The Digital Car-Culture Host Parked Coupe Design Critique
+
+Category: AI Influencer Content
+Subcategory: Automotive & Tech Personas
+Concept ID: AI-018
+Target Audience: Car enthusiasts, EV/sports-coupe fans, and industrial-design followers aged 18–45
+Recommended Platform: YouTube Shorts / TikTok / Instagram Reels (9:16)
+Duration: 15 seconds
+Difficulty: Intermediate
+Format: Reference-to-Video / Image-to-Video
+Models:
+- Happy Wan
+- Seedance
+- Kling
+
+## Creative Idea
+
+A recurring AI automotive-design influencer (`@PERSON_REFERENCE`) stands beside the sleek rear-three-quarter fender of a parked matte-silver sports coupe (`@LOCATION_REFERENCE`, parked outdoors in clean overcast daylight with zero moving traffic), wearing a tailored dark leather/suede overshirt (`@OUTFIT_REFERENCE`) while delivering a sharp industrial-design take ("why modern cars are ditching giant touchscreens for physical climate dials again").
+
+## Creative Objective
+
+Establish a credible, sharp AI automotive-journalist persona (`@PERSON_REFERENCE`) with clean parked-vehicle framing and zero traffic-motion artifacts.
+
+## Why This Concept Works
+
+"Why touchscreens in cars are actually dangerous and buttons are coming back" is one of the highest-engagement automotive debates. Standing beside a stationary parked coupe outdoors in even overcast light keeps metallic paint reflections smooth while locking `@PERSON_REFERENCE`'s identity.
+
+## Visual Hook
+
+At 0.5 seconds, `@PERSON_REFERENCE` rests one hand lightly on the sleek matte-silver fender edge of the parked coupe (`@LOCATION_REFERENCE`) while saying: *"Car makers finally admitted the obvious—burying your AC controls inside three touchscreen menus was a huge mistake."*
+
+## Required References
+
+- `@PERSON_REFERENCE`: Sharp, charismatic character sheet of the AI automotive host.
+- `@VOICE_REFERENCE`: Confident, articulate car-journalist voice sample.
+- `@OUTFIT_REFERENCE`: Dark espresso suede/canvas overshirt over a crisp black tee.
+- `@LOCATION_REFERENCE`: Clean parked matte-silver sports coupe in a quiet concrete overlook/lot under soft overcast daylight (zero passing traffic, zero readable license plates).
+
+## Expected Production Requirements
+
+- 9:16 vertical frame (1080x1920)
+- Stationary parked car beside `@PERSON_REFERENCE` (no moving traffic or spinning wheels)
+- Clean overcast light for smooth automotive paint reflections
+
+## Scene Breakdown
+
+- **Scene 1 (0–8s):** Medium chest-up shot beside the parked coupe (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` rests one hand lightly near the rear fender line and delivers the touchscreen-mistake hook.
+- **Scene 2 (8–15s):** `@PERSON_REFERENCE` gestures lightly once with their free hand and delivers the tactile-dial comeback payoff.
+
+## Main Production Prompt
+
+### A. Video Objective
+Grow `@PERSON_REFERENCE` as an insightful AI automotive-design commentator covering ergonomics and car culture.
+
+### B. Visual Style
+Crisp automotive-journalism reel, 9:16 vertical framing, photorealistic matte-silver automotive clearcoat, dark suede overshirt texture, and soft overcast concrete tones.
+
+### C. Subject Description & Acting Task
+`@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, standing poised beside a parked sports coupe at center-left. Sharp, confident journalist expression. Left hand rests lightly on the stationary coupe's fender shoulder in the first 3 seconds, then drops naturally while gesturing once with their right hand.
+
+### D. Environment, Physical Geography & Prop Continuity
+Quiet concrete automotive overlook (`@LOCATION_REFERENCE`) with the clean rear-quarter panel of a parked matte-silver coupe filling frame-right midground. Soft overcast sky and distant calm hills behind; zero passing cars or readable license plates.
+
+### E. Cinematography
+Eye-level 35mm equivalent lens on a locked tripod, shallow depth of field (f/2.8 equivalent) keeping `@PERSON_REFERENCE` sharp with smooth metallic car curves beside them.
+
+### F. Lighting
+Even, diffused overcast daylight from above (key light), soft concrete bounce fill, smooth long specular highlight along the coupe's fender line.
+
+### G. Motion, Physics & Action Timing
+- 0.0–2.5s: `@PERSON_REFERENCE` rests their left hand lightly on the stationary coupe fender while leaning slightly toward the lens with the opening hook.
+- 2.5–10.0s: `@PERSON_REFERENCE` speaks directly to camera with confident head nods and one crisp open-hand gesture.
+- 10.0–15.0s: Knowing half-smile and steady eye contact on the closing design verdict.
+
+### H. Audio
+Confident, articulate journalist voice in `@VOICE_REFERENCE`: *"Car makers finally admitted the obvious—burying your AC controls inside three touchscreen menus was a huge mistake. Physical dials are coming back, and drivers are happier."* Quiet outdoor ambience; no music.
+
+### I. Ending
+Final frame holds `@PERSON_REFERENCE` poised at center-left beside the sleek parked coupe curve at frame-right.
+
+### J. Negative Instructions & Continuity Lock
+Avoid facial identity drift, parked car suddenly rolling or wheels spinning, garbled license plate text, passing traffic in background, distorted fingers, or lip-sync drift.
+
+## Happy Wan Prompt
+
+[Subject & References]: `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, standing beside the parked matte-silver sports coupe (`@LOCATION_REFERENCE`) in even overcast daylight.
+[Action & Timing]: Locked 9:16 35mm tripod shot. In the first 2.5 seconds, `@PERSON_REFERENCE` rests one hand lightly on the stationary car fender, then speaks directly to camera with confident automotive-journalist delivery and one brief hand gesture.
+[Environment & Lighting]: Quiet concrete overlook with zero passing traffic and no readable license plates, smooth overcast daylight creating clean paint reflections.
+[Audio & Style]: Photorealistic automotive-host reel, crisp voice in `@VOICE_REFERENCE`, no music.
+[Constraints]: Strict facial identity lock to `@PERSON_REFERENCE`, car completely parked and stationary, clean five-finger anatomy.
+
+## Seedance Prompt
+
+9:16 vertical AI automotive-host reel of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) beside a parked matte-silver coupe (`@LOCATION_REFERENCE`).
+Shot 1 (0–8s): Locked 35mm framing, even overcast daylight. `@PERSON_REFERENCE` rests one hand lightly on the parked fender and speaks in `@VOICE_REFERENCE`: "Car makers finally admitted the obvious—burying your AC controls inside three touchscreen menus was a huge mistake."
+Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` gestures lightly once and finishes: "Physical dials are coming back, and drivers are happier." Locked identity, stationary car, accurate lip-sync.
+
+## Kling Prompt
+
+Photorealistic 9:16 automotive-journalist video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` beside a parked matte-silver sports coupe (`@LOCATION_REFERENCE`). Locked 35mm tripod framing in even overcast daylight. `@PERSON_REFERENCE` rests one hand lightly on the stationary fender at the start, then speaks smoothly to camera with confident expressions and accurate lip-sync. Keep facial identity locked, coupe parked and static, zero passing traffic, and hand anatomy natural.
+
+## How to Generate
+
+1. Prepare `@PERSON_REFERENCE` character sheet, `@OUTFIT_REFERENCE`, `@LOCATION_REFERENCE` (parked car overlook with no readable license plate), and `@VOICE_REFERENCE`.
+2. Keep the car parked and static—standing beside a parked coupe avoids steering-wheel/windshield reflections while giving instant automotive credibility.
+3. Splice 2-second real physical-dial interior B-roll clips in editing.
+4. Generate as a 15s clip or two 7.5s clips via `@PREVIOUS_SCENE_LAST_FRAME`.
+
+## Prompt Engineering Breakdown
+
+- **Formula:** `[AUTO HOST PERSONA] + [PARKED COUPE FENDER] + [QUIET OVERLOOK BG] + [35MM F/2.8] + [OVERCAST DAYLIGHT] + [FENDER REST + DESIGN TAKE] + [VOICE_REFERENCE] + [IDENTITY/PARKED-CAR LOCK]`
+- **Why overcast light?** Harsh direct sun creates blinding chrome flares; overcast daylight produces smooth, luxury-brochure paint gradients.
+
+## Recommended Settings
+
+- **Aspect Ratio:** 9:16
+- **Duration:** 15s
+- **Camera Motion:** Locked tripod
+- **Testing Status:** Optimised but untested across Happy Wan, Seedance, and Kling.
+
+## Common Mistakes
+
+- Showing a readable license plate that garbles into random characters.
+- Filming beside a busy highway with rushing cars behind.
+- Trying to render tiny dashboard buttons behind the speaker's shoulder.
+
+## Improvement Tips
+
+- Reuse this exact overlook `@LOCATION_REFERENCE` for a "Car Design Hot Takes" series.
+- Add crisp interior-dial cutaway photos in post-production.
+
+## Research References
+
+- Observed Format: Automotive ergonomics & physical-button comeback reels on YouTube Shorts and TikTok (Researched 2026-12-30; original concept adapted for `@PERSON_REFERENCE`).
+
+## Quality Status
+
+Research status: Completed (trend pattern verified)
+Prompt status: Completed
+Model testing status: Optimised but untested

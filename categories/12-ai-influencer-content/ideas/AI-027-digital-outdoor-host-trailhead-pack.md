@@ -1,0 +1,140 @@
+# AI-027: The Digital Outdoor-Gear Host Trailhead Backpack Check
+
+Category: AI Influencer Content
+Subcategory: Outdoor & Adventure Personas
+Concept ID: AI-027
+Target Audience: Day hikers, weekend campers, and national-park travelers aged 20–48
+Recommended Platform: TikTok / Instagram Reels / YouTube Shorts (9:16)
+Duration: 15 seconds
+Difficulty: Beginner
+Format: Reference-to-Video / Image-to-Video
+Models:
+- Happy Wan
+- Seedance
+- Kling
+
+## Creative Idea
+
+A recurring AI outdoor-adventure influencer (`@PERSON_REFERENCE`) stands at a quiet, sunlit pine-forest trailhead overlook (`@LOCATION_REFERENCE`, calm air with zero wind-whipped branches or passing hikers), wearing breathable trail layers with the clean padded shoulder straps of a matte-slate 20L daypack (`@OUTFIT_REFERENCE`) resting comfortably on their shoulders, sharing a practical "stop packing 40 pounds for a 3-mile hike—carry these three safety essentials instead" trail rule.
+
+## Creative Objective
+
+Establish a credible, outdoorsy AI adventure-guide persona (`@PERSON_REFERENCE`) with crisp pack-strap realism and calm forest-overlook lighting.
+
+## Why This Concept Works
+
+Beginner hikers consistently overpack heavy gear and skip basic safety items. Wearing a fitted daypack cleanly on the shoulders while standing stationary at a sunlit trailhead delivers immediate trail authority without shaky hiking-selfie bounce.
+
+## Visual Hook
+
+At 0.5 seconds, `@PERSON_REFERENCE` hooks both thumbs lightly under their padded backpack shoulder straps once while leaning slightly in: *"If your shoulders ache twenty minutes into an easy day hike, you're packing way too much weight."*
+
+## Required References
+
+- `@PERSON_REFERENCE`: Outdoorsy, energetic character sheet of the AI trail guide.
+- `@VOICE_REFERENCE`: Upbeat, practical outdoor-guide voice sample.
+- `@OUTFIT_REFERENCE`: Soft rust-terracotta breathable trail fleece pullover with the padded charcoal shoulder straps of a fitted hiking daypack resting cleanly on the shoulders (buckle clipped across chest or straps neat).
+- `@LOCATION_REFERENCE`: Quiet sunlit mountain trailhead overlook with soft-focus pine trees and distant valley haze behind (still air, zero passing hikers).
+
+## Expected Production Requirements
+
+- 9:16 vertical frame (1080x1920)
+- Stationary standing delivery at trailhead (no walking-camera bounce)
+- Calm still pine background
+
+## Scene Breakdown
+
+- **Scene 1 (0–8s):** Medium chest-up shot at the trailhead (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` hooks both thumbs lightly under the backpack shoulder straps once and delivers the overpacking hook.
+- **Scene 2 (8–15s):** `@PERSON_REFERENCE` lowers their hands naturally and delivers the 3-essential ultralight payoff.
+
+## Main Production Prompt
+
+### A. Video Objective
+Grow `@PERSON_REFERENCE` as a practical AI outdoor-hiking mentor helping beginners pack smarter and lighter.
+
+### B. Visual Style
+Crisp, sunlit outdoor-adventure reel, 9:16 vertical framing, photorealistic fleece texture, padded ripstop backpack straps, and soft mountain-pine bokeh.
+
+### C. Subject Description & Acting Task
+`@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, standing upright at a quiet trailhead. Energetic, practical trail-guide expression. Both thumbs hook lightly under the padded backpack shoulder straps in the first 2 seconds, then hands relax naturally at the sides.
+
+### D. Environment, Physical Geography & Prop Continuity
+Quiet mountain trailhead overlook (`@LOCATION_REFERENCE`) with soft-focus pine trees and distant sunlit valley behind. Calm air with zero swaying branches, zero hikers walking past, zero dangling chest-strap ends.
+
+### E. Cinematography
+Eye-level 35mm equivalent lens on a locked tripod, shallow depth of field (f/2.5 equivalent) keeping `@PERSON_REFERENCE` sharp against serene pine bokeh.
+
+### F. Lighting
+Bright morning sunlight from camera-left (key light), open-sky bounce fill, crisp highlights along the fleece collar and backpack straps.
+
+### G. Motion, Physics & Action Timing
+- 0.0–2.0s: `@PERSON_REFERENCE` hooks both thumbs lightly under their backpack shoulder straps once while speaking the opening hook.
+- 2.0–10.0s: Hands drop naturally out of frame; `@PERSON_REFERENCE` speaks enthusiastically to camera with natural head nods.
+- 10.0–15.0s: Confident trail-guide smile and steady eye contact on the closing packing rule.
+
+### H. Audio
+Upbeat, practical guide voice in `@VOICE_REFERENCE`: *"If your shoulders ache twenty minutes into an easy day hike, you're packing way too much weight. Two liters of water, a rain shell, and a headlamp—nothing else."* Quiet forest ambience; no music.
+
+### I. Ending
+Final frame holds `@PERSON_REFERENCE` smiling confidently at center with the sunlit pine overlook softly blurred behind.
+
+### J. Negative Instructions & Continuity Lock
+Avoid facial identity drift, backpack straps slipping or multiplying, pine branches whipping in wind, hikers spawning behind the head, or lip-sync drift.
+
+## Happy Wan Prompt
+
+[Subject & References]: `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` with fitted charcoal daypack straps resting cleanly on their shoulders, standing at a quiet sunlit pine trailhead (`@LOCATION_REFERENCE`).
+[Action & Timing]: Locked 9:16 35mm outdoor shot. In the first 2 seconds, `@PERSON_REFERENCE` hooks both thumbs lightly under the backpack shoulder straps once, then lowers their hands and speaks enthusiastically to camera.
+[Environment & Lighting]: Calm soft-focus pine trees and distant sunlit valley behind (still air, zero hikers), bright morning daylight from camera-left.
+[Audio & Style]: Photorealistic outdoor-guide reel, upbeat voice in `@VOICE_REFERENCE`, no music.
+[Constraints]: Strict facial identity lock to `@PERSON_REFERENCE`, neat symmetrical shoulder straps, still background trees, clean five-finger anatomy.
+
+## Seedance Prompt
+
+9:16 vertical AI outdoor-guide reel of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) at a sunlit pine trailhead (`@LOCATION_REFERENCE`).
+Shot 1 (0–8s): Locked 35mm framing, bright morning sunlight from left. `@PERSON_REFERENCE` hooks both thumbs lightly under their backpack straps once and speaks in `@VOICE_REFERENCE`: "If your shoulders ache twenty minutes into an easy day hike, you're packing way too much weight."
+Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` lowers their hands naturally and finishes: "Two liters of water, a rain shell, and a headlamp—nothing else." Locked identity, still pines, accurate lip-sync.
+
+## Kling Prompt
+
+Photorealistic 9:16 outdoor-adventure creator video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` at a quiet sunlit pine trailhead (`@LOCATION_REFERENCE`). Locked 35mm tripod framing with creamy bokeh over still pine trees behind. `@PERSON_REFERENCE` hooks both thumbs lightly under their backpack straps at the start, then drops their hands smoothly while speaking enthusiastically to camera with accurate lip-sync. Morning sunlight from camera-left keeps skin tones, fleece, and pack straps crisp. Keep facial identity locked, background still, and hand anatomy natural.
+
+## How to Generate
+
+1. Prepare `@PERSON_REFERENCE` character sheet, `@OUTFIT_REFERENCE` (fleece + fitted backpack straps), `@LOCATION_REFERENCE` (still pine trailhead), and `@VOICE_REFERENCE`.
+2. Stand stationary rather than walking along the trail while talking—walking camera bounce degrades lip-sync and smears background trees.
+3. Keep chest/waist strap tails neatly tucked so thin nylon ribbons don't flutter.
+4. Generate as a 15s clip or two 7.5s clips via `@PREVIOUS_SCENE_LAST_FRAME`.
+
+## Prompt Engineering Breakdown
+
+- **Formula:** `[TRAIL GUIDE PERSONA] + [STRAPS-HOOK GESTURE] + [CALM PINE TRAILHEAD] + [35MM F/2.5] + [MORNING SUN KEY] + [3-ITEM PACK RULE] + [VOICE_REFERENCE] + [IDENTITY/STILL-TREE LOCK]`
+- **Why stationary at trailhead?** Gives full national-park immersion while keeping 100% temporal stability on the speaker's face.
+
+## Recommended Settings
+
+- **Aspect Ratio:** 9:16
+- **Duration:** 15s
+- **Camera Motion:** Locked tripod
+- **Testing Status:** Optimised but untested across Happy Wan, Seedance, and Kling.
+
+## Common Mistakes
+
+- Walking down a rocky trail while delivering talking-head dialogue.
+- Prompting strong mountain wind blowing pine needles and hair.
+- Letting loose nylon backpack straps dangle across the chest.
+
+## Improvement Tips
+
+- Reuse this exact overlook `@LOCATION_REFERENCE` for a "Trailhead Mistakes" series.
+- Overlay clean "WATER / SHELL / HEADLAMP" checklist text in editing.
+
+## Research References
+
+- Observed Format: Beginner day-hike overpacking & 3-essential reels on TikTok and YouTube Shorts (Researched 2026-12-30; original concept adapted for `@PERSON_REFERENCE`).
+
+## Quality Status
+
+Research status: Completed (trend pattern verified)
+Prompt status: Completed
+Model testing status: Optimised but untested
