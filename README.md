@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **1004** | 5,000 |
-| **Prompts Completed** | **1004** | 5,000 |
-| **Prompts Reviewed** | **1004** | 5,000 |
+| **Ideas Completed** | **1103** | 5,000 |
+| **Prompts Completed** | **1103** | 5,000 |
+| **Prompts Reviewed** | **1103** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -66,7 +66,7 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 04 | `FC` | [Fashion and Clothing Advertisements](categories/04-fashion-clothing/README.md) | 100 / 100 | 0 |
 | 05 | `LB` | [Luxury Brand Commercials](categories/05-luxury-brands/README.md) | 100 / 100 | 0 |
 | 06 | `BS` | [Beauty and Skincare Advertisements](categories/06-beauty-skincare/README.md) | 100 / 100 | 0 |
-| 07 | `FB` | [Food and Beverage Commercials](categories/07-food-beverage/README.md) | 1 / 100 | 0 |
+| 07 | `FB` | [Food and Beverage Commercials](categories/07-food-beverage/README.md) | 100 / 100 | 0 |
 | 08 | `RH` | [Restaurant and Hotel Promotions](categories/08-restaurant-hotel/README.md) | 0 / 100 | 0 |
 | 09 | `RE` | [Real Estate and Architecture Videos](categories/09-real-estate-architecture/README.md) | 0 / 100 | 0 |
 | 10 | `TT` | [Travel and Tourism Cinematics](categories/10-travel-tourism/README.md) | 1 / 100 | 0 |

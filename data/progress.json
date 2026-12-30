@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 1004,
-  "prompts_completed": 814,
+  "ideas_completed": 1103,
+  "prompts_completed": 913,
   "prompts_tested": 0,
   "categories": [
     {
@@ -65,7 +65,7 @@
       "slug": "07-food-beverage",
       "name": "Food and Beverage Commercials",
       "target": 100,
-      "completed": 1,
+      "completed": 100,
       "tested": 0
     },
     {
