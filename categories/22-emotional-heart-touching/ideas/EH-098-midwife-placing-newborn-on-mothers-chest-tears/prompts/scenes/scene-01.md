@@ -1,0 +1,27 @@
+# Scene 1 Universal Production Prompt (`0–7s`) — EH-098: First Breath Placement Mother's Chest Golden Hour
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. Father leans weeping softly beside pillow watching gentle placement onto mother's chest.
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (An exhausted radiant new mother opening arms wide in tearful awe as a swaddled newborn is placed gently onto her chest.) — Preserve exact likeness, wardrobe, hands, and natural motion throughout.
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Soft warm white hospital blanket.) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Softly dimmed warm birth suite bathed in gentle golden window light.) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Softly dimmed warm birth suite bathed in gentle golden window light.. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: Slow 50mm push-in from softly dimmed room onto glowing radiant mother's joyful tears.. Lighting: Soft warm 2700K golden window/lamp glow cradling mother, father, and swaddled infant..
+
+ACTION TIMING & SHOT LIST:
+0–7s — Father leans weeping softly beside pillow watching gentle placement onto mother's chest.
+END STATE: Clean, stable frame at 7s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Soft quiet newborn coo-cry settling instantly into peaceful stillness, happy whispered tears. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+graphic bloody medical gore, distorted baby anatomy, extra fingers, watermark
