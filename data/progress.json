@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 495,
-  "prompts_completed": 305,
+  "ideas_completed": 515,
+  "prompts_completed": 325,
   "prompts_tested": 0,
   "categories": [
     {
@@ -20,7 +20,7 @@
       "slug": "02-smartphone-electronics",
       "name": "Smartphone and Electronics Advertisements",
       "target": 100,
-      "completed": 0,
+      "completed": 11,
       "tested": 0
     },
     {
@@ -110,7 +110,7 @@
       "slug": "12-ai-influencer-content",
       "name": "AI Influencer Content",
       "target": 100,
-      "completed": 91,
+      "completed": 100,
       "tested": 0
     },
     {

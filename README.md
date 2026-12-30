@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **495** | 5,000 |
-| **Prompts Completed** | **495** | 5,000 |
-| **Prompts Reviewed** | **495** | 5,000 |
+| **Ideas Completed** | **515** | 5,000 |
+| **Prompts Completed** | **515** | 5,000 |
+| **Prompts Reviewed** | **515** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -61,7 +61,7 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | # | Code | Category | Completed | Tested |
 | :---: | :---: | :--- | :---: | :---: |
 | 01 | `PC` | [AI Product Commercials](categories/01-product-commercials/README.md) | 100 / 100 | 0 |
-| 02 | `SE` | [Smartphone and Electronics Advertisements](categories/02-smartphone-electronics/README.md) | 0 / 100 | 0 |
+| 02 | `SE` | [Smartphone and Electronics Advertisements](categories/02-smartphone-electronics/README.md) | 11 / 100 | 0 |
 | 03 | `AV` | [Automobile and Vehicle Commercials](categories/03-automobile-commercials/README.md) | 0 / 100 | 0 |
 | 04 | `FC` | [Fashion and Clothing Advertisements](categories/04-fashion-clothing/README.md) | 0 / 100 | 0 |
 | 05 | `LB` | [Luxury Brand Commercials](categories/05-luxury-brands/README.md) | 0 / 100 | 0 |
@@ -71,7 +71,7 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 09 | `RE` | [Real Estate and Architecture Videos](categories/09-real-estate-architecture/README.md) | 0 / 100 | 0 |
 | 10 | `TT` | [Travel and Tourism Cinematics](categories/10-travel-tourism/README.md) | 1 / 100 | 0 |
 | 11 | `PB` | [Personal Branding Videos](categories/11-personal-branding/README.md) | 100 / 100 | 0 |
-| 12 | `AI` | [AI Influencer Content](categories/12-ai-influencer-content/README.md) | 91 / 100 | 0 |
+| 12 | `AI` | [AI Influencer Content](categories/12-ai-influencer-content/README.md) | 100 / 100 | 0 |
 | 13 | `UG` | [AI UGC Advertisements](categories/13-ai-ugc-advertisements/README.md) | 100 / 100 | 0 |
 | 14 | `FG` | [Fitness and Gym Promotions](categories/14-fitness-gym/README.md) | 0 / 100 | 0 |
 | 15 | `SP` | [Sports Commercials](categories/15-sports-commercials/README.md) | 0 / 100 | 0 |
