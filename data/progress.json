@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 1702,
-  "prompts_completed": 1512,
+  "ideas_completed": 1802,
+  "prompts_completed": 1612,
   "prompts_tested": 0,
   "categories": [
     {
@@ -155,7 +155,7 @@
       "slug": "17-ecommerce-product-videos",
       "name": "E-commerce Product Videos",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
