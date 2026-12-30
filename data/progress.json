@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 375,
-  "prompts_completed": 185,
+  "ideas_completed": 395,
+  "prompts_completed": 205,
   "prompts_tested": 0,
   "categories": [
     {
@@ -119,7 +119,7 @@
       "slug": "13-ai-ugc-advertisements",
       "name": "AI UGC Advertisements",
       "target": 100,
-      "completed": 53,
+      "completed": 73,
       "tested": 0
     },
     {
