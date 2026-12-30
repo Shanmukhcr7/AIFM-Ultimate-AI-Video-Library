@@ -1,52 +1,39 @@
-# Scene 1 Prompt (`0–8s`) — UG-099: The Compact Digital Luggage Scale Overweight-Fee UGC
+# Scene 1 Universal Production Prompt (`0–8s`) — UG-099: The Compact Digital Luggage Scale Overweight-Fee UGC
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft navy casual travel hoodie or crewneck.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, tidy minimalist bedroom with soft-focus matte wall behind (no messy open clothes piles).; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the compact ergonomic brushed-silver and matte-black digital hanging luggage scale showing a crisp `46.5 LB` LCD readout (strap tucked neatly behind).).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Bright minimalist bedroom (`@LOCATION_REFERENCE`) with soft-focus cream plaster wall behind. Zero dangling straps, zero messy suitcase clothes piles.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (Warm, relatable travel-creator portrait) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Soft navy casual travel hoodie or crewneck) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Bright, tidy minimalist bedroom with soft-focus matte wall behind (no messy open clothes piles)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (Clean studio photo of the compact ergonomic brushed-silver and matte-black digital hanging luggage scale showing a crisp `46.5 LB` LCD readout (strap tucked neatly behind)) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Crisp, practical travel-hack UGC, 9:16 vertical smartphone framing, photorealistic brushed aluminum, matte-black grip, and crisp backlit LCD screen textures. Camera/Optics: Eye-level smartphone tripod framing, 28mm equivalent lens, locked shot with gentle natural upper-body breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a window at camera-left (key light), soft wall bounce fill at camera-right, clean highlights along the brushed-silver housing of `@PRODUCT_REFERENCE`.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Bright minimalist bedroom (`@LOCATION_REFERENCE`) with soft-focus cream plaster wall behind. Zero dangling straps, zero messy suitcase clothes piles. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` horizontally at chest-right, tapping the outer bezel lightly once while delivering the airport-floor hook.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Crisp, practical travel-hack UGC, 9:16 vertical smartphone framing, photorealistic brushed aluminum, matte-black grip, and crisp backlit LCD screen textures. Cinematography: Eye-level smartphone tripod framing, 28mm equivalent lens, locked shot with gentle natural upper-body breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a window at camera-left (key light), soft wall bounce fill at camera-right, clean highlights along the brushed-silver housing of `@PRODUCT_REFERENCE`. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` horizontally at chest-right, tapping the outer bezel lightly once while delivering the airport-floor hook.
-- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the outer bezel of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–8s — Execute Scene 1 continuously.
+- 0.0–2.0s: `@PERSON_REFERENCE` taps the outer bezel of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
 - 2.0–10.0s: Right hand lowers out of frame; left hand holds `@PRODUCT_REFERENCE` rock-steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural head nods.
 - 10.0–15.0s: Confident smile and slight 2-inch lean forward on the closing line, keeping `@PRODUCT_REFERENCE` sharp and legible.
-- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling confidently at center with `@PRODUCT_REFERENCE` crisp, upright, and unobstructed at chest-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid hanging nylon strap or metal hook swinging loose below the hand, LCD digits flickering or scrambling, distorted fingers, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"Never repack your suitcase on the airport check-in floor again—keep this two-ounce scale in your front pocket. Weighs up to 110 pounds, zero surprise fees."* Quiet room tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"Never repack your suitcase on the airport check-in floor again—keep this two-ounce scale in your front pocket. Weighs up to 110 pounds, zero surprise fees."* Quiet room tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, standing in a bright minimalist bedroom (`@LOCATION_REFERENCE`) holding `@PRODUCT_REFERENCE` steadily at chest-right with its strap tucked neatly behind.
-[Action & Timing]: Static 9:16 eye-level smartphone shot. In the first 2 seconds, the creator taps the outer bezel of `@PRODUCT_REFERENCE` lightly once, then holds the compact digital luggage scale steady at chest-right while speaking warmly to camera.
-[Environment & Lighting]: Clean matte wall behind, bright morning window daylight from camera-left highlighting the brushed-silver housing against the navy top.
-[Audio & Style]: Photorealistic travel-hack UGC, clear dialogue in `@VOICE_REFERENCE`, no music.
-[Constraints]: Keep hanging strap tucked out of sight (no swinging hook), static LCD display, clean five-finger grip.
-
-### Seedance
-9:16 vertical travel-hack UGC of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in `@LOCATION_REFERENCE`, holding `@PRODUCT_REFERENCE` at chest-right.
-Shot 1 (0–8s): Stationary eye-level camera, bright morning daylight from left. `@PERSON_REFERENCE` taps the outer bezel of `@PRODUCT_REFERENCE` lightly once and speaks in `@VOICE_REFERENCE`: "Never repack your suitcase on the airport check-in floor again—keep this two-ounce scale in your front pocket."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right and finishes: "Weighs up to 110 pounds, zero surprise fees." Crisp brushed-silver body, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 smartphone UGC video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` in a sunlit minimalist bedroom (`@LOCATION_REFERENCE`). Stationary eye-level tripod framing. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steadily at chest-right with its strap tucked neatly behind, tapping the outer bezel lightly once at the start before holding it steady while speaking smoothly to camera. Morning window light from camera-left highlights the brushed-silver scale cleanly against the navy top. No dangling hook, static LCD readout, natural hand anatomy.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid hanging nylon strap or metal hook swinging loose below the hand, LCD digits flickering or scrambling, distorted fingers, or lip-sync drift

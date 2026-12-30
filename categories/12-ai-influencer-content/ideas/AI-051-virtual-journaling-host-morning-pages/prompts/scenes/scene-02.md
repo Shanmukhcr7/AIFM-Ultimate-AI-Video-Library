@@ -1,53 +1,40 @@
-# Scene 2 Prompt (`8–15s`) — AI-051: The Virtual Mindful-Journaling Host Morning-Pages Prompt
+# Scene 2 Universal Production Prompt (`8–15s`) — AI-051: The Virtual Mindful-Journaling Host Morning-Pages Prompt
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft cream-oatmeal ribbed knit sweater.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Serene sunlit living room armchair corner with soft sheer window curtains and warm morning daylight.; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of a closed sage-linen hardcover journal resting flat on a small oak table.).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 2 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Serene sunlit living room corner (`@LOCATION_REFERENCE`) with soft-focus sheer white window curtains behind. `@PRODUCT_REFERENCE` rests closed and stationary on a small oak side table at lower-right foreground. Zero phones, zero open pages.
+ACTIVE REFERENCES & PRIORITY:
+@node/1 (@PREVIOUS_SCENE_LAST_FRAME) = SCENE 1 END FRAME — Use this image as the direct visual continuity reference for the opening frame. Preserve the exact environment, lighting, camera axis, subject placement, and prop positions without resetting.
+@PERSON_REFERENCE = TALENT IDENTITY (Warm, serene character sheet of the AI mindfulness host) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Soft cream-oatmeal ribbed knit sweater) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Serene sunlit living room armchair corner with soft sheer window curtains and warm morning daylight) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (Clean studio photo of a closed sage-linen hardcover journal resting flat on a small oak table) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Serene, warm morning-wellness reel, 9:16 vertical framing, photorealistic sage-linen journal cover, cream knitwear, and soft sheer-curtain daylight. Camera/Optics: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` sharp against airy morning bokeh. Lighting: Soft, diffused morning sunlight glowing through sheer curtains at camera-left (key light), warm linen bounce fill at camera-right, gentle catchlights in the eyes.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Serene sunlit living room corner (`@LOCATION_REFERENCE`) with soft-focus sheer white window curtains behind. `@PRODUCT_REFERENCE` rests closed and stationary on a small oak side table at lower-right foreground. Zero phones, zero open pages. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` smiles warmly with calm eye contact and delivers the "brain-dump before notifications" payoff.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Serene, warm morning-wellness reel, 9:16 vertical framing, photorealistic sage-linen journal cover, cream knitwear, and soft sheer-curtain daylight. Cinematography: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` sharp against airy morning bokeh. Lighting: Soft, diffused morning sunlight glowing through sheer curtains at camera-left (key light), warm linen bounce fill at camera-right, gentle catchlights in the eyes. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` smiles warmly with calm eye contact and delivers the "brain-dump before notifications" payoff.
-- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` rests their left palm lightly on the closed sage-linen journal (`@PRODUCT_REFERENCE`) while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 2 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+8–15s — Execute Scene 2 continuously.
+- 0.0–2.5s: `@PERSON_REFERENCE` rests their left palm lightly on the closed sage-linen journal (`@PRODUCT_REFERENCE`) while speaking the opening hook.
 - 2.5–10.0s: Hand rests calmly; `@PERSON_REFERENCE` speaks gently and reassuringly to camera with calm head nods.
 - 10.0–15.0s: Peaceful, grounding smile and steady eye contact on the closing morning prompt.
-- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling peacefully at center with the closed sage-linen journal stationary at lower-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid facial identity drift, journal opening mid-sentence to reveal garbled handwriting, curtains billowing wildly, distorted fingers, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Calm, grounding voice in `@VOICE_REFERENCE`: *"If your brain feels noisy the second you wake up, write down three unfiltered sentences before you open a single app. Clear your head first, then start your day."* Quiet morning room tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Calm, grounding voice in `@VOICE_REFERENCE`: *"If your brain feels noisy the second you wake up, write down three unfiltered sentences before you open a single app. Clear your head first, then start your day."* Quiet morning room tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, seated in a sunlit morning armchair (`@LOCATION_REFERENCE`) beside a closed sage-linen journal (`@PRODUCT_REFERENCE`) resting flat at lower-right.
-[Action & Timing]: Locked 9:16 50mm portrait shot. In the first 2.5 seconds, `@PERSON_REFERENCE` rests one palm lightly on the closed journal, then speaks calmly and reassuringly to camera.
-[Environment & Lighting]: Soft-focus sheer white curtains behind, diffused morning window sunlight from camera-left.
-[Audio & Style]: Photorealistic mindfulness-journaling reel, calm grounding voice in `@VOICE_REFERENCE`, no music.
-[Constraints]: Strict facial identity lock to `@PERSON_REFERENCE`, journal stays closed and stationary, clean five-finger anatomy.
-
-### Seedance
-9:16 vertical AI mindfulness-journaling reel of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in a sunlit armchair (`@LOCATION_REFERENCE`), beside a closed journal (`@PRODUCT_REFERENCE`) at lower-right.
-Shot 1 (0–8s): Locked 50mm portrait framing, soft morning daylight from left. `@PERSON_REFERENCE` rests one palm lightly on the closed journal and speaks in `@VOICE_REFERENCE`: "If your brain feels noisy the second you wake up, write down three unfiltered sentences before you open a single app."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` smiles calmly and finishes: "Clear your head first, then start your day." Locked identity, serene light, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 mindfulness-journaling video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` in a sunlit morning armchair (`@LOCATION_REFERENCE`). A closed sage-linen journal (`@PRODUCT_REFERENCE`) rests flat at lower-right. Locked 50mm tripod framing, diffused morning light from camera-left. `@PERSON_REFERENCE` rests one palm lightly on the closed journal at the start, then speaks smoothly and calmly to camera with accurate lip-sync. Keep facial identity locked, journal closed, and hand anatomy natural.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid facial identity drift, journal opening mid-sentence to reveal garbled handwriting, curtains billowing wildly, distorted fingers, or lip-sync drift

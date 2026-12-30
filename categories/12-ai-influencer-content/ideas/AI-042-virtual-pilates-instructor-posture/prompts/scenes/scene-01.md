@@ -1,51 +1,38 @@
-# Scene 1 Prompt (`0–8s`) — AI-042: The Virtual Pilates Instructor Studio Reformer Posture Tip
+# Scene 1 Universal Production Prompt (`0–8s`) — AI-042: The Virtual Pilates Instructor Studio Reformer Posture Tip
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Fitted sage-green ribbed studio wrap top or long-sleeve athletic crop.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright sunlit boutique Pilates studio with warm oak floors, soft-focus cream walls, and a stationary maple-wood reformer machine blurred in the background (no mirrors behind head).; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Sunlit boutique Pilates studio (`@LOCATION_REFERENCE`) with warm cream walls and a stationary maple-wood reformer machine softly out of focus behind at frame-left. Zero mirrors behind the head, zero dangling reformer straps moving.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (Poised, athletic character sheet of the AI Pilates instructor) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Fitted sage-green ribbed studio wrap top or long-sleeve athletic crop) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Bright sunlit boutique Pilates studio with warm oak floors, soft-focus cream walls, and a stationary maple-wood reformer machine blurred in the background (no mirrors behind head)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Bright, airy boutique-wellness reel, 9:16 vertical framing, photorealistic ribbed studio activewear, warm maple wood, and soft sunlit plaster tones. Camera/Optics: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` sharp against serene studio bokeh. Lighting: Bright diffused morning daylight from tall studio windows at camera-left (key light), warm oak bounce fill at camera-right, clean eye catchlights.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Sunlit boutique Pilates studio (`@LOCATION_REFERENCE`) with warm cream walls and a stationary maple-wood reformer machine softly out of focus behind at frame-left. Zero mirrors behind the head, zero dangling reformer straps moving. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` lightly touches two fingers beneath their chin/collarbone once to show neutral neck alignment and delivers the neck-burn hook.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Bright, airy boutique-wellness reel, 9:16 vertical framing, photorealistic ribbed studio activewear, warm maple wood, and soft sunlit plaster tones. Cinematography: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` sharp against serene studio bokeh. Lighting: Bright diffused morning daylight from tall studio windows at camera-left (key light), warm oak bounce fill at camera-right, clean eye catchlights. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` lightly touches two fingers beneath their chin/collarbone once to show neutral neck alignment and delivers the neck-burn hook.
-- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` lightly places two fingers under their chin once to illustrate neutral neck spacing while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–8s — Execute Scene 1 continuously.
+- 0.0–2.0s: `@PERSON_REFERENCE` lightly places two fingers under their chin once to illustrate neutral neck spacing while speaking the opening hook.
 - 2.0–10.0s: Hand lowers gracefully out of frame; `@PERSON_REFERENCE` speaks calmly to camera with poised, open-shoulder posture.
 - 10.0–15.0s: Warm, encouraging instructor smile and steady eye contact on the closing cue.
-- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+END STATE: Final frame holds `@PERSON_REFERENCE` poised with tall alignment at center inside the sunlit Pilates studio.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid facial identity drift, studio mirrors behind the head creating duplicate faces, background reformer straps swinging, distorted fingers, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Calm, encouraging instructor voice in `@VOICE_REFERENCE`: *"If your neck burns more than your abs during core workouts, stop staring up at the ceiling. Imagine holding a peach gently under your chin—instant deep-core engagement."* Quiet studio tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Calm, encouraging instructor voice in `@VOICE_REFERENCE`: *"If your neck burns more than your abs during core workouts, stop staring up at the ceiling. Imagine holding a peach gently under your chin—instant deep-core engagement."* Quiet studio tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, standing tall in a bright sunlit boutique Pilates studio (`@LOCATION_REFERENCE`) with a stationary maple reformer softly out of focus behind.
-[Action & Timing]: Locked 9:16 50mm portrait shot. In the first 2 seconds, `@PERSON_REFERENCE` lightly places two fingers beneath their chin once to show neutral neck spacing, then lowers their hand and speaks calmly to camera.
-[Environment & Lighting]: Warm cream studio wall and stationary maple reformer bokeh behind (no mirror behind head), bright morning window daylight from camera-left.
-[Audio & Style]: Photorealistic Pilates-instructor reel, calm voice in `@VOICE_REFERENCE`, no music.
-[Constraints]: Strict facial identity lock to `@PERSON_REFERENCE`, stationary background equipment, clean five-finger anatomy.
-
-### Seedance
-9:16 vertical AI Pilates-instructor reel of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in a sunlit studio (`@LOCATION_REFERENCE`).
-Shot 1 (0–8s): Locked 50mm portrait framing, bright morning daylight from left. `@PERSON_REFERENCE` lightly places two fingers beneath their chin once and speaks in `@VOICE_REFERENCE`: "If your neck burns more than your abs during core workouts, stop staring up at the ceiling."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` lowers their hand gracefully with tall posture and finishes: "Imagine holding a peach gently under your chin—instant deep-core engagement." Locked identity, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 Pilates-instructor video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` in a bright sunlit boutique studio (`@LOCATION_REFERENCE`). Locked 50mm tripod framing with creamy bokeh over a stationary maple reformer behind. `@PERSON_REFERENCE` lightly places two fingers under their chin at the start to demonstrate neck alignment, then speaks smoothly and calmly to camera with accurate lip-sync. Morning daylight from camera-left keeps skin tones and sage activewear crisp. Keep facial identity locked, no mirror behind head, and hand anatomy natural.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid facial identity drift, studio mirrors behind the head creating duplicate faces, background reformer straps swinging, distorted fingers, or lip-sync drift

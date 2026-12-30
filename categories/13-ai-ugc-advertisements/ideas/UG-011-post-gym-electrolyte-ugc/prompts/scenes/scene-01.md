@@ -1,46 +1,38 @@
-# Scene 1 Prompt (`0–5s, 50mm`) — UG-011: Post-Gym Parking-Lot Electrolyte Bottle UGC
+# Scene 1 Universal Production Prompt (`0–5s, 50mm`) — UG-011: Post-Gym Parking-Lot Electrolyte Bottle UGC
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Clean matte charcoal or olive athletic crewneck tee.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit outdoor gym lot/sidewalk in morning light with blurred green trees and clean modern building facade behind.; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Sleek electrolyte stick-pack box or branded hydration shaker/bottle (front label facing lens).).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-- **Outdoor Gym Lot:** Sunlit modern fitness-studio exterior; blurred green trees and clean architectural wall 4m behind; `@PRODUCT_REFERENCE` held cleanly at chest-right.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`)) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Clean matte charcoal or olive athletic crewneck tee) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Sunlit outdoor gym lot/sidewalk in morning light with blurred green trees and clean modern building facade behind) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (Sleek electrolyte stick-pack box or branded hydration shaker/bottle (front label facing lens)) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Photorealistic bright morning outdoor UGC, crisp athletic daylight, clean natural skin texture (no dripping sweat blotches), sharp product label. Camera/Optics: - **Scene 1:** `50mm` spherical lens, `f/2.2`, chest-up framing, static tripod.
-- **Scene 2:** `65mm` spherical lens, `f/2.0`, punch-in keeping `@PRODUCT_REFERENCE` visible at chest-right. Lighting: Bright morning sunlight (`4800K`) from camera-left with clean open-sky bounce fill.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+- **Outdoor Gym Lot:** Sunlit modern fitness-studio exterior; blurred green trees and clean architectural wall 4m behind; `@PRODUCT_REFERENCE` held cleanly at chest-right. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (— Plain-Water Trap Hook:** Holds `@PRODUCT_REFERENCE` cleanly at chest-right in sunny morning air, speaks Line 1 hydration hook. `END STATE`: Product steady, `50mm` chest-up. - **Scene 2 (5–10s, 65mm) — Instant Recovery CTA:** Tighter `65mm` punch-in, bright energized smile, delivers Line 2 recovery payoff + CTA. `END STATE`: Fresh post-workout UGC portrait.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic bright morning outdoor UGC, crisp athletic daylight, clean natural skin texture (no dripping sweat blotches), sharp product label. Cinematography: - **Scene 1:** `50mm` spherical lens, `f/2.2`, chest-up framing, static tripod. - **Scene 2:** `65mm` spherical lens, `f/2.0`, punch-in keeping `@PRODUCT_REFERENCE` visible at chest-right. Lighting: Bright morning sunlight (`4800K`) from camera-left with clean open-sky bounce fill. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–5s, 50mm — SCENE 1 BEAT:** — Plain-Water Trap Hook:** Holds `@PRODUCT_REFERENCE` cleanly at chest-right in sunny morning air, speaks Line 1 hydration hook. `END STATE`: Product steady, `50mm` chest-up. - **Scene 2 (5–10s, 65mm) — Instant Recovery CTA:** Tighter `65mm` punch-in, bright energized smile, delivers Line 2 recovery payoff + CTA. `END STATE`: Fresh post-workout UGC portrait.
-- **MOTION PROGRESSION:** - `0.0–5.0s`: Holds `@PRODUCT_REFERENCE` steady at chest-right, speaks Line 1 plain-water trap hook crisply. `END STATE`: Product steady, `50mm` chest-up.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–5s, 50mm — Execute Scene 1 continuously.
+- `0.0–5.0s`: Holds `@PRODUCT_REFERENCE` steady at chest-right, speaks Line 1 plain-water trap hook crisply. `END STATE`: Product steady, `50mm` chest-up.
 - **HARD CUT (5.0s)** to Scene 2 (`65mm` punch-in): `5.0–10.0s`: Bright energized smile delivering Line 2 recovery CTA. `END STATE`: Fresh athletic UGC portrait.
-- **END STATE:** Clean, stable composition at `5s, 50mm` ready for final hold and clean post-production end-card placement.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling brightly beside `@PRODUCT_REFERENCE` in morning sunlight.
 
-**PHYSICS & CONTINUITY LOCK:**
-No identity drift, no grey studio backdrop bleed, no garbled label text on `@PRODUCT_REFERENCE`, no messy sweat blotches, no watermarks.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Raw production audio only: `@VOICE_REFERENCE` upbeat, energetic close-mic vocal, subtle quiet morning outdoor air (`-34 LUFS`), no background music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Raw production audio only: `@VOICE_REFERENCE` upbeat, energetic close-mic vocal, subtle quiet morning outdoor air (`-34 LUFS`), no background music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-Generate two 5-second reference-locked clips using `@PERSON_REFERENCE` (Do Not Inherit grey backdrop), `@OUTFIT_REFERENCE` (charcoal athletic crewneck tee), `@PRODUCT_REFERENCE` (electrolyte box or hydration bottle), and `@LOCATION_REFERENCE` (sunlit outdoor gym exterior with blurred trees 4m behind). Clip 1 (`50mm` chest-up): holds `@PRODUCT_REFERENCE` steady at chest-right speaking Line 1 hydration hook crisply. Clip 2 (`65mm` punch-in): bright energized smile speaking Line 2 recovery CTA. Natural blinks, quiet morning air.
-
-### Seedance
-2-shot 10-second hydration UGC ad (`2 x 5s`) with `@PERSON_REFERENCE`, `@OUTFIT_REFERENCE`, and `@PRODUCT_REFERENCE` outdoors `@LOCATION_REFERENCE`. Shot 1 (0–5s, `50mm`): Hydration hook, Line 1. Shot 2 (5–10s, `65mm` punch-in): Recovery CTA, Line 2. Sync `@VOICE_REFERENCE` cleanly.
-
-### Kling
-Generate 2 separate 5-second clips preserving `@PERSON_REFERENCE`, `@OUTFIT_REFERENCE`, and `@PRODUCT_REFERENCE` outdoors `@LOCATION_REFERENCE`. Clip 1 (`50mm`): Line 1. Clip 2 (`65mm`): Line 2. Crisp product label, zero music.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+No identity drift, no grey studio backdrop bleed, no garbled label text on `@PRODUCT_REFERENCE`, no messy sweat blotches, no watermarks

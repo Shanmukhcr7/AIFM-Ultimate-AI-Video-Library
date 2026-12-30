@@ -1,52 +1,39 @@
-# Scene 1 Prompt (`0–8s`) — UG-038: The Cold-Pressed Castor Oil Eyelash Serum Vanity UGC
+# Scene 1 Universal Production Prompt (`0–8s`) — UG-038: The Cold-Pressed Castor Oil Eyelash Serum Vanity UGC
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Softivory waffle-knit robe or lounge top.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, clutter-free tiled bathroom wall with soft morning window light (no mirror directly behind the subject's head).; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (High-res studio image of the slim amber-glass lash serum tube with brushed-gold cap and clean minimalist label.).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Bright, minimalist tiled bathroom (`@LOCATION_REFERENCE`) with matte warm-white tile behind the subject. Zero mirrors behind the head, zero cluttered countertop bottles.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (Close-mid natural daylight beauty portrait showing clear, healthy natural eyelashes) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Softivory waffle-knit robe or lounge top) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Bright, clutter-free tiled bathroom wall with soft morning window light (no mirror directly behind the subject's head)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (High-res studio image of the slim amber-glass lash serum tube with brushed-gold cap and clean minimalist label) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Natural beauty-creator UGC, 9:16 vertical smartphone framing, photorealistic skin pores, crisp natural eyelashes, warm amber glass and brushed-gold highlights. Camera/Optics: Eye-level smartphone tripod framing, 35mm equivalent portrait lens, crisp focus on `@PERSON_REFERENCE`'s eyes/lashes and `@PRODUCT_REFERENCE` at chest-right. Lighting: Soft diffused morning daylight from a frosted window at camera-left (key light), warm wall bounce fill at camera-right, crisp catchlights in the eyes and brushed-gold cap.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Bright, minimalist tiled bathroom (`@LOCATION_REFERENCE`) with matte warm-white tile behind the subject. Zero mirrors behind the head, zero cluttered countertop bottles. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` vertically at chest-right, tapping the brushed-gold cap once while delivering the harsh-ingredient hook.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Natural beauty-creator UGC, 9:16 vertical smartphone framing, photorealistic skin pores, crisp natural eyelashes, warm amber glass and brushed-gold highlights. Cinematography: Eye-level smartphone tripod framing, 35mm equivalent portrait lens, crisp focus on `@PERSON_REFERENCE`'s eyes/lashes and `@PRODUCT_REFERENCE` at chest-right. Lighting: Soft diffused morning daylight from a frosted window at camera-left (key light), warm wall bounce fill at camera-right, crisp catchlights in the eyes and brushed-gold cap. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` vertically at chest-right, tapping the brushed-gold cap once while delivering the harsh-ingredient hook.
-- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` lightly taps the brushed-gold cap of `@PRODUCT_REFERENCE` once with their left index finger while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–8s — Execute Scene 1 continuously.
+- 0.0–2.0s: `@PERSON_REFERENCE` lightly taps the brushed-gold cap of `@PRODUCT_REFERENCE` once with their left index finger while speaking the opening hook.
 - 2.0–10.0s: Left hand lowers out of frame; right hand holds `@PRODUCT_REFERENCE` steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural blinks and subtle head nods.
 - 10.0–15.0s: Gentle 10-degree wrist tilt toward the lens so the label reads clearly on the closing line.
-- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling softly with healthy natural lashes and `@PRODUCT_REFERENCE` crisp and upright at chest-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid unscrewing the wand or bringing a brush near the eyes, distorted fingers gripping the slim tube, morphed label text, mirror reflections behind the head, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If your lash serum is turning your eyelids purple, read the back of the bottle—then switch to this. Cold-pressed, zero synthetic hormones, zero sting."* Quiet room tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If your lash serum is turning your eyelids purple, read the back of the bottle—then switch to this. Cold-pressed, zero synthetic hormones, zero sting."* Quiet room tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` with healthy natural lashes in `@OUTFIT_REFERENCE`, standing in a sunlit tiled bathroom (`@LOCATION_REFERENCE`) holding `@PRODUCT_REFERENCE` upright at chest-right.
-[Action & Timing]: Static 9:16 eye-level smartphone shot. In the first 2 seconds, the creator taps the gold cap of `@PRODUCT_REFERENCE` lightly once, then holds the closed glass tube steady at chest-right while speaking warmly to camera.
-[Environment & Lighting]: Matte warm-white tile wall behind (no mirror behind head), soft morning window daylight from camera-left highlighting natural skin texture and amber glass.
-[Audio & Style]: Photorealistic beauty UGC, clear dialogue in `@VOICE_REFERENCE`, no music.
-[Constraints]: Keep `@PRODUCT_REFERENCE` capped and closed, clean label typography, natural blinking and five-finger grip.
-
-### Seedance
-9:16 vertical clean-beauty UGC of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in `@LOCATION_REFERENCE`, holding `@PRODUCT_REFERENCE` upright at chest-right.
-Shot 1 (0–8s): Stationary eye-level 35mm framing, soft morning daylight from left. `@PERSON_REFERENCE` taps the brushed-gold cap of `@PRODUCT_REFERENCE` lightly once and speaks in `@VOICE_REFERENCE`: "If your lash serum is turning your eyelids purple, read the back of the bottle—then switch to this."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` tilts `@PRODUCT_REFERENCE` 10 degrees toward the lens so the label stays crisp while finishing: "Cold-pressed, zero synthetic hormones, zero sting." Natural skin pores, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 smartphone beauty UGC of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` in a sunlit modern bathroom (`@LOCATION_REFERENCE`). Stationary eye-level tripod framing. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` upright by the lower glass body at chest-right, tapping the gold cap lightly once at the start before speaking smoothly to camera with natural blinks and accurate lip-sync. Soft window daylight from camera-left keeps skin texture, natural lashes, and amber-glass bottle crisp. No mirror behind head, bottle kept closed, clean hand anatomy.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid unscrewing the wand or bringing a brush near the eyes, distorted fingers gripping the slim tube, morphed label text, mirror reflections behind the head, or lip-sync drift

@@ -1,52 +1,39 @@
-# Scene 1 Prompt (`0–8s`) — UG-056: The Magnetic Fridge Dry-Erase Meal Planner Kitchen UGC
+# Scene 1 Universal Production Prompt (`0–8s`) — UG-056: The Magnetic Fridge Dry-Erase Meal Planner Kitchen UGC
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft heather-sage crewneck sweater.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright modern kitchen with soft-focus matte cabinets behind (avoid cluttered fridge magnets in background).; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the sleek clear-acrylic magnetic weekly meal planner board with subtle gold/black corner magnets and clean "MON–SUN" column grid.).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Bright, uncluttered modern kitchen (`@LOCATION_REFERENCE`) with soft-focus matte cream cabinets behind. Zero messy fridge magnets, sticky notes, or cluttered counters.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (Warm, organized parent/home-creator portrait) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Soft heather-sage crewneck sweater) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Bright modern kitchen with soft-focus matte cabinets behind (avoid cluttered fridge magnets in background)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (Clean studio photo of the sleek clear-acrylic magnetic weekly meal planner board with subtle gold/black corner magnets and clean "MON–SUN" column grid) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Bright, organized family-kitchen UGC, 9:16 vertical smartphone framing, photorealistic crystal-clear cast acrylic edges and warm kitchen tones. Camera/Optics: Eye-level smartphone tripod framing, 28mm equivalent lens, locked shot with gentle natural upper-body breathing, crisp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a kitchen window at camera-left (key light), crisp specular highlight along the beveled acrylic edge of `@PRODUCT_REFERENCE`, soft wall bounce fill.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Bright, uncluttered modern kitchen (`@LOCATION_REFERENCE`) with soft-focus matte cream cabinets behind. Zero messy fridge magnets, sticky notes, or cluttered counters. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` upright by its lower outer corner at chest-right, tapping the top corner lightly once while delivering the 5 PM dinner hook.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Bright, organized family-kitchen UGC, 9:16 vertical smartphone framing, photorealistic crystal-clear cast acrylic edges and warm kitchen tones. Cinematography: Eye-level smartphone tripod framing, 28mm equivalent lens, locked shot with gentle natural upper-body breathing, crisp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a kitchen window at camera-left (key light), crisp specular highlight along the beveled acrylic edge of `@PRODUCT_REFERENCE`, soft wall bounce fill. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` upright by its lower outer corner at chest-right, tapping the top corner lightly once while delivering the 5 PM dinner hook.
-- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the upper corner edge of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–8s — Execute Scene 1 continuously.
+- 0.0–2.0s: `@PERSON_REFERENCE` taps the upper corner edge of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
 - 2.0–10.0s: Right hand lowers out of frame; left hand holds `@PRODUCT_REFERENCE` rock-steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural head nods.
 - 10.0–15.0s: Warm smile and slight 2-inch lean forward on the closing line, keeping `@PRODUCT_REFERENCE` crisp and steady.
-- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling warmly at center with `@PRODUCT_REFERENCE` sharp, upright, and unobstructed at chest-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid garbled AI handwriting spawning on the clear board, acrylic rectangle bending, corner magnets detaching, distorted fingers gripping the edge, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If 5 PM rolls around every day and nobody knows what's for dinner, put this right on your fridge. Five minutes on Sunday, zero ghosting stains, and way less takeout."* Quiet kitchen ambience; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If 5 PM rolls around every day and nobody knows what's for dinner, put this right on your fridge. Five minutes on Sunday, zero ghosting stains, and way less takeout."* Quiet kitchen ambience; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` in `@OUTFIT_REFERENCE`, standing in a bright uncluttered kitchen (`@LOCATION_REFERENCE`) holding `@PRODUCT_REFERENCE` upright by its lower edge at chest-right.
-[Action & Timing]: Static 9:16 eye-level smartphone shot. In the first 2 seconds, the creator taps the upper corner edge of `@PRODUCT_REFERENCE` lightly once, then holds the clear acrylic board steady at chest-right while speaking warmly to camera.
-[Environment & Lighting]: Soft-focus matte cream kitchen cabinets behind, bright morning window daylight from camera-left catching the beveled acrylic edge.
-[Audio & Style]: Photorealistic home-organization UGC, clear dialogue in `@VOICE_REFERENCE`, no music.
-[Constraints]: Keep `@PRODUCT_REFERENCE` rigid and rectangular with clean blank/minimal grid lines (no messy handwriting), clean five-finger grip.
-
-### Seedance
-9:16 vertical home-organization UGC of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in `@LOCATION_REFERENCE`, holding `@PRODUCT_REFERENCE` upright at chest-right.
-Shot 1 (0–8s): Stationary eye-level camera, bright morning daylight from left. `@PERSON_REFERENCE` taps the upper corner of `@PRODUCT_REFERENCE` lightly once and speaks in `@VOICE_REFERENCE`: "If 5 PM rolls around every day and nobody knows what's for dinner, put this right on your fridge."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right and finishes: "Five minutes on Sunday, zero ghosting stains, and way less takeout." Crisp acrylic edges, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 smartphone UGC video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` in a sunlit modern kitchen (`@LOCATION_REFERENCE`). Stationary eye-level tripod framing. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` upright by its lower edge at chest-right, tapping the upper corner lightly once at the start before holding the clear acrylic planner steady while speaking smoothly to camera. Bright window daylight from camera-left catches the beveled acrylic edges cleanly. Keep board rigid, grid clean without garbled handwriting, and hand anatomy accurate.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid garbled AI handwriting spawning on the clear board, acrylic rectangle bending, corner magnets detaching, distorted fingers gripping the edge, or lip-sync drift

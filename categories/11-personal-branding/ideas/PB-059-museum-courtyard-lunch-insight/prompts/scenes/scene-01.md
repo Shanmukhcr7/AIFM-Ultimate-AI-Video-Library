@@ -1,45 +1,38 @@
-# Scene 1 Prompt (`0–5s`) — PB-059: Quiet Museum Courtyard Lunch-Break Insight
+# Scene 1 Universal Production Prompt (`0–5s`) — PB-059: Quiet Museum Courtyard Lunch-Break Insight
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Smart-casual sage-grey linen overshirt over crisp white tee.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Quiet sunlit limestone museum courtyard with green olive/cypress trees blurred 3m behind.; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-- **Limestone Courtyard:** Quiet sunlit museum garden courtyard; warm stone arches and olive trees blurred 3m behind.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`)) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Smart-casual sage-grey linen overshirt over crisp white tee) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Quiet sunlit limestone museum courtyard with green olive/cypress trees blurred 3m behind) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Photorealistic sunny courtyard editorial, warm limestone cream, soft sage and olive greens, crisp `f/2.0` depth. Camera/Optics: `65mm` spherical lens, `f/2.0`, rock-steady chest-up framing across all three beats, static tripod. Lighting: Smooth open-portico shade (`5200K`) on face, warm sunlit limestone bounce (`4400K`) behind.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+- **Limestone Courtyard:** Quiet sunlit museum garden courtyard; warm stone arches and olive trees blurred 3m behind. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (— Midday Hook:** Seated relaxed in sunlit stone courtyard, speaks Line 1 noon-habit hook. `END STATE`: Calm eye contact, `65mm` chest-up. - **Scene 2 (5–10s) — Why Grinding Backfires:** Subtle knowing nod, delivers Line 2 contrast. `END STATE`: Relaxed shoulders. - **Scene 3 (10–15s) — Simple Takeaway:** Warm encouraging smile, delivers Line 3 takeaway CTA. `END STATE`: Refreshed midday portrait.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic sunny courtyard editorial, warm limestone cream, soft sage and olive greens, crisp `f/2.0` depth. Cinematography: `65mm` spherical lens, `f/2.0`, rock-steady chest-up framing across all three beats, static tripod. Lighting: Smooth open-portico shade (`5200K`) on face, warm sunlit limestone bounce (`4400K`) behind. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–5s — SCENE 1 BEAT:** — Midday Hook:** Seated relaxed in sunlit stone courtyard, speaks Line 1 noon-habit hook. `END STATE`: Calm eye contact, `65mm` chest-up. - **Scene 2 (5–10s) — Why Grinding Backfires:** Subtle knowing nod, delivers Line 2 contrast. `END STATE`: Relaxed shoulders. - **Scene 3 (10–15s) — Simple Takeaway:** Warm encouraging smile, delivers Line 3 takeaway CTA. `END STATE`: Refreshed midday portrait.
-- **MOTION PROGRESSION:** - `0.0–5.0s`: Relaxed posture, speaks Line 1 noon-habit hook. `END STATE`: Calm eye contact, `65mm` chest-up.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–5s — Execute Scene 1 continuously.
+- `0.0–5.0s`: Relaxed posture, speaks Line 1 noon-habit hook. `END STATE`: Calm eye contact, `65mm` chest-up.
 - `5.0–10.0s`: Subtle knowing nod speaking Line 2 contrast. `END STATE`: Relaxed shoulders.
 - `10.0–15.0s`: Warm encouraging smile delivering Line 3 takeaway CTA. `END STATE`: Refreshed midday portrait.
-- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling warmly in open courtyard shade with sunlit stone behind.
 
-**PHYSICS & CONTINUITY LOCK:**
-No identity drift, no grey studio backdrop bleed, no harsh overhead raccoon-eye shadows, no watermarks.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Raw production audio only: `@VOICE_REFERENCE` calm, refreshed close-mic vocal, very subtle distant courtyard birdsong (`-34 LUFS`), no background music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Raw production audio only: `@VOICE_REFERENCE` calm, refreshed close-mic vocal, very subtle distant courtyard birdsong (`-34 LUFS`), no background music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-Generate three 5-second reference-locked clips using `@PERSON_REFERENCE` (Do Not Inherit grey backdrop), `@OUTFIT_REFERENCE` (sage-grey linen overshirt over white tee), and `@LOCATION_REFERENCE` (quiet sunlit limestone museum courtyard with speaker in smooth open shade and sunlit stone arches and olive trees 3m behind). Keep `65mm` chest-up framing identical. Clip 1: relaxed posture speaking Line 1 noon hook. Clip 2: subtle knowing nod speaking Line 2. Clip 3: warm encouraging smile speaking Line 3 CTA. Natural blinks, quiet courtyard birdsong.
-
-### Seedance
-Multi-shot 15-second courtyard insight (`3 x 5s`) with `@PERSON_REFERENCE` and `@OUTFIT_REFERENCE` in limestone courtyard `@LOCATION_REFERENCE`. Lock `65mm f/2.0` chest-up framing. Shot 1 (0–5s): Hook. Shot 2 (5–10s): Contrast. Shot 3 (10–15s): Takeaway CTA. Sync `@VOICE_REFERENCE` cleanly.
-
-### Kling
-Generate 3 separate 5-second clips preserving `@PERSON_REFERENCE` and `@OUTFIT_REFERENCE` in sunlit courtyard `@LOCATION_REFERENCE`. Maintain `65mm` chest-up crop. Clips 1–3: calm, refreshed 15s midday insight, smooth shade on face, zero music.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+No identity drift, no grey studio backdrop bleed, no harsh overhead raccoon-eye shadows, no watermarks

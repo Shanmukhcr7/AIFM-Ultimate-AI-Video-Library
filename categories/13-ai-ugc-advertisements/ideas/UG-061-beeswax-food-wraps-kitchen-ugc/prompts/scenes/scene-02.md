@@ -1,53 +1,40 @@
-# Scene 2 Prompt (`8–15s`) — UG-061: The Reusable Beeswax Food Wraps Zero-Plastic-Wrap UGC
+# Scene 2 Universal Production Prompt (`8–15s`) — UG-061: The Reusable Beeswax Food Wraps Zero-Plastic-Wrap UGC
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft chambray-blue linen shirt with rolled sleeves.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, tidy kitchen with pale quartz counter and warm wood shelving softly blurred behind.; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of a crisp white ceramic bowl neatly sealed with a vibrant botanical-print reusable beeswax food wrap molded cleanly over the rim.).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 2 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Bright modern kitchen (`@LOCATION_REFERENCE`) with soft-focus pale tile backsplash behind. `@PRODUCT_REFERENCE` rests completely stationary at foreground-right, neatly molded tight around the white ceramic bowl rim. Zero loose scraps or messy dishes.
+ACTIVE REFERENCES & PRIORITY:
+@node/1 (@PREVIOUS_SCENE_LAST_FRAME) = SCENE 1 END FRAME — Use this image as the direct visual continuity reference for the opening frame. Preserve the exact environment, lighting, camera axis, subject placement, and prop positions without resetting.
+@PERSON_REFERENCE = TALENT IDENTITY (Warm, relatable home-cook portrait) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Soft chambray-blue linen shirt with rolled sleeves) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Bright, tidy kitchen with pale quartz counter and warm wood shelving softly blurred behind) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (Clean studio photo of a crisp white ceramic bowl neatly sealed with a vibrant botanical-print reusable beeswax food wrap molded cleanly over the rim) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Warm, inviting eco-kitchen UGC, 9:16 vertical smartphone framing, photorealistic natural beeswax-coated cotton sheen and crisp botanical print, bright morning daylight. Camera/Optics: Eye-level smartphone tripod shot angled slightly across the counter, 28mm equivalent lens, locked shot keeping both `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` crisp. Lighting: Bright morning daylight from a kitchen window at camera-left (key light), subtle warm wax sheen along the molded rim of `@PRODUCT_REFERENCE`, soft wall bounce fill.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Bright modern kitchen (`@LOCATION_REFERENCE`) with soft-focus pale tile backsplash behind. `@PRODUCT_REFERENCE` rests completely stationary at foreground-right, neatly molded tight around the white ceramic bowl rim. Zero loose scraps or messy dishes. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` rests one hand lightly on the quartz counter beside the covered bowl and delivers the cold-water-rinse, year-long-reuse payoff.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Warm, inviting eco-kitchen UGC, 9:16 vertical smartphone framing, photorealistic natural beeswax-coated cotton sheen and crisp botanical print, bright morning daylight. Cinematography: Eye-level smartphone tripod shot angled slightly across the counter, 28mm equivalent lens, locked shot keeping both `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` crisp. Lighting: Bright morning daylight from a kitchen window at camera-left (key light), subtle warm wax sheen along the molded rim of `@PRODUCT_REFERENCE`, soft wall bounce fill. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` rests one hand lightly on the quartz counter beside the covered bowl and delivers the cold-water-rinse, year-long-reuse payoff.
-- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` lightly traces two fingertips once along the sealed outer rim of `@PRODUCT_REFERENCE` while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 2 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+8–15s — Execute Scene 2 continuously.
+- 0.0–2.0s: `@PERSON_REFERENCE` lightly traces two fingertips once along the sealed outer rim of `@PRODUCT_REFERENCE` while speaking the opening hook.
 - 2.0–10.0s: Left hand rests calmly on the quartz counter beside the bowl; `@PERSON_REFERENCE` speaks directly to camera with natural head nods.
 - 10.0–15.0s: Warm confident smile and slight nod toward `@PRODUCT_REFERENCE` on the closing line.
-- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling warmly at center-left with `@PRODUCT_REFERENCE` crisp, tightly sealed over the ceramic bowl, and stationary at foreground-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid beeswax wrap lifting or flapping off the bowl, botanical print pattern shifting mid-clip, bowl sliding on the counter, distorted fingers, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If you're done fighting sticky rolls of plastic wrap that cling to everything except the bowl, switch to beeswax. Warmth of your hands seals it tight, rinses cold, lasts a year."* Quiet kitchen tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If you're done fighting sticky rolls of plastic wrap that cling to everything except the bowl, switch to beeswax. Warmth of your hands seals it tight, rinses cold, lasts a year."* Quiet kitchen tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` in `@OUTFIT_REFERENCE`, standing behind a clean white quartz kitchen counter (`@LOCATION_REFERENCE`) beside `@PRODUCT_REFERENCE` neatly sealed over a stationary ceramic bowl at foreground-right.
-[Action & Timing]: Static 9:16 eye-level smartphone shot. In the first 2 seconds, the creator glides two fingertips lightly once around the molded edge of `@PRODUCT_REFERENCE`, then rests their hand on the counter beside the bowl while speaking warmly to camera.
-[Environment & Lighting]: Soft-focus pale kitchen backsplash behind, bright morning window daylight from camera-left highlighting the beeswax-coated cotton sheen.
-[Audio & Style]: Photorealistic eco-kitchen UGC, clear dialogue in `@VOICE_REFERENCE`, no music.
-[Constraints]: Keep `@PRODUCT_REFERENCE` tightly sealed and stationary on the bowl, stable botanical print, clean five-finger anatomy.
-
-### Seedance
-9:16 vertical eco-kitchen UGC of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in `@LOCATION_REFERENCE`, standing beside `@PRODUCT_REFERENCE` molded stationary over a ceramic bowl at foreground-right.
-Shot 1 (0–8s): Stationary eye-level camera, bright morning daylight from left. `@PERSON_REFERENCE` smooths two fingertips lightly along the rim of `@PRODUCT_REFERENCE` once and speaks in `@VOICE_REFERENCE`: "If you're done fighting sticky rolls of plastic wrap that cling to everything except the bowl, switch to beeswax."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` rests one hand calmly on the counter beside the bowl and finishes: "Warmth of your hands seals it tight, rinses cold, lasts a year." Crisp botanical wrap texture, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 smartphone UGC video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` behind a sunlit white quartz kitchen counter (`@LOCATION_REFERENCE`). `@PRODUCT_REFERENCE` sits stationary at foreground-right, neatly molded tight over a white ceramic bowl. Stationary eye-level tripod framing, bright morning daylight from camera-left. `@PERSON_REFERENCE` lightly traces the sealed edge once at the start, then rests their hand on the counter while speaking smoothly to camera with accurate lip-sync. Keep wrap sealed tight, print consistent, and hand anatomy natural.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid beeswax wrap lifting or flapping off the bowl, botanical print pattern shifting mid-clip, bowl sliding on the counter, distorted fingers, or lip-sync drift

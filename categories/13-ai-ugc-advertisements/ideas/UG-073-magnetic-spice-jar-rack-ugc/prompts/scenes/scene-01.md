@@ -1,52 +1,39 @@
-# Scene 1 Prompt (`0–8s`) — UG-073: The Magnetic Spice Jar Rack Fridge-Side Space-Saver UGC
+# Scene 1 Universal Production Prompt (`0–8s`) — UG-073: The Magnetic Spice Jar Rack Fridge-Side Space-Saver UGC
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft oat-linen short-sleeve button-down.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright apartment kitchen with pale subway-tile wall behind (zero cluttered counters or messy fridge doors).; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the matte-black powder-coated steel magnetic spice rack shelf with raised front guard rail.).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Bright, uncluttered apartment kitchen (`@LOCATION_REFERENCE`) with soft-focus pale subway tile behind. Zero messy dishes, zero cluttered fridge magnets.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (Warm, practical apartment-cook portrait) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Soft oat-linen short-sleeve button-down) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Bright apartment kitchen with pale subway-tile wall behind (zero cluttered counters or messy fridge doors)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (Clean studio photo of the matte-black powder-coated steel magnetic spice rack shelf with raised front guard rail) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Bright, practical apartment-kitchen UGC, 9:16 vertical smartphone framing, photorealistic matte powder-coated steel texture and clean pale kitchen tones. Camera/Optics: Eye-level smartphone tripod framing, 28mm equivalent lens, locked shot with gentle natural upper-body breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a kitchen window at camera-left (key light), soft wall bounce fill at camera-right, crisp specular edge highlight along the matte-black steel rail of `@PRODUCT_REFERENCE`.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Bright, uncluttered apartment kitchen (`@LOCATION_REFERENCE`) with soft-focus pale subway tile behind. Zero messy dishes, zero cluttered fridge magnets. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` cleanly by its bottom edge at chest-right, tapping the front guard rail lightly once while delivering the tiny-kitchen hook.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Bright, practical apartment-kitchen UGC, 9:16 vertical smartphone framing, photorealistic matte powder-coated steel texture and clean pale kitchen tones. Cinematography: Eye-level smartphone tripod framing, 28mm equivalent lens, locked shot with gentle natural upper-body breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a kitchen window at camera-left (key light), soft wall bounce fill at camera-right, crisp specular edge highlight along the matte-black steel rail of `@PRODUCT_REFERENCE`. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` cleanly by its bottom edge at chest-right, tapping the front guard rail lightly once while delivering the tiny-kitchen hook.
-- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the front steel guard rail of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–8s — Execute Scene 1 continuously.
+- 0.0–2.0s: `@PERSON_REFERENCE` taps the front steel guard rail of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
 - 2.0–10.0s: Right hand lowers out of frame; left hand holds `@PRODUCT_REFERENCE` rock-steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural head nods.
 - 10.0–15.0s: Confident smile and slight 2-inch lean forward on the closing line, keeping `@PRODUCT_REFERENCE` sharp and legible.
-- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling warmly at center with `@PRODUCT_REFERENCE` crisp, rectangular, and unobstructed at chest-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid steel shelf bending or warping, loose spice jars falling off mid-clip, distorted fingers under the shelf base, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If your apartment kitchen has zero counter space and your spice drawer won't even close, stick this on the side of your fridge. Holds ten pounds, zero drilling."* Quiet kitchen tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If your apartment kitchen has zero counter space and your spice drawer won't even close, stick this on the side of your fridge. Holds ten pounds, zero drilling."* Quiet kitchen tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` in `@OUTFIT_REFERENCE`, standing in a bright uncluttered apartment kitchen (`@LOCATION_REFERENCE`) holding `@PRODUCT_REFERENCE` steady by its flat base at chest-right.
-[Action & Timing]: Static 9:16 eye-level smartphone shot. In the first 2 seconds, the creator taps the front steel guard rail of `@PRODUCT_REFERENCE` lightly once, then holds the matte-black shelf steady at chest-right while speaking warmly to camera.
-[Environment & Lighting]: Soft-focus pale tile wall behind, bright morning window daylight from camera-left highlighting the matte-black steel edges against the light linen shirt.
-[Audio & Style]: Photorealistic small-kitchen UGC, clear dialogue in `@VOICE_REFERENCE`, no music.
-[Constraints]: Keep `@PRODUCT_REFERENCE` empty, rigid, and rectangular, clean five-finger support under the base.
-
-### Seedance
-9:16 vertical apartment-kitchen UGC of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in `@LOCATION_REFERENCE`, holding `@PRODUCT_REFERENCE` steady at chest-right.
-Shot 1 (0–8s): Stationary eye-level camera, bright morning daylight from left. `@PERSON_REFERENCE` taps the front guard rail of `@PRODUCT_REFERENCE` lightly once and speaks in `@VOICE_REFERENCE`: "If your apartment kitchen has zero counter space and your spice drawer won't even close, stick this on the side of your fridge."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right and finishes: "Holds ten pounds, zero drilling." Crisp steel geometry, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 smartphone UGC video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` in a sunlit apartment kitchen (`@LOCATION_REFERENCE`). Stationary eye-level tripod framing. `@PERSON_REFERENCE` supports the empty `@PRODUCT_REFERENCE` steadily at chest-right, tapping the front steel rail lightly once at the start before holding it steady while speaking smoothly to camera. Bright window light from camera-left highlights the matte-black powder-coated steel cleanly against the light linen shirt. Keep shelf rigid and hand anatomy accurate.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid steel shelf bending or warping, loose spice jars falling off mid-clip, distorted fingers under the shelf base, or lip-sync drift

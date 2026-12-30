@@ -1,53 +1,40 @@
-# Scene 2 Prompt (`8–15s`) — AI-009: The Virtual Culinary Creator Farmers-Market Tote Showcase
+# Scene 2 Universal Production Prompt (`8–15s`) — AI-009: The Virtual Culinary Creator Farmers-Market Tote Showcase
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft olive-green linen apron over a crisp white tee.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, sunlit home kitchen island with warm wood counter and soft-focus pale tile backsplash behind.; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of a structured cream canvas farmers-market tote bag with crisp fresh lemons and basil leaves resting neatly inside, standing upright on a counter.).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 2 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Sunlit home kitchen (`@LOCATION_REFERENCE`) with soft-focus pale subway tile behind. `@PRODUCT_REFERENCE` sits completely stationary and upright on the counter at foreground-right. Zero knives, active stoves, or messy cutting boards.
+ACTIVE REFERENCES & PRIORITY:
+@node/1 (@PREVIOUS_SCENE_LAST_FRAME) = SCENE 1 END FRAME — Use this image as the direct visual continuity reference for the opening frame. Preserve the exact environment, lighting, camera axis, subject placement, and prop positions without resetting.
+@PERSON_REFERENCE = TALENT IDENTITY (Warm, charismatic home-chef character sheet) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Soft olive-green linen apron over a crisp white tee) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Bright, sunlit home kitchen island with warm wood counter and soft-focus pale tile backsplash behind) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (Clean studio photo of a structured cream canvas farmers-market tote bag with crisp fresh lemons and basil leaves resting neatly inside, standing upright on a counter) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Warm, sunlit culinary-creator reel, 9:16 vertical framing, photorealistic natural linen apron, heavy canvas weave, fresh produce colors, and warm kitchen daylight. Camera/Optics: Eye-level 35mm equivalent lens on a locked tripod across the island, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Warm morning daylight from a kitchen window at camera-left (key light), soft bounce fill at camera-right, natural highlights on the canvas tote, lemons, and `@PERSON_REFERENCE`'s eyes.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Sunlit home kitchen (`@LOCATION_REFERENCE`) with soft-focus pale subway tile behind. `@PRODUCT_REFERENCE` sits completely stationary and upright on the counter at foreground-right. Zero knives, active stoves, or messy cutting boards. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` gestures lightly open-palm while delivering the emulsified-sauce payoff.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Warm, sunlit culinary-creator reel, 9:16 vertical framing, photorealistic natural linen apron, heavy canvas weave, fresh produce colors, and warm kitchen daylight. Cinematography: Eye-level 35mm equivalent lens on a locked tripod across the island, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Warm morning daylight from a kitchen window at camera-left (key light), soft bounce fill at camera-right, natural highlights on the canvas tote, lemons, and `@PERSON_REFERENCE`'s eyes. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` gestures lightly open-palm while delivering the emulsified-sauce payoff.
-- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` rests their left hand lightly on the rim of `@PRODUCT_REFERENCE` while leaning in warmly with the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 2 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+8–15s — Execute Scene 2 continuously.
+- 0.0–2.5s: `@PERSON_REFERENCE` rests their left hand lightly on the rim of `@PRODUCT_REFERENCE` while leaning in warmly with the opening hook.
 - 2.5–10.0s: Left hand lifts for a subtle open-palm gesture, then rests calmly on the counter while `@PERSON_REFERENCE` speaks enthusiastically to camera.
 - 10.0–15.0s: Warm, inviting smile and steady eye contact on the closing culinary tip.
-- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling warmly at center-left with `@PRODUCT_REFERENCE` crisp and stationary on the counter at foreground-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid facial identity drift, produce falling out of the tote, basil leaves or lemons morphing, apron straps shifting, distorted fingers, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Warm, enthusiastic chef voice in `@VOICE_REFERENCE`: *"The secret to restaurant-level weeknight pasta isn't ten expensive ingredients—it's saving a cup of starchy pasta water. Toss it in with cold butter and watch the sauce turn silky."* Quiet kitchen tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Warm, enthusiastic chef voice in `@VOICE_REFERENCE`: *"The secret to restaurant-level weeknight pasta isn't ten expensive ingredients—it's saving a cup of starchy pasta water. Toss it in with cold butter and watch the sauce turn silky."* Quiet kitchen tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, standing behind a sunlit wooden kitchen island (`@LOCATION_REFERENCE`) beside `@PRODUCT_REFERENCE` resting stationary at foreground-right.
-[Action & Timing]: Locked 9:16 35mm kitchen shot. In the first 2.5 seconds, `@PERSON_REFERENCE` rests one hand lightly on the rim of `@PRODUCT_REFERENCE`, then gestures gently open-palm while speaking warmly to camera.
-[Environment & Lighting]: Soft-focus pale tile backsplash behind, warm morning window daylight from camera-left illuminating the linen apron and canvas market tote.
-[Audio & Style]: Photorealistic culinary-influencer reel, warm voice in `@VOICE_REFERENCE`, no music.
-[Constraints]: Strict facial identity lock to `@PERSON_REFERENCE`, `@PRODUCT_REFERENCE` and produce stationary on counter, clean five-finger anatomy.
-
-### Seedance
-9:16 vertical AI culinary-influencer reel of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in a sunlit kitchen (`@LOCATION_REFERENCE`), standing beside `@PRODUCT_REFERENCE` stationary at foreground-right.
-Shot 1 (0–8s): Locked 35mm framing, warm morning daylight from left. `@PERSON_REFERENCE` rests one hand lightly on the rim of `@PRODUCT_REFERENCE` and speaks in `@VOICE_REFERENCE`: "The secret to restaurant-level weeknight pasta isn't ten expensive ingredients—it's saving a cup of starchy pasta water."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` gestures lightly open-palm and finishes: "Toss it in with cold butter and watch the sauce turn silky." Locked identity, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 culinary-influencer video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` behind a sunlit wooden kitchen island (`@LOCATION_REFERENCE`). `@PRODUCT_REFERENCE` sits stationary at foreground-right. Locked 35mm tripod framing, warm morning window light from camera-left. `@PERSON_REFERENCE` rests one hand lightly on the canvas tote rim at the start, then gestures gently while speaking smoothly to camera with accurate lip-sync. Keep facial identity locked, tote and produce stationary, and hand anatomy natural.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid facial identity drift, produce falling out of the tote, basil leaves or lemons morphing, apron straps shifting, distorted fingers, or lip-sync drift

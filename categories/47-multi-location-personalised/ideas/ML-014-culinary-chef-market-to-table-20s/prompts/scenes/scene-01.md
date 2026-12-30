@@ -1,60 +1,40 @@
-# Scene 1 Prompt (`0.00–5.00s`) — ML-014: 20-Second Culinary Chef Origin — Market to Dining Table
+# Scene 1 Universal Production Prompt (`0.00–5.00s`) — ML-014: 20-Second Culinary Chef Origin — Market to Dining Table
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Crisp matte-black chef jacket with rolled sleeves.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 culinary spaces (Spice Market, Prep Kitchen, Wood-Fire Grill, Candlelit Dining Room).; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 locations.
-- **Prop Continuity:** Identical matte-black chef jacket across all 4 shots.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (3-panel 16:9 character sheet. Controls face, hair, and build only) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Crisp matte-black chef jacket with rolled sleeves) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (4 culinary spaces (Spice Market, Prep Kitchen, Wood-Fire Grill, Candlelit Dining Room)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Photorealistic culinary documentary, ARRI Alexa 35 aesthetic. Palette: matte black chef jacket (`#1C1E20`), warm turmeric/saffron market tones (`#D99438`), wood-fire ember (`#E06D2B`), and `2800K` dining glow. Camera/Optics: 65mm spherical portrait lens across all 4 locations. Hard cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Morning market sun (`4600K`) -> cool-neutral kitchen (`5000K`) -> warm fire glow (`3000K`) -> intimate candlelit dining (`2800K`).
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 locations. - **Prop Continuity:** Identical matte-black chef jacket across all 4 shots. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (Duration: 5 seconds. Description: Spice Market — 65mm MCU with colorful spice sacks blurred behind. HARD CUT.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic culinary documentary, ARRI Alexa 35 aesthetic. Palette: matte black chef jacket (`#1C1E20`), warm turmeric/saffron market tones (`#D99438`), wood-fire ember (`#E06D2B`), and `2800K` dining glow. Cinematography: 65mm spherical portrait lens across all 4 locations. Hard cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Morning market sun (`4600K`) -> cool-neutral kitchen (`5000K`) -> warm fire glow (`3000K`) -> intimate candlelit dining (`2800K`). Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0.00–5.00s — SCENE 1 BEAT:** Duration: 5 seconds. Description: Spice Market — 65mm MCU with colorful spice sacks blurred behind. HARD CUT.
-- **MOTION PROGRESSION:** - **Physics:** Heavy cotton chef jacket creases naturally; subtle ember sparks/steam drift softly behind in Shot 3.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0.00–5.00s — Execute Scene 1 continuously.
+- **Physics:** Heavy cotton chef jacket creases naturally; subtle ember sparks/steam drift softly behind in Shot 3.
 - **0.00–5.00s — MARKET:** *"Great food starts at six in the morning..."* HARD CUT.
 - **5.00–10.00s — PREP:** *"...with fresh spices ground by hand..."* HARD CUT.
 - **10.00–15.00s — GRILL:** *"...charred over live wood fire..."* HARD CUT.
 - **15.00–20.00s — DINING ROOM:** *"...until it lands at your table tonight. Book below."* `END STATE`: Warm welcoming smile through `20.00s`.
-- **END STATE:** Clean, stable composition at `5.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+END STATE: 65mm candlelit dining room portrait smiling warmly through `20.00s`.
 
-**PHYSICS & CONTINUITY LOCK:**
-1. Identical `@PERSON_REFERENCE` face and matte-black chef jacket across all 4 locations.
-2. Zero studio grey backdrop bleed.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.4s`) + subtle location ambience (market murmur -> kitchen prep -> soft fire crackle -> quiet dining room). No music, no subtitles.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.4s`) + subtle location ambience (market murmur -> kitchen prep -> soft fire crackle -> quiet dining room). No music, no subtitles No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-> **Compatibility:** Optimised but untested (4x 5s I2V clips + `@VOICE_REFERENCE` lip-sync)
-
-[4x 5s 65mm I2V clips anchored on `@PERSON_REFERENCE` + `@OUTFIT_REFERENCE`, excluding studio backdrop] Shot 1: Morning spice market. Shot 2: Stainless prep kitchen. Shot 3: Wood-fire grill with warm ember bokeh behind. Shot 4: Candlelit dining room in `2800K` light, ending on a welcoming smile. Negative prompt: outfit change, facial morphing, deformed background diners, studio grey backdrop.
-
-### Seedance
-> **Compatibility:** Optimised but untested (Seedance 2.0 / 2.5+ multi-shot & `@VOICE_REFERENCE` workflows)
-
-ACTIVE REFERENCES: `@PERSON_REFERENCE`; `@OUTFIT_REFERENCE` (matte-black chef jacket); `@VOICE_REFERENCE` (cloned voice).
-[0.00–5.00s — SHOT 1 MARKET] 65mm MCU: *"Great food starts at six in the morning..."* HARD CUT.
-[5.00–10.00s — SHOT 2 PREP] 65mm MCU: *"...with fresh spices ground by hand..."* HARD CUT.
-[10.00–15.00s — SHOT 3 GRILL] 65mm MCU: *"...charred over live wood fire..."* HARD CUT.
-[15.00–20.00s — SHOT 4 DINING] 65mm MCU: *"...until it lands at your table tonight. Book below."* END STATE: Smile through 20.00s.
-AUDIO: Continuous `@VOICE_REFERENCE`. No music, no subtitles.
-
-### Kling
-> **Compatibility:** Optimised but untested (Kling Bind Face Subject + Omni Reference)
-
-Lock `@PERSON_REFERENCE` (`Bind Face Subject`) and `@OUTFIT_REFERENCE` across 4 sequential 5s 65mm MCU clips: Spice Market -> Prep Kitchen -> Wood-Fire Grill -> Candlelit Dining Room, synced to `@VOICE_REFERENCE`.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+1. Identical `@PERSON_REFERENCE` face and matte-black chef jacket across all 4 locations. 2. Zero studio grey backdrop bleed

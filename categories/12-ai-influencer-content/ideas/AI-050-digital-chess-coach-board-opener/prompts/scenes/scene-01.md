@@ -1,51 +1,38 @@
-# Scene 1 Prompt (`0–8s`) — AI-050: The Digital Chess & Strategy Coach Wooden-Board Opener
+# Scene 1 Universal Production Prompt (`0–8s`) — AI-050: The Digital Chess & Strategy Coach Wooden-Board Opener
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft navy merino turtleneck or crewneck sweater.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Warm study table with a classic Staunton wooden chessboard resting stationary at lower-right foreground and soft-focus bookshelves behind.; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Warm study room (`@LOCATION_REFERENCE`) with soft-focus wooden bookshelves behind. A classic wooden chessboard with stationary carved pieces sits quietly at lower-right foreground. Zero moving chess pieces, zero digital chess clocks with changing digits.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (Sharp, charismatic character sheet of the AI chess coach) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Soft navy merino turtleneck or crewneck sweater) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Warm study table with a classic Staunton wooden chessboard resting stationary at lower-right foreground and soft-focus bookshelves behind) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Warm, intellectual study-room reel, 9:16 vertical framing, photorealistic walnut-and-maple chessboard, navy merino knitwear, and warm library tones. Camera/Optics: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` sharp. Lighting: Soft morning daylight from a study window at camera-left (key light), warm ambient lamp bounce fill at camera-right, crisp eye catchlights.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Warm study room (`@LOCATION_REFERENCE`) with soft-focus wooden bookshelves behind. A classic wooden chessboard with stationary carved pieces sits quietly at lower-right foreground. Zero moving chess pieces, zero digital chess clocks with changing digits. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (Medium chest-up shot seated at the study table (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` rests one fingertip lightly on the wooden board rim and delivers the edge-pawn-mistake hook.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Warm, intellectual study-room reel, 9:16 vertical framing, photorealistic walnut-and-maple chessboard, navy merino knitwear, and warm library tones. Cinematography: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` sharp. Lighting: Soft morning daylight from a study window at camera-left (key light), warm ambient lamp bounce fill at camera-right, crisp eye catchlights. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–8s — SCENE 1 BEAT:** Medium chest-up shot seated at the study table (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` rests one fingertip lightly on the wooden board rim and delivers the edge-pawn-mistake hook.
-- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` rests one left fingertip lightly on the wooden chessboard edge while leaning slightly in with the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–8s — Execute Scene 1 continuously.
+- 0.0–2.0s: `@PERSON_REFERENCE` rests one left fingertip lightly on the wooden chessboard edge while leaning slightly in with the opening hook.
 - 2.0–10.0s: Left hand rests calmly on the table; `@PERSON_REFERENCE` speaks briskly and engagingly to camera with confident head nods.
 - 10.0–15.0s: Sharp strategist smile and steady eye contact on the closing opening principle.
-- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling sharply at center-left beside the stationary wooden chessboard at lower-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid facial identity drift, chess pieces sliding or morphing shape mid-sentence, checkerboard squares warping, distorted fingers, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Crisp, engaging coach voice in `@VOICE_REFERENCE`: *"If you keep getting crushed in the first ten moves of online chess, stop moving your edge pawns first. Control the center four squares, develop knights, and castle early."* Quiet study tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Crisp, engaging coach voice in `@VOICE_REFERENCE`: *"If you keep getting crushed in the first ten moves of online chess, stop moving your edge pawns first. Control the center four squares, develop knights, and castle early."* Quiet study tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, seated at a warm study table (`@LOCATION_REFERENCE`) beside a classic wooden chessboard resting stationary at lower-right.
-[Action & Timing]: Locked 9:16 50mm portrait shot. In the first 2 seconds, `@PERSON_REFERENCE` rests one fingertip lightly on the wooden chessboard edge, then rests their hand on the table and speaks briskly to camera.
-[Environment & Lighting]: Soft-focus wooden bookshelves behind, soft morning window daylight from camera-left highlighting the navy sweater and wooden chessboard.
-[Audio & Style]: Photorealistic chess-coach reel, crisp engaging voice in `@VOICE_REFERENCE`, no music.
-[Constraints]: Strict facial identity lock to `@PERSON_REFERENCE`, chess pieces completely stationary, clean five-finger anatomy.
-
-### Seedance
-9:16 vertical AI chess-coach reel of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in a warm study (`@LOCATION_REFERENCE`), seated beside a stationary wooden chessboard at lower-right.
-Shot 1 (0–8s): Locked 50mm portrait framing, soft daylight from left. `@PERSON_REFERENCE` rests one fingertip lightly on the wooden board rim and speaks in `@VOICE_REFERENCE`: "If you keep getting crushed in the first ten moves of online chess, stop moving your edge pawns first."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` speaks with sharp strategist energy and finishes: "Control the center four squares, develop knights, and castle early." Locked identity, stationary pieces, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 chess-coach video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` at a warm study table (`@LOCATION_REFERENCE`). A classic wooden chessboard sits stationary at lower-right. Locked 50mm tripod framing, soft morning daylight from camera-left. `@PERSON_REFERENCE` touches the wooden board rim lightly at the start, then speaks smoothly and engagingly to camera with accurate lip-sync. Keep facial identity locked, chess pieces still, and hand anatomy natural.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid facial identity drift, chess pieces sliding or morphing shape mid-sentence, checkerboard squares warping, distorted fingers, or lip-sync drift

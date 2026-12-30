@@ -1,46 +1,39 @@
-# Scene 1 Prompt (`0–5s`) — UG-008: Home Office Desk-Gear Upgrade UGC
+# Scene 1 Universal Production Prompt (`0–5s`) — UG-008: Home Office Desk-Gear Upgrade UGC
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Casual heather-grey or navy crewneck sweatshirt.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit modern home office desk with oak shelf and indoor plant blurred 2m behind.; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Compact ergonomic desk accessory (vertical mouse, compact mechanical pad, or anodized aluminum stand).).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-- **Home Office:** Sunlit modern WFH workspace; warm oak shelf and green plant blurred 2m behind; `@PRODUCT_REFERENCE` held cleanly at chest-right (`5–15s`).
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`)) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Casual heather-grey or navy crewneck sweatshirt) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Sunlit modern home office desk with oak shelf and indoor plant blurred 2m behind) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (Compact ergonomic desk accessory (vertical mouse, compact mechanical pad, or anodized aluminum stand)) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Photorealistic smartphone-native UGC, warm natural home-office daylight, crisp product silhouette, organic unpolished realism. Camera/Optics: `50mm` spherical lens, `f/2.2`, rock-steady smartphone-style chest-up framing across all three beats. Lighting: Soft natural home-office window daylight (`4800K`) from camera-left with warm oak bounce fill.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+- **Home Office:** Sunlit modern WFH workspace; warm oak shelf and green plant blurred 2m behind; `@PRODUCT_REFERENCE` held cleanly at chest-right (`5–15s`). Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (— 3 PM Pain Hook:** Lightly touches opposite wrist below chest (`0–1s`), looks to lens, speaks Line 1 WFH pain hook. `END STATE`: Relatable eye contact, `50mm` chest-up. - **Scene 2 (5–10s) — The Hardware Fix:** Raises `@PRODUCT_REFERENCE` cleanly at chest-right facing lens, speaks Line 2 ergonomic benefit. `END STATE`: Product steady and sharp. - **Scene 3 (10–15s) — Workday Upgrade CTA:** Bright relieved smile keeping `@PRODUCT_REFERENCE` visible at chest-right, delivers Line 3 CTA. `END STATE`: Friendly UGC portrait.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic smartphone-native UGC, warm natural home-office daylight, crisp product silhouette, organic unpolished realism. Cinematography: `50mm` spherical lens, `f/2.2`, rock-steady smartphone-style chest-up framing across all three beats. Lighting: Soft natural home-office window daylight (`4800K`) from camera-left with warm oak bounce fill. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–5s — SCENE 1 BEAT:** — 3 PM Pain Hook:** Lightly touches opposite wrist below chest (`0–1s`), looks to lens, speaks Line 1 WFH pain hook. `END STATE`: Relatable eye contact, `50mm` chest-up. - **Scene 2 (5–10s) — The Hardware Fix:** Raises `@PRODUCT_REFERENCE` cleanly at chest-right facing lens, speaks Line 2 ergonomic benefit. `END STATE`: Product steady and sharp. - **Scene 3 (10–15s) — Workday Upgrade CTA:** Bright relieved smile keeping `@PRODUCT_REFERENCE` visible at chest-right, delivers Line 3 CTA. `END STATE`: Friendly UGC portrait.
-- **MOTION PROGRESSION:** - `0.0–1.0s`: Lightly massages opposite wrist below chest, looks up to lens. `1.0–5.0s`: Speaks Line 1 pain hook. `END STATE`: Relatable eye contact, `50mm` chest-up.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–5s — Execute Scene 1 continuously.
+- `0.0–1.0s`: Lightly massages opposite wrist below chest, looks up to lens. `1.0–5.0s`: Speaks Line 1 pain hook. `END STATE`: Relatable eye contact, `50mm` chest-up.
 - `5.0–10.0s`: Holds `@PRODUCT_REFERENCE` steady at chest-right, speaks Line 2 ergonomic fix. `END STATE`: Product sharp.
 - `10.0–15.0s`: Bright relieved smile delivering Line 3 CTA. `END STATE`: Friendly UGC portrait.
-- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling relieved beside `@PRODUCT_REFERENCE` in the sunlit home office.
 
-**PHYSICS & CONTINUITY LOCK:**
-No identity drift, no grey studio backdrop bleed, no warped/melting hardware on `@PRODUCT_REFERENCE`, no extra fingers, no watermarks.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Raw production audio only: `@VOICE_REFERENCE` relatable, upbeat close-mic phone vocal, quiet home-office tone, no background music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Raw production audio only: `@VOICE_REFERENCE` relatable, upbeat close-mic phone vocal, quiet home-office tone, no background music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-Generate three 5-second reference-locked clips using `@PERSON_REFERENCE` (Do Not Inherit grey backdrop), `@OUTFIT_REFERENCE` (heather-grey crewneck sweatshirt), `@PRODUCT_REFERENCE` (compact ergonomic desk gadget), and `@LOCATION_REFERENCE` (sunlit home office with blurred oak shelf and plant 2m behind). Keep `50mm` chest-up framing rock-steady. Clip 1: lightly touches wrist below chest then speaks Line 1 WFH pain hook. Clip 2: holds `@PRODUCT_REFERENCE` steady at chest-right speaking Line 2 ergonomic fix. Clip 3: bright relieved smile speaking Line 3 CTA. Natural blinks, quiet office tone.
-
-### Seedance
-Multi-shot 15-second WFH UGC ad (`3 x 5s`) with `@PERSON_REFERENCE`, `@OUTFIT_REFERENCE`, and `@PRODUCT_REFERENCE` in home office `@LOCATION_REFERENCE`. Lock `50mm f/2.2` chest-up framing. Shot 1 (0–5s): Pain hook. Shot 2 (5–10s): `@PRODUCT_REFERENCE` fix. Shot 3 (10–15s): CTA. Sync `@VOICE_REFERENCE` cleanly.
-
-### Kling
-Generate 3 separate 5-second clips preserving `@PERSON_REFERENCE`, `@OUTFIT_REFERENCE`, and `@PRODUCT_REFERENCE` in home office `@LOCATION_REFERENCE`. Maintain `50mm` chest-up crop. Clip 1: Line 1 pain hook. Clips 2–3: steady `@PRODUCT_REFERENCE` hold + Lines 2–3, zero music.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+No identity drift, no grey studio backdrop bleed, no warped/melting hardware on `@PRODUCT_REFERENCE`, no extra fingers, no watermarks

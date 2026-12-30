@@ -1,46 +1,39 @@
-# Scene 1 Prompt (`0–5s`) — PB-012: Sunlit Park Bench Honest Failure Story
+# Scene 1 Universal Production Prompt (`0–5s`) — PB-012: Sunlit Park Bench Honest Failure Story
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Relaxed navy cotton cardigan or overshirt over soft white tee.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Quiet sunlit city park bench with soft green trees and dappled afternoon light 4m behind.; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-- **Park Bench:** Quiet wooden park bench; lush green park lawn and sunlit oak trees blurred 4m behind; soft afternoon breeze.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`)) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Relaxed navy cotton cardigan or overshirt over soft white tee) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Quiet sunlit city park bench with soft green trees and dappled afternoon light 4m behind) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Photorealistic documentary portrait, soft dappled afternoon park greens, warm natural skin tones, gentle `f/2.0` bokeh. Camera/Optics: `65mm` spherical lens, `f/2.0`, chest-up framing locked across all four cuts, subtle `0.15 m/s` slow floating drift. Lighting: Smooth open-shade daylight (`5200K`) on face, warm late-afternoon sun (`4000K`) backlighting hair and leaves behind.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+- **Park Bench:** Quiet wooden park bench; lush green park lawn and sunlit oak trees blurred 4m behind; soft afternoon breeze. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (— The Admission:** Seated relaxed on park bench, speaks Line 1 opening admission. `END STATE`: Calm open posture, `65mm` chest-up. - **Scene 2 (5–10s) — What Went Wrong:** Subtle reflective look slightly down-left for 1s, returns to lens speaking Line 2. `END STATE`: Steady eye contact. - **Scene 3 (10–15s) — The Turning Point:** Gentle hand gesture below chest, speaks Line 3 realization. `END STATE`: Hands relaxed. - **Scene 4 (15–20s) — The Lesson & Hope:** Warm encouraging smile, delivers Line 4 takeaway CTA. `END STATE`: Serene hopeful smile, dappled trees behind.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic documentary portrait, soft dappled afternoon park greens, warm natural skin tones, gentle `f/2.0` bokeh. Cinematography: `65mm` spherical lens, `f/2.0`, chest-up framing locked across all four cuts, subtle `0.15 m/s` slow floating drift. Lighting: Smooth open-shade daylight (`5200K`) on face, warm late-afternoon sun (`4000K`) backlighting hair and leaves behind. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–5s — SCENE 1 BEAT:** — The Admission:** Seated relaxed on park bench, speaks Line 1 opening admission. `END STATE`: Calm open posture, `65mm` chest-up. - **Scene 2 (5–10s) — What Went Wrong:** Subtle reflective look slightly down-left for 1s, returns to lens speaking Line 2. `END STATE`: Steady eye contact. - **Scene 3 (10–15s) — The Turning Point:** Gentle hand gesture below chest, speaks Line 3 realization. `END STATE`: Hands relaxed. - **Scene 4 (15–20s) — The Lesson & Hope:** Warm encouraging smile, delivers Line 4 takeaway CTA. `END STATE`: Serene hopeful smile, dappled trees behind.
-- **MOTION PROGRESSION:** - `0.0–5.0s`: Speaks Line 1 admission calmly. `END STATE`: Relaxed posture, `65mm` chest-up.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–5s — Execute Scene 1 continuously.
+- `0.0–5.0s`: Speaks Line 1 admission calmly. `END STATE`: Relaxed posture, `65mm` chest-up.
 - `5.0–10.0s`: Brief reflective glance (`5.0–5.8s`), returns to lens speaking Line 2. `END STATE`: Steady eye contact.
 - `10.0–15.0s`: Gentle conversational hand gesture below chest, speaks Line 3. `END STATE`: Hands resting calmly.
 - `15.0–20.0s`: Warm hopeful smile, delivers Line 4 takeaway CTA. `END STATE`: Grounded warm portrait.
-- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling warmly in open park shade with golden-lit trees behind.
 
-**PHYSICS & CONTINUITY LOCK:**
-No identity drift, no grey studio backdrop bleed, no blotchy sun spots across eyes, no wandering park pedestrians behind head, no watermarks.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Raw production audio only: `@VOICE_REFERENCE` warm, candid close-mic vocal, gentle distant park breeze and faint birdsong (`-30 LUFS`), no background music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Raw production audio only: `@VOICE_REFERENCE` warm, candid close-mic vocal, gentle distant park breeze and faint birdsong (`-30 LUFS`), no background music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-Generate four 5-second reference-locked clips using `@PERSON_REFERENCE` (Do Not Inherit grey backdrop), `@OUTFIT_REFERENCE` (navy cotton overshirt over white tee), and `@LOCATION_REFERENCE` (quiet sunlit park bench in open shade with golden backlit trees 4m behind). Keep `65mm` chest-up framing identical. Clip 1: speaks Line 1 admission calmly. Clip 2: brief 1s reflective glance then returns to lens speaking Line 2. Clip 3: gentle hand gesture below chest speaking Line 3. Clip 4: warm hopeful smile speaking Line 4 takeaway. Natural blinks, gentle park birdsong.
-
-### Seedance
-Multi-shot 20-second storytelling sequence (`4 x 5s`) with `@PERSON_REFERENCE` and `@OUTFIT_REFERENCE` on park bench `@LOCATION_REFERENCE`. Lock `65mm f/2.0` chest-up framing. Shot 1 (0–5s): Opening admission, Line 1. Shot 2 (5–10s): Reflective beat, Line 2. Shot 3 (10–15s): Turning point, Line 3. Shot 4 (15–20s): Hopeful takeaway, Line 4. Sync `@VOICE_REFERENCE` cleanly.
-
-### Kling
-Generate 4 separate 5-second clips preserving `@PERSON_REFERENCE` and `@OUTFIT_REFERENCE` on park bench `@LOCATION_REFERENCE`. Maintain `65mm` chest-up crop. Clips 1–4: candid 20s story delivery with natural blinks, open-shade facial lighting, zero music.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+No identity drift, no grey studio backdrop bleed, no blotchy sun spots across eyes, no wandering park pedestrians behind head, no watermarks

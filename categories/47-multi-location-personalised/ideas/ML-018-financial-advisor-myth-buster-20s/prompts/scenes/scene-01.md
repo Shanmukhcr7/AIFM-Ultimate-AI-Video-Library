@@ -1,60 +1,40 @@
-# Scene 1 Prompt (`0.00–5.00s`) — ML-018: 20-Second Financial Advisor — Everyday Money Myth-Buster
+# Scene 1 Universal Production Prompt (`0.00–5.00s`) — ML-018: 20-Second Financial Advisor — Everyday Money Myth-Buster
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Smart-casual slate-blue button-down shirt (no tie).).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 everyday spaces (Glass Financial Building, Grocery Aisle, Coffee Shop, Home Desk).; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 locations.
-- **Prop Continuity:** Identical slate-blue button-down shirt across all 4 shots; background grocery labels softly blurred (`f/2.4`) to avoid text clutter.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (3-panel 16:9 character sheet. Controls face, hair, and build only) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Smart-casual slate-blue button-down shirt (no tie)) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (4 everyday spaces (Glass Financial Building, Grocery Aisle, Coffee Shop, Home Desk)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Photorealistic modern advisory cinema, ARRI Alexa 35 aesthetic. Palette: slate-blue shirt (`#3D5266`), crisp urban glass (`#7E94A6`), and warm home walnut (`#6B4B30`). Camera/Optics: 65mm portrait lens at eye level across all 4 shots. Hard cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Crisp daylight (`5200K`) -> bright store (`4800K`) -> warm cafe (`3600K`) -> soft desk lamp (`3200K`).
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 locations. - **Prop Continuity:** Identical slate-blue button-down shirt across all 4 shots; background grocery labels softly blurred (`f/2.4`) to avoid text clutter. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (Duration: 5 seconds. Description: Glass Financial Tower — 65mm MCU delivering contrarian money hook. HARD CUT.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic modern advisory cinema, ARRI Alexa 35 aesthetic. Palette: slate-blue shirt (`#3D5266`), crisp urban glass (`#7E94A6`), and warm home walnut (`#6B4B30`). Cinematography: 65mm portrait lens at eye level across all 4 shots. Hard cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Crisp daylight (`5200K`) -> bright store (`4800K`) -> warm cafe (`3600K`) -> soft desk lamp (`3200K`). Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0.00–5.00s — SCENE 1 BEAT:** Duration: 5 seconds. Description: Glass Financial Tower — 65mm MCU delivering contrarian money hook. HARD CUT.
-- **MOTION PROGRESSION:** - **Physics:** Cotton shirt creases naturally with breathing and Shot 2 aisle walk.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0.00–5.00s — Execute Scene 1 continuously.
+- **Physics:** Cotton shirt creases naturally with breathing and Shot 2 aisle walk.
 - **0.00–5.00s — BANK TOWER:** *"Skipping your morning coffee won't make you rich."* HARD CUT.
 - **5.00–10.00s — GROCERY AISLE:** *"Micro-guilt never built wealth—automated investing..."* HARD CUT.
 - **10.00–15.00s — COFFEE SHOP:** *"...and growing your primary income did."* HARD CUT.
 - **15.00–20.00s — HOME DESK:** *"Follow for the exact three-account setup."* `END STATE`: Assured smile through `20.00s`.
-- **END STATE:** Clean, stable composition at `5.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+END STATE: 65mm home desk portrait smiling calmly through `20.00s`.
 
-**PHYSICS & CONTINUITY LOCK:**
-1. Identical `@PERSON_REFERENCE` face and slate-blue shirt across all 4 locations.
-2. Blurred background shelves in Shot 2 (zero gibberish grocery text) and zero studio grey backdrop bleed.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.4s`) + subtle room tone shifts. No music, no subtitles.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–19.4s`) + subtle room tone shifts. No music, no subtitles No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-> **Compatibility:** Optimised but untested (4x 5s I2V clips + `@VOICE_REFERENCE` lip-sync)
-
-[4x 5s 65mm I2V clips anchored on `@PERSON_REFERENCE` + `@OUTFIT_REFERENCE`, excluding studio backdrop] Shot 1: Outside glass financial building. Shot 2: Softly blurred grocery store aisle walk. Shot 3: Warm coffee shop. Shot 4: Calm home desk, ending on an assured nod. Negative prompt: outfit change, gibberish grocery labels, facial morphing, studio grey backdrop.
-
-### Seedance
-> **Compatibility:** Optimised but untested (Seedance 2.0 / 2.5+ multi-shot & `@VOICE_REFERENCE` workflows)
-
-ACTIVE REFERENCES: `@PERSON_REFERENCE`; `@OUTFIT_REFERENCE` (slate-blue button-down); `@VOICE_REFERENCE` (cloned voice).
-[0.00–5.00s — SHOT 1 TOWER] 65mm MCU: *"Skipping your morning coffee won't make you rich."* HARD CUT.
-[5.00–10.00s — SHOT 2 GROCERY] 65mm MCU walk: *"Micro-guilt never built wealth—automated investing..."* HARD CUT.
-[10.00–15.00s — SHOT 3 CAFE] 65mm MCU: *"...and growing your primary income did."* HARD CUT.
-[15.00–20.00s — SHOT 4 DESK] 65mm MCU: *"Follow for the exact three-account setup."* END STATE: Smile through 20.00s.
-AUDIO: Continuous `@VOICE_REFERENCE`. No music, no subtitles.
-
-### Kling
-> **Compatibility:** Optimised but untested (Kling Bind Face Subject + Omni Reference)
-
-Lock `@PERSON_REFERENCE` (`Bind Face Subject`) and `@OUTFIT_REFERENCE` across 4 sequential 5s 65mm MCU clips: Glass Tower -> Grocery Aisle -> Coffee Shop -> Home Desk, synced to `@VOICE_REFERENCE`.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+1. Identical `@PERSON_REFERENCE` face and slate-blue shirt across all 4 locations. 2. Blurred background shelves in Shot 2 (zero gibberish grocery text) and zero studio grey backdrop bleed

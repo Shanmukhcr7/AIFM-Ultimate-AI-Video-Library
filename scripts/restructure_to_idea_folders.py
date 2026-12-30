@@ -69,12 +69,7 @@ def convert_concept(md_path: pathlib.Path) -> bool:
             fname = f"scene-{s_num:02d}.md"
             scene_md = (
                 f"# {s_heading} — {title_text}\n\n"
-                f"{s_body}\n\n"
-                "---\n\n"
-                "## Model-Specific Scene Adaptations\n\n"
-                f"### Happy Wan\n{wan_prompt}\n\n"
-                f"### Seedance\n{seed_prompt}\n\n"
-                f"### Kling\n{kling_prompt}\n"
+                f"{s_body}\n"
             )
             (scenes_dir / fname).write_text(scene_md, encoding="utf-8")
             scene_links.append(f"- [{s_heading}](prompts/scenes/{fname})")

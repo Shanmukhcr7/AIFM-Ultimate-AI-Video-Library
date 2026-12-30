@@ -1,51 +1,38 @@
-# Scene 1 Prompt (`0–8s`) — AI-012: The AI Finance & Budgeting Mentor Coffee-Shop Rule
+# Scene 1 Universal Production Prompt (`0–8s`) — AI-012: The AI Finance & Budgeting Mentor Coffee-Shop Rule
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft navy merino crewneck sweater over a crisp white collared shirt.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Warm minimalist café corner with an oak table, stationary ceramic mug at lower-right, and soft-focus brick/plaster wall behind (no walking customers).; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Warm minimalist café corner (`@LOCATION_REFERENCE`) with soft-focus plaster wall behind and a stationary cream ceramic mug resting quietly at lower-right foreground. Zero walking baristas or customers behind the head.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (Sharp, trustworthy character sheet of the AI finance mentor) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Soft navy merino crewneck sweater over a crisp white collared shirt) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Warm minimalist café corner with an oak table, stationary ceramic mug at lower-right, and soft-focus brick/plaster wall behind (no walking customers)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Warm, editorial café-mentor reel, 9:16 vertical framing, photorealistic skin texture, navy merino knitwear, and rich oak tabletop tones. Camera/Optics: Eye-level 35mm equivalent lens on a locked tripod across the table, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` crisp. Lighting: Soft morning daylight from a café window at camera-left (key light), warm ambient interior bounce fill at camera-right, clean eye catchlights.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Warm minimalist café corner (`@LOCATION_REFERENCE`) with soft-focus plaster wall behind and a stationary cream ceramic mug resting quietly at lower-right foreground. Zero walking baristas or customers behind the head. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (Medium chest-up shot seated at the café table (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` taps the oak table lightly beside the mug and delivers the anti-latte-shaming hook.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Warm, editorial café-mentor reel, 9:16 vertical framing, photorealistic skin texture, navy merino knitwear, and rich oak tabletop tones. Cinematography: Eye-level 35mm equivalent lens on a locked tripod across the table, shallow depth of field (f/2.4 equivalent) keeping `@PERSON_REFERENCE` crisp. Lighting: Soft morning daylight from a café window at camera-left (key light), warm ambient interior bounce fill at camera-right, clean eye catchlights. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–8s — SCENE 1 BEAT:** Medium chest-up shot seated at the café table (`@LOCATION_REFERENCE`). `@PERSON_REFERENCE` taps the oak table lightly beside the mug and delivers the anti-latte-shaming hook.
-- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the oak table lightly once beside the ceramic mug while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–8s — Execute Scene 1 continuously.
+- 0.0–2.0s: `@PERSON_REFERENCE` taps the oak table lightly once beside the ceramic mug while speaking the opening hook.
 - 2.0–10.0s: `@PERSON_REFERENCE` speaks directly to camera with natural head nods and a brief, relaxed hand gesture.
 - 10.0–15.0s: Confident, reassuring half-smile and steady eye contact on the closing line.
-- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling confidently at center with the ceramic mug stationary at lower-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid facial identity drift, lifting the ceramic mug to sip mid-sentence, coffee steam plumes flickering, café patrons walking behind the head, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Calm, articulate voice in `@VOICE_REFERENCE`: *"Stop letting finance gurus guilt-trip your five-dollar morning coffee—that's not why you're broke. Negotiate your rent, kill unused subscriptions, and automate 10% on payday."* Quiet café room tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Calm, articulate voice in `@VOICE_REFERENCE`: *"Stop letting finance gurus guilt-trip your five-dollar morning coffee—that's not why you're broke. Negotiate your rent, kill unused subscriptions, and automate 10% on payday."* Quiet café room tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, seated at a warm oak café table (`@LOCATION_REFERENCE`) with a stationary ceramic mug at lower-right.
-[Action & Timing]: Locked 9:16 35mm café shot. In the first 2 seconds, `@PERSON_REFERENCE` taps the oak table lightly beside the mug, then speaks calmly and directly to camera with natural head nods and one relaxed hand gesture.
-[Environment & Lighting]: Soft-focus minimalist café wall behind (zero walking patrons), soft morning window daylight from camera-left.
-[Audio & Style]: Photorealistic finance-mentor reel, calm articulate voice in `@VOICE_REFERENCE`, no music.
-[Constraints]: Strict facial identity lock to `@PERSON_REFERENCE`, mug stationary on table, zero steam, clean five-finger anatomy.
-
-### Seedance
-9:16 vertical AI finance-mentor reel of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in a warm café (`@LOCATION_REFERENCE`).
-Shot 1 (0–8s): Locked 35mm framing, soft morning daylight from left. `@PERSON_REFERENCE` taps the oak table lightly beside the stationary mug and speaks in `@VOICE_REFERENCE`: "Stop letting finance gurus guilt-trip your five-dollar morning coffee—that's not why you're broke."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` gestures lightly once and finishes: "Negotiate your rent, kill unused subscriptions, and automate 10% on payday." Locked identity, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 finance-mentor video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` seated at a sunlit oak café table (`@LOCATION_REFERENCE`). A cream ceramic mug sits stationary at lower-right. Locked 35mm tripod framing, soft morning window light from camera-left. `@PERSON_REFERENCE` taps the tabletop lightly once at the start, then speaks smoothly to camera with natural expressions and accurate lip-sync. Keep facial identity locked, mug stationary, background calm without patrons, and hand anatomy natural.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid facial identity drift, lifting the ceramic mug to sip mid-sentence, coffee steam plumes flickering, café patrons walking behind the head, or lip-sync drift

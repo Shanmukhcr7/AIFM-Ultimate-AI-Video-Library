@@ -1,53 +1,40 @@
-# Scene 2 Prompt (`8–15s`) — UG-040: The Noise-Reducing Silicone Sleep Earplugs Light-Sleeper UGC
+# Scene 2 Universal Production Prompt (`8–15s`) — UG-040: The Noise-Reducing Silicone Sleep Earplugs Light-Sleeper UGC
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft heather-grey knit lounge top.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Calm minimalist bedroom with crisp white bedding and sheer window curtains (zero bedside clutter or dangling phone cords).; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (High-res macro/studio photo of the open pocket-size matte carry case with both ringed silicone earplugs seated neatly inside.).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 2 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Minimalist sunlit bedroom (`@LOCATION_REFERENCE`) with soft-focus upholstered headboard and sheer curtains at camera-left. Zero loose bedside cords or cluttered mugs.
+ACTIVE REFERENCES & PRIORITY:
+@node/1 (@PREVIOUS_SCENE_LAST_FRAME) = SCENE 1 END FRAME — Use this image as the direct visual continuity reference for the opening frame. Preserve the exact environment, lighting, camera axis, subject placement, and prop positions without resetting.
+@PERSON_REFERENCE = TALENT IDENTITY (Rested, friendly morning portrait in soft loungewear) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Soft heather-grey knit lounge top) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Calm minimalist bedroom with crisp white bedding and sheer window curtains (zero bedside clutter or dangling phone cords)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (High-res macro/studio photo of the open pocket-size matte carry case with both ringed silicone earplugs seated neatly inside) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Calm, inviting morning-bedroom UGC, 9:16 vertical smartphone framing, photorealistic matte silicone and soft-touch pocket case textures, airy neutral palette. Camera/Optics: Eye-level smartphone tripod framing, 35mm equivalent lens, locked shot keeping `@PERSON_REFERENCE` and the open case of `@PRODUCT_REFERENCE` sharp. Lighting: Soft diffused morning daylight through sheer curtains at camera-left (key light), gentle linen bounce fill from below, clean highlights on the smooth silicone rings inside the case.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Minimalist sunlit bedroom (`@LOCATION_REFERENCE`) with soft-focus upholstered headboard and sheer curtains at camera-left. Zero loose bedside cords or cluttered mugs. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with a relaxed smile and delivers the soft-silicone quiet-night payoff.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Calm, inviting morning-bedroom UGC, 9:16 vertical smartphone framing, photorealistic matte silicone and soft-touch pocket case textures, airy neutral palette. Cinematography: Eye-level smartphone tripod framing, 35mm equivalent lens, locked shot keeping `@PERSON_REFERENCE` and the open case of `@PRODUCT_REFERENCE` sharp. Lighting: Soft diffused morning daylight through sheer curtains at camera-left (key light), gentle linen bounce fill from below, clean highlights on the smooth silicone rings inside the case. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right with a relaxed smile and delivers the soft-silicone quiet-night payoff.
-- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` tilts their right palm gently 15 degrees toward the lens so the open case and seated earplugs of `@PRODUCT_REFERENCE` catch the light while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 2 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+8–15s — Execute Scene 2 continuously.
+- 0.0–2.5s: `@PERSON_REFERENCE` tilts their right palm gently 15 degrees toward the lens so the open case and seated earplugs of `@PRODUCT_REFERENCE` catch the light while speaking the opening hook.
 - 2.5–10.0s: Right hand holds `@PRODUCT_REFERENCE` rock-steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural head nods.
 - 10.0–15.0s: Subtle 2-inch lean forward with a rested smile on the closing line, keeping `@PRODUCT_REFERENCE` crisp and unobstructed.
-- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling rested at center with the open case of `@PRODUCT_REFERENCE` sharp and legible at chest-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid earplugs jumping out of the case, case lid snapping shut mid-sentence, extra or deformed fingers under the palm, morphed silicone rings, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Calm, clear smartphone dialogue in `@VOICE_REFERENCE`: *"If foam earplugs make your ears ache every time you roll onto your side, look at how flat these sit. Soft silicone, 26-decibel drop, and zero morning soreness."* Quiet bedroom tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Calm, clear smartphone dialogue in `@VOICE_REFERENCE`: *"If foam earplugs make your ears ache every time you roll onto your side, look at how flat these sit. Soft silicone, 26-decibel drop, and zero morning soreness."* Quiet bedroom tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` in `@OUTFIT_REFERENCE`, seated in a calm sunlit bedroom (`@LOCATION_REFERENCE`) holding the open pocket case of `@PRODUCT_REFERENCE` steadily on their right palm at chest-right.
-[Action & Timing]: Static 9:16 eye-level smartphone shot. In the first 2.5 seconds, the creator tilts the open case gently 15 degrees toward the lens, then holds it steady at chest-right while speaking calmly to camera.
-[Environment & Lighting]: Minimalist headboard and sheer curtains behind, soft morning daylight from camera-left illuminating the smooth silicone earplugs seated inside the case.
-[Audio & Style]: Photorealistic sleep-wellness UGC, clear dialogue in `@VOICE_REFERENCE`, no music.
-[Constraints]: Keep both earplugs seated inside the open case, lid open and stable, clean five-finger palm support.
-
-### Seedance
-9:16 vertical sleep-wellness UGC of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in `@LOCATION_REFERENCE`, holding the open case of `@PRODUCT_REFERENCE` at chest-right.
-Shot 1 (0–8s): Stationary eye-level 35mm framing, soft morning daylight from left. `@PERSON_REFERENCE` tilts the open case gently toward the camera and speaks in `@VOICE_REFERENCE`: "If foam earplugs make your ears ache every time you roll onto your side, look at how flat these sit."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right and finishes: "Soft silicone, 26-decibel drop, and zero morning soreness." Crisp case and ring geometry, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 smartphone UGC video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` seated in a bright minimalist bedroom (`@LOCATION_REFERENCE`). Stationary eye-level tripod framing. `@PERSON_REFERENCE` cradles the open pocket case of `@PRODUCT_REFERENCE` steadily on their right palm at chest-right, tilting it gently toward the lens at the start before speaking calmly to camera with natural expressions and accurate lip-sync. Soft sheer-curtain morning light from camera-left keeps skin tones and silicone details crisp. Keep both earplugs seated in the case and hand anatomy natural.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid earplugs jumping out of the case, case lid snapping shut mid-sentence, extra or deformed fingers under the palm, morphed silicone rings, or lip-sync drift

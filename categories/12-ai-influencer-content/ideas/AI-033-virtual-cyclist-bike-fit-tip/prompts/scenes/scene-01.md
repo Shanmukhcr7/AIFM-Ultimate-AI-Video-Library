@@ -1,51 +1,38 @@
-# Scene 1 Prompt (`0–8s`) — AI-033: The Virtual Cycling & Triathlete Bike-Fit Tip
+# Scene 1 Universal Production Prompt (`0–8s`) — AI-033: The Virtual Cycling & Triathlete Bike-Fit Tip
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Fitted matte-navy cycling jersey (full-zip closed cleanly) with clean athletic collar.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, clean home cycling corner with a stationary matte-black road bike softly out of focus at frame-left background (zero spinning wheels).; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Clean home cycling studio (`@LOCATION_REFERENCE`) with soft-focus cream plaster wall behind and a stationary road bike parked quietly out of focus at frame-left background. Zero spinning wheels, zero loose tools.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (Fit, athletic character sheet of the AI cycling coach) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Fitted matte-navy cycling jersey (full-zip closed cleanly) with clean athletic collar) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Bright, clean home cycling corner with a stationary matte-black road bike softly out of focus at frame-left background (zero spinning wheels)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Crisp, energetic athletic-studio reel, 9:16 vertical framing, photorealistic matte technical cycling jersey, clean garage/studio wall tones, and soft road-bike bokeh. Camera/Optics: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.2 equivalent) keeping `@PERSON_REFERENCE` sharp against clean bike bokeh. Lighting: Bright morning daylight from a side garage/studio window at camera-left (key light), clean bounce fill at camera-right, bright catchlights in the eyes.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Clean home cycling studio (`@LOCATION_REFERENCE`) with soft-focus cream plaster wall behind and a stationary road bike parked quietly out of focus at frame-left background. Zero spinning wheels, zero loose tools. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` gestures lightly toward the soft-focus road bike behind and delivers the front-knee-pain hook.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Crisp, energetic athletic-studio reel, 9:16 vertical framing, photorealistic matte technical cycling jersey, clean garage/studio wall tones, and soft road-bike bokeh. Cinematography: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.2 equivalent) keeping `@PERSON_REFERENCE` sharp against clean bike bokeh. Lighting: Bright morning daylight from a side garage/studio window at camera-left (key light), clean bounce fill at camera-right, bright catchlights in the eyes. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` gestures lightly toward the soft-focus road bike behind and delivers the front-knee-pain hook.
-- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` gestures lightly once toward the stationary bike saddle behind while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–8s — Execute Scene 1 continuously.
+- 0.0–2.5s: `@PERSON_REFERENCE` gestures lightly once toward the stationary bike saddle behind while speaking the opening hook.
 - 2.5–10.0s: Hand lowers out of frame; `@PERSON_REFERENCE` speaks clearly and enthusiastically to camera with natural head nods.
 - 10.0–15.0s: Confident coach smile and steady eye contact on the closing fit rule.
-- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling confidently at center with the stationary road bike softly blurred at frame-left.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid facial identity drift, background bike wheels spinning or spokes shimmering, jersey zipper opening mid-sentence, distorted fingers, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Encouraging, clear coach voice in `@VOICE_REFERENCE`: *"If the front of your knees ache twenty minutes into every ride, raise your saddle half an inch today. Aim for a slight bend at the bottom—instant relief."* Quiet studio tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Encouraging, clear coach voice in `@VOICE_REFERENCE`: *"If the front of your knees ache twenty minutes into every ride, raise your saddle half an inch today. Aim for a slight bend at the bottom—instant relief."* Quiet studio tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, standing in a bright clean cycling studio (`@LOCATION_REFERENCE`) with a stationary road bike softly out of focus behind at frame-left.
-[Action & Timing]: Locked 9:16 50mm portrait shot. In the first 2.5 seconds, `@PERSON_REFERENCE` gestures lightly once toward the stationary bike behind, then lowers their hand and speaks encouragingly to camera.
-[Environment & Lighting]: Clean matte wall and stationary bike bokeh behind (zero spinning wheels), bright morning window daylight from camera-left.
-[Audio & Style]: Photorealistic cycling-coach reel, clear voice in `@VOICE_REFERENCE`, no music.
-[Constraints]: Strict facial identity lock to `@PERSON_REFERENCE`, bike stationary and blurred, clean five-finger anatomy.
-
-### Seedance
-9:16 vertical AI cycling-coach reel of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in a bright cycling studio (`@LOCATION_REFERENCE`).
-Shot 1 (0–8s): Locked 50mm portrait framing, bright morning daylight from left. `@PERSON_REFERENCE` gestures lightly once toward the stationary bike behind and speaks in `@VOICE_REFERENCE`: "If the front of your knees ache twenty minutes into every ride, raise your saddle half an inch today."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` faces forward encouragingly and finishes: "Aim for a slight bend at the bottom—instant relief." Locked identity, static background bike, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 cycling-coach video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` in a sunlit home cycling studio (`@LOCATION_REFERENCE`). Locked 50mm tripod framing with creamy bokeh over a stationary road bike behind at frame-left. `@PERSON_REFERENCE` gestures lightly toward the bike at the start, then speaks smoothly and encouragingly to camera with accurate lip-sync. Morning daylight from camera-left keeps skin tones and technical jersey crisp. Keep facial identity locked, bike static, and hand anatomy natural.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid facial identity drift, background bike wheels spinning or spokes shimmering, jersey zipper opening mid-sentence, distorted fingers, or lip-sync drift

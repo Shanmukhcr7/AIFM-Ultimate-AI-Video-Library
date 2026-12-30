@@ -1,12 +1,19 @@
 # Character Sheet Prompt — AI-026: The AI Parenting & Montessori Host Toy-Rotation Shelf
 
-> **Purpose:** Generate a clean 3-panel 16:9 `@PERSON_REFERENCE` character sheet first so facial identity, build, hair, and `@OUTFIT_REFERENCE` stay 100% locked across every scene.
+ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person, arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, umbrellas, lamps, stands, reflectors, or cables) anywhere in the image. Every corner of the frame is clean empty backdrop.
 
-ONE WIDE 16:9 CHARACTER SHEET containing THREE panels of the exact same person (Warm, gentle, reassuring character sheet of the AI parenting host.), arranged across ONE continuous seamless mid-grey studio backdrop (`#8D8F91` backdrop blending smoothly into `#7A7C7E` floor) with NO panel borders, NO dividing lines, NO frames, and NO studio equipment (no softboxes, stands, lamps, or cables) anywhere in the image:
-- **LEFT HALF (TWO FULL-LENGTH FIGURES SIDE BY SIDE, SAME HEIGHT & GROUND LINE):**
-  1. **FRONT FULL-BODY VIEW:** Standing squarely facing camera, weight even on both feet hip-width apart, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial identity reference.
-  2. **BACK FULL-BODY VIEW:** Turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, collar, shoulders, and full garment continuity.
-- **RIGHT HALF (ONE LARGE TIGHT HEAD-AND-SHOULDERS PORTRAIT):**
-  3. **PORTRAIT CLOSE-UP:** Cropped from just above the crown down to mid-chest, filling the full height of the right half. Preserve exact facial proportions, natural skin pores, eye shape, jawline, and hairstyle from `Warm, gentle, reassuring character sheet of the AI parenting host.`. Neutral, composed expression with relaxed lips and direct eye contact into the lens.
-- **WARDROBE (`@OUTFIT_REFERENCE`):** Soft oatmeal-cream ribbed cardigan over a white tee.. Realistic textile weave, natural seams, clean fit, zero extra logos or clutter. Hands empty.
-- **LIGHTING, OPTICS & COLOR:** Soft, even 360-degree tent lighting with neutral white balance, gentle shadow falloff (`#5E6660` shadow tint, `#E8D9C3` highlight warmth), 50mm lens at f/5.6 for the full-body panels from hip height, short telephoto portrait lens at eye level for the portrait panel. Warm, serene Montessori-home reel, 9:16 vertical framing, photorealistic oatmeal knitwear, natural birch wood tones, and soft morning daylight.
+COMPOSITION — read carefully, the three panels are NOT the same size:
+The LEFT HALF of the frame holds TWO full-length figures standing side by side, evenly spaced, both the same height and the same scale, both pairs of feet on exactly the same ground line, each running from near the top edge to near the bottom edge of the image:
+1. FRONT FULL-BODY VIEW: body facing the camera straight on, head facing the camera, weight even on both feet hip-width apart, spine straight, shoulders level, arms relaxed at sides, hands open and empty. **ERASE THE FACE** on this front full-body figure and leave a smooth, blank, softly blurred oval in neutral muted skin tone with NO eyes, nose, or mouth—so the right-half portrait is the sole facial reference.
+2. BACK FULL-BODY VIEW: turned 180 degrees away from camera at identical scale, showing the back of the hairstyle, neckline, shoulders, and full garment continuity.
+
+The RIGHT HALF of the frame holds ONE large tight head-and-shoulders CLOSE-UP PORTRAIT of the same person, facing the camera squarely, cropped from just above the crown down to mid-chest only, filling the full height of the right half.
+
+SUBJECT & FACE:
+Primary identity: Warm, gentle, reassuring character sheet of the AI parenting host. `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, poised in a calm sunlit playroom. Warm, empathetic parent-educator expression. Left hand gestures lightly once toward the soft-focus birch shelf at frame-left in the first 2.5 seconds, then lowers gracefully out of frame. Maintain exact facial proportions, forehead height, eye shape, nose structure, natural cheek volume, jawline, and hairstyle across all panels. Neutral, composed expression with relaxed lips and direct gaze into the lens in the portrait panel.
+
+WARDROBE (`@OUTFIT_REFERENCE`):
+Soft oatmeal-cream ribbed cardigan over a white tee. Realistic textile weave, accurate seams, natural drape, and clean footwear continuous between front and back views. Keep hands empty and free of extra props.
+
+LIGHT, COLOR & CAMERA:
+Soft, even, neutral 360-degree tent lighting with barely present soft-edged contact shadows (`#5E6660` shadow tint, `#E8D9C3` highlight warmth). Neutral white balance, natural skin pores, never plastic or over-smoothed. Full-body panels photographed from hip height with a 50mm lens at f/5.6; portrait panel photographed at eye level with a short telephoto portrait lens. Warm, serene Montessori-home reel, 9:16 vertical framing, photorealistic oatmeal knitwear, natural birch wood tones, and soft morning daylight.

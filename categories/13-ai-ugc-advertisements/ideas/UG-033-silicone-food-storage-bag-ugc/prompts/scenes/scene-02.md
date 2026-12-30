@@ -1,53 +1,40 @@
-# Scene 2 Prompt (`8–15s`) — UG-033: The Reusable Silicone Food-Storage Bag Freezer-Burn Fix UGC
+# Scene 2 Universal Production Prompt (`8–15s`) — UG-033: The Reusable Silicone Food-Storage Bag Freezer-Burn Fix UGC
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft chambray-blue cotton shirt with rolled sleeves.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, clean kitchen counter with pale marble backsplash and warm wood shelf softly blurred behind.; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the frosted-clear stand-up platinum silicone food bag with thick leak-proof top seal.).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 2 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Clean modern kitchen (`@LOCATION_REFERENCE`) with pale marble backsplash and a stationary ceramic utensil crock softly blurred at frame-left background. Zero cluttered dishes or loose packaging.
+ACTIVE REFERENCES & PRIORITY:
+@node/1 (@PREVIOUS_SCENE_LAST_FRAME) = SCENE 1 END FRAME — Use this image as the direct visual continuity reference for the opening frame. Preserve the exact environment, lighting, camera axis, subject placement, and prop positions without resetting.
+@PERSON_REFERENCE = TALENT IDENTITY (Friendly portrait in casual home cooking attire) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Soft chambray-blue cotton shirt with rolled sleeves) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Bright, clean kitchen counter with pale marble backsplash and warm wood shelf softly blurred behind) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (Clean studio photo of the frosted-clear stand-up platinum silicone food bag with thick leak-proof top seal) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Bright, authentic kitchen-counter UGC, 9:16 vertical smartphone framing, photorealistic frosted platinum silicone translucency and matte marble tones. Camera/Optics: Eye-level smartphone tripod framing, 28mm equivalent lens, locked framing with gentle natural upper-body breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Soft morning daylight from a kitchen window at camera-left (key light), gentle translucent glow passing through the frosted silicone walls of `@PRODUCT_REFERENCE`, clean eye catchlights.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Clean modern kitchen (`@LOCATION_REFERENCE`) with pale marble backsplash and a stationary ceramic utensil crock softly blurred at frame-left background. Zero cluttered dishes or loose packaging. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right so the stand-up gusset shape stays clear and delivers the freezer-and-dishwasher payoff.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Bright, authentic kitchen-counter UGC, 9:16 vertical smartphone framing, photorealistic frosted platinum silicone translucency and matte marble tones. Cinematography: Eye-level smartphone tripod framing, 28mm equivalent lens, locked framing with gentle natural upper-body breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Soft morning daylight from a kitchen window at camera-left (key light), gentle translucent glow passing through the frosted silicone walls of `@PRODUCT_REFERENCE`, clean eye catchlights. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right so the stand-up gusset shape stays clear and delivers the freezer-and-dishwasher payoff.
-- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the thick top seal of `@PRODUCT_REFERENCE` once with their right thumb while leaning slightly forward with the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 2 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+8–15s — Execute Scene 2 continuously.
+- 0.0–2.0s: `@PERSON_REFERENCE` taps the thick top seal of `@PRODUCT_REFERENCE` once with their right thumb while leaning slightly forward with the opening hook.
 - 2.0–10.0s: Right hand lowers out of frame; left hand holds `@PRODUCT_REFERENCE` upright and steady at chest-right while `@PERSON_REFERENCE` speaks with natural head nods.
 - 10.0–15.0s: Confident smile and 2-inch lean toward the lens on the closing line, keeping `@PRODUCT_REFERENCE` sharp and legible.
-- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling warmly with `@PRODUCT_REFERENCE` crisp, upright, and unobstructed at chest-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid silicone bag collapsing like thin plastic, seal zipping/unzipping erratically on its own, distorted fingers under the bag base, background utensils shifting, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Clear close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If you're still tossing out two boxes of plastic zip bags every month, look at how thick this seal is. Freezer-safe, dishwasher-safe, and it stands upright on its own."* Quiet kitchen tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Clear close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If you're still tossing out two boxes of plastic zip bags every month, look at how thick this seal is. Freezer-safe, dishwasher-safe, and it stands upright on its own."* Quiet kitchen tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` in `@OUTFIT_REFERENCE`, standing in a bright modern kitchen (`@LOCATION_REFERENCE`) holding `@PRODUCT_REFERENCE` upright at chest-right.
-[Action & Timing]: Static 9:16 eye-level smartphone shot. In the first 2 seconds, the creator taps the thick top seal of `@PRODUCT_REFERENCE` once with one thumb, then holds the stand-up silicone bag steady while speaking warmly to camera.
-[Environment & Lighting]: Pale marble kitchen backsplash softly out of focus behind, soft morning window daylight from camera-left illuminating the frosted silicone texture.
-[Audio & Style]: Photorealistic eco-kitchen UGC, clear voice in `@VOICE_REFERENCE`, no music.
-[Constraints]: Keep `@PRODUCT_REFERENCE` upright and structured, top seal closed and rigid, clean five-finger anatomy, no background clutter.
-
-### Seedance
-9:16 vertical kitchen-UGC video of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in `@LOCATION_REFERENCE`, holding `@PRODUCT_REFERENCE` upright at chest-right.
-Shot 1 (0–8s): Stationary eye-level camera, soft morning daylight from left. `@PERSON_REFERENCE` taps the thick pinch-lock rim of `@PRODUCT_REFERENCE` once and speaks in `@VOICE_REFERENCE`: "If you're still tossing out two boxes of plastic zip bags every month, look at how thick this seal is."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right and finishes: "Freezer-safe, dishwasher-safe, and it stands upright on its own." Frosted silicone translucency, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 smartphone UGC video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` in a bright modern kitchen (`@LOCATION_REFERENCE`). Stationary eye-level tripod framing. `@PERSON_REFERENCE` supports the base of `@PRODUCT_REFERENCE` at chest-right, tapping the thick top seal lightly once at the start before speaking smoothly to camera with natural expressions and accurate lip-sync. Diffused morning light from camera-left creates a clean frosted glow through the silicone bag. Keep bag structure upright, seal closed, and hands anatomically accurate.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid silicone bag collapsing like thin plastic, seal zipping/unzipping erratically on its own, distorted fingers under the bag base, background utensils shifting, or lip-sync drift

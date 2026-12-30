@@ -1,5 +1,14 @@
 # Location Sheet Prompt — UG-052: The Stainless-Steel Tongue Scraper Morning-Breath UGC
 
-> **Purpose:** Generate an empty, clean `@LOCATION_REFERENCE` set still captured moments before talent enters, locking architecture, materials, stationary props, and light.
+A straight-on, eye-level wide architectural still in 9:16 of the empty set: Bright, clutter-free tiled bathroom wall with soft morning daylight (no mirror behind the creator's head), captured moments before talent enters.
 
-A straight-on, eye-level wide architectural still in 9:16 of the empty set: Bright, clutter-free tiled bathroom wall with soft morning daylight (no mirror behind the creator's head).. **SPATIAL LAYOUT & SURFACES:** Bright, minimalist tiled bathroom (`@LOCATION_REFERENCE`) with matte white subway tile behind the subject. Zero mirrors behind the head, zero running faucets or cluttered bottles. Every prop rests completely stationary in its assigned position; zero people, zero moving pets, zero stray cables, and zero readable accidental text or watermarks. **OPTICS & PERSPECTIVE:** Shot on a 28mm–35mm full-frame-equivalent rectilinear lens with straight verticals, natural perspective, and deep clarity across foreground and background (no anamorphic stretch or lens flare streaks). **LIGHTING & PALETTE:** Soft diffused morning daylight from a frosted window at camera-left (key light), crisp specular sheen along the curved brushed-steel arc of `@PRODUCT_REFERENCE`, clean eye catchlights. **LOOK & GRADE:** Crisp, clean morning-bathroom UGC, 9:16 vertical smartphone framing, photorealistic brushed surgical stainless steel and matte-sage silicone handle textures, bright neutral palette. HEX PALETTE ANCHORS: `["#EFE9DD", "#C9A97A", "#6B5F55", "#2E2A28"]`.
+SPATIAL LAYOUT, ARCHITECTURE & PROPS:
+Bright, minimalist tiled bathroom (`@LOCATION_REFERENCE`) with matte white subway tile behind the subject. Zero mirrors behind the head, zero running faucets or cluttered bottles. Every surface material, wall finish, furniture piece, and practical prop sits in its fixed physical position with clean spatial separation. There are NO human figures, NO moving pets, NO stray cables, and NO readable accidental signage, logos, or watermarks anywhere in frame.
+
+OPTICS & PERSPECTIVE:
+Photographed on a 28mm–35mm full-frame-equivalent refined rectilinear lens with straight vertical lines, natural perspective, and crisp deep focus from foreground to background. Distortion is off, with no anamorphic stretching, no artificial lens flare streaks, and no hazy bloom.
+
+LIGHTING & COLOR FOUNDATION:
+Soft diffused morning daylight from a frosted window at camera-left (key light), crisp specular sheen along the curved brushed-steel arc of `@PRODUCT_REFERENCE`, clean eye catchlights. Maintain a grounded, natural photographic tonal foundation with controlled highlights, clean shadow detail, and realistic surface reflectance. Crisp, clean morning-bathroom UGC, 9:16 vertical smartphone framing, photorealistic brushed surgical stainless steel and matte-sage silicone handle textures, bright neutral palette.
+
+HEX VALUES: `["#EFE9DD", "#C9A97A", "#B8BCC0", "#6B5F55", "#2E2A28"]`.

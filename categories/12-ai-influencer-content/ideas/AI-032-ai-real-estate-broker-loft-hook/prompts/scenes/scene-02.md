@@ -1,52 +1,39 @@
-# Scene 2 Prompt (`8–15s`) — AI-032: The AI Real-Estate Broker Sunlit Loft Tour Hook
+# Scene 2 Universal Production Prompt (`8–15s`) — AI-032: The AI Real-Estate Broker Sunlit Loft Tour Hook
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Tailored camel blazer over a crisp white crew-neck tee.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, airy modern loft living room with tall industrial windows, warm oak floors, and soft-focus neutral sofa behind.; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 2 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Airy modern loft (`@LOCATION_REFERENCE`) with tall soft-focus arched windows, clean plaster walls, and a neutral linen sofa softly blurred behind. Zero moving people, zero mirrors behind the head.
+ACTIVE REFERENCES & PRIORITY:
+@node/1 (@PREVIOUS_SCENE_LAST_FRAME) = SCENE 1 END FRAME — Use this image as the direct visual continuity reference for the opening frame. Preserve the exact environment, lighting, camera axis, subject placement, and prop positions without resetting.
+@PERSON_REFERENCE = TALENT IDENTITY (Polished, approachable character sheet of the AI real-estate advisor) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Tailored camel blazer over a crisp white crew-neck tee) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Bright, airy modern loft living room with tall industrial windows, warm oak floors, and soft-focus neutral sofa behind) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Bright, aspirational architectural-living reel, 9:16 vertical framing, photorealistic camel-wool tailoring, warm natural oak, and airy sunlit loft tones. Camera/Optics: Eye-level 35mm equivalent lens on a locked tripod, shallow depth of field (f/2.5 equivalent) keeping `@PERSON_REFERENCE` sharp against clean architectural bokeh. Lighting: Bright natural daylight streaming from the tall loft windows at camera-left (key light), warm oak bounce fill at camera-right, crisp eye catchlights.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Airy modern loft (`@LOCATION_REFERENCE`) with tall soft-focus arched windows, clean plaster walls, and a neutral linen sofa softly blurred behind. Zero moving people, zero mirrors behind the head. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` faces forward cleanly with confident posture and delivers the traffic-noise and evening-light payoff.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Bright, aspirational architectural-living reel, 9:16 vertical framing, photorealistic camel-wool tailoring, warm natural oak, and airy sunlit loft tones. Cinematography: Eye-level 35mm equivalent lens on a locked tripod, shallow depth of field (f/2.5 equivalent) keeping `@PERSON_REFERENCE` sharp against clean architectural bokeh. Lighting: Bright natural daylight streaming from the tall loft windows at camera-left (key light), warm oak bounce fill at camera-right, crisp eye catchlights. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` faces forward cleanly with confident posture and delivers the traffic-noise and evening-light payoff.
-- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` gestures lightly once toward the sunlit window while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 2 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+8–15s — Execute Scene 2 continuously.
+- 0.0–2.5s: `@PERSON_REFERENCE` gestures lightly once toward the sunlit window while speaking the opening hook.
 - 2.5–10.0s: Hand lowers out of frame; `@PERSON_REFERENCE` speaks clearly and confidently to camera with natural head nods.
 - 10.0–15.0s: Trustworthy smile and steady eye contact on the closing buyer tip.
-- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling confidently at center inside the bright sunlit loft.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid facial identity drift, background window mullions bending or curving, blazer lapels morphing, distorted fingers, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Confident, warm advisor voice in `@VOICE_REFERENCE`: *"Never fall in love with an apartment at a sunny noon open house—come back at 5:30 PM on a Tuesday. Check real rush-hour traffic noise and evening light."* Quiet loft ambience; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Confident, warm advisor voice in `@VOICE_REFERENCE`: *"Never fall in love with an apartment at a sunny noon open house—come back at 5:30 PM on a Tuesday. Check real rush-hour traffic noise and evening light."* Quiet loft ambience; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, standing poised inside a bright sunlit industrial loft (`@LOCATION_REFERENCE`).
-[Action & Timing]: Locked 9:16 35mm tripod shot. In the first 2.5 seconds, `@PERSON_REFERENCE` gestures lightly once toward the sunlit window behind, then lowers their hand and speaks confidently to camera.
-[Environment & Lighting]: Soft-focus tall arched loft windows and neutral sofa behind, bright natural daylight from camera-left.
-[Audio & Style]: Photorealistic real-estate advisor reel, warm confident voice in `@VOICE_REFERENCE`, no music.
-[Constraints]: Strict facial identity lock to `@PERSON_REFERENCE`, straight architectural lines, clean five-finger anatomy.
-
-### Seedance
-9:16 vertical AI real-estate advisor reel of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) inside a sunlit loft (`@LOCATION_REFERENCE`).
-Shot 1 (0–8s): Locked 35mm framing, bright loft daylight from left. `@PERSON_REFERENCE` gestures lightly once toward the window behind and speaks in `@VOICE_REFERENCE`: "Never fall in love with an apartment at a sunny noon open house—come back at 5:30 PM on a Tuesday."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` faces forward confidently and finishes: "Check real rush-hour traffic noise and evening light." Locked identity, crisp architecture, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 real-estate advisor video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` inside a bright sunlit loft (`@LOCATION_REFERENCE`). Locked 35mm tripod framing with soft architectural bokeh over tall windows behind. `@PERSON_REFERENCE` gestures lightly toward the window at the start, then speaks smoothly and confidently to camera with accurate lip-sync. Bright loft daylight from camera-left keeps skin tones and camel tailoring crisp. Keep facial identity locked, window frames straight, and hand anatomy natural.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid facial identity drift, background window mullions bending or curving, blazer lapels morphing, distorted fingers, or lip-sync drift

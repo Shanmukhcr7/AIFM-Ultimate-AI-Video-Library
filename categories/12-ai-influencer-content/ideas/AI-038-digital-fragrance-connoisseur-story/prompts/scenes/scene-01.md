@@ -1,52 +1,39 @@
-# Scene 1 Prompt (`0–8s`) — AI-038: The Digital Fragrance Connoisseur Amber-Bottle Note Story
+# Scene 1 Universal Production Prompt (`0–8s`) — AI-038: The Digital Fragrance Connoisseur Amber-Bottle Note Story
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft espresso-brown or charcoal silk/knit mock-neck top.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Warm minimalist dressing studio with soft-focus travertine/plaster wall behind (no mirror behind head).; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the heavy-glass sculptural amber niche perfume bottle with weighted brushed-gold cap closed cleanly.).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Warm minimalist dressing studio (`@LOCATION_REFERENCE`) with soft-focus travertine/cream plaster wall behind. Zero mirrors behind the head, zero spray mist clouds.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (Refined, stylish character sheet of the AI fragrance connoisseur) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Soft espresso-brown or charcoal silk/knit mock-neck top) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Warm minimalist dressing studio with soft-focus travertine/plaster wall behind (no mirror behind head)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (Clean studio photo of the heavy-glass sculptural amber niche perfume bottle with weighted brushed-gold cap closed cleanly) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Warm, editorial luxury-fragrance reel, 9:16 vertical framing, photorealistic heavy glass refraction, brushed gold cap, and rich espresso-knitwear contrast. Camera/Optics: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.2 equivalent) keeping `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` razor-sharp. Lighting: Warm late-afternoon sunlight from a window at camera-left (key light), passing softly through the amber glass bottle for a rich golden glow, gentle wall bounce fill at camera-right.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Warm minimalist dressing studio (`@LOCATION_REFERENCE`) with soft-focus travertine/cream plaster wall behind. Zero mirrors behind the head, zero spray mist clouds. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` upright at chest-right, tapping the weighted gold cap lightly once while delivering the wrist-rubbing hook.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Warm, editorial luxury-fragrance reel, 9:16 vertical framing, photorealistic heavy glass refraction, brushed gold cap, and rich espresso-knitwear contrast. Cinematography: Eye-level 50mm equivalent portrait lens on a locked tripod, shallow depth of field (f/2.2 equivalent) keeping `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` razor-sharp. Lighting: Warm late-afternoon sunlight from a window at camera-left (key light), passing softly through the amber glass bottle for a rich golden glow, gentle wall bounce fill at camera-right. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` upright at chest-right, tapping the weighted gold cap lightly once while delivering the wrist-rubbing hook.
-- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the weighted gold cap of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–8s — Execute Scene 1 continuously.
+- 0.0–2.0s: `@PERSON_REFERENCE` taps the weighted gold cap of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
 - 2.0–10.0s: Right hand lowers out of frame; left hand holds `@PRODUCT_REFERENCE` steady upright at chest-right while `@PERSON_REFERENCE` speaks smoothly to camera.
 - 10.0–15.0s: Refined half-smile and steady eye contact on the closing scent tip.
-- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+END STATE: Final frame holds `@PERSON_REFERENCE` poised at center with `@PRODUCT_REFERENCE` glowing warmly and crisp at chest-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid facial identity drift, cap popping off or mist spraying into frame, bottle label text scrambling, mirror reflections behind the head, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Smooth, sensory voice in `@VOICE_REFERENCE`: *"If your expensive perfume fades in an hour, stop rubbing your wrists together right after you spray it. Friction crushes the top notes—let it air-dry on warm skin."* Quiet studio tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Smooth, sensory voice in `@VOICE_REFERENCE`: *"If your expensive perfume fades in an hour, stop rubbing your wrists together right after you spray it. Friction crushes the top notes—let it air-dry on warm skin."* Quiet studio tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, standing poised in a warm minimalist dressing studio (`@LOCATION_REFERENCE`) holding the capped `@PRODUCT_REFERENCE` upright at chest-right.
-[Action & Timing]: Locked 9:16 50mm portrait shot. In the first 2 seconds, `@PERSON_REFERENCE` taps the brushed-gold cap of `@PRODUCT_REFERENCE` lightly once, then holds the heavy amber glass bottle steady at chest-right while speaking smoothly to camera.
-[Environment & Lighting]: Soft-focus warm plaster wall behind (no mirror), golden late-afternoon window light from camera-left glowing through the amber glass.
-[Audio & Style]: Photorealistic luxury-fragrance reel, smooth voice in `@VOICE_REFERENCE`, no music.
-[Constraints]: Strict facial identity lock to `@PERSON_REFERENCE`, bottle capped with zero spray mist, clean five-finger anatomy.
-
-### Seedance
-9:16 vertical AI fragrance-curator reel of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in a warm dressing studio (`@LOCATION_REFERENCE`), holding `@PRODUCT_REFERENCE` upright at chest-right.
-Shot 1 (0–8s): Locked 50mm portrait framing, golden afternoon light from left. `@PERSON_REFERENCE` taps the gold cap of `@PRODUCT_REFERENCE` lightly once and speaks in `@VOICE_REFERENCE`: "If your expensive perfume fades in an hour, stop rubbing your wrists together right after you spray it."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right and finishes: "Friction crushes the top notes—let it air-dry on warm skin." Locked identity, glowing amber glass, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 fragrance-connoisseur video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` in a warm minimalist studio (`@LOCATION_REFERENCE`). Locked 50mm tripod framing. `@PERSON_REFERENCE` cradles the capped `@PRODUCT_REFERENCE` upright at chest-right, tapping its brushed-gold cap lightly once at the start before speaking smoothly to camera with accurate lip-sync. Golden afternoon window light from camera-left illuminates skin tones and refracts warmly through the amber glass bottle. Keep facial identity locked, bottle capped, zero mist spray, and hand anatomy natural.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid facial identity drift, cap popping off or mist spraying into frame, bottle label text scrambling, mirror reflections behind the head, or lip-sync drift

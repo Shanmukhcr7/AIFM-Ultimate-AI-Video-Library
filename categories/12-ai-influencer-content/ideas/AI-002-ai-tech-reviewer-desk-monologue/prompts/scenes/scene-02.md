@@ -1,53 +1,40 @@
-# Scene 2 Prompt (`8–15s`) — AI-002: The AI Tech Reviewer Minimalist Desk Monologue
+# Scene 2 Universal Production Prompt (`8–15s`) — AI-002: The AI Tech Reviewer Minimalist Desk Monologue
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Clean charcoal merino crewneck sweater.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Minimalist tech-creator studio desk with walnut acoustic-slat wall, warm out-of-focus LED desk lamp glow at frame-left, zero tangled cables.; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the sleek closed matte-black wireless earbud charging case.).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 2 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Minimalist tech studio (`@LOCATION_REFERENCE`) with walnut acoustic-slat wall softly out of focus behind and a warm amber practical desk lamp glowing gently at frame-left background. Zero tangled wires or flickering RGB strips.
+ACTIVE REFERENCES & PRIORITY:
+@node/1 (@PREVIOUS_SCENE_LAST_FRAME) = SCENE 1 END FRAME — Use this image as the direct visual continuity reference for the opening frame. Preserve the exact environment, lighting, camera axis, subject placement, and prop positions without resetting.
+@PERSON_REFERENCE = TALENT IDENTITY (High-resolution portrait/turnaround sheet of the AI tech reviewer persona) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Clean charcoal merino crewneck sweater) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Minimalist tech-creator studio desk with walnut acoustic-slat wall, warm out-of-focus LED desk lamp glow at frame-left, zero tangled cables) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (Clean studio photo of the sleek closed matte-black wireless earbud charging case) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Polished tech-YouTuber aesthetic, 9:16 vertical framing, photorealistic skin pores, crisp matte-black polycarbonate texture, warm walnut-and-amber studio lighting. Camera/Optics: Eye-level 35mm equivalent prime lens on a locked studio tripod, shallow depth of field (f/2.2 equivalent) keeping `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` razor-sharp while softening the walnut slats. Lighting: Soft diffused studio key light from camera-left, subtle warm amber practical rim light from the background lamp, crisp eye catchlights.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Minimalist tech studio (`@LOCATION_REFERENCE`) with walnut acoustic-slat wall softly out of focus behind and a warm amber practical desk lamp glowing gently at frame-left background. Zero tangled wires or flickering RGB strips. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` rests their free hand on the walnut desk and delivers the sharp buying verdict.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Polished tech-YouTuber aesthetic, 9:16 vertical framing, photorealistic skin pores, crisp matte-black polycarbonate texture, warm walnut-and-amber studio lighting. Cinematography: Eye-level 35mm equivalent prime lens on a locked studio tripod, shallow depth of field (f/2.2 equivalent) keeping `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE` razor-sharp while softening the walnut slats. Lighting: Soft diffused studio key light from camera-left, subtle warm amber practical rim light from the background lamp, crisp eye catchlights. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` rests their free hand on the walnut desk and delivers the sharp buying verdict.
-- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the closed lid of `@PRODUCT_REFERENCE` lightly once with their right index finger while leaning slightly in with the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 2 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+8–15s — Execute Scene 2 continuously.
+- 0.0–2.0s: `@PERSON_REFERENCE` taps the closed lid of `@PRODUCT_REFERENCE` lightly once with their right index finger while leaning slightly in with the opening hook.
 - 2.0–10.0s: Right hand lowers to rest on the desk; left hand holds `@PRODUCT_REFERENCE` steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with crisp head nods.
 - 10.0–15.0s: Confident half-smile and steady eye contact on the closing verdict.
-- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+END STATE: Final frame holds `@PERSON_REFERENCE` poised at center with `@PRODUCT_REFERENCE` sharp and unobstructed at chest-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid facial identity drift, earbud case snapping open mid-sentence, walnut wall slats shimmering/moiré-flickering, distorted fingers, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Crisp, broadcast-clean voice in `@VOICE_REFERENCE`: *"Before you drop 200 bucks on flagship earbuds this week, check this one battery spec. Fast-charge case life beats active noise canceling on long flights every time."* Clean studio room tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Crisp, broadcast-clean voice in `@VOICE_REFERENCE`: *"Before you drop 200 bucks on flagship earbuds this week, check this one battery spec. Fast-charge case life beats active noise canceling on long flights every time."* Clean studio room tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, seated at a minimalist walnut studio desk (`@LOCATION_REFERENCE`) holding the closed `@PRODUCT_REFERENCE` at chest-right.
-[Action & Timing]: Locked 9:16 35mm studio shot. In the first 2 seconds, `@PERSON_REFERENCE` taps the closed lid of `@PRODUCT_REFERENCE` lightly once, then holds it steady at chest-right while speaking directly to camera with authoritative tech-reviewer delivery.
-[Environment & Lighting]: Soft-focus walnut acoustic-slat wall and warm amber practical lamp behind, soft studio key light from camera-left.
-[Audio & Style]: Photorealistic tech-YouTuber aesthetic, crisp voice in `@VOICE_REFERENCE`, no music.
-[Constraints]: Strict facial identity lock to `@PERSON_REFERENCE`, closed case, zero background flicker, clean five-finger grip.
-
-### Seedance
-9:16 vertical AI tech-reviewer reel of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) at a studio desk (`@LOCATION_REFERENCE`), holding `@PRODUCT_REFERENCE` at chest-right.
-Shot 1 (0–8s): Locked 35mm studio framing, soft key light from left. `@PERSON_REFERENCE` taps the closed lid of `@PRODUCT_REFERENCE` lightly once and speaks in `@VOICE_REFERENCE`: "Before you drop 200 bucks on flagship earbuds this week, check this one battery spec."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` steady at chest-right and finishes: "Fast-charge case life beats active noise canceling on long flights every time." Locked identity, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 studio tech-reviewer video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` at a walnut studio desk (`@LOCATION_REFERENCE`). Locked 35mm tripod framing with creamy background bokeh over warm walnut slats and an amber lamp. `@PERSON_REFERENCE` holds the closed `@PRODUCT_REFERENCE` steadily at chest-right, tapping the lid lightly once at the start before speaking smoothly to camera with accurate lip-sync. Keep facial identity locked, case closed, and hand anatomy natural.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid facial identity drift, earbud case snapping open mid-sentence, walnut wall slats shimmering/moiré-flickering, distorted fingers, or lip-sync drift

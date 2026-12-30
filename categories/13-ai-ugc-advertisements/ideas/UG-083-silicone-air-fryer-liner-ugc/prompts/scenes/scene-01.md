@@ -1,52 +1,39 @@
-# Scene 1 Prompt (`0–8s`) — UG-083: The Silicone Air-Fryer Liner Basket Cleanup-Free UGC
+# Scene 1 Universal Production Prompt (`0–8s`) — UG-083: The Silicone Air-Fryer Liner Basket Cleanup-Free UGC
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft cream linen short-sleeve top.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Bright, tidy kitchen with pale subway-tile backsplash behind (zero dirty dishes).; camera framing comes from this prompt).
-- `@PRODUCT_REFERENCE`: Hero product geometry, finish, and label lock (Clean studio photo of the square matte-slate food-grade silicone air-fryer basket liner with fluted walls, side grab tabs, and raised airflow ridges.).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Bright, uncluttered modern kitchen (`@LOCATION_REFERENCE`) with soft-focus pale subway tile behind. Zero dirty pans or cluttered counters.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (Warm, relatable home-cook portrait) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Soft cream linen short-sleeve top) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Bright, tidy kitchen with pale subway-tile backsplash behind (zero dirty dishes)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
+@PRODUCT_REFERENCE = HERO PROP LOCK (Clean studio photo of the square matte-slate food-grade silicone air-fryer basket liner with fluted walls, side grab tabs, and raised airflow ridges) — Preserve exact geometry, label typography, finish, and proportions throughout.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Bright, practical kitchen-hack UGC, 9:16 vertical smartphone framing, photorealistic matte food-grade silicone ribbing and clean kitchen tile textures. Camera/Optics: Eye-level smartphone tripod framing, 28mm equivalent lens, locked shot with gentle natural upper-body breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a kitchen window at camera-left (key light), soft wall bounce fill at camera-right, crisp raking highlights defining the fluted walls and airflow ridges of `@PRODUCT_REFERENCE`.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Bright, uncluttered modern kitchen (`@LOCATION_REFERENCE`) with soft-focus pale subway tile behind. Zero dirty pans or cluttered counters. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` by one side grab tab at chest-right, tapping the fluted rim lightly once while delivering the scrubbing-grease hook.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Bright, practical kitchen-hack UGC, 9:16 vertical smartphone framing, photorealistic matte food-grade silicone ribbing and clean kitchen tile textures. Cinematography: Eye-level smartphone tripod framing, 28mm equivalent lens, locked shot with gentle natural upper-body breathing, sharp focus on `@PERSON_REFERENCE` and `@PRODUCT_REFERENCE`. Lighting: Bright morning daylight from a kitchen window at camera-left (key light), soft wall bounce fill at camera-right, crisp raking highlights defining the fluted walls and airflow ridges of `@PRODUCT_REFERENCE`. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–8s — SCENE 1 BEAT:** Medium chest-up shot in `@LOCATION_REFERENCE`. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` by one side grab tab at chest-right, tapping the fluted rim lightly once while delivering the scrubbing-grease hook.
-- **MOTION PROGRESSION:** - 0.0–2.0s: `@PERSON_REFERENCE` taps the fluted rim of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–8s — Execute Scene 1 continuously.
+- 0.0–2.0s: `@PERSON_REFERENCE` taps the fluted rim of `@PRODUCT_REFERENCE` lightly once with their right index finger while speaking the opening hook.
 - 2.0–10.0s: Right hand lowers out of frame; left hand holds `@PRODUCT_REFERENCE` steady at chest-right while `@PERSON_REFERENCE` speaks directly to camera with natural head nods.
 - 10.0–15.0s: Subtle 20-degree wrist tilt toward the lens to show the interior ridges and a warm smile on the closing line.
-- **END STATE:** Clean, stable composition at `8s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling warmly at center with `@PRODUCT_REFERENCE` crisp, structured, and unobstructed at chest-right.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid flexible silicone basket collapsing or folding inward, fluted ridges blurring, grease or food spawning inside, distorted fingers, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If you love your air fryer but hate scrubbing baked-on grease out of the basket every night, drop this inside. Crisp airflow ridges, dishwasher safe, zero parchment waste."* Quiet kitchen tone; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Clean close-mic smartphone dialogue in `@VOICE_REFERENCE`: *"If you love your air fryer but hate scrubbing baked-on grease out of the basket every night, drop this inside. Crisp airflow ridges, dishwasher safe, zero parchment waste."* Quiet kitchen tone; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` in `@OUTFIT_REFERENCE`, standing in a bright uncluttered kitchen (`@LOCATION_REFERENCE`) holding `@PRODUCT_REFERENCE` by one side tab at chest-right.
-[Action & Timing]: Static 9:16 eye-level smartphone shot. In the first 2 seconds, the creator taps the fluted rim of `@PRODUCT_REFERENCE` lightly once, then holds the silicone liner steady before tilting it 20 degrees at 10 seconds to show the interior ridges while speaking to camera.
-[Environment & Lighting]: Soft-focus pale tile behind, bright morning window daylight from camera-left highlighting the matte-slate fluted silicone against the cream top.
-[Audio & Style]: Photorealistic kitchen-hack UGC, clear dialogue in `@VOICE_REFERENCE`, no music.
-[Constraints]: Keep `@PRODUCT_REFERENCE` open and structured without collapsing, clean and dry, five-finger anatomy.
-
-### Seedance
-9:16 vertical kitchen-hack UGC of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) in `@LOCATION_REFERENCE`, holding `@PRODUCT_REFERENCE` at chest-right.
-Shot 1 (0–8s): Stationary eye-level camera, bright morning daylight from left. `@PERSON_REFERENCE` taps the fluted rim of `@PRODUCT_REFERENCE` lightly once and speaks in `@VOICE_REFERENCE`: "If you love your air fryer but hate scrubbing baked-on grease out of the basket every night, drop this inside."
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` tilts `@PRODUCT_REFERENCE` 20 degrees toward the lens to reveal the interior ridges and finishes: "Crisp airflow ridges, dishwasher safe, zero parchment waste." Sharp silicone ribbing, accurate lip-sync.
-
-### Kling
-Photorealistic 9:16 smartphone UGC video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` in a sunlit modern kitchen (`@LOCATION_REFERENCE`). Stationary eye-level tripod framing. `@PERSON_REFERENCE` holds `@PRODUCT_REFERENCE` by one side tab at chest-right, tapping the fluted rim lightly once at the start and tilting it gently at 10 seconds to show the interior ridges while speaking smoothly to camera. Morning window light from camera-left defines the matte-slate silicone cleanly against the cream top. Keep basket structured and hand anatomy natural.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid flexible silicone basket collapsing or folding inward, fluted ridges blurring, grease or food spawning inside, distorted fingers, or lip-sync drift

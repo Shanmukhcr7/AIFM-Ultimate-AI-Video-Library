@@ -1,56 +1,38 @@
-# Scene 1 Prompt (`0.00–5.00s`) — ML-019: 10-Second Weather & Outfit Swap — Rainy Street to Sunny Terrace
+# Scene 1 Universal Production Prompt (`0.00–5.00s`) — ML-019: 10-Second Weather & Outfit Swap — Rainy Street to Sunny Terrace
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock ((Look 1): Dark charcoal wool coat. (Look 2): Crisp cream linen shirt.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Rainy City Street + Sunlit Mediterranean Terrace.; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-- **Physical Geography:** `@PERSON_REFERENCE` centered at identical 65mm eye-line height in both shots.
-- **Prop Continuity:** Clean intentional outfit swap at `5.00s` (charcoal wool coat -> cream linen shirt).
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (3-panel 16:9 character sheet. Controls face, hair, and build only) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK ((Look 1): Dark charcoal wool coat. (Look 2): Crisp cream linen shirt) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Rainy City Street + Sunlit Mediterranean Terrace) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Photorealistic travel-lifestyle cinema, ARRI Alexa 35 aesthetic. Palette flips from cool rainy slate (`#2B3640`) to warm Mediterranean gold (`#E8C078`) and cream linen (`#F2ECE0`). Camera/Optics: 65mm portrait lens locked at eye level across both shots. Hard cut at `5.00s`. Lighting: Shot 1: Cool `5800K` rainy overcast daylight. Shot 2: Warm `3600K` golden coastal sunlight.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+- **Physical Geography:** `@PERSON_REFERENCE` centered at identical 65mm eye-line height in both shots. - **Prop Continuity:** Clean intentional outfit swap at `5.00s` (charcoal wool coat -> cream linen shirt). Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (Duration: 5 seconds. Description: Rainy City Street — 65mm MCU in cool `5800K` overcast mist wearing charcoal wool coat. HARD CUT.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic travel-lifestyle cinema, ARRI Alexa 35 aesthetic. Palette flips from cool rainy slate (`#2B3640`) to warm Mediterranean gold (`#E8C078`) and cream linen (`#F2ECE0`). Cinematography: 65mm portrait lens locked at eye level across both shots. Hard cut at `5.00s`. Lighting: Shot 1: Cool `5800K` rainy overcast daylight. Shot 2: Warm `3600K` golden coastal sunlight. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0.00–5.00s — SCENE 1 BEAT:** Duration: 5 seconds. Description: Rainy City Street — 65mm MCU in cool `5800K` overcast mist wearing charcoal wool coat. HARD CUT.
-- **MOTION PROGRESSION:** - **Physics:** Raindrops fall gently behind Shot 1 (dry under awning); warm coastal breeze stirs cream linen collar slightly in Shot 2.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0.00–5.00s — Execute Scene 1 continuously.
+- **Physics:** Raindrops fall gently behind Shot 1 (dry under awning); warm coastal breeze stirs cream linen collar slightly in Shot 2.
 - **0.00–5.00s — RAINY STREET:** *"Yesterday it was nine degrees and pouring..."* HARD CUT.
 - **5.00–10.00s — SUNNY TERRACE:** *"...today I'm not checking the forecast. Happy Friday."* `END STATE`: Bright smile through `10.00s`.
-- **END STATE:** Clean, stable composition at `5.00s` ready for a hard editorial cut / `@PREVIOUS_SCENE_LAST_FRAME` handoff to the next scene.
+END STATE: 65mm sunlit terrace portrait smiling warmly in cream linen through `10.00s`.
 
-**PHYSICS & CONTINUITY LOCK:**
-1. Identical `@PERSON_REFERENCE` face and hairstyle across both shots.
-2. Zero studio grey backdrop bleed.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Continuous `@VOICE_REFERENCE` dialogue (`0.3–9.5s`) + light city rain (`0–5s`) cutting cleanly to warm coastal breeze (`5–10s`). No music, no subtitles.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–9.5s`) + light city rain (`0–5s`) cutting cleanly to warm coastal breeze (`5–10s`). No music, no subtitles No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-> **Compatibility:** Optimised but untested (2x 5s I2V clips + `@VOICE_REFERENCE` lip-sync)
-
-[Shot 1 — 5s I2V] 65mm eye-level MCU of `@PERSON_REFERENCE` in a charcoal wool coat on a rainy overcast city street (`5800K`); exclude studio backdrop. [Shot 2 — 5s I2V] Identical 65mm scale wearing a crisp cream linen shirt on a sunlit Mediterranean terrace (`3600K`), ending on a bright smile. Negative prompt: facial morphing, scale jump, distorted background buildings, studio grey backdrop.
-
-### Seedance
-> **Compatibility:** Optimised but untested (Seedance 2.0 / 2.5+ multi-shot & `@VOICE_REFERENCE` workflows)
-
-ACTIVE REFERENCES: `@PERSON_REFERENCE`; `@OUTFIT_REFERENCE` (Shot 1: charcoal wool coat; Shot 2: cream linen shirt); `@VOICE_REFERENCE` (cloned voice).
-[0.00–5.00s — SHOT 1 RAIN] 65mm MCU in cool `5800K` rain mist: *"Yesterday it was nine degrees and pouring..."* HARD CUT.
-[5.00–10.00s — SHOT 2 SUN] Identical 65mm MCU in warm `3600K` terrace sun: *"...today I'm not checking the forecast. Happy Friday."* END STATE: Smile through 10.00s.
-AUDIO: Continuous `@VOICE_REFERENCE`. No music, no subtitles.
-
-### Kling
-> **Compatibility:** Optimised but untested (Kling Bind Face Subject + Omni Reference)
-
-Lock `@PERSON_REFERENCE` (`Bind Face Subject`) across two 5s 65mm MCU clips: Rainy Street in charcoal wool coat (`0–5s`) -> Sunlit Terrace in cream linen shirt (`5–10s`), synced to `@VOICE_REFERENCE`.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+1. Identical `@PERSON_REFERENCE` face and hairstyle across both shots. 2. Zero studio grey backdrop bleed

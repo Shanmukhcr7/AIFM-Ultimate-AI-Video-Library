@@ -1,48 +1,39 @@
-# Scene 1 Prompt (`0–5s`) — ML-074: Home Guitar Corner to Sold-Out Club Stage
+# Scene 1 Universal Production Prompt (`0–5s`) — ML-074: Home Guitar Corner to Sold-Out Club Stage
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Vintage-wash black denim jacket over crisp white tee.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (2 plates (cozy dim bedroom/home music corner with guitar case behind, intimate live music club stage with warm amber par-can lights behind).; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 1 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-- **Scene 1:** Cozy dim bedroom music corner; soft bedside lamp and leaning guitar case blurred 1.5m behind; black dynamic mic on stand 25cm camera-left.
-- **Scene 2:** Intimate live music club stage; warm glowing amber stage par lights and blurred drum kit silhouette 3m behind; same black dynamic mic 25cm camera-left.
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT IDENTITY (3-panel face-erased character sheet (`Do Not Inherit grey studio backdrop`)) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Vintage-wash black denim jacket over crisp white tee) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (2 plates (cozy dim bedroom/home music corner with guitar case behind, intimate live music club stage with warm amber par-can lights behind)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Photorealistic live-music documentary, warm intimate bedroom lamp tones shifting to electric amber-and-indigo club stage lighting. Camera/Optics: `65mm` spherical lens, `f/2.0`, rock-steady locked framing across both cuts so the off-axis mic and artist stay aligned at `5.0s`. Lighting: - **Scene 1:** Warm bedroom table lamp (`2900K`) with soft ambient fill.
-- **Scene 2:** Warm amber stage backlight (`3200K`) + cool indigo club fill (`5800K`) sculpting black denim jacket.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+- **Scene 1:** Cozy dim bedroom music corner; soft bedside lamp and leaning guitar case blurred 1.5m behind; black dynamic mic on stand 25cm camera-left. - **Scene 2:** Intimate live music club stage; warm glowing amber stage par lights and blurred drum kit silhouette 3m behind; same black dynamic mic 25cm camera-left. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 1 (— Bedroom Music Corner:** Stands beside dynamic vocal mic positioned 25cm off-axis camera-left, speaks Line 1, lightly taps mic stand/head once at `4.6s`. `END STATE`: Hand touching mic stand lightly, `65mm` chest-up. - **Scene 2 (5–10s) — Live Club Stage:** Lowers hand cleanly as warm amber stage lights glow 3m behind on live club stage, speaks Line 2 tour CTA with huge authentic grin. `END STATE`: Joyful stage presence, warm amber rim light.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic live-music documentary, warm intimate bedroom lamp tones shifting to electric amber-and-indigo club stage lighting. Cinematography: `65mm` spherical lens, `f/2.0`, rock-steady locked framing across both cuts so the off-axis mic and artist stay aligned at `5.0s`. Lighting: - **Scene 1:** Warm bedroom table lamp (`2900K`) with soft ambient fill. - **Scene 2:** Warm amber stage backlight (`3200K`) + cool indigo club fill (`5800K`) sculpting black denim jacket. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **0–5s — SCENE 1 BEAT:** — Bedroom Music Corner:** Stands beside dynamic vocal mic positioned 25cm off-axis camera-left, speaks Line 1, lightly taps mic stand/head once at `4.6s`. `END STATE`: Hand touching mic stand lightly, `65mm` chest-up. - **Scene 2 (5–10s) — Live Club Stage:** Lowers hand cleanly as warm amber stage lights glow 3m behind on live club stage, speaks Line 2 tour CTA with huge authentic grin. `END STATE`: Joyful stage presence, warm amber rim light.
-- **MOTION PROGRESSION:** - `0.0–4.4s`: Speaks Line 1 warmly beside off-axis mic.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 1 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+0–5s — Execute Scene 1 continuously.
+- `0.0–4.4s`: Speaks Line 1 warmly beside off-axis mic.
 - `4.4–5.0s`: Lightly taps mic top/stand once with left fingertips. `END STATE`: Fingertips at mic, `65mm` chest-up.
 - **HARD CUT (5.0s)** to Scene 2: `5.0–6.2s`: Lowers hand smoothly as warm club stage lights bloom behind.
 - `6.2–10.0s`: Speaks Line 2 tour/ticket CTA with bright grin. `END STATE`: Joyful eye contact, warm stage rim.
-- **END STATE:** Clean, stable composition at `5s` ready for final hold and clean post-production end-card placement.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling brightly onstage under warm amber club lights.
 
-**PHYSICS & CONTINUITY LOCK:**
-No identity drift, no grey studio backdrop bleed, no mic blocking mouth/lips, no strobing stage lights, no watermarks.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Raw production audio only: `@VOICE_REFERENCE` clear close-mic vocal, quiet bedroom tone (`0–5s`), crisp dynamic-mic tap (`4.9s`) opening into live club PA room resonance and distant crowd cheer (`5–10s`), no background music track required.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Raw production audio only: `@VOICE_REFERENCE` clear close-mic vocal, quiet bedroom tone (`0–5s`), crisp dynamic-mic tap (`4.9s`) opening into live club PA room resonance and distant crowd cheer (`5–10s`), no background music track required No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-Generate two 5-second reference-locked clips using `@PERSON_REFERENCE` (Do Not Inherit grey backdrop), `@OUTFIT_REFERENCE` (black denim jacket over white tee), and `@LOCATION_REFERENCE` 1–2. Keep `65mm` chest-up framing pixel-locked. Clip 1: cozy dim bedroom music corner with black vocal mic 25cm off-axis camera-left, speaks Line 1 and lightly taps mic at 4.6s. Clip 2: intimate live club stage with warm amber stage lights behind and mic 25cm camera-left, lowers hand and speaks Line 2 with huge smile. Natural blinks, crisp mic-tap shifting to live room cheer foley.
-
-### Seedance
-2-shot 10-second artist promo match-cut (`2 x 5s`) with `@PERSON_REFERENCE` and `@OUTFIT_REFERENCE`. Lock `65mm f/2.0` chest-up framing across `@LOCATION_REFERENCE` 1–2. Shot 1 (0–5s): Bedroom corner + off-axis mic, Line 1, light mic tap at 4.6s. Shot 2 (5–10s): Live club stage + amber lights, Line 2. Sync `@VOICE_REFERENCE` cleanly.
-
-### Kling
-Generate 2 separate 5-second clips preserving `@PERSON_REFERENCE` and `@OUTFIT_REFERENCE` across `@LOCATION_REFERENCE` 1–2. Maintain locked `65mm` chest-up framing. Clip 1: bedroom music corner + off-axis mic, Line 1, mic tap at end. Clip 2: live club stage, Line 2. Clear mouth visibility, zero music.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+No identity drift, no grey studio backdrop bleed, no mic blocking mouth/lips, no strobing stage lights, no watermarks

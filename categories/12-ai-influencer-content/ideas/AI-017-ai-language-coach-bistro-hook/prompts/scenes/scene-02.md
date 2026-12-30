@@ -1,52 +1,39 @@
-# Scene 2 Prompt (`8–15s`) — AI-017: The AI Language-Learning Coach Bistro Pronunciation Hook
+# Scene 2 Universal Production Prompt (`8–15s`) — AI-017: The AI Language-Learning Coach Bistro Pronunciation Hook
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Soft striped navy-and-cream knit cardigan over a white tee.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Sunlit corner bistro window seat with soft-focus warm wood paneling and stationary glass water carafe at lower-right edge (zero walking patrons).; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 2 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-Sunlit corner bistro window (`@LOCATION_REFERENCE`) with soft-focus warm wood trim behind and a stationary clear glass water carafe resting quietly at lower-right edge. Zero walking waiters or street crowds.
+ACTIVE REFERENCES & PRIORITY:
+@node/1 (@PREVIOUS_SCENE_LAST_FRAME) = SCENE 1 END FRAME — Use this image as the direct visual continuity reference for the opening frame. Preserve the exact environment, lighting, camera axis, subject placement, and prop positions without resetting.
+@PERSON_REFERENCE = TALENT IDENTITY (Expressive, friendly character sheet of the AI language coach) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Soft striped navy-and-cream knit cardigan over a white tee) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Sunlit corner bistro window seat with soft-focus warm wood paneling and stationary glass water carafe at lower-right edge (zero walking patrons)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Warm, inviting cultural-education reel, 9:16 vertical framing, photorealistic skin texture, crisp mouth articulation, and sunlit bistro window tones. Camera/Optics: Eye-level 50mm equivalent portrait lens on a locked tripod, crisp focus on `@PERSON_REFERENCE`'s eyes and lips for clear pronunciation visibility. Lighting: Soft, flattering morning daylight from the bistro window at camera-left (key light), warm interior bounce fill at camera-right, bright catchlights in the eyes.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Sunlit corner bistro window (`@LOCATION_REFERENCE`) with soft-focus warm wood trim behind and a stationary clear glass water carafe resting quietly at lower-right edge. Zero walking waiters or street crowds. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 2 (`@PERSON_REFERENCE` lowers their hand to the table and delivers the natural local phrase clearly with warm eye contact.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Warm, inviting cultural-education reel, 9:16 vertical framing, photorealistic skin texture, crisp mouth articulation, and sunlit bistro window tones. Cinematography: Eye-level 50mm equivalent portrait lens on a locked tripod, crisp focus on `@PERSON_REFERENCE`'s eyes and lips for clear pronunciation visibility. Lighting: Soft, flattering morning daylight from the bistro window at camera-left (key light), warm interior bounce fill at camera-right, bright catchlights in the eyes. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **8–15s — SCENE 2 BEAT:** `@PERSON_REFERENCE` lowers their hand to the table and delivers the natural local phrase clearly with warm eye contact.
-- **MOTION PROGRESSION:** - 0.0–2.5s: `@PERSON_REFERENCE` leans slightly forward and raises one index finger lightly while speaking the opening hook.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 2 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+8–15s — Execute Scene 2 continuously.
+- 0.0–2.5s: `@PERSON_REFERENCE` leans slightly forward and raises one index finger lightly while speaking the opening hook.
 - 2.5–10.0s: Hand lowers calmly to the table; `@PERSON_REFERENCE` articulates the natural local phrase clearly to camera with warm facial expression.
 - 10.0–15.0s: Encouraging smile and gentle nod on the closing practice prompt.
-- **END STATE:** Clean, stable composition at `15s` ready for final hold and clean post-production end-card placement.
+END STATE: Final frame holds `@PERSON_REFERENCE` smiling warmly at center with clear eye contact.
 
-**PHYSICS & CONTINUITY LOCK:**
-Avoid facial identity drift, distorted mouth shapes during bilingual articulation, flickering striped sweater pattern, patrons walking behind the head, or lip-sync drift.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Clear, articulate voice in `@VOICE_REFERENCE`: *"If you're traveling to Paris next month, stop saying 'Je veux un café'—locals actually order like this: 'Un café, s'il vous plaît.' Short, polite, instant smile."* Quiet bistro ambience; no music.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Clear, articulate voice in `@VOICE_REFERENCE`: *"If you're traveling to Paris next month, stop saying 'Je veux un café'—locals actually order like this: 'Un café, s'il vous plaît.' Short, polite, instant smile."* Quiet bistro ambience; no music No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-[Subject & References]: `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE`, seated at a sunlit corner bistro window table (`@LOCATION_REFERENCE`).
-[Action & Timing]: Locked 9:16 50mm portrait shot. In the first 2.5 seconds, `@PERSON_REFERENCE` leans slightly forward with one finger raised lightly for emphasis, then lowers their hand and speaks clearly and warmly to camera.
-[Environment & Lighting]: Soft-focus warm wood paneling behind with zero walking patrons, flattering morning window daylight from camera-left.
-[Audio & Style]: Photorealistic language-coach reel, crisp articulate voice in `@VOICE_REFERENCE`, no music.
-[Constraints]: Strict facial identity lock to `@PERSON_REFERENCE`, clear natural mouth articulation, clean five-finger anatomy.
-
-### Seedance
-9:16 vertical AI language-coach reel of `@PERSON_REFERENCE` (`@OUTFIT_REFERENCE`) at a sunlit bistro window (`@LOCATION_REFERENCE`).
-Shot 1 (0–8s): Locked 50mm portrait framing, soft morning window light from left. `@PERSON_REFERENCE` leans slightly in with one finger raised lightly and speaks in `@VOICE_REFERENCE`: "If you're traveling to Paris next month, stop saying 'Je veux un café'—locals actually order like this:"
-Shot 2 (8–15s): Seamless continuation anchored to `@PREVIOUS_SCENE_LAST_FRAME`; `@PERSON_REFERENCE` lowers their hand calmly and finishes: "'Un café, s'il vous plaît.' Short, polite, instant smile." Locked identity, crisp lip-sync.
-
-### Kling
-Photorealistic 9:16 language-coach video of `@PERSON_REFERENCE` wearing `@OUTFIT_REFERENCE` at a sunlit corner bistro table (`@LOCATION_REFERENCE`). Locked 50mm tripod framing with creamy bokeh over warm wood trim behind. `@PERSON_REFERENCE` leans in warmly at the start with a light finger gesture, then speaks clearly and smoothly to camera with accurate bilingual lip-sync. Morning window light from camera-left keeps skin tones and facial articulation crisp. Keep facial identity locked, background empty and static, and hand anatomy natural.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+Avoid facial identity drift, distorted mouth shapes during bilingual articulation, flickering striped sweater pattern, patrons walking behind the head, or lip-sync drift

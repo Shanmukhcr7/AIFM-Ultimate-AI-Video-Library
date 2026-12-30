@@ -1,57 +1,39 @@
-# Scene 2 Prompt (`5.00–10.00s`) — ML-023: 10-Second Business Growth Contrast — Bedroom Desk to Boardroom
+# Scene 2 Universal Production Prompt (`5.00–10.00s`) — ML-023: 10-Second Business Growth Contrast — Bedroom Desk to Boardroom
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 1 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Crisp navy knit polo.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (Cramped Bedroom Desk + Sunlit Glass Boardroom.; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 2 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-- **Physical Geography:** `@PERSON_REFERENCE` centered at identical 65mm chest-up height in both shots.
-- **Prop Continuity:** Exact same navy knit polo across both shots.
+ACTIVE REFERENCES & PRIORITY:
+@node/1 (@PREVIOUS_SCENE_LAST_FRAME) = SCENE 1 END FRAME — Use this image as the direct visual continuity reference for the opening frame. Preserve the exact environment, lighting, camera axis, subject placement, and prop positions without resetting.
+@PERSON_REFERENCE = TALENT IDENTITY (3-panel 16:9 character sheet. Controls face, hair, and build only) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Crisp navy knit polo) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (Cramped Bedroom Desk + Sunlit Glass Boardroom) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Photorealistic modern business cinema, ARRI Alexa 35 aesthetic. Palette flips from dim warm bedroom (`#2B241E`) to bright glass skyline daylight (`#DCE6EE`). Camera/Optics: 65mm portrait lens locked at eye level across both locations. Hard cut at `5.00s`. Lighting: Shot 1: Dim `3000K` bedroom desk lamp. Shot 2: Bright `5200K` architectural glass boardroom daylight.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+- **Physical Geography:** `@PERSON_REFERENCE` centered at identical 65mm chest-up height in both shots. - **Prop Continuity:** Exact same navy knit polo across both shots. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 2 (Duration: 5 seconds. Description: Sunlit Glass Boardroom — Identical 65mm MCU with bright city skyline windows behind. `END STATE`: Confident founder smile through `10.00s`.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic modern business cinema, ARRI Alexa 35 aesthetic. Palette flips from dim warm bedroom (`#2B241E`) to bright glass skyline daylight (`#DCE6EE`). Cinematography: 65mm portrait lens locked at eye level across both locations. Hard cut at `5.00s`. Lighting: Shot 1: Dim `3000K` bedroom desk lamp. Shot 2: Bright `5200K` architectural glass boardroom daylight. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **5.00–10.00s — SCENE 2 BEAT:** Duration: 5 seconds. Description: Sunlit Glass Boardroom — Identical 65mm MCU with bright city skyline windows behind. `END STATE`: Confident founder smile through `10.00s`.
-- **MOTION PROGRESSION:** - **Physics:** Knit polo collar sits naturally; subtle calm breathing and nod.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 2 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+5.00–10.00s — Execute Scene 2 continuously.
+- **Physics:** Knit polo collar sits naturally; subtle calm breathing and nod.
 - **0.00–5.00s — BEDROOM CORNER:** *"Twelve months ago, this corner was our entire office..."* HARD CUT.
 - **5.00–10.00s — GLASS BOARDROOM:** *"...today we just signed enterprise client fifty. Keep building."* `END STATE`: Warm confident smile through `10.00s`.
-- **END STATE:** Clean, stable composition at `10.00s` ready for final hold and clean post-production end-card placement.
+END STATE: 65mm sunlit boardroom portrait smiling calmly through `10.00s`.
 
-**PHYSICS & CONTINUITY LOCK:**
-1. Identical `@PERSON_REFERENCE` face and navy knit polo across both shots.
-2. Zero studio grey backdrop bleed.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Continuous `@VOICE_REFERENCE` dialogue (`0.3–9.6s`) + quiet room tone. No music, no subtitles.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Continuous `@VOICE_REFERENCE` dialogue (`0.3–9.6s`) + quiet room tone. No music, no subtitles No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-> **Compatibility:** Optimised but untested (2x 5s I2V clips + `@VOICE_REFERENCE` lip-sync)
-
-[Shot 1 — 5s I2V] 65mm eye-level MCU of `@PERSON_REFERENCE` in a navy knit polo in a dim cramped bedroom desk corner (`3000K`); exclude studio backdrop. [Shot 2 — 5s I2V] Identical 65mm scale in a bright sunlit glass skyline boardroom (`5200K`), ending on a confident smile. Negative prompt: outfit change, scale jump, facial morphing, studio grey backdrop.
-
-### Seedance
-> **Compatibility:** Optimised but untested (Seedance 2.0 / 2.5+ multi-shot & `@VOICE_REFERENCE` workflows)
-
-ACTIVE REFERENCES: `@PERSON_REFERENCE`; `@OUTFIT_REFERENCE` (navy knit polo); `@VOICE_REFERENCE` (cloned voice).
-[0.00–5.00s — SHOT 1 BEDROOM] 65mm MCU: *"Twelve months ago, this corner was our entire office..."* HARD CUT.
-[5.00–10.00s — SHOT 2 BOARDROOM] Identical 65mm MCU in bright glass boardroom: *"...today we just signed enterprise client fifty. Keep building."* END STATE: Smile through 10.00s.
-AUDIO: Continuous `@VOICE_REFERENCE`. No music, no subtitles.
-
-### Kling
-> **Compatibility:** Optimised but untested (Kling Bind Face Subject + Omni Reference)
-
-Lock `@PERSON_REFERENCE` (`Bind Face Subject`) and `@OUTFIT_REFERENCE` across two 5s 65mm MCU clips: Dim Bedroom Corner (`0–5s`) -> Bright Glass Boardroom (`5–10s`), synced to `@VOICE_REFERENCE`.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+1. Identical `@PERSON_REFERENCE` face and navy knit polo across both shots. 2. Zero studio grey backdrop bleed

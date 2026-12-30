@@ -1,61 +1,41 @@
-# Scene 4 Prompt (`15.00–20.00s`) — ML-003: 20-Second Indian City Tour — Cloned Host Across 4 Landmarks
+# Scene 4 Universal Production Prompt (`15.00–20.00s`) — ML-003: 20-Second Indian City Tour — Cloned Host Across 4 Landmarks
 
-**ACTIVE REFERENCES & PRIORITY:**
-- `@PREVIOUS_SCENE_LAST_FRAME` (Scene 3 end frame): **PRIMARY CONTINUITY LOCK** — preserve exact opening composition, lighting, wardrobe, and prop placement with zero visual jump.
-- `@PERSON_REFERENCE`: Primary facial identity, natural proportions, and expression lock (do not inherit studio grey sheet backdrop).
-- `@OUTFIT_REFERENCE`: Exact wardrobe lock (Crisp white linen shirt with sleeves rolled to mid-forearm and dark navy trousers.).
-- `@LOCATION_REFERENCE`: Architectural layout, surface materials, and palette lock (4 Indian location plates (Bengaluru Tech Park, Mumbai Promenade, Jaipur Courtyard, Delhi Metro Platform).; camera framing comes from this prompt).
+A photorealistic live-action sequence, vertical 9:16, 24fps natural motion with 180-degree shutter blur. Execute Scene 4 continuously.
 
-**PHYSICAL GEOGRAPHY & PROP CONTINUITY:**
-- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 locations.
-- **Prop Continuity:** Identical white linen shirt (rolled sleeves) across all 4 shots.
+ACTIVE REFERENCES & PRIORITY:
+@node/3 (@PREVIOUS_SCENE_LAST_FRAME) = SCENE 3 END FRAME — Use this image as the direct visual continuity reference for the opening frame. Preserve the exact environment, lighting, camera axis, subject placement, and prop positions without resetting.
+@PERSON_REFERENCE = TALENT IDENTITY (3-panel 16:9 character sheet. Controls face, hair, and build only) — Preserve exact facial proportions, forehead height, eye shape, nose, jawline, hairstyle, natural skin pores, and body build. Do not inherit studio grey character-sheet backdrop or panel divisions.
+@OUTFIT_REFERENCE = WARDROBE LOCK (Crisp white linen shirt with sleeves rolled to mid-forearm and dark navy trousers) — Exact garment fabric, fit, neckline, and color throughout.
+@LOCATION_REFERENCE = SET LOCK (4 Indian location plates (Bengaluru Tech Park, Mumbai Promenade, Jaipur Courtyard, Delhi Metro Platform)) — Defines architecture, materials, stationary props, and light only; framing comes from this prompt.
 
-**VISUAL STYLE, OPTICS & LIGHTING:**
-Photorealistic contemporary cinema, ARRI Alexa 35 portrait clarity, unified natural skin tones across distinct regional palettes. Camera/Optics: 65mm spherical portrait lens at eye level across all 4 shots. Hard editorial cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Natural location-accurate daylight/twilight with soft frontal fill keeping facial exposure consistent across Bengaluru, Mumbai, Jaipur, and Delhi.
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+- **Physical Geography:** `@PERSON_REFERENCE` centered in 65mm chest-up framing across all 4 locations. - **Prop Continuity:** Identical white linen shirt (rolled sleeves) across all 4 shots. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
 
-**ACTING TASK:**
-- **DIRECTION:** Execute Scene 4 (Duration: 5 seconds. Description: Modern Delhi Metro Station — 65mm MCU in sleek evening architectural lighting. `END STATE`: Confident smile held through `20.00s`.) naturally with zero awareness of a camera crew.
-- **MOTIVE:** Communicate a genuine, lived-in human experience that earns viewer trust immediately.
-- **GOAL:** Deliver the exact visual beat and spoken/physical payoff cleanly within the shot window.
-- **OBSTACLE:** Viewer skepticism—any exaggerated acting, rushed gesture, or stiff posture breaks authenticity.
-- **TACTIC:** Maintain grounded, conversational eye contact (or task-focused gaze), natural blink cadence, and deliberate micro-movements. (Safety: gaze always engaged—never a frozen, glassy stare.)
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic contemporary cinema, ARRI Alexa 35 portrait clarity, unified natural skin tones across distinct regional palettes. Cinematography: 65mm spherical portrait lens at eye level across all 4 shots. Hard editorial cuts at `5.00s`, `10.00s`, and `15.00s`. Lighting: Natural location-accurate daylight/twilight with soft frontal fill keeping facial exposure consistent across Bengaluru, Mumbai, Jaipur, and Delhi. Natural skin texture with visible pores, realistic fabric weave, authentic reflections, and restrained cinematic color grading.
 
-**ACTION TIMING & SHOT LIST:**
-- **15.00–20.00s — SCENE 4 BEAT:** Duration: 5 seconds. Description: Modern Delhi Metro Station — 65mm MCU in sleek evening architectural lighting. `END STATE`: Confident smile held through `20.00s`.
-- **MOTION PROGRESSION:** - **Physics:** White linen fabric and hair stir gently in Mumbai sea breeze (`Shot 2`); realistic shirt creasing and natural shoulder breathing.
+ACTING TASK (character is fully invested in the tactic; the work happens in the eyes):
+DIRECTION: Deliver this beat (Execute Scene 4 continuously) as a genuine, unscripted human moment; nobody is aware of a camera crew.
+MOTIVE: Share a real, hard-earned insight or lived experience that matters personally to the speaker.
+GOAL: Land the core point cleanly within the shot window so the viewer feels the truth of it.
+OBSTACLE: Viewer skepticism—any rushed gesture, forced smile, or stiff posture breaks trust immediately.
+TACTIC: Hold steady, natural eye contact with the lens (or task object), let small thoughts register in the eyes before speaking, and use only deliberate, natural hand and head movements.
+(Safety: gaze always engaged in the task—never a frozen, glassy, unfocused stare; natural blink cadence continues throughout.)
+
+ACTION TIMING & SHOT LIST:
+15.00–20.00s — Execute Scene 4 continuously.
+- **Physics:** White linen fabric and hair stir gently in Mumbai sea breeze (`Shot 2`); realistic shirt creasing and natural shoulder breathing.
 - **0.00–5.00s — BENGALURU:** *"Four cities, one afternoon, zero flights."* HARD CUT.
 - **5.00–10.00s — MUMBAI:** *"From coastal promenades..."* HARD CUT.
 - **10.00–15.00s — JAIPUR:** *"...to heritage courtyards—using one character sheet and one cloned voice."* HARD CUT.
 - **15.00–20.00s — DELHI:** *"Welcome to the new era of Indian AI filmmaking."* `END STATE`: Confident smile through `20.00s`.
-- **END STATE:** Clean, stable composition at `20.00s` ready for final hold and clean post-production end-card placement.
+END STATE: 65mm portrait in sleek evening station lighting, smiling calmly through `20.00s`.
 
-**PHYSICS & CONTINUITY LOCK:**
-1. Identical `@PERSON_REFERENCE` face and rolled-sleeve white linen shirt across all 4 cities.
-2. Zero studio grey backdrop bleed and zero distorted background signage text.
+PHYSICS:
+Maintain real physical weight, gravity, natural muscle tension, accurate finger contact on props, believable fabric creasing during movement, and smooth breathing through pauses.
 
-**AUDIO — RAW PRODUCTION SOUND:**
-Continuous `@VOICE_REFERENCE` dialogue (`0.2–19.5s`) + subtle regional ambience shifts. No music, no subtitles.
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Continuous `@VOICE_REFERENCE` dialogue (`0.2–19.5s`) + subtle regional ambience shifts. No music, no subtitles No unintended background music, no narrator, no overlapping speech, no generated subtitles or captions.
 
----
-
-## Model-Specific Scene Adaptations
-
-### Happy Wan
-> **Compatibility:** Optimised but untested (4x 5s I2V clips + `@VOICE_REFERENCE` lip-sync)
-
-[4x 5s 65mm eye-level I2V clips anchored on `@PERSON_REFERENCE` + `@OUTFIT_REFERENCE`, excluding studio backdrop] Shot 1: Bengaluru glass tech park. Shot 2: Mumbai coastal promenade with gentle sea breeze. Shot 3: Jaipur pink sandstone courtyard. Shot 4: Modern Delhi metro station at evening, ending on a confident smile. Negative prompt: outfit change, facial morphing, gibberish signs, studio grey backdrop.
-
-### Seedance
-> **Compatibility:** Optimised but untested (Seedance 2.0 / 2.5+ multi-shot & `@VOICE_REFERENCE` workflows)
-
-ACTIVE REFERENCES: `@PERSON_REFERENCE`; `@OUTFIT_REFERENCE` (white linen shirt); `@VOICE_REFERENCE` (cloned voice).
-[0.00–5.00s — SHOT 1 BENGALURU] 65mm MCU: *"Four cities, one afternoon, zero flights."* HARD CUT.
-[5.00–10.00s — SHOT 2 MUMBAI] 65mm MCU by sea promenade: *"From coastal promenades..."* HARD CUT.
-[10.00–15.00s — SHOT 3 JAIPUR] 65mm MCU by sandstone arches: *"...to heritage courtyards—using one character sheet and one cloned voice."* HARD CUT.
-[15.00–20.00s — SHOT 4 DELHI] 65mm MCU in modern metro station: *"Welcome to the new era of Indian AI filmmaking."* END STATE: Smile through 20.00s.
-AUDIO: Continuous `@VOICE_REFERENCE`. No music, no subtitles.
-
-### Kling
-> **Compatibility:** Optimised but untested (Kling Bind Face Subject + Omni Reference)
-
-Lock `@PERSON_REFERENCE` (`Bind Face Subject`) and `@OUTFIT_REFERENCE` across 4 sequential 5s 65mm MCU clips: Bengaluru Tech Park -> Mumbai Coast -> Jaipur Courtyard -> Delhi Metro, synced to `@VOICE_REFERENCE`.
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+1. Identical `@PERSON_REFERENCE` face and rolled-sleeve white linen shirt across all 4 cities. 2. Zero studio grey backdrop bleed and zero distorted background signage text
