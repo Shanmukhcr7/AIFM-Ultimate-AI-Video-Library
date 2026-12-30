@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 704,
-  "prompts_completed": 514,
+  "ideas_completed": 804,
+  "prompts_completed": 614,
   "prompts_tested": 0,
   "categories": [
     {
@@ -38,7 +38,7 @@
       "slug": "04-fashion-clothing",
       "name": "Fashion and Clothing Advertisements",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
