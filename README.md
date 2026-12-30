@@ -21,6 +21,7 @@ This repository is not a flat dump of generic one-line prompts. It is a structur
 ## Quick Navigation
 
 - [Getting Started](docs/getting-started.md)
+- [ChatGPT & Claude Master Prompts (Client Pack)](docs/chatgpt-claude-master-prompts.md)
 - [Prompt Engineering Guide](docs/prompt-engineering-guide.md)
 - [Model Compatibility Guide](docs/model-compatibility.md)
 - [Personal Identity Workflow](docs/personal-identity-workflow.md)
@@ -39,11 +40,11 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **5** | 5,000 |
-| **Prompts Completed** | **5** | 5,000 |
-| **Prompts Reviewed** | **5** | 5,000 |
+| **Ideas Completed** | **21** | 5,000 |
+| **Prompts Completed** | **21** | 5,000 |
+| **Prompts Reviewed** | **21** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
-| **Reusable AI Skills (`SKILL.md`)** | **8** | 15+ |
+| **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
 ### Featured Starter Concepts (Batch 0 — Foundation Examples)
 
@@ -59,7 +60,7 @@ We never display fabricated stats or fake test badges. Every count below is auto
 
 | # | Code | Category | Completed | Tested |
 | :---: | :---: | :--- | :---: | :---: |
-| 01 | `PC` | [AI Product Commercials](categories/01-product-commercials/README.md) | 1 / 100 | 0 |
+| 01 | `PC` | [AI Product Commercials](categories/01-product-commercials/README.md) | 6 / 100 | 0 |
 | 02 | `SE` | [Smartphone and Electronics Advertisements](categories/02-smartphone-electronics/README.md) | 0 / 100 | 0 |
 | 03 | `AV` | [Automobile and Vehicle Commercials](categories/03-automobile-commercials/README.md) | 0 / 100 | 0 |
 | 04 | `FC` | [Fashion and Clothing Advertisements](categories/04-fashion-clothing/README.md) | 0 / 100 | 0 |
@@ -69,9 +70,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 08 | `RH` | [Restaurant and Hotel Promotions](categories/08-restaurant-hotel/README.md) | 0 / 100 | 0 |
 | 09 | `RE` | [Real Estate and Architecture Videos](categories/09-real-estate-architecture/README.md) | 0 / 100 | 0 |
 | 10 | `TT` | [Travel and Tourism Cinematics](categories/10-travel-tourism/README.md) | 1 / 100 | 0 |
-| 11 | `PB` | [Personal Branding Videos](categories/11-personal-branding/README.md) | 0 / 100 | 0 |
+| 11 | `PB` | [Personal Branding Videos](categories/11-personal-branding/README.md) | 3 / 100 | 0 |
 | 12 | `AI` | [AI Influencer Content](categories/12-ai-influencer-content/README.md) | 0 / 100 | 0 |
-| 13 | `UG` | [AI UGC Advertisements](categories/13-ai-ugc-advertisements/README.md) | 0 / 100 | 0 |
+| 13 | `UG` | [AI UGC Advertisements](categories/13-ai-ugc-advertisements/README.md) | 3 / 100 | 0 |
 | 14 | `FG` | [Fitness and Gym Promotions](categories/14-fitness-gym/README.md) | 0 / 100 | 0 |
 | 15 | `SP` | [Sports Commercials](categories/15-sports-commercials/README.md) | 0 / 100 | 0 |
 | 16 | `JW` | [Jewellery Advertisements](categories/16-jewellery-advertisements/README.md) | 0 / 100 | 0 |
@@ -105,7 +106,7 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 44 | `EE` | [Explainer and Educational Animations](categories/44-explainer-educational/README.md) | 0 / 100 | 0 |
 | 45 | `PL` | [Professional Lifestyle Videos](categories/45-professional-lifestyle/README.md) | 0 / 100 | 0 |
 | 46 | `RI` | [Realistic AI Human Identity Videos](categories/46-realistic-human-identity/README.md) | 0 / 100 | 0 |
-| 47 | `ML` | [Multi-Location Personalised Videos](categories/47-multi-location-personalised/README.md) | 0 / 100 | 0 |
+| 47 | `ML` | [Multi-Location Personalised Videos](categories/47-multi-location-personalised/README.md) | 5 / 100 | 0 |
 | 48 | `VC` | [Social Media Viral Challenges](categories/48-social-viral-challenges/README.md) | 0 / 100 | 0 |
 | 49 | `SO` | [Seasonal and Occasion-Based Campaigns](categories/49-seasonal-occasion-campaigns/README.md) | 0 / 100 | 0 |
 | 50 | `NG` | [Experimental and Next-Generation AI Filmmaking](categories/50-next-generation-filmmaking/README.md) | 0 / 100 | 0 |

@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "total_concepts": 5,
+  "total_concepts": 21,
   "concepts": [
     {
       "id": "PC-001",
@@ -14,6 +14,71 @@
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
       "path": "categories/01-product-commercials/ideas/PC-001-obsidian-serum-miniature-monolith.md"
+    },
+    {
+      "id": "PC-002",
+      "title": "Matte Ceramic Travel Mug \u2014 Instant Coffee Stain Wipe Test",
+      "category_id": "01",
+      "category_slug": "01-product-commercials",
+      "subcategory": "Kitchen & Lifestyle D2C",
+      "duration": "10 seconds",
+      "difficulty": "Beginner",
+      "format": "Image-to-Video",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/01-product-commercials/ideas/PC-002-matte-ceramic-mug-stain-wipe.md"
+    },
+    {
+      "id": "PC-003",
+      "title": "Wireless ANC Headphones \u2014 Subway Roar to Studio Silence",
+      "category_id": "01",
+      "category_slug": "01-product-commercials",
+      "subcategory": "Consumer Audio & Lifestyle Tech",
+      "duration": "15 seconds",
+      "difficulty": "Intermediate",
+      "format": "Multi-Shot",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/01-product-commercials/ideas/PC-003-anc-headphones-subway-silence.md"
+    },
+    {
+      "id": "PC-004",
+      "title": "Mechanical Diver Watch \u2014 Macro Sapphire Water-Bead Orbit",
+      "category_id": "01",
+      "category_slug": "01-product-commercials",
+      "subcategory": "Luxury Accessories & Horology",
+      "duration": "8 seconds",
+      "difficulty": "Beginner",
+      "format": "Image-to-Video",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/01-product-commercials/ideas/PC-004-mechanical-watch-water-bead-orbit.md"
+    },
+    {
+      "id": "PC-005",
+      "title": "Weatherproof Commuter Backpack \u2014 Rainstorm & Laptop Reveal",
+      "category_id": "01",
+      "category_slug": "01-product-commercials",
+      "subcategory": "Travel Gear & Everyday Carry",
+      "duration": "20 seconds",
+      "difficulty": "Intermediate",
+      "format": "Multi-Shot",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/01-product-commercials/ideas/PC-005-weatherproof-backpack-rainstorm-reveal.md"
+    },
+    {
+      "id": "PC-006",
+      "title": "Cold-Pressed Olive Oil \u2014 Golden Sunlit Ribbon Pour",
+      "category_id": "01",
+      "category_slug": "01-product-commercials",
+      "subcategory": "Gourmet Pantry & Culinary D2C",
+      "duration": "10 seconds",
+      "difficulty": "Beginner",
+      "format": "Image-to-Video",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/01-product-commercials/ideas/PC-006-cold-pressed-olive-oil-sunlit-pour.md"
     },
     {
       "id": "FB-001",
@@ -42,6 +107,84 @@
       "path": "categories/10-travel-tourism/ideas/TT-001-jaipur-to-kyoto-match-cut-archway.md"
     },
     {
+      "id": "PB-001",
+      "title": "Founder Desk Contrarian Hook \u2014 10-Second Authority Reel",
+      "category_id": "11",
+      "category_slug": "11-personal-branding",
+      "subcategory": "Founder Thought Leadership",
+      "duration": "10 seconds",
+      "difficulty": "Beginner",
+      "format": "Reference-to-Video",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/11-personal-branding/ideas/PB-001-founder-desk-contrarian-hook-10s.md"
+    },
+    {
+      "id": "PB-002",
+      "title": "Walk-and-Talk Morning Clarity \u2014 20-Second Founder Story",
+      "category_id": "11",
+      "category_slug": "11-personal-branding",
+      "subcategory": "Founder Lifestyle & Authority",
+      "duration": "20 seconds",
+      "difficulty": "Intermediate",
+      "format": "Multi-Shot",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/11-personal-branding/ideas/PB-002-walk-and-talk-morning-clarity-20s.md"
+    },
+    {
+      "id": "PB-003",
+      "title": "Studio Whiteboard Breakdown \u2014 10-Second Educator Hook",
+      "category_id": "11",
+      "category_slug": "11-personal-branding",
+      "subcategory": "Educators & Consultants",
+      "duration": "10 seconds",
+      "difficulty": "Beginner",
+      "format": "Reference-to-Video",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/11-personal-branding/ideas/PB-003-studio-whiteboard-3-box-hook-10s.md"
+    },
+    {
+      "id": "UG-001",
+      "title": "10-Second Skincare Serum UGC \u2014 Objection-Buster Hook",
+      "category_id": "13",
+      "category_slug": "13-ai-ugc-advertisements",
+      "subcategory": "Beauty & Skincare UGC",
+      "duration": "10 seconds",
+      "difficulty": "Beginner",
+      "format": "Multi-Shot",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-001-skincare-objection-buster-10s.md"
+    },
+    {
+      "id": "UG-002",
+      "title": "20-Second Ergonomic Desk Gear UGC \u2014 Pain-to-Proof Story",
+      "category_id": "13",
+      "category_slug": "13-ai-ugc-advertisements",
+      "subcategory": "Tech & Workspace D2C",
+      "duration": "20 seconds",
+      "difficulty": "Intermediate",
+      "format": "Multi-Shot",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-002-ergonomic-desk-stand-pain-to-proof-20s.md"
+    },
+    {
+      "id": "UG-003",
+      "title": "10-Second Protein Shaker UGC \u2014 Pain-Point Callout Hook",
+      "category_id": "13",
+      "category_slug": "13-ai-ugc-advertisements",
+      "subcategory": "Fitness & Nutrition D2C",
+      "duration": "10 seconds",
+      "difficulty": "Beginner",
+      "format": "Multi-Shot",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/13-ai-ugc-advertisements/ideas/UG-003-protein-shaker-pain-callout-10s.md"
+    },
+    {
       "id": "CS-001",
       "title": "Monsoon Platform \u2014 The Last Train Reunion",
       "category_id": "21",
@@ -66,6 +209,71 @@
       "prompt_status": "Completed",
       "model_testing_status": "Optimised but untested",
       "path": "categories/34-before-after-transformations/ideas/BA-001-terracotta-courtyard-studio-makeover.md"
+    },
+    {
+      "id": "ML-001",
+      "title": "20-Second 4-Location Personal Brand Authority Jump",
+      "category_id": "47",
+      "category_slug": "47-multi-location-personalised",
+      "subcategory": "Multi-Location Talking Presenter",
+      "duration": "20 seconds",
+      "difficulty": "Intermediate",
+      "format": "Multi-Shot",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/47-multi-location-personalised/ideas/ML-001-four-location-brand-authority-20s.md"
+    },
+    {
+      "id": "ML-002",
+      "title": "10-Second 3-Location Rapid Product Promo (Cloned Likeness + Voice)",
+      "category_id": "47",
+      "category_slug": "47-multi-location-personalised",
+      "subcategory": "Multi-Location Product Promotion",
+      "duration": "10 seconds",
+      "difficulty": "Beginner",
+      "format": "Multi-Shot",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/47-multi-location-personalised/ideas/ML-002-three-location-product-promo-10s.md"
+    },
+    {
+      "id": "ML-003",
+      "title": "20-Second Indian City Tour \u2014 Cloned Host Across 4 Landmarks",
+      "category_id": "47",
+      "category_slug": "47-multi-location-personalised",
+      "subcategory": "Regional & Cultural Multi-Location",
+      "duration": "20 seconds",
+      "difficulty": "Intermediate",
+      "format": "Multi-Shot",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/47-multi-location-personalised/ideas/ML-003-indian-city-tour-cloned-host-20s.md"
+    },
+    {
+      "id": "ML-004",
+      "title": "10-Second Day-to-Night Lighting & Location Flip",
+      "category_id": "47",
+      "category_slug": "47-multi-location-personalised",
+      "subcategory": "Two-Location Contrast",
+      "duration": "10 seconds",
+      "difficulty": "Beginner",
+      "format": "Multi-Shot",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/47-multi-location-personalised/ideas/ML-004-day-to-night-lighting-flip-10s.md"
+    },
+    {
+      "id": "ML-005",
+      "title": "20-Second Luxury Property & Travel Host Walkthrough",
+      "category_id": "47",
+      "category_slug": "47-multi-location-personalised",
+      "subcategory": "Hospitality & Real Estate Presenter",
+      "duration": "20 seconds",
+      "difficulty": "Intermediate",
+      "format": "Multi-Shot",
+      "prompt_status": "Completed",
+      "model_testing_status": "Optimised but untested",
+      "path": "categories/47-multi-location-personalised/ideas/ML-005-luxury-property-host-walkthrough-20s.md"
     }
   ]
 }
