@@ -1,0 +1,27 @@
+# Scene 1 Universal Production Prompt (`0–7s`) — DR-028: Salt Pan Worker Geometric Rakes
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. Shallow rectangular salt pans mirror crisp blue sky beside blinding white conical salt heaps.
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (Salt pan worker in bright headscarf (@PERSON_REFERENCE) raking dazzling white crystal salt mounds across shallow geometric pans.) — Preserve exact likeness, wardrobe, hands, and natural motion throughout.
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Long wooden rake drawing crisp white salt ridges reflecting blinding blue sky.) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Vast geometric salt evaporation pans stretching flat toward blinding sunlit horizon.) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Vast geometric salt evaporation pans stretching flat toward blinding sunlit horizon.. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: 24mm slightly elevated wide-to-medium glide across mirror-like rectangular salt dikes.. Lighting: Bright crisp afternoon sun sparkling intensely off wet salt crystals and mirror pans..
+
+ACTION TIMING & SHOT LIST:
+0–7s — Shallow rectangular salt pans mirror crisp blue sky beside blinding white conical salt heaps.
+END STATE: Clean, stable frame at 7s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Crisp crunchy wet salt crystals scraping under wooden rake, brisk flatland breeze. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+snowy ski slopes confusion, muddy brown gray salt, warped dikes, watermark

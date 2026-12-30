@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 3001,
-  "prompts_completed": 2811,
+  "ideas_completed": 3201,
+  "prompts_completed": 3011,
   "prompts_tested": 0,
   "categories": [
     {
@@ -272,7 +272,7 @@
       "slug": "30-documentary-real-world",
       "name": "Documentary and Real-World Stories",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
@@ -281,7 +281,7 @@
       "slug": "31-ai-animation-cartoon",
       "name": "AI Animation and Cartoon Videos",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {

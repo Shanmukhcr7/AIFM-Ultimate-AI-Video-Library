@@ -1,0 +1,27 @@
+# Scene 1 Universal Production Prompt (`0–15s`) — DR-100: Personalized Multi-Location Doc Finale
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. @PERSON_REFERENCE stands overlooking misty green valley in @OUTFIT_REFERENCE closing field book.
+
+ACTIVE REFERENCES & PRIORITY:
+@PERSON_REFERENCE = TALENT LOCK (Creator likeness (@PERSON_REFERENCE) in consistent field jacket (@OUTFIT_REFERENCE) bridging mountain trail and night archive.) — Preserve exact likeness, wardrobe, hands, and natural motion throughout.
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Consistent field jacket (@OUTFIT_REFERENCE) and field notebook.) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Scene 1: Misty mountain overlook; Scene 2: Warm lamp-lit documentary editing desk (@LOCATION_REFERENCE).) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Scene 1: Misty mountain overlook; Scene 2: Warm lamp-lit documentary editing desk (@LOCATION_REFERENCE).. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: 50mm smooth match-cut turn from misty ridge overlook directly to warm glowing editing desk.. Lighting: Cool misty highland daylight evolving seamlessly into warm 2700K editing-desk lamp..
+
+ACTION TIMING & SHOT LIST:
+0–15s — @PERSON_REFERENCE stands overlooking misty green valley in @OUTFIT_REFERENCE closing field book.
+END STATE: Clean, stable frame at 15s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Highland breeze fading smoothly into quiet studio hum and warm @VOICE_REFERENCE closing line. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+identity drift on @PERSON_REFERENCE, mismatched wardrobe, distorted monitors, watermark

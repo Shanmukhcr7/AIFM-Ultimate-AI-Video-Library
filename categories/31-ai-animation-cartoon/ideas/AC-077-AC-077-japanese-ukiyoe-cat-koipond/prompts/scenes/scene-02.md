@@ -1,0 +1,27 @@
+# Scene 2 Universal Production Prompt (`7–15s`) — AC-077: Ink Wash Koi Pond Lotus Ripple
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. Two vermilion-and-black ink koi glide smoothly in lazy figure-eight leaving gentle ink rings.
+
+ACTIVE REFERENCES & PRIORITY:
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Vibrant vermilion-and-black ink-wash koi fish gliding smoothly beneath painted lily pads.) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Serene ivory rice-paper pond canvas painted with delicate lotus blossoms.) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+@PREVIOUS_SCENE_LAST_FRAME = CONTINUITY ANCHOR — Must seamlessly match lighting, subject position, and exact scene state from Scene 1 end.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Serene ivory rice-paper pond canvas painted with delicate lotus blossoms.. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: Locked top-down rice-paper scroll view breathing gently.. Lighting: Soft luminous rice-paper warmth with velvety black and rich vermilion ink..
+
+ACTION TIMING & SHOT LIST:
+7–15s — Two vermilion-and-black ink koi glide smoothly in lazy figure-eight leaving gentle ink rings.
+END STATE: Clean, stable hero ending frame at 15s with balanced composition and crisp focus.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Delicate Japanese koto harp notes, soft calm water ripple, peaceful garden silence. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+3D shiny CGI fish, muddy smeared ink blobs, extra fins, watermark
