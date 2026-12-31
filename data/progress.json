@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 4000,
-  "prompts_completed": 3810,
+  "ideas_completed": 4200,
+  "prompts_completed": 4010,
   "prompts_tested": 0,
   "categories": [
     {
@@ -362,7 +362,7 @@
       "slug": "40-wedding-event",
       "name": "Wedding and Event Promotions",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
@@ -371,7 +371,7 @@
       "slug": "41-music-artist",
       "name": "Music and Artist Promotions",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {

@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **4000** | 5,000 |
-| **Prompts Completed** | **4000** | 5,000 |
-| **Prompts Reviewed** | **4000** | 5,000 |
+| **Ideas Completed** | **4200** | 5,000 |
+| **Prompts Completed** | **4200** | 5,000 |
+| **Prompts Reviewed** | **4200** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -99,8 +99,8 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 37 | `NW` | [Nature and Wildlife Cinematics](categories/37-nature-wildlife/README.md) | 100 / 100 | 0 |
 | 38 | `ES` | [Environment and Sustainability](categories/38-environment-sustainability/README.md) | 100 / 100 | 0 |
 | 39 | `FL` | [Festival and Cultural Celebrations](categories/39-festival-cultural/README.md) | 100 / 100 | 0 |
-| 40 | `WE` | [Wedding and Event Promotions](categories/40-wedding-event/README.md) | 0 / 100 | 0 |
-| 41 | `MA` | [Music and Artist Promotions](categories/41-music-artist/README.md) | 0 / 100 | 0 |
+| 40 | `WE` | [Wedding and Event Promotions](categories/40-wedding-event/README.md) | 100 / 100 | 0 |
+| 41 | `MA` | [Music and Artist Promotions](categories/41-music-artist/README.md) | 100 / 100 | 0 |
 | 42 | `PI` | [Podcast and Interview Videos](categories/42-podcast-interview/README.md) | 0 / 100 | 0 |
 | 43 | `NP` | [News and Presenter Videos](categories/43-news-presenter/README.md) | 0 / 100 | 0 |
 | 44 | `EE` | [Explainer and Educational Animations](categories/44-explainer-educational/README.md) | 0 / 100 | 0 |
