@@ -78,14 +78,16 @@ def md_to_html(md_text: str) -> str:
             if not in_ul:
                 out.append("<ul>")
                 in_ul = True
-            out.append(f"<li>{md_inline(re.sub(r'^[-*]\\s+', '', s))}</li>")
+            item_text = md_inline(re.sub(r"^[-*]\s+", "", s))
+            out.append(f"<li>{item_text}</li>")
         elif re.match(r"^\d+\.\s+", s):
             if in_ul or in_quote:
                 close_lists()
             if not in_ol:
                 out.append("<ol>")
                 in_ol = True
-            out.append(f"<li>{md_inline(re.sub(r'^\\d+\\.\\s+', '', s))}</li>")
+            item_text = md_inline(re.sub(r"^\d+\.\s+", "", s))
+            out.append(f"<li>{item_text}</li>")
         else:
             close_lists()
             out.append(f"<p>{md_inline(s)}</p>")
