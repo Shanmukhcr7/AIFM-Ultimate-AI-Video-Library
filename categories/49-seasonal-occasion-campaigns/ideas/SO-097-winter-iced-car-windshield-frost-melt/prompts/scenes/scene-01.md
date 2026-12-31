@@ -1,0 +1,26 @@
+# Scene 1 Universal Production Prompt (`0–5s`) — SO-097: Winter Dawn Frost Crystal Melt
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. Delicate fern ice patterns cover windshield glass backlit by pale pink winter sun.
+
+ACTIVE REFERENCES & PRIORITY:
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Heated windshield defroster clearing fern-like ice crystals into crisp winter sunrise) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Snow-dusted mountain cabin driveway seen from cozy leather driver seat) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Snow-dusted mountain cabin driveway seen from cozy leather driver seat. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: 50mm interior dash-level push-in focusing through melting glass onto mountain dawn. Lighting: Cool icy blue frost edge giving way to warm pink alpine sunrise glow.
+
+ACTION TIMING & SHOT LIST:
+0–5s — Delicate fern ice patterns cover windshield glass backlit by pale pink winter sun.
+END STATE: Clean, stable frame at 5s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Soft warm blower whoosh, delicate ice crackle, quiet dashboard chime. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+blurry smeary windshield mess, distorted steering wheel, flickering peaks

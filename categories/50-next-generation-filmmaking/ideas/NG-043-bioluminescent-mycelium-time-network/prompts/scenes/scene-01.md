@@ -1,0 +1,26 @@
+# Scene 1 Universal Production Prompt (`0–7s`) — NG-043: Subterranean Mycelium Light Web
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. Dense white fungal filaments weave silently around dark damp cedar tree roots.
+
+ACTIVE REFERENCES & PRIORITY:
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Delicate glowing cyan-gold mycelium threads pulsing nutrient signals underground) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Dark rich forest soil cross-section tangled with ancient tree roots) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Dark rich forest soil cross-section tangled with ancient tree roots. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: 100mm macro probe glide weaving smoothly through subterranean root tunnels. Lighting: Cool sapphire bioluminescence pulsing bright amber signals inside dark earth.
+
+ACTION TIMING & SHOT LIST:
+0–7s — Dense white fungal filaments weave silently around dark damp cedar tree roots.
+END STATE: Clean, stable frame at 7s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Soft crackling soil micro-sounds, delicate crystalline synth pulse, deep earth hum. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+plastic neon wires, muddy unreadable blur, flickering dirt blobs

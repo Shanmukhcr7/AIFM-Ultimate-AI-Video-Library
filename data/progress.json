@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 4800,
-  "prompts_completed": 4610,
+  "ideas_completed": 5000,
+  "prompts_completed": 4810,
   "prompts_tested": 0,
   "categories": [
     {
@@ -443,7 +443,7 @@
       "slug": "49-seasonal-occasion-campaigns",
       "name": "Seasonal and Occasion-Based Campaigns",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
@@ -452,7 +452,7 @@
       "slug": "50-next-generation-filmmaking",
       "name": "Experimental and Next-Generation AI Filmmaking",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     }
   ]

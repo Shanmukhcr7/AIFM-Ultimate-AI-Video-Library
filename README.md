@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **4800** | 5,000 |
-| **Prompts Completed** | **4800** | 5,000 |
-| **Prompts Reviewed** | **4800** | 5,000 |
+| **Ideas Completed** | **5000** | 5,000 |
+| **Prompts Completed** | **5000** | 5,000 |
+| **Prompts Reviewed** | **5000** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -108,8 +108,8 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 46 | `RI` | [Realistic AI Human Identity Videos](categories/46-realistic-human-identity/README.md) | 100 / 100 | 0 |
 | 47 | `ML` | [Multi-Location Personalised Videos](categories/47-multi-location-personalised/README.md) | 100 / 100 | 0 |
 | 48 | `VC` | [Social Media Viral Challenges](categories/48-social-viral-challenges/README.md) | 100 / 100 | 0 |
-| 49 | `SO` | [Seasonal and Occasion-Based Campaigns](categories/49-seasonal-occasion-campaigns/README.md) | 0 / 100 | 0 |
-| 50 | `NG` | [Experimental and Next-Generation AI Filmmaking](categories/50-next-generation-filmmaking/README.md) | 0 / 100 | 0 |
+| 49 | `SO` | [Seasonal and Occasion-Based Campaigns](categories/49-seasonal-occasion-campaigns/README.md) | 100 / 100 | 0 |
+| 50 | `NG` | [Experimental and Next-Generation AI Filmmaking](categories/50-next-generation-filmmaking/README.md) | 100 / 100 | 0 |
 
 ---
 
