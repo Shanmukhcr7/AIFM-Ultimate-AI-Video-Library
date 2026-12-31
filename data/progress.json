@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 3401,
-  "prompts_completed": 3211,
+  "ideas_completed": 3600,
+  "prompts_completed": 3410,
   "prompts_tested": 0,
   "categories": [
     {
@@ -308,7 +308,7 @@
       "slug": "34-before-after-transformations",
       "name": "Before-and-After Transformations",
       "target": 100,
-      "completed": 1,
+      "completed": 100,
       "tested": 0
     },
     {
@@ -317,7 +317,7 @@
       "slug": "35-impossible-surreal",
       "name": "Impossible and Surreal Concepts",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
