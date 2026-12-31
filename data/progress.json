@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 3800,
-  "prompts_completed": 3610,
+  "ideas_completed": 4000,
+  "prompts_completed": 3810,
   "prompts_tested": 0,
   "categories": [
     {
@@ -344,7 +344,7 @@
       "slug": "38-environment-sustainability",
       "name": "Environment and Sustainability",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
@@ -353,7 +353,7 @@
       "slug": "39-festival-cultural",
       "name": "Festival and Cultural Celebrations",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
