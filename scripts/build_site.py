@@ -462,7 +462,6 @@ def classify_section_group(heading: str) -> str:
         "common mistakes",
         "improvement tips",
         "research references",
-        "quality status",
         "recommended settings",
     ):
         return "guide"
@@ -494,7 +493,7 @@ def render_concept_page(
         if heading in ("Main Production Prompt", "Happy Wan Prompt", "Seedance Prompt", "Kling Prompt"):
             model_tabs[heading] = content
             continue
-        if heading == "Prompt Files Directory":
+        if heading in ("Prompt Files Directory", "Quality Status"):
             continue
 
         sec_group = classify_section_group(heading)
