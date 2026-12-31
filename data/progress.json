@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 4600,
-  "prompts_completed": 4410,
+  "ideas_completed": 4800,
+  "prompts_completed": 4610,
   "prompts_tested": 0,
   "categories": [
     {
@@ -416,7 +416,7 @@
       "slug": "46-realistic-human-identity",
       "name": "Realistic AI Human Identity Videos",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
@@ -434,7 +434,7 @@
       "slug": "48-social-viral-challenges",
       "name": "Social Media Viral Challenges",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
