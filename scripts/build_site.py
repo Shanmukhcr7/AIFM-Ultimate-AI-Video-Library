@@ -165,43 +165,51 @@ a { color: var(--accent-2); text-decoration: none; }
 a:hover { text-decoration: underline; }
 .topbar {
   position: sticky; top: 0; z-index: 50;
-  background: rgba(11, 14, 20, 0.9);
+  background: rgba(11, 14, 20, 0.92);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
   padding: 0.85rem 1.5rem;
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
 }
-[data-theme="light"] .topbar { background: rgba(248, 250, 252, 0.92); }
+[data-theme="light"] .topbar { background: rgba(248, 250, 252, 0.94); }
 .brand { font-weight: 800; font-size: 1.05rem; color: var(--text); letter-spacing: -0.02em; }
 .brand span { color: var(--accent-2); }
-.nav-actions { display: flex; align-items: center; gap: 0.75rem; }
-.theme-btn, .copy-btn {
+.nav-actions { display: flex; align-items: center; gap: 0.85rem; }
+.theme-btn, .copy-btn, .page-btn {
   background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
-  border-radius: 8px; padding: 0.4rem 0.8rem; cursor: pointer; font-size: 0.85rem; font-weight: 600;
+  border-radius: 8px; padding: 0.42rem 0.85rem; cursor: pointer; font-size: 0.86rem; font-weight: 600;
 }
-.theme-btn:hover, .copy-btn:hover { border-color: var(--accent-2); }
+.theme-btn:hover, .copy-btn:hover, .page-btn:hover:not(:disabled) { border-color: var(--accent-2); }
+.page-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+.page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
 .container { max-width: 1180px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
 .hero {
   background: linear-gradient(135deg, rgba(99,102,241,0.16), rgba(34,211,238,0.1));
   border: 1px solid var(--border); border-radius: 16px; padding: 2rem; margin-bottom: 1.75rem;
 }
 .hero h1 { margin: 0 0 0.5rem; font-size: 2rem; line-height: 1.2; }
-.hero p { margin: 0; color: var(--muted); max-width: 760px; }
+.hero p { margin: 0; color: var(--muted); max-width: 780px; }
 .stats-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
 .stat-pill {
   background: var(--surface); border: 1px solid var(--border); border-radius: 999px;
   padding: 0.35rem 0.9rem; font-size: 0.85rem; font-weight: 600;
 }
 .controls {
-  display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 0.75rem; margin-bottom: 1.5rem;
+  display: grid; grid-template-columns: 2fr 1fr; gap: 0.75rem; margin-bottom: 1.25rem;
+}
+.controls-single {
+  margin-bottom: 1.5rem;
 }
 @media (max-width: 768px) { .controls { grid-template-columns: 1fr; } }
-.controls input, .controls select {
+.controls input, .controls select, .controls-single input {
   background: var(--surface); color: var(--text); border: 1px solid var(--border);
-  border-radius: 10px; padding: 0.7rem 0.95rem; font-size: 0.95rem; width: 100%;
+  border-radius: 10px; padding: 0.75rem 1rem; font-size: 0.95rem; width: 100%;
 }
 .grid {
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1rem;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 1rem;
+}
+.ideas-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1rem;
 }
 .card {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
@@ -209,21 +217,45 @@ a:hover { text-decoration: underline; }
   transition: transform 0.15s ease, border-color 0.15s ease;
 }
 .card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.cat-card { cursor: pointer; }
 .card-id { font-size: 0.78rem; font-weight: 700; color: var(--accent-2); text-transform: uppercase; letter-spacing: 0.05em; }
-.card h3 { margin: 0.35rem 0 0.5rem; font-size: 1.08rem; line-height: 1.35; }
+.card h3 { margin: 0.35rem 0 0.5rem; font-size: 1.1rem; line-height: 1.35; }
 .card h3 a { color: var(--text); }
-.card-meta { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.85rem; }
+.card-desc { margin: 0.25rem 0 0.5rem; font-size: 0.88rem; color: var(--muted); }
+.card-meta { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.85rem; align-items: center; }
 .badge {
   background: var(--surface-2); border: 1px solid var(--border); border-radius: 6px;
   padding: 0.18rem 0.55rem; font-size: 0.76rem; color: var(--muted);
 }
-.article-wrap { max-width: 900px; margin: 0 auto; }
+.badge-accent {
+  background: rgba(99,102,241,0.18); border-color: rgba(99,102,241,0.45); color: var(--text); font-weight: 600;
+}
+.pagination-bar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0.75rem; margin: 1.25rem 0; padding: 0.85rem 1rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+}
+.pagination-info { font-size: 0.88rem; color: var(--muted); font-weight: 600; }
+.pagination-btns { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+.article-wrap { max-width: 920px; margin: 0 auto; }
 .breadcrumb { font-size: 0.88rem; color: var(--muted); margin-bottom: 1rem; }
 .article-header {
   background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
-  padding: 1.75rem; margin-bottom: 1.5rem;
+  padding: 1.75rem; margin-bottom: 1.25rem;
 }
 .article-header h1 { margin: 0.35rem 0 0.75rem; font-size: 1.8rem; line-height: 1.25; }
+.section-nav {
+  position: sticky; top: 58px; z-index: 40;
+  display: flex; flex-wrap: wrap; gap: 0.5rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  padding: 0.65rem 0.85rem; margin-bottom: 1.25rem;
+}
+.sec-tab {
+  background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
+  border-radius: 8px; padding: 0.42rem 0.85rem; cursor: pointer; font-weight: 600; font-size: 0.85rem;
+}
+.sec-tab:hover { border-color: var(--accent-2); color: var(--text); }
+.sec-tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 .section-block {
   background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
   padding: 1.5rem; margin-bottom: 1.25rem;
@@ -255,7 +287,7 @@ blockquote {
   margin: 0.75rem 0; padding: 0.6rem 1rem; border-left: 3px solid var(--accent-2);
   background: rgba(34,211,238,0.06); border-radius: 0 8px 8px 0;
 }
-.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2rem; }
+.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; }
 .pager a {
   background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
   padding: 0.75rem 1.1rem; font-weight: 600;
@@ -291,23 +323,102 @@ function switchTab(group, idx, btn) {
   wrap.querySelector(`.tab-panel[data-tab="${idx}"]`).classList.add("active");
 }
 
-function filterCards() {
-  const q = (document.getElementById("searchInput")?.value || "").toLowerCase();
-  const cat = document.getElementById("catSelect")?.value || "";
-  const diff = document.getElementById("diffSelect")?.value || "";
-  const cards = document.querySelectorAll(".concept-card");
+function filterCategories() {
+  const q = (document.getElementById("catSearchInput")?.value || "").toLowerCase().trim();
+  const cards = document.querySelectorAll(".cat-card");
   let shown = 0;
   cards.forEach(c => {
-    const text = c.dataset.search || "";
-    const cCat = c.dataset.cat || "";
-    const cDiff = c.dataset.diff || "";
-    const ok = (!q || text.includes(q)) && (!cat || cCat === cat) && (!diff || cDiff === diff);
+    const ok = !q || (c.dataset.search || "").includes(q);
     c.style.display = ok ? "flex" : "none";
     if (ok) shown++;
   });
-  const cnt = document.getElementById("visibleCount");
+  const cnt = document.getElementById("catVisibleCount");
   if (cnt) cnt.textContent = shown;
 }
+
+function filterIdeaSections(group, btn) {
+  document.querySelectorAll(".sec-tab").forEach(b => b.classList.remove("active"));
+  if (btn) btn.classList.add("active");
+  const blocks = document.querySelectorAll(".idea-section");
+  blocks.forEach(b => {
+    b.style.display = (group === "all" || b.dataset.secGroup === group) ? "block" : "none";
+  });
+}
+
+const IDEAS_PER_PAGE = 10;
+let currentPage = 1;
+
+function getFilteredIdeas() {
+  const q = (document.getElementById("ideaSearchInput")?.value || "").toLowerCase().trim();
+  const diff = document.getElementById("ideaDiffSelect")?.value || "";
+  const allCards = Array.from(document.querySelectorAll(".idea-card"));
+  return allCards.filter(c => {
+    const textOk = !q || (c.dataset.search || "").includes(q);
+    const diffOk = !diff || (c.dataset.diff || "") === diff;
+    return textOk && diffOk;
+  });
+}
+
+function renderPaginationControls(containerId, totalItems, totalPages) {
+  const container = document.getElementById(containerId);
+  if (!container) return;
+  if (totalItems === 0) {
+    container.innerHTML = '<div class="pagination-info">No matching ideas found.</div>';
+    return;
+  }
+  const start = (currentPage - 1) * IDEAS_PER_PAGE + 1;
+  const end = Math.min(currentPage * IDEAS_PER_PAGE, totalItems);
+  let btns = `<button class="page-btn" type="button" onclick="goToPage(${currentPage - 1})" ${currentPage <= 1 ? "disabled" : ""}>&larr; Prev</button>`;
+  for (let p = 1; p <= totalPages; p++) {
+    const active = p === currentPage ? " active" : "";
+    btns += `<button class="page-btn${active}" type="button" onclick="goToPage(${p})">${p}</button>`;
+  }
+  btns += `<button class="page-btn" type="button" onclick="goToPage(${currentPage + 1})" ${currentPage >= totalPages ? "disabled" : ""}>Next &rarr;</button>`;
+  container.innerHTML =
+    `<div class="pagination-info">Showing ${start}&ndash;${end} of ${totalItems} ideas (Page ${currentPage} of ${totalPages})</div>` +
+    `<div class="pagination-btns">${btns}</div>`;
+}
+
+function applyCategoryPagination(resetPage) {
+  const allCards = Array.from(document.querySelectorAll(".idea-card"));
+  if (!allCards.length) return;
+  if (resetPage) currentPage = 1;
+
+  const filtered = getFilteredIdeas();
+  const totalPages = Math.max(1, Math.ceil(filtered.length / IDEAS_PER_PAGE));
+  if (currentPage > totalPages) currentPage = totalPages;
+  if (currentPage < 1) currentPage = 1;
+
+  const startIdx = (currentPage - 1) * IDEAS_PER_PAGE;
+  const endIdx = startIdx + IDEAS_PER_PAGE;
+  const visibleSet = new Set(filtered.slice(startIdx, endIdx));
+
+  allCards.forEach(c => {
+    c.style.display = visibleSet.has(c) ? "flex" : "none";
+  });
+
+  renderPaginationControls("paginationTop", filtered.length, totalPages);
+  renderPaginationControls("paginationBottom", filtered.length, totalPages);
+
+  const url = new URL(window.location.href);
+  url.searchParams.set("page", String(currentPage));
+  window.history.replaceState({}, "", url.toString());
+}
+
+function goToPage(page) {
+  currentPage = page;
+  applyCategoryPagination(false);
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  if (document.querySelector(".idea-card")) {
+    const params = new URLSearchParams(window.location.search);
+    const p = parseInt(params.get("page") || "1", 10);
+    if (!isNaN(p) && p >= 1) currentPage = p;
+    applyCategoryPagination(false);
+  }
+});
 """
 
 
@@ -324,7 +435,7 @@ def page_shell(title: str, body_html: str, root_rel: str) -> str:
   <header class="topbar">
     <a class="brand" href="{root_rel}index.html">AIFM <span>Video Library</span></a>
     <nav class="nav-actions">
-      <a href="{root_rel}index.html">All Concepts</a>
+      <a href="{root_rel}index.html">All Categories</a>
       <button class="theme-btn" type="button" onclick="toggleTheme()">Theme</button>
     </nav>
   </header>
@@ -335,6 +446,27 @@ def page_shell(title: str, body_html: str, root_rel: str) -> str:
 </body>
 </html>
 """
+
+
+def classify_section_group(heading: str) -> str:
+    h = heading.lower()
+    if "character" in h:
+        return "character"
+    if "location" in h:
+        return "location"
+    if "scene" in h:
+        return "scenes"
+    if h in (
+        "how to generate",
+        "prompt engineering breakdown",
+        "common mistakes",
+        "improvement tips",
+        "research references",
+        "quality status",
+        "recommended settings",
+    ):
+        return "guide"
+    return "overview"
 
 
 def render_concept_page(
@@ -351,12 +483,10 @@ def render_concept_page(
     cat_slug = concept["category_slug"]
     cat_name = cat_map.get(cat_slug, {}).get("name", concept.get("category_name", cat_slug))
 
-    # Load split prompt files from prompts/character-sheets, prompts/location, prompts/scenes
     char_files = sorted((idea_dir / "prompts" / "character-sheets").glob("*.md"))
     loc_files = sorted((idea_dir / "prompts" / "location").glob("*.md"))
     scene_files = sorted((idea_dir / "prompts" / "scenes").glob("*.md"))
 
-    # Separate model tabs from regular sections
     model_tabs: dict[str, str] = {}
     body_blocks: list[str] = []
 
@@ -367,23 +497,55 @@ def render_concept_page(
         if heading == "Prompt Files Directory":
             continue
 
+        sec_group = classify_section_group(heading)
         body_blocks.append(
-            f'<section class="section-block"><h2>{html.escape(heading)}</h2>'
+            f'<section class="section-block idea-section" data-sec-group="{sec_group}">'
+            f'<h2>{html.escape(heading)}</h2>'
             + md_to_html(content)
             + "</section>"
         )
 
         if heading == "Production Assets Summary":
             if char_files:
-                cards = [copy_box(f.stem.replace("-", " ").title(), f.read_text(encoding="utf-8"), md_to_html(f.read_text(encoding="utf-8"))) for f in char_files]
-                body_blocks.append(f'<section class="section-block"><h2>Character Sheet Prompt</h2>{"".join(cards)}</section>')
+                cards = [
+                    copy_box(
+                        f.stem.replace("-", " ").title(),
+                        f.read_text(encoding="utf-8"),
+                        md_to_html(f.read_text(encoding="utf-8")),
+                    )
+                    for f in char_files
+                ]
+                body_blocks.append(
+                    f'<section class="section-block idea-section" data-sec-group="character">'
+                    f'<h2>Character Sheet</h2>{"".join(cards)}</section>'
+                )
             if loc_files:
-                cards = [copy_box(f.stem.replace("-", " ").title(), f.read_text(encoding="utf-8"), md_to_html(f.read_text(encoding="utf-8"))) for f in loc_files]
-                body_blocks.append(f'<section class="section-block"><h2>Location Sheet Prompt</h2>{"".join(cards)}</section>')
+                cards = [
+                    copy_box(
+                        f.stem.replace("-", " ").title(),
+                        f.read_text(encoding="utf-8"),
+                        md_to_html(f.read_text(encoding="utf-8")),
+                    )
+                    for f in loc_files
+                ]
+                body_blocks.append(
+                    f'<section class="section-block idea-section" data-sec-group="location">'
+                    f'<h2>Location Sheet</h2>{"".join(cards)}</section>'
+                )
 
         if heading == "Scene Breakdown" and scene_files:
-            cards = [copy_box(f.stem.replace("-", " ").title(), f.read_text(encoding="utf-8"), md_to_html(f.read_text(encoding="utf-8"))) for f in scene_files]
-            body_blocks.append(f'<section class="section-block"><h2>Scene-by-Scene Production Prompts</h2>{"".join(cards)}</section>')
+            cards = [
+                copy_box(
+                    f.stem.replace("-", " ").title(),
+                    f.read_text(encoding="utf-8"),
+                    md_to_html(f.read_text(encoding="utf-8")),
+                )
+                for f in scene_files
+            ]
+            body_blocks.append(
+                f'<section class="section-block idea-section" data-sec-group="scenes">'
+                f'<h2>Scenes (Production Prompts)</h2>{"".join(cards)}</section>'
+            )
 
     if model_tabs:
         tab_btns = []
@@ -404,7 +566,8 @@ def render_concept_page(
                 )
                 idx += 1
         body_blocks.append(
-            '<section class="section-block tab-group"><h2>Model-Specific Video Prompts</h2>'
+            '<section class="section-block idea-section tab-group" data-sec-group="scenes">'
+            '<h2>Video Prompts</h2>'
             f'<div class="tabs">{"".join(tab_btns)}</div>'
             + "".join(tab_panels)
             + "</section>"
@@ -417,6 +580,17 @@ def render_concept_page(
         meta.get("Recommended Platform", ""),
     ]
     badge_html = "".join(f'<span class="badge">{html.escape(b)}</span>' for b in badges if b)
+
+    section_nav = """
+    <div class="section-nav">
+      <button class="sec-tab active" type="button" onclick="filterIdeaSections('all', this)">All Sections</button>
+      <button class="sec-tab" type="button" onclick="filterIdeaSections('overview', this)">Overview</button>
+      <button class="sec-tab" type="button" onclick="filterIdeaSections('character', this)">Character</button>
+      <button class="sec-tab" type="button" onclick="filterIdeaSections('location', this)">Location</button>
+      <button class="sec-tab" type="button" onclick="filterIdeaSections('scenes', this)">Scenes</button>
+      <button class="sec-tab" type="button" onclick="filterIdeaSections('guide', this)">Guide &amp; Tips</button>
+    </div>
+    """
 
     pager_left = (
         f'<a href="{html.escape(prev_c["id"])}.html">&larr; {html.escape(prev_c["id"])}: {html.escape(prev_c["title"])}</a>'
@@ -432,7 +606,7 @@ def render_concept_page(
     article = f"""
     <article class="article-wrap">
       <div class="breadcrumb">
-        <a href="../index.html">Home</a> /
+        <a href="../index.html">All Categories</a> /
         <a href="../categories/{html.escape(cat_slug)}.html">{html.escape(cat_name)}</a> /
         <span>{html.escape(concept["id"])}</span>
       </div>
@@ -441,6 +615,7 @@ def render_concept_page(
         <h1>{html.escape(concept["title"])}</h1>
         <div class="card-meta">{badge_html}</div>
       </div>
+      {section_nav}
       {"".join(body_blocks)}
       <div class="pager">{pager_left}{pager_right}</div>
     </article>
@@ -462,86 +637,100 @@ def main() -> int:
     (OUT / "assets" / "style.css").write_text(STYLE_CSS.strip(), encoding="utf-8")
     (OUT / "assets" / "app.js").write_text(APP_JS.strip(), encoding="utf-8")
 
-    # Build individual concept blog pages
+    # Build individual concept pages
     for i, c in enumerate(concepts):
         prev_c = concepts[i - 1] if i > 0 else None
         next_c = concepts[i + 1] if i + 1 < len(concepts) else None
         html_str = render_concept_page(c, prev_c, next_c, cat_map)
         (OUT / "concepts" / f"{c['id']}.html").write_text(html_str, encoding="utf-8")
 
-    # Build category archive pages
+    # Group concepts by category
     by_cat: dict[str, list[dict]] = {c["slug"]: [] for c in cats}
     for c in concepts:
         by_cat.setdefault(c["category_slug"], []).append(c)
 
+    # Build paginated category pages (10 ideas per page)
     for cat in cats:
         slug = cat["slug"]
         items = by_cat.get(slug, [])
         cards = []
-        for c in items:
+        for idx_in_cat, c in enumerate(items, start=1):
+            search_blob = f"{c['id']} {c['title']} {c.get('difficulty', '')} {c.get('duration', '')}".lower()
             cards.append(
-                f'<div class="card"><div class="card-id">{html.escape(c["id"])}</div>'
-                f'<h3><a href="../concepts/{html.escape(c["id"])}.html">{html.escape(c["title"])}</a></h3>'
-                f'<div class="card-meta"><span class="badge">{html.escape(c.get("duration", ""))}</span>'
-                f'<span class="badge">{html.escape(c.get("difficulty", ""))}</span></div></div>'
+                f'<article class="card idea-card" data-search="{html.escape(search_blob)}" '
+                f'data-diff="{html.escape(c.get("difficulty", ""))}">'
+                f'<div><div class="card-id">#{idx_in_cat:02d} &bull; {html.escape(c["id"])}</div>'
+                f'<h3><a href="../concepts/{html.escape(c["id"])}.html">{html.escape(c["title"])}</a></h3></div>'
+                f'<div class="card-meta">'
+                f'<span class="badge">{html.escape(c.get("duration", ""))}</span>'
+                f'<span class="badge">{html.escape(c.get("difficulty", ""))}</span>'
+                f'<span class="badge badge-accent">Character &bull; Location &bull; Scenes</span>'
+                f"</div></article>"
             )
-        cat_body = (
-            f'<div class="breadcrumb"><a href="../index.html">Home</a> / {html.escape(cat["name"])}</div>'
-            f'<div class="hero"><h1>{html.escape(cat["name"])}</h1>'
-            f'<p>{len(items)} / 100 concepts published in this category.</p></div>'
-            f'<div class="grid">{"".join(cards) if cards else "<p>No concepts published in this category yet.</p>"}</div>'
-        )
+
+        cat_desc = cat.get("description", "")
+        cat_body = f"""
+        <div class="breadcrumb"><a href="../index.html">All Categories</a> / {html.escape(cat["name"])}</div>
+        <div class="hero">
+          <h1>{html.escape(cat["id"])}. {html.escape(cat["name"])}</h1>
+          <p>{html.escape(cat_desc)} ({len(items)} concepts &mdash; 10 ideas per page. Click any idea to view Character Sheet, Location Sheet, and Scene-by-Scene prompts.)</p>
+        </div>
+        <section class="controls">
+          <input id="ideaSearchInput" type="search" placeholder="Search ideas in {html.escape(cat['name'])}..." oninput="applyCategoryPagination(true)" />
+          <select id="ideaDiffSelect" onchange="applyCategoryPagination(true)">
+            <option value="">All Difficulties</option>
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Advanced">Advanced</option>
+          </select>
+        </section>
+        <div id="paginationTop" class="pagination-bar"></div>
+        <section class="ideas-grid">
+          {"".join(cards) if cards else "<p>No concepts published in this category yet.</p>"}
+        </section>
+        <div id="paginationBottom" class="pagination-bar"></div>
+        """
         (OUT / "categories" / f"{slug}.html").write_text(
             page_shell(cat["name"], cat_body, "../"), encoding="utf-8"
         )
 
-    # Build index.html
-    cat_options = ['<option value="">All Categories</option>']
+    # Build starting homepage (index.html) showing all 50 categories
+    cat_cards = []
     for cat in cats:
-        cnt = len(by_cat.get(cat["slug"], []))
-        if cnt:
-            cat_options.append(
-                f'<option value="{html.escape(cat["slug"])}">{html.escape(cat["name"])} ({cnt})</option>'
-            )
-
-    card_htmls = []
-    for c in concepts:
-        cat_name = cat_map.get(c["category_slug"], {}).get("name", c["category_slug"])
-        search_blob = f"{c['id']} {c['title']} {cat_name} {c.get('difficulty', '')} {c.get('duration', '')}".lower()
-        card_htmls.append(
-            f'<article class="card concept-card" data-search="{html.escape(search_blob)}" '
-            f'data-cat="{html.escape(c["category_slug"])}" data-diff="{html.escape(c.get("difficulty", ""))}">'
-            f'<div><div class="card-id">{html.escape(c["id"])} &bull; {html.escape(cat_name)}</div>'
-            f'<h3><a href="concepts/{html.escape(c["id"])}.html">{html.escape(c["title"])}</a></h3></div>'
+        slug = cat["slug"]
+        items = by_cat.get(slug, [])
+        cat_id = cat["id"]
+        code = cat.get("code", "")
+        desc = cat.get("description", f"Explore {len(items)} ideas divided into Character, Location, and Scene prompts.")
+        search_blob = f"{cat_id} {code} {cat['name']} {desc} {slug}".lower()
+        cat_cards.append(
+            f'<article class="card cat-card" data-search="{html.escape(search_blob)}" '
+            f'onclick="window.location.href=\'categories/{html.escape(slug)}.html\'">'
+            f'<div><div class="card-id">Category {html.escape(cat_id)} &bull; {html.escape(code)}</div>'
+            f'<h3><a href="categories/{html.escape(slug)}.html">{html.escape(cat["name"])}</a></h3>'
+            f'<p class="card-desc">{html.escape(desc)}</p></div>'
             f'<div class="card-meta">'
-            f'<span class="badge">{html.escape(c.get("duration", ""))}</span>'
-            f'<span class="badge">{html.escape(c.get("difficulty", ""))}</span>'
-            f'<span class="badge">Character + Location + Scenes</span>'
+            f'<span class="badge badge-accent">{len(items)} Ideas</span>'
+            f'<span class="badge">10 per page</span>'
             f"</div></article>"
         )
 
     index_body = f"""
     <section class="hero">
       <h1>AIFM &ndash; Ultimate AI Video Library</h1>
-      <p>Production-grade AI video concepts featuring 3-panel Character Sheet prompts, Location Sheet prompts, Scene-by-Scene action timelines, and model adaptations for Happy Wan, Seedance, and Kling.</p>
+      <p>Choose a category below to browse <strong>{len(concepts):,} original AI video concepts</strong>. Every category is paginated at 10 ideas per page, and every idea is organized into Character, Location, Scene prompts, and production guides.</p>
       <div class="stats-row">
-        <span class="stat-pill"><span id="visibleCount">{len(concepts)}</span> / {len(concepts)} Concepts Shown</span>
-        <span class="stat-pill">50 Categories</span>
-        <span class="stat-pill">Character + Location + Scene Prompts</span>
+        <span class="stat-pill"><span id="catVisibleCount">{len(cats)}</span> / {len(cats)} Categories</span>
+        <span class="stat-pill">{len(concepts):,} Total Ideas</span>
+        <span class="stat-pill">10 Ideas per Page</span>
+        <span class="stat-pill">Character + Location + Scenes</span>
       </div>
     </section>
-    <section class="controls">
-      <input id="searchInput" type="search" placeholder="Search concepts by title, ID (e.g. UG-022, AI-014), or category..." oninput="filterCards()" />
-      <select id="catSelect" onchange="filterCards()">{"".join(cat_options)}</select>
-      <select id="diffSelect" onchange="filterCards()">
-        <option value="">All Difficulties</option>
-        <option value="Beginner">Beginner</option>
-        <option value="Intermediate">Intermediate</option>
-        <option value="Advanced">Advanced</option>
-      </select>
+    <section class="controls-single">
+      <input id="catSearchInput" type="search" placeholder="Search all 50 categories by name or code (e.g. Product, Fashion, Podcast, Travel)..." oninput="filterCategories()" />
     </section>
     <section class="grid">
-      {"".join(card_htmls)}
+      {"".join(cat_cards)}
     </section>
     """
     (OUT / "index.html").write_text(page_shell("Home", index_body, "./"), encoding="utf-8")
