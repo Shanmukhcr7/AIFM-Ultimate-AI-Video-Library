@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 4400,
-  "prompts_completed": 4210,
+  "ideas_completed": 4600,
+  "prompts_completed": 4410,
   "prompts_tested": 0,
   "categories": [
     {
@@ -398,7 +398,7 @@
       "slug": "44-explainer-educational",
       "name": "Explainer and Educational Animations",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
@@ -407,7 +407,7 @@
       "slug": "45-professional-lifestyle",
       "name": "Professional Lifestyle Videos",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {

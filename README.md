@@ -40,9 +40,9 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | Metric | Current Count | Target |
 | :--- | :---: | :---: |
 | **Categories Scaffolded** | **50** | 50 |
-| **Ideas Completed** | **4400** | 5,000 |
-| **Prompts Completed** | **4400** | 5,000 |
-| **Prompts Reviewed** | **4400** | 5,000 |
+| **Ideas Completed** | **4600** | 5,000 |
+| **Prompts Completed** | **4600** | 5,000 |
+| **Prompts Reviewed** | **4600** | 5,000 |
 | **Model-Tested Prompts** | **0** *(Optimised, awaiting verified runs)* | 5,000 |
 | **Reusable AI Skills (`SKILL.md`)** | **15** | 15 |
 
@@ -103,8 +103,8 @@ We never display fabricated stats or fake test badges. Every count below is auto
 | 41 | `MA` | [Music and Artist Promotions](categories/41-music-artist/README.md) | 100 / 100 | 0 |
 | 42 | `PI` | [Podcast and Interview Videos](categories/42-podcast-interview/README.md) | 100 / 100 | 0 |
 | 43 | `NP` | [News and Presenter Videos](categories/43-news-presenter/README.md) | 100 / 100 | 0 |
-| 44 | `EE` | [Explainer and Educational Animations](categories/44-explainer-educational/README.md) | 0 / 100 | 0 |
-| 45 | `PL` | [Professional Lifestyle Videos](categories/45-professional-lifestyle/README.md) | 0 / 100 | 0 |
+| 44 | `EE` | [Explainer and Educational Animations](categories/44-explainer-educational/README.md) | 100 / 100 | 0 |
+| 45 | `PL` | [Professional Lifestyle Videos](categories/45-professional-lifestyle/README.md) | 100 / 100 | 0 |
 | 46 | `RI` | [Realistic AI Human Identity Videos](categories/46-realistic-human-identity/README.md) | 0 / 100 | 0 |
 | 47 | `ML` | [Multi-Location Personalised Videos](categories/47-multi-location-personalised/README.md) | 100 / 100 | 0 |
 | 48 | `VC` | [Social Media Viral Challenges](categories/48-social-viral-challenges/README.md) | 0 / 100 | 0 |

@@ -1,0 +1,26 @@
+# Scene 1 Universal Production Prompt (`0–7s`) — EE-027: Desktop Pendulum Wave Dancing In Hypnotic Harmony
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. Twelve gleaming chrome balls release together cleanly in crisp straight line.
+
+ACTIVE REFERENCES & PRIORITY:
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Twelve gleaming chrome steel balls suspended on graduated strings along oak frame.) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Clean minimalist sunlit science studio bench.) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Clean minimalist sunlit science studio bench.. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: 50mm smooth front-to-oblique glide watching aligned chrome balls split into traveling waves.. Lighting: Warm sunlit window reflections glinting off polished chrome steel spheres..
+
+ACTION TIMING & SHOT LIST:
+0–7s — Twelve gleaming chrome balls release together cleanly in crisp straight line.
+END STATE: Clean, stable frame at 7s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Soft rhythmic rising *SWISH*, subtle crystalline harmonic tone, @VOICE_REFERENCE physics note. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+tangled colliding strings, jerky teleporting balls, warped frame, watermark
