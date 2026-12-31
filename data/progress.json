@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 4200,
-  "prompts_completed": 4010,
+  "ideas_completed": 4400,
+  "prompts_completed": 4210,
   "prompts_tested": 0,
   "categories": [
     {
@@ -380,7 +380,7 @@
       "slug": "42-podcast-interview",
       "name": "Podcast and Interview Videos",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
@@ -389,7 +389,7 @@
       "slug": "43-news-presenter",
       "name": "News and Presenter Videos",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
