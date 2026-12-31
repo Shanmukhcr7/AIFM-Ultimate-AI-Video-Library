@@ -1,0 +1,26 @@
+# Scene 1 Universal Production Prompt (`0–7s`) — NW-004: Millions Of Monarchs Opening Sunlit Wings
+
+A photorealistic live-action sequence, 24fps natural motion with 180-degree shutter blur. Thick clusters of resting monarch butterflies cloak cool shaded evergreen branches.
+
+ACTIVE REFERENCES & PRIORITY:
+@PRODUCT_REFERENCE = HERO SUBJECT LOCK (Thousands of vibrant orange monarch butterflies warming wings and lifting off mossy oyamel fir boughs.) — Preserve exact geometry, materials, proportions, and finish throughout.
+@LOCATION_REFERENCE = SET LOCK (Misty sunlit high-altitude Mexican oyamel fir forest sanctuary.) — Defines environment surfaces, stationary props, and light only; framing comes from this prompt.
+
+PHYSICAL GEOGRAPHY & PROP CONTINUITY:
+Misty sunlit high-altitude Mexican oyamel fir forest sanctuary.. Fixed spatial positions remain constant across the entire shot; stationary props never shift, teleport, or multiply.
+
+VISUAL STYLE, OPTICS & LIGHTING:
+Photorealistic 24fps commercial aesthetic with natural texture, authentic physics, and restrained color grading. Cinematography: 35mm slow upward forest tilt gazing through golden rays as orange wings take flight.. Lighting: Warm diagonal morning sunbeams slicing misty evergreen boughs igniting orange wings..
+
+ACTION TIMING & SHOT LIST:
+0–7s — Thick clusters of resting monarch butterflies cloak cool shaded evergreen branches.
+END STATE: Clean, stable frame at 7s, holding exact spatial continuity for `@PREVIOUS_SCENE_LAST_FRAME`.
+
+PHYSICS:
+Maintain real physical gravity, material stiffness, fluid/fabric/surface dynamics, and smooth natural motion throughout.
+
+AUDIO — RAW PRODUCTION SOUND ONLY:
+Whisper-soft flutter of thousands of delicate butterfly wings, peaceful morning forest hush. No unintended background music, no narrator, no subtitles.
+
+CONTINUITY LOCK — HOLD FOR THE FULL TIMELINE:
+scary swarm of locusts/wasps, muddy orange blobs, plastic leaves, watermark

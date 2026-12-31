@@ -1,8 +1,8 @@
 {
   "version": "0.1.0",
   "target_total": 5000,
-  "ideas_completed": 3600,
-  "prompts_completed": 3410,
+  "ideas_completed": 3800,
+  "prompts_completed": 3610,
   "prompts_tested": 0,
   "categories": [
     {
@@ -326,7 +326,7 @@
       "slug": "36-futuristic-technology",
       "name": "Futuristic Technology Videos",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
@@ -335,7 +335,7 @@
       "slug": "37-nature-wildlife",
       "name": "Nature and Wildlife Cinematics",
       "target": 100,
-      "completed": 0,
+      "completed": 100,
       "tested": 0
     },
     {
