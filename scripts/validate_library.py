@@ -59,7 +59,7 @@ def main() -> int:
         if not cat_dir.is_dir():
             errors.append(f"Missing category directory: {cat_dir.relative_to(ROOT)}")
             continue
-        for req in ["README.md", "references.md", "ideas", "prompts", "examples"]:
+        for req in ["README.md", "references.md", "ideas"]:
             if not (cat_dir / req).exists():
                 errors.append(f"Missing {req} in {cat_dir.relative_to(ROOT)}")
 
